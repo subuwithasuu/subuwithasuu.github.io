@@ -702,5 +702,27 @@
     "category": "Dinner",
     "protein_g": 35,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-11-28-02",
+    "via": "rss",
+    "slot": "2026-11-28#02",
+    "slug": "mediterranean-chickpea-and-greek-yogurt-power-bowl",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Vegetarian",
+    "title": "High Protein Vegetarian Meal Prep Bowls",
+    "description": "Prep once and eat well with this Mediterranean Chickpea and Greek Yogurt Power Bowl, featuring 22g of protein. It takes only 25 minutes to assemble for a week of healthy lunches. Save it for your next meal prep.",
+    "alt_text": "Four meal prep containers filled with Mediterranean chickpea bowls.",
+    "link": "https://easyproteinkitchen.online/recipes/mediterranean-chickpea-and-greek-yogurt-power-bowl/?pin=2026-11-28-02",
+    "image": "pins/2026-11-28-02.jpg",
+    "posted_at": "2026-11-28T15:01:32.376036+00:00",
+    "hook_type": "outcome",
+    "overlay": "Prep Once, Eat High-Protein",
+    "layout": "single",
+    "palette": 3,
+    "category": "Lunch",
+    "protein_g": 22,
+    "total_minutes": 25
   }
 ]
