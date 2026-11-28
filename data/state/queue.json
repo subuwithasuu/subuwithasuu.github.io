@@ -508,7 +508,7 @@
     {
       "slot": "2026-11-28#05",
       "due": "2026-11-28T18:14:51+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "vanilla-berry-greek-yogurt-protein-bowl",
         "board": "High Protein Breakfast",
@@ -518,7 +518,10 @@
         "layout": "single",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-28-05",
+      "posted_at": "2026-11-28T19:01:26.975657+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-11-28#06",
