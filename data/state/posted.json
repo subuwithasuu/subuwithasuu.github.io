@@ -790,5 +790,27 @@
     "category": "Breakfast",
     "protein_g": 35,
     "total_minutes": 5
+  },
+  {
+    "pin_id": "2026-11-28-06",
+    "via": "rss",
+    "slot": "2026-11-28#06",
+    "slug": "high-protein-cottage-cheese-cookie-dough",
+    "kind": "image",
+    "variant": 1,
+    "board": "High Protein Snacks",
+    "title": "10-Minute High-Protein Cottage Cheese Cookie Dough",
+    "description": "Make 10-minute high-protein cottage cheese cookie dough for a fast treat with 19g of protein per serving. Blend cottage cheese until silky, mix with protein powder and oat flour, and enjoy cold. Save this recipe for your next quick snack.",
+    "alt_text": "A spoon scooping creamy edible cookie dough studded with dark chocolate chips from a bowl.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-cottage-cheese-cookie-dough/?pin=2026-11-28-06",
+    "image": "pins/2026-11-28-06.jpg",
+    "posted_at": "2026-11-28T23:01:29.337795+00:00",
+    "hook_type": "speed",
+    "overlay": "10-Minute Protein Cookie Dough",
+    "layout": "split",
+    "palette": 4,
+    "category": "Snack",
+    "protein_g": 19,
+    "total_minutes": 10
   }
 ]

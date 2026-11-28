@@ -526,7 +526,7 @@
     {
       "slot": "2026-11-28#06",
       "due": "2026-11-28T22:54:04+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-cottage-cheese-cookie-dough",
         "board": "High Protein Snacks",
@@ -536,7 +536,10 @@
         "layout": "split",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-28-06",
+      "posted_at": "2026-11-28T23:01:29.337795+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-11-28#07",
