@@ -1,0 +1,305 @@
+{
+  "title": "Blended Cottage Cheese Alfredo Pasta with Grilled Chicken",
+  "description": "Blended cottage cheese alfredo pasta with grilled chicken delivers a creamy, high-protein meal in 25 minutes. Toss tender fettuccine with a smooth cheese sauce and juicy seasoned chicken for a satisfying dinner. Save it for your next meal prep.",
+  "cuisine": "Italian-American",
+  "category": "Dinner",
+  "servings": 4,
+  "protein_g_per_serving": 42,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "8",
+      "unit": "oz",
+      "item": "fettuccine pasta",
+      "metric": "225 g",
+      "note": "dry weight"
+    },
+    {
+      "qty": "1 1/2",
+      "unit": "cups",
+      "item": "low-fat cottage cheese",
+      "metric": "340 g",
+      "note": "2% milkfat"
+    },
+    {
+      "qty": "1/3",
+      "unit": "cup",
+      "item": "grated parmesan cheese",
+      "metric": "35 g",
+      "note": "plus extra for serving"
+    },
+    {
+      "qty": "2",
+      "unit": "cloves",
+      "item": "garlic",
+      "metric": "10 g",
+      "note": "peeled and minced"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "pasta water",
+      "metric": "60 ml",
+      "note": "reserved from boiling"
+    },
+    {
+      "qty": "1",
+      "unit": "lb",
+      "item": "boneless skinless chicken breasts",
+      "metric": "454 g",
+      "note": "trimmed"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "olive oil",
+      "metric": "15 ml",
+      "note": "for the grill pan"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "salt",
+      "metric": "6 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "2 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "garlic powder",
+      "metric": "2 g",
+      "note": "for the chicken"
+    }
+  ],
+  "steps": [
+    "Bring a large pot of salted water to a boil over high heat. Add 8 oz (225 g) fettuccine pasta and cook for 9 to 11 minutes until al dente, then reserve 1/4 cup (60 ml) pasta water before draining.",
+    "Season 1 lb (454 g) boneless skinless chicken breasts with half of the salt, black pepper, and garlic powder.",
+    "Heat 1 tbsp (15 ml) olive oil in a 12-inch skillet over medium-high heat for 2 minutes. Add the chicken and cook for 6 to 7 minutes per side until golden brown and the internal temperature reaches 165°F (74°C). Remove to a cutting board and let rest for 5 minutes before slicing.",
+    "Combine 1 1/2 cups (340 g) cottage cheese, 1/3 cup (35 g) parmesan cheese, minced garlic, and the remaining salt and pepper in a high-speed blender. Blend on high for 60 seconds until completely smooth and creamy.",
+    "Return the drained hot fettuccine to the warm cooking pot (off the heat). Pour the blended cottage cheese sauce and the reserved 1/4 cup (60 ml) warm pasta water over the pasta.",
+    "Toss continuously over low residual heat for 1 to 2 minutes until the sauce is creamy, glossy, and heated through (do not let it boil, to prevent curdling).",
+    "Divide the pasta among four bowls and top each with sliced grilled chicken. Serve warm."
+  ],
+  "tips": [
+    "Blend the cottage cheese for a full minute to ensure there are no curds left in the alfredo sauce.",
+    "Use any long or short pasta shape you prefer if fettuccine is unavailable.",
+    "Store leftover sliced chicken and pasta separately to maintain texture when reheating."
+  ],
+  "storage": "Store leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently on the stovetop or in the microwave with a splash of water to loosen the sauce.",
+  "tools": [
+    "Large pot",
+    "12-inch skillet",
+    "High-speed blender",
+    "Saucepan",
+    "Colander",
+    "Cutting board",
+    "Chef's knife"
+  ],
+  "keywords": [
+    "cottage cheese alfredo pasta",
+    "high protein chicken pasta",
+    "blended cottage cheese alfredo",
+    "healthy chicken alfredo recipe",
+    "high protein meal prep dinner",
+    "25 minute high protein meal"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "Blended Cottage Cheese Alfredo Pasta | 42g Protein",
+      "description": "Blended cottage cheese alfredo pasta with grilled chicken packs 42g of protein into a creamy 25-minute dinner. Toss tender fettuccine with a smooth high-protein sauce and juicy sliced chicken. Save it for your next meal prep.",
+      "overlay": "42g Protein Creamy Chicken Alfredo",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "A bowl of creamy fettuccine alfredo topped with sliced grilled chicken and fresh parsley."
+    },
+    {
+      "hook_type": "speed",
+      "title": "25-Minute High Protein Chicken Alfredo Pasta",
+      "description": "Whip up this 25-minute high protein chicken alfredo pasta featuring a creamy blended cottage cheese sauce. Every serving delivers 42g of protein with zero heavy cream needed. Save it for your next meal prep.",
+      "overlay": "25-Minute High Protein Pasta",
+      "subline": "Made With Cottage Cheese",
+      "alt_text": "Close-up of a plate of pasta coated in creamy alfredo sauce next to grilled chicken breast."
+    },
+    {
+      "hook_type": "how_without",
+      "title": "How to Make Alfredo Without Heavy Cream | High Protein",
+      "description": "Learn how to make creamy alfredo sauce without heavy cream using blended cottage cheese. Pair it with grilled chicken for a 25-minute dinner with 42g of protein per serving. Save it for your next meal prep.",
+      "overlay": "Creamy Alfredo Without Heavy Cream",
+      "subline": "42g Protein Per Serving",
+      "alt_text": "A fork twirling fettuccine pasta covered in a thick, smooth white alfredo sauce."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Chicken Alfredo Meal Prep Dinner",
+      "description": "Achieve your macro goals with this high protein chicken alfredo dinner made in 25 minutes. Enjoy creamy blended cottage cheese alfredo over tender fettuccine and juicy chicken, providing 42g of protein. Save it for your next meal prep.",
+      "overlay": "High-Protein Creamy Pasta Dinner",
+      "subline": "42g Protein Per Bowl",
+      "alt_text": "Four meal prep containers filled with pasta and grilled chicken slices."
+    }
+  ],
+  "video_script": {
+    "hook": "Make this creamy chicken alfredo with 42 grams of protein in 25 minutes.",
+    "steps_short": [
+      "Boil 8 ounces of fettuccine until al dente.",
+      "Season chicken breasts and grill until 165 degrees Fahrenheit.",
+      "Blend cottage cheese, parmesan, and garlic until smooth.",
+      "Warm the blended alfredo sauce in a saucepan.",
+      "Toss the cooked pasta into the warm sauce.",
+      "Top with sliced grilled chicken and serve warm."
+    ],
+    "outro": "Find the full recipe details on the website. Save this video for later."
+  },
+  "photo_queries": [
+    "chicken alfredo pasta bowl",
+    "creamy cottage cheese pasta",
+    "grilled chicken fettuccine"
+  ],
+  "must_match": [
+    "pasta",
+    "chicken",
+    "alfredo"
+  ],
+  "board": "30 Minute High Protein Meals",
+  "slug": "blended-cottage-cheese-alfredo-pasta-with-grilled-chicken",
+  "protein_g": 42,
+  "photos": [
+    {
+      "id": "u-NRDfttoK8qw",
+      "width": 4000,
+      "height": 6000,
+      "alt": "black frying pan with pasta Pasta life :)\nPenne with chicken, mushrooms and sour cream ",
+      "photographer": "Karolina Kołodziejczak",
+      "photographer_url": "https://unsplash.com/@rabbit_in_blue?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/black-frying-pan-with-pasta-NRDfttoK8qw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1607116667981-ff148a14e975?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8Y3JlYW15JTIwY290dGFnZSUyMGNoZWVzZSUyMHBhc3RhfGVufDF8MXx8fDE3OTU5MDIyNjN8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1607116667981-ff148a14e975?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8Y3JlYW15JTIwY290dGFnZSUyMGNoZWVzZSUyMHBhc3RhfGVufDF8MXx8fDE3OTU5MDIyNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/NRDfttoK8qw/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8Y3JlYW15JTIwY290dGFnZSUyMGNoZWVzZSUyMHBhc3RhfGVufDF8MXx8fDE3OTU5MDIyNjN8MA",
+      "score": 9
+    },
+    {
+      "id": "u-96_CGkcHmNQ",
+      "width": 4000,
+      "height": 6000,
+      "alt": "white ceramic bowl with green vegetable Mac'n'cheese pasta lovers!",
+      "photographer": "Karolina Kołodziejczak",
+      "photographer_url": "https://unsplash.com/@rabbit_in_blue?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/white-ceramic-bowl-with-green-vegetable-96_CGkcHmNQ?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1607546965882-e025ff0edc61?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGNyZWFteSUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBwYXN0YXxlbnwxfDF8fHwxNzk1OTAyMjYzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1607546965882-e025ff0edc61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGNyZWFteSUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBwYXN0YXxlbnwxfDF8fHwxNzk1OTAyMjYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/96_CGkcHmNQ/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGNyZWFteSUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBwYXN0YXxlbnwxfDF8fHwxNzk1OTAyMjYzfDA",
+      "score": 8
+    },
+    {
+      "id": "u-6cQeIG2J9nE",
+      "width": 3840,
+      "height": 5760,
+      "alt": "pasta in bowl near bowl of green vegetables Lemon & basil creamy pasta",
+      "photographer": "Foodie Flavours",
+      "photographer_url": "https://unsplash.com/@foodieflavours?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/pasta-in-bowl-near-bowl-of-green-vegetables-6cQeIG2J9nE?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1578413079255-7b8a64409ced?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjZ8fGNyZWFteSUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBwYXN0YXxlbnwxfDF8fHwxNzk1OTAyMjYzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1578413079255-7b8a64409ced?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjZ8fGNyZWFteSUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBwYXN0YXxlbnwxfDF8fHwxNzk1OTAyMjYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/6cQeIG2J9nE/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjZ8fGNyZWFteSUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBwYXN0YXxlbnwxfDF8fHwxNzk1OTAyMjYzfDA",
+      "score": 8
+    },
+    {
+      "id": "u-wTBGTwHlf0c",
+      "width": 4000,
+      "height": 6000,
+      "alt": "pasta dish on white ceramic bowl",
+      "photographer": "Sama Hosseini",
+      "photographer_url": "https://unsplash.com/@samahosseini?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/pasta-dish-on-white-ceramic-bowl-wTBGTwHlf0c?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1608219992759-8d74ed8d76eb?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Y3JlYW15JTIwY290dGFnZSUyMGNoZWVzZSUyMHBhc3RhfGVufDF8MXx8fDE3OTU5MDIyNjN8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1608219992759-8d74ed8d76eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Y3JlYW15JTIwY290dGFnZSUyMGNoZWVzZSUyMHBhc3RhfGVufDF8MXx8fDE3OTU5MDIyNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/wTBGTwHlf0c/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Y3JlYW15JTIwY290dGFnZSUyMGNoZWVzZSUyMHBhc3RhfGVufDF8MXx8fDE3OTU5MDIyNjN8MA",
+      "score": 6
+    },
+    {
+      "id": "u-dHS6ftEzzJA",
+      "width": 2683,
+      "height": 3354,
+      "alt": "pasta dish on white ceramic bowl",
+      "photographer": "Vitalii S.",
+      "photographer_url": "https://unsplash.com/@vitalso?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/pasta-dish-on-white-ceramic-bowl-dHS6ftEzzJA?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1606325625602-2efd3bc49abd?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8Y3JlYW15JTIwY290dGFnZSUyMGNoZWVzZSUyMHBhc3RhfGVufDF8MXx8fDE3OTU5MDIyNjN8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1606325625602-2efd3bc49abd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8Y3JlYW15JTIwY290dGFnZSUyMGNoZWVzZSUyMHBhc3RhfGVufDF8MXx8fDE3OTU5MDIyNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/dHS6ftEzzJA/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8Y3JlYW15JTIwY290dGFnZSUyMGNoZWVzZSUyMHBhc3RhfGVufDF8MXx8fDE3OTU5MDIyNjN8MA",
+      "score": 6
+    },
+    {
+      "id": "u-h-c91C_Bx7U",
+      "width": 4000,
+      "height": 5000,
+      "alt": "a white plate topped with pasta and mushrooms",
+      "photographer": "Oscar Ramirez",
+      "photographer_url": "https://unsplash.com/@oscareduardohr?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-white-plate-topped-with-pasta-and-mushrooms-h-c91C_Bx7U?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1689793601562-0c4ef1c3083f?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Y3JlYW15JTIwY290dGFnZSUyMGNoZWVzZSUyMHBhc3RhfGVufDF8MXx8fDE3OTU5MDIyNjN8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1689793601562-0c4ef1c3083f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Y3JlYW15JTIwY290dGFnZSUyMGNoZWVzZSUyMHBhc3RhfGVufDF8MXx8fDE3OTU5MDIyNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/h-c91C_Bx7U/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Y3JlYW15JTIwY290dGFnZSUyMGNoZWVzZSUyMHBhc3RhfGVufDF8MXx8fDE3OTU5MDIyNjN8MA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "fix",
+        "issues": [
+          "Directly heating blended cottage cheese over medium-low heat in a saucepan can cause the dairy proteins to curdle or break, as cottage cheese lacks the stabilizers found in heavy cream or traditional roux-based sauces. Standard test kitchen technique for blended cottage cheese pasta sauce is to mix the warm pasta and hot pasta water directly with the cold/room-temp blended sauce in the warm pasta pot or pan, using residual heat rather than direct stovetop boiling/simmering."
+        ],
+        "sources": [
+          {
+            "name": "EatingWell - Blended Cottage Cheese Alfredo",
+            "url": "https://www.eatingwell.com/"
+          },
+          {
+            "name": "Delish - Cottage Cheese Alfredo",
+            "url": "https://www.delish.com/"
+          }
+        ],
+        "grounded": false
+      },
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "EatingWell - Blended Cottage Cheese Alfredo",
+            "url": "https://www.eatingwell.com/blended-cottage-cheese-alfredo-recipe-8575024"
+          },
+          {
+            "name": "Delish - Cottage Cheese Alfredo",
+            "url": "https://www.delish.com/cooking/recipe-ideas/a43694084/cottage-cheese-alfredo-recipe/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash"
+  },
+  "created": "2026-11-28"
+}

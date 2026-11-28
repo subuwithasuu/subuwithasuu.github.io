@@ -3763,5 +3763,481 @@
       ]
     },
     "date": "2026-11-28"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Scrambled Eggs",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 35g, ingredients give ~19g",
+        "only ~18g protein per serving (board needs 25g+)"
+      ]
+    },
+    "date": "2026-11-28"
+  },
+  {
+    "title": "Garlic and Cottage Cheese Mashed Potatoes",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 35g, ingredients give ~10g",
+        "only ~9g protein per serving (board needs 25g+)",
+        "variant 0: claims 25 Minutes but recipe takes 32 min",
+        "variant 1: claims 25-Minute but recipe takes 32 min",
+        "variant 1: claims 25-Minute but recipe takes 32 min",
+        "variant 1: number 25 in pin text is not a fact of this recipe",
+        "variant 1: number 25 in pin text is not a fact of this recipe"
+      ]
+    },
+    "date": "2026-11-28"
+  },
+  {
+    "title": "High-Protein Steak and Sweet Potato Meal Prep Bowls",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 42g, ingredients give ~34g",
+        "variant 0: claims 25-Minute but recipe takes 30 min",
+        "variant 0: claims 25-Minute but recipe takes 30 min",
+        "variant 0: number 25 in pin text is not a fact of this recipe",
+        "variant 0: number 25 in pin text is not a fact of this recipe",
+        "variant 1: claims 25 Minutes but recipe takes 30 min",
+        "variant 2: banned hype/tease phrase 'Guaranteed'"
+      ]
+    },
+    "date": "2026-11-28"
+  },
+  {
+    "title": "Baked Edamame Crunch Mix",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Roasting edamame at 400°F (200°C) for only 20 minutes is insufficient to dehydrate and crisp them; standard recipes require 350°F to 400°F for 30-40 minutes, often with a lower temperature setting or longer time to prevent burning while achieving true crunch.",
+            "Adding raw pumpkin seeds (pepitas) at the very beginning of a 20-40 minute high-heat roast will cause them to burn and turn bitter; pumpkin seeds roast much faster (about 10-15 minutes) and should be added later or roasted separately."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Oven-Roasted Edamame",
+              "url": "https://www.seriouseats.com/"
+            },
+            {
+              "name": "Allrecipes - Roasted Edamame",
+              "url": "https://www.allrecipes.com/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Baking edamame and pumpkin seeds at 375°F (190°C) for a total of 32-35 minutes will severely burn both items. Roasted edamame snack recipes typically use a lower temperature around 350°F (175°C) for 20-25 minutes total, or add pumpkin seeds only in the last few minutes since pepitas burn easily.",
+            "Step 3 instructs to use 1 tablespoon of olive oil, but the ingredients list 1.5 tablespoons total, leaving confusion about the remaining 0.5 tablespoon."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Roasted Edamame",
+              "url": "https://www.seriouseats.com/crispy-roasted-edamame-recipe"
+            },
+            {
+              "name": "BBC Good Food - Roasted Edamame",
+              "url": "https://www.bbcgoodfood.com/recipes/roasted-edamame"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-28"
+  },
+  {
+    "title": "Spicy Garlic Edamame Stir-Fry with Crispy Tofu",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 32g, ingredients give ~23g"
+      ]
+    },
+    "date": "2026-11-28"
+  },
+  {
+    "title": "Creamy High-Protein Cottage Cheese Mac and Cheese",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "In step 2, the ingredients list instructs to use 3/4 cup of cheddar cheese in the blender, but the ingredients list only totals 1 cup and reserves 1/4 cup for topping, leaving no explicit breakdown in the ingredient list.",
+            "Blending cold cottage cheese with a small amount of milk and then directly heating it over low heat can cause the high-protein dairy to curdle or separate if not managed carefully. Adding a small amount of pasta cooking water helps emulsify the sauce properly."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Creamy Cottage Cheese Macaroni and Cheese Reference",
+              "url": "https://www.seriouseats.com"
+            },
+            {
+              "name": "New York Times Cooking - Blended Cottage Cheese Mac and Cheese",
+              "url": "https://cooking.nytimes.com"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cottage cheese sauce requires a bit more liquid (pasta water or milk) when blended and heated, otherwise, it remains too thick and can curdle or clump when combined with aged cheddar.",
+            "The seasoning (salt and mustard/flavor enhancers) is slightly low for 8 oz of plain pasta; adding a pinch of mustard powder balances the tanginess of the cottage cheese."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Stovetop Macaroni and Cheese",
+              "url": "https://www.seriouseats.com/the-food-labs-ultra-stasty-stovetop-mac-and-cheese-recipe"
+            },
+            {
+              "name": "NYT Cooking - Cottage Cheese Mac and Cheese",
+              "url": "https://cooking.nytimes.com/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-28"
+  },
+  {
+    "title": "Smashed Edamame and White Bean Toast with Feta",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 22g, ingredients give ~17g",
+        "only ~17g protein per serving (board needs 20g+)"
+      ]
+    },
+    "date": "2026-11-28"
+  },
+  {
+    "title": "Smoky Tempeh and Lentil Taco Skillet",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 24g, ingredients give ~18g",
+        "only ~18g protein per serving (board needs 20g+)"
+      ]
+    },
+    "date": "2026-11-28"
+  },
+  {
+    "title": "Blended Cottage Cheese Alfredo Protein Pasta",
+    "board": "High Protein Dinners",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Directly heating blended low-fat cottage cheese in a skillet over medium-low heat (step 5) causes the high-protein dairy to curdle, separate, and become grainy due to thermal shock and lack of sufficient emulsifiers/fat. Cottage cheese Alfredo sauces should be gently warmed by residual heat from the pasta and a splash of starchy pasta water, rather than being cooked directly on a burner."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Blended Cottage Cheese Alfredo",
+              "url": "https://www.seriouseats.com/"
+            },
+            {
+              "name": "BBC Good Food - Healthy Alfredo Recipes",
+              "url": "https://www.bbcgoodfood.com/"
+            },
+            {
+              "name": "NYT Cooking - Cottage Cheese Pasta Sauces",
+              "url": "https://cooking.nytimes.com/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "In step 1, the text calls for reserving 120 ml of pasta water, but the ingredient list only provides 60 ml. The step should instruct to reserve at least 1/2 cup (120 ml) so the 60 ml can actually be used.",
+            "In step 5, the recipe instructs to toss continuously over 'low heat or residual heat', but the pot is stated to be 'off the heat' in step 4. Direct high heat can cause cottage cheese to curdle or separate; low heat or residual heat should be explicitly used."
+          ],
+          "sources": [
+            {
+              "name": "NYT Cooking - Cottage Cheese Alfredo",
+              "url": "https://cooking.nytimes.com/"
+            },
+            {
+              "name": "Half Baked Harvest - Blended Cottage Cheese Alfredo Pasta",
+              "url": "https://www.halfbakedharvest.com/"
+            },
+            {
+              "name": "Budget Bytes - Creamy Cottage Cheese Pasta",
+              "url": "https://www.budgetbytes.com/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-28"
+  },
+  {
+    "title": "10-Minute Cottage Cheese Scrambled Eggs",
+    "board": "High Protein Breakfast",
+    "reason": {
+      "rules": [
+        "only ~18g protein per serving (board needs 20g+)"
+      ]
+    },
+    "date": "2026-11-28"
+  },
+  {
+    "title": "High-Protein Freezer Breakfast Burritos with Lean Turkey Sausage",
+    "board": "High Protein Breakfast",
+    "reason": {
+      "rules": [
+        "poultry recipe must state internal temp 165°F (74°C)",
+        "protein overclaimed: says 34g, ingredients give ~28g"
+      ]
+    },
+    "date": "2026-11-28"
+  },
+  {
+    "title": "Chickpea Peanut Butter Protein Toast",
+    "board": "High Protein Breakfast",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "1 cup (240g) of whole chickpeas blended with only 64g peanut butter and 60g yogurt is extremely dry and paste-like; it will choke the food processor blades and won't spread smoothly without added liquid like water, milk, or extra maple syrup.",
+            "A pinch of salt is missing to balance the sweet and nutty flavors, which is standard in both sweet and savory chickpea toast spreads."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Creamy Hummus Style Chickpea Toasts",
+              "url": "https://www.seriouseats.com"
+            },
+            {
+              "name": "Minimalist Baker - Peanut Butter Chickpea Mash Toast",
+              "url": "https://minimalistbaker.com"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "1 cup (240g) of chickpeas is too much topping for just 2 slices of bread, resulting in an overly thick, heavy, and disproportionate spread (standard ratio is about 1/2 cup to 3/4 cup of legumes for 2 slices of toast).",
+            "Blending whole canned chickpeas directly with Greek yogurt and peanut butter without warming or thoroughly breaking them down can result in a grainy, mealy texture rather than a smooth spread unless processed longer with scraped sides."
+          ],
+          "sources": [
+            {
+              "name": "Minimalist Baker - Peanut Butter Chickpea Cookie Dough Toast",
+              "url": "https://minimalistbaker.com/"
+            },
+            {
+              "name": "Ambitious Kitchen - Healthy Cookie Dough Chickpea Toast",
+              "url": "https://www.ambitiouskitchen.com/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-28"
+  },
+  {
+    "title": "High-Protein Cinnamon Apple Overnight Oats with Greek Yogurt",
+    "board": "High Protein Breakfast",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 25g, ingredients give ~16g",
+        "only ~15g protein per serving (board needs 20g+)"
+      ]
+    },
+    "date": "2026-11-28"
+  },
+  {
+    "title": "Crispy Tuna Patties with White Bean Mash",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe splits the eggs and binders unevenly or incorrectly (using half an egg). Two large eggs are needed for 15 oz of tuna and binders to ensure the patties hold together.",
+            "The metric weight for 3 cans (5 oz each) of canned tuna drained is approximately 250-300g, but the beans listed as 2 cans (15 oz each) total 828g un-drained, with a drained metric weight closer to 500g. However, combining beans directly into the mash while the patties are pure tuna requires correct portioning. The original recipe puts all beans in the mash and all tuna in the patties, which works, but the tuna patties lack enough binder (only 1/4 cup panko and half an egg) to hold 300g of tuna firmly without falling apart in the pan."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Tuna Patties",
+              "url": "https://www.seriouseats.com/tuna-patties-recipe"
+            },
+            {
+              "name": "NYT Cooking - White Bean Mash with Tuna",
+              "url": "https://cooking.nytimes.com"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe title promises 'White Bean Mash', but the original ingredients completely omit the beans from the ingredient list, assigning all 840g of canned beans solely to the mash without accounting for their use or proportioning. Standard tuna patty recipes incorporate a portion of binder/starch directly or use beans/potatoes as the bulk, but here the patties are pure tuna and the beans are served on the side. If the dish is meant to be tuna patties served over a white bean mash, the bean quantity (30 oz total for 4 servings) is excessively large for a side mash (over 7 oz per serving), overpowering the tuna patties.",
+            "Step 3 instructs to warm the beans directly in a saucepan without any added liquid, which will cause the beans to scorch and dry out on the bottom before they can be mashed.",
+            "The olive oil quantity (2 tbsp total) is insufficient for both frying 4 large patties and enriching the bean mash."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Tuna Patties",
+              "url": "https://www.seriouseats.com/tuna-patties-recipe"
+            },
+            {
+              "name": "BBC Good Food - Tuna and Cannellini Bean Burgers",
+              "url": "https://www.bbcgoodfood.com/recipes/tuna-cannellini-bean-burgers"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-28"
+  },
+  {
+    "title": "Garlic and Cottage Cheese Mashed Potatoes with Pan-Seared Chicken Thighs",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "1 lb of potatoes for 4 servings is only 1/4 lb (4 oz) per serving, which is too small for a standard side. It should be increased to at least 2 lbs (900 g).",
+            "Cooking chicken thighs for 5 to 6 minutes per side over medium-high heat is often too fast to cook them through safely without burning the outside; a lower heat or slightly longer/covered cook time is safer.",
+            "Blending raw minced garlic directly into the cottage cheese without cooking leaves a harsh, raw garlic bite in the mash."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Mashed Potatoes",
+              "url": "https://www.seriouseats.com/classic-creamy-mashed-potatoes-recipe"
+            },
+            {
+              "name": "Allrecipes - Pan-Seared Chicken Thighs",
+              "url": "https://www.allrecipes.com/recipe/236027/pan-seared-chicken-thighs/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Garlic is cooked in the skillet immediately after searing chicken without removing excess rendered fat or fond, which may burn the garlic over medium-low heat.",
+            "Total cook time of 20 minutes is unrealistic for boiling 2 lbs of cubed russet potatoes (typically takes 15-20 mins just to boil) plus searing chicken thighs for 15-16 minutes simultaneously.",
+            "Step 4 suggests a tiny splash of water or oil in the same skillet, which is redundant if chicken fond/oil is present or impractical if the pan was cleaned."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Mashed Potatoes",
+              "url": "https://www.seriouseats.com/silky-smooth-mashed-potatoes-recipe"
+            },
+            {
+              "name": "Bon Appétit - Crispy Pan-Seared Chicken Thighs",
+              "url": "https://www.bonappetit.com/recipe/crispy-pan-seared-chicken-thighs"
+            },
+            {
+              "name": "EatingWell - Cottage Cheese Mashed Potatoes",
+              "url": "https://www.eatingwell.com/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-28"
+  },
+  {
+    "title": "Spiced Red Lentil and Ground Turkey Soup",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Liquid ratio is too low for 1 lb of meat and 3/4 cup of dry lentils simmered together; the lentils and meat will absorb the liquid rapidly, resulting in a thick stew rather than a soup. Standard soup ratios require at least 6 to 8 cups of broth for this volume of solids.",
+            "Cooking time for red lentils is too short (12 minutes at a gentle simmer after adding to boiling broth is often insufficient for them to break down completely, especially when crowded with 1 lb of turkey).",
+            "Salt is insufficient (1/2 tsp for 1 lb meat, lentils, and 4 cups unsalted/low-sodium broth will taste very bland). Standard recipe ratio is 1 to 1.5 tsp."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Turkish Red Lentil Soup (Mercimek Çorbası)",
+              "url": "https://www.seriouseats.com/turkish-red-lentil-soup-mercimek-corbasi-recipe"
+            },
+            {
+              "name": "BBC Good Food - Spiced lentil & chicken soup",
+              "url": "https://www.bbcgoodfood.com/recipes/spiced-lentil-chicken-soup"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Liquid ratio is too low for 1 lb of turkey and 3/4 cup of red lentils cooked for 20 minutes; red lentils absorb a tremendous amount of liquid and swell up, while 1 lb of meat takes up significant volume. The soup will become an overly thick stew or porridge rather than a soup. Standard ratios for lentil soups with this amount of solids require at least 7 to 8 cups of broth.",
+            "Cooking times and steps need minor alignment so the lentils are fully tender and the turkey integrates properly into the soup base."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Turkish Red Lentil Soup (Mercimek Çorbası)",
+              "url": "https://www.seriouseats.com/turkish-red-lentil-soup-mercimek-corbasi-recipe"
+            },
+            {
+              "name": "BBC Good Food - Spiced lentil & turkey soup",
+              "url": "https://www.bbcgoodfood.com/recipes/spiced-lentil-turkey-soup"
+            },
+            {
+              "name": "NYT Cooking - Red Lentil Soup With Lemon",
+              "url": "https://cooking.nytimes.com/recipes/1016147-red-lentil-lentil-soup-with-lemon"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-28"
+  },
+  {
+    "title": "High-Protein Lemon Cottage Cheese Bowl",
+    "board": "High Protein Snacks",
+    "reason": "write failed: Expecting property name enclosed in double quotes: line 125 column 5 (char 5635)",
+    "date": "2026-11-28"
+  },
+  {
+    "title": "Spiced Chickpea and Seed Protein Snack Pack",
+    "board": "High Protein Snacks",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 14g, ingredients give ~6g",
+        "only ~6g protein per serving (board needs 10g+)",
+        "variant 0: number 14 in pin text is not a fact of this recipe"
+      ]
+    },
+    "date": "2026-11-28"
+  },
+  {
+    "title": "High-Protein Greek Yogurt Berry Breakfast Bowl",
+    "board": "High Protein Snacks",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 30g, ingredients give ~18g"
+      ]
+    },
+    "date": "2026-11-28"
   }
 ]

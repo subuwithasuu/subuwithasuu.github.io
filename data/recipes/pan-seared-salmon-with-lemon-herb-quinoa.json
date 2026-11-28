@@ -1,0 +1,237 @@
+{
+  "title": "Pan-Seared Salmon with Lemon Herb Quinoa",
+  "description": "This pan-seared salmon with lemon herb quinoa delivers 35g of protein and is ready in just 25 minutes. Flaky fish pairs with protein-packed grains and fresh citrus for an easy weeknight meal. Save it for your next meal prep.",
+  "cuisine": "American",
+  "category": "Dinner",
+  "servings": 4,
+  "protein_g_per_serving": 35,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "4",
+      "unit": "fillets",
+      "item": "salmon fillets",
+      "metric": "680 g",
+      "note": "skin-on"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "dry quinoa",
+      "metric": "170 g",
+      "note": "rinsed"
+    },
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "low-sodium chicken broth",
+      "metric": "480 ml",
+      "note": "for cooking quinoa"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "olive oil",
+      "metric": "30 ml",
+      "note": "divided"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "unsalted butter",
+      "metric": "14 g",
+      "note": "for the pan"
+    },
+    {
+      "qty": "1",
+      "unit": "whole",
+      "item": "lemon",
+      "metric": "100 g",
+      "note": "juiced and zested"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "fresh parsley",
+      "metric": "15 g",
+      "note": "finely chopped"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "salt",
+      "metric": "3 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "1 g",
+      "note": "divided"
+    }
+  ],
+  "steps": [
+    "Combine the rinsed quinoa, chicken broth, and half of the salt in a medium saucepan over medium-high heat. Bring to a boil, then reduce heat to low, cover with a tight-fitting lid, and simmer for 15 minutes until the liquid is absorbed and the quinoa is tender and fluffy.",
+    "Remove the quinoa from heat, stir in the lemon juice, lemon zest, chopped parsley, and 1 tablespoon of olive oil. Cover and set aside to keep warm.",
+    "Pat the salmon fillets thoroughly dry with paper towels and season both sides with the remaining salt and black pepper.",
+    "Heat a 12-inch cast-iron skillet over medium-high heat for 3 minutes, then add the remaining 1 tablespoon of olive oil and the unsalted butter until melted and shimmering.",
+    "Place the salmon fillets skin-side up in the hot skillet and sear undisturbed over medium-high heat for 4 minutes until a deep golden-brown crust forms.",
+    "Flip the salmon fillets to the skin-side down, reduce heat to medium, and cook for another 3 to 4 minutes until the fish flakes easily with a fork and reaches your desired doneness.",
+    "Serve the pan-seared salmon immediately over a bed of the lemon herb quinoa."
+  ],
+  "tips": [
+    "Patting the salmon completely dry with paper towels is the key to getting a crispy, non-stick sear in the pan.",
+    "You can swap the quinoa for brown rice or farro if preferred, though the protein count will vary slightly."
+  ],
+  "storage": "Store leftover salmon and quinoa in an airtight container in the refrigerator for up to 3 days.",
+  "tools": [
+    "medium saucepan",
+    "12-inch cast-iron skillet",
+    "paper towels",
+    "microplane zester",
+    "citrus juicer"
+  ],
+  "keywords": [
+    "high protein salmon dinner",
+    "lemon herb quinoa recipe",
+    "pan seared salmon meal prep",
+    "healthy high protein fish recipes",
+    "easy post workout dinner",
+    "quick high protein meals"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Salmon Dinner: 35g Protein Quinoa Recipe",
+      "description": "Make this 35g protein pan-seared salmon with lemon herb quinoa in just 25 minutes for an easy weeknight meal. Tender fish and protein-rich grains come together effortlessly. Save it for your next meal prep.",
+      "overlay": "35g Protein Pan-Seared Salmon Dinner",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "Pan-seared salmon fillet served over a bed of lemon herb quinoa garnished with parsley."
+    },
+    {
+      "hook_type": "speed",
+      "title": "25-Minute High Protein Salmon and Quinoa Dinner",
+      "description": "Ready in 25 minutes, this 35g protein pan-seared salmon with lemon herb quinoa makes weeknight cooking simple. Enjoy flaky fish paired with citrusy grains. Save it for your next meal prep.",
+      "overlay": "25-Minute High Protein Salmon",
+      "subline": "35g Protein Per Serving",
+      "alt_text": "Golden brown pan-seared salmon on top of vibrant green herb quinoa."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Dinner: Pan-Seared Salmon & Quinoa",
+      "description": "Achieve your macro goals with this 35g protein pan-seared salmon and lemon herb quinoa ready in 25 minutes. A satisfying, protein-packed dish for any night of the week. Save it for your next meal prep.",
+      "overlay": "The Ultimate High Protein Salmon Bowl",
+      "subline": "Macro-Friendly Dinner",
+      "alt_text": "Close-up of crispy pan-seared salmon served with fluffy lemon quinoa."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "How to Make Pan-Seared Salmon with Lemon Quinoa",
+      "description": "Learn the secret to a crispy crust with this 35g protein pan-seared salmon and lemon herb quinoa ready in 25 minutes. Simple techniques yield restaurant-quality results at home. Save it for your next meal prep.",
+      "overlay": "Master Crispy Pan-Seared Salmon",
+      "subline": "25-Minute Quinoa Recipe",
+      "alt_text": "Pan-seared salmon fillet resting next to a scoop of lemon herb quinoa."
+    }
+  ],
+  "video_script": {
+    "hook": "Make this 35-gram protein pan-seared salmon with lemon herb quinoa.",
+    "steps_short": [
+      "Simmer the quinoa in chicken broth until fluffy.",
+      "Stir in fresh lemon juice, zest, parsley, and olive oil.",
+      "Pat the salmon dry and season with salt and pepper.",
+      "Sear the salmon skin-up in a hot skillet until golden.",
+      "Flip and cook until the fish flakes easily.",
+      "Serve the crispy salmon over the warm lemon quinoa."
+    ],
+    "outro": "Find the full recipe details on our website."
+  },
+  "photo_queries": [
+    "pan seared salmon quinoa bowl",
+    "crispy salmon fillet with herbs",
+    "healthy salmon dinner meal prep"
+  ],
+  "must_match": [
+    "salmon",
+    "quinoa",
+    "lemon"
+  ],
+  "board": "High Protein Dinners",
+  "slug": "pan-seared-salmon-with-lemon-herb-quinoa",
+  "protein_g": 35,
+  "photos": [
+    {
+      "id": "u-K-iQc1Dr1lY",
+      "width": 2000,
+      "height": 2500,
+      "alt": "A plate of food on a wooden table Smoked Salmon Dish: Smoked salmon served over mashed potatoes with a garnish of lime and cherry tomatoes, in an intimate dining setting.",
+      "photographer": "Jose Hernandez",
+      "photographer_url": "https://unsplash.com/@jayvokeh?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-plate-of-food-on-a-wooden-table-K-iQc1Dr1lY?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1723437515844-fd3cb91ef1df?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Y3Jpc3B5JTIwc2FsbW9uJTIwZmlsbGV0JTIwd2l0aCUyMGhlcmJzfGVufDF8MXx8fDE3OTU5MDIxNTV8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1723437515844-fd3cb91ef1df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Y3Jpc3B5JTIwc2FsbW9uJTIwZmlsbGV0JTIwd2l0aCUyMGhlcmJzfGVufDF8MXx8fDE3OTU5MDIxNTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/K-iQc1Dr1lY/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Y3Jpc3B5JTIwc2FsbW9uJTIwZmlsbGV0JTIwd2l0aCUyMGhlcmJzfGVufDF8MXx8fDE3OTU5MDIxNTV8MA",
+      "score": 6
+    },
+    {
+      "id": "u-z0l1MxpQAE8",
+      "width": 4000,
+      "height": 6000,
+      "alt": "Salmon dish with colorful vegetables on a plate",
+      "photographer": "alexanderafan",
+      "photographer_url": "https://unsplash.com/@alexanderafan?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/salmon-dish-with-colorful-vegetables-on-a-plate-z0l1MxpQAE8?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1746783840967-738ea85b0f25?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGNyaXNweSUyMHNhbG1vbiUyMGZpbGxldCUyMHdpdGglMjBoZXJic3xlbnwxfDF8fHwxNzk1OTAyMTU1fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1746783840967-738ea85b0f25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGNyaXNweSUyMHNhbG1vbiUyMGZpbGxldCUyMHdpdGglMjBoZXJic3xlbnwxfDF8fHwxNzk1OTAyMTU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/z0l1MxpQAE8/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGNyaXNweSUyMHNhbG1vbiUyMGZpbGxldCUyMHdpdGglMjBoZXJic3xlbnwxfDF8fHwxNzk1OTAyMTU1fDA",
+      "score": 6
+    },
+    {
+      "id": "u-mWGA_F6ckeo",
+      "width": 2782,
+      "height": 3709,
+      "alt": "person holding black pencil and brown leather case Salmon ",
+      "photographer": "Oxana Kolodina",
+      "photographer_url": "https://unsplash.com/@lokxana?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/person-holding-black-pencil-and-brown-leather-case-mWGA_F6ckeo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1607205829692-44382aa7c391?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8aGVhbHRoeSUyMHNhbG1vbiUyMGRpbm5lciUyMG1lYWwlMjBwcmVwfGVufDF8MXx8fDE3OTU5MDIxNTV8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1607205829692-44382aa7c391?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8aGVhbHRoeSUyMHNhbG1vbiUyMGRpbm5lciUyMG1lYWwlMjBwcmVwfGVufDF8MXx8fDE3OTU5MDIxNTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/mWGA_F6ckeo/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8aGVhbHRoeSUyMHNhbG1vbiUyMGRpbm5lciUyMG1lYWwlMjBwcmVwfGVufDF8MXx8fDE3OTU5MDIxNTV8MA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Pan-Seared Salmon Fillets",
+            "url": "https://www.seriouseats.com/pan-seared-salmon-fillets-recipe"
+          },
+          {
+            "name": "BBC Good Food - Lemon herb quinoa with salmon",
+            "url": "https://www.bbcgoodfood.com/recipes/lemon-herb-quinoa-salmon"
+          },
+          {
+            "name": "Allrecipes - Basic Quinoa",
+            "url": "https://www.allrecipes.com/recipe/216503/basic-quinoa/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash"
+  },
+  "created": "2026-11-28"
+}

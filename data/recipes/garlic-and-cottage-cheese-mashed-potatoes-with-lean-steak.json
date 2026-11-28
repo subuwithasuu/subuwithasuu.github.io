@@ -1,0 +1,270 @@
+{
+  "title": "Garlic and Cottage Cheese Mashed Potatoes with Lean Steak",
+  "description": "Tender lean flank steak served alongside ultra-creamy garlic mashed potatoes blended with cottage cheese for extra protein and texture.",
+  "cuisine": "American",
+  "category": "Dinner",
+  "servings": 4,
+  "protein_g_per_serving": 42,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "ingredients": [
+    {
+      "qty": "1 1/2",
+      "unit": "lbs",
+      "item": "yukon gold potatoes",
+      "metric": "680 g",
+      "note": "peeled and quartered"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "low-fat cottage cheese",
+      "metric": "226 g",
+      "note": "smooth or blended"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "unsalted butter",
+      "metric": "28 g",
+      "note": "divided"
+    },
+    {
+      "qty": "3",
+      "unit": "cloves",
+      "item": "garlic",
+      "metric": "12 g",
+      "note": "minced"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "skim milk",
+      "metric": "60 ml",
+      "note": "warm"
+    },
+    {
+      "qty": "1 1/4",
+      "unit": "lbs",
+      "item": "lean flank steak",
+      "metric": "567 g",
+      "note": "trimmed of excess fat"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "kosher salt",
+      "metric": "6 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "3 g",
+      "note": "divided"
+    }
+  ],
+  "steps": [
+    "Place the quartered potatoes in a 3-quart saucepan, cover with cold salted water, and bring to a boil over high heat for 12 to 15 minutes until fork-tender; drain thoroughly.",
+    "While the potatoes cook, season the flank steak on both sides with half of the kosher salt and black pepper.",
+    "Heat a 12-inch cast-iron skillet over medium-high heat with 1 tablespoon of butter for 2 minutes until shimmering. Add the flank steak and sear for 4 to 5 minutes per side until deeply browned and a meat thermometer reads 135°F (57°C) for medium-rare; transfer to a cutting board to rest for 8 minutes.",
+    "In a small saucepan, melt the remaining 1 tablespoon of butter over medium-low heat for 1 minute, add the minced garlic, and sauté for 30 seconds until fragrant without browning.",
+    "Transfer the drained potatoes, blended cottage cheese, warm milk, garlic butter, and remaining salt and pepper to a large bowl. Mash with a potato masher or electric hand mixer for 2 minutes until completely smooth and creamy.",
+    "Slice the rested flank steak thinly against the grain and serve alongside the warm garlic and cottage cheese mashed potatoes."
+  ],
+  "tips": [
+    "Blend the cottage cheese in a food processor first if you prefer a completely velvety texture in the mashed potatoes.",
+    "Let the steak rest undisturbed so the juices redistribute before slicing.",
+    "Store leftovers in an airtight container in the refrigerator for up to 3 days."
+  ],
+  "storage": "Store in an airtight container in the refrigerator for up to 3 days.",
+  "tools": [
+    "3-quart saucepan",
+    "12-inch cast-iron skillet",
+    "potato masher",
+    "cutting board",
+    "chef's knife",
+    "meat thermometer"
+  ],
+  "keywords": [
+    "high protein steak dinner",
+    "cottage cheese mashed potatoes",
+    "garlic mashed potatoes high protein",
+    "lean steak and potatoes meal",
+    "gym friendly high protein dinner",
+    "macros friendly steak recipe"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Steak Dinner: 35g Protein Garlic Mashed Potatoes",
+      "description": "Get 35g of protein in this 30-minute high protein steak dinner featuring creamy garlic and cottage cheese mashed potatoes and tender flank steak. Perfect for meal prep or a post-workout meal. Save it for your next meal prep.",
+      "overlay": "35g Protein Steak And Potatoes",
+      "subline": "Ready in 30 Minutes",
+      "alt_text": "Sliced flank steak next to creamy garlic mashed potatoes on a plate"
+    },
+    {
+      "hook_type": "speed",
+      "title": "30-Minute High Protein Steak and Garlic Mashed Potatoes",
+      "description": "Make a 30-minute high protein steak and garlic mashed potatoes dinner packed with 35g of protein per serving using simple real food ingredients. A fast and satisfying meal for busy weeknights. Save it for your next meal prep.",
+      "overlay": "30-Minute High Protein Dinner",
+      "subline": "35g Protein Per Serving",
+      "alt_text": "Close-up of seared steak slices and smooth mashed potatoes"
+    },
+    {
+      "hook_type": "teacher",
+      "title": "High Protein Garlic Mashed Potatoes with Seared Flank Steak",
+      "description": "Learn the secret to creamy high protein garlic mashed potatoes blended with cottage cheese, served with perfectly seared flank steak and 35g of protein. Quick, easy, and macro-friendly. Save it for your next meal prep.",
+      "overlay": "The Secret To Protein Mash",
+      "subline": "35g Protein Per Serving",
+      "alt_text": "Flank steak and cottage cheese mashed potatoes garnished with pepper"
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Dinner: Steak and Cottage Cheese Mashed Potatoes",
+      "description": "Achieve your fitness goals with a satisfying high protein dinner featuring lean steak and garlic mashed potatoes loaded with cottage cheese for 35g of protein. Ready in just 30 minutes. Save it for your next meal prep.",
+      "overlay": "Satisfying High Protein Steak Dinner",
+      "subline": "Ready in 30 Minutes",
+      "alt_text": "Plated flank steak with creamy mashed potatoes and herbs"
+    }
+  ],
+  "video_script": {
+    "hook": "Make this 30-minute steak dinner with 35 grams of protein!",
+    "steps_short": [
+      "Boil and drain Yukon gold potatoes until tender.",
+      "Sear seasoned flank steak in a hot skillet until medium-rare.",
+      "Sauté minced garlic in melted butter until fragrant.",
+      "Mash potatoes with cottage cheese, milk, and garlic butter.",
+      "Slice the rested steak and serve with the protein mash."
+    ],
+    "outro": "Find the full recipe details on the website."
+  },
+  "photo_queries": [
+    "seared flank steak and mashed potatoes",
+    "sliced steak with garlic mash",
+    "high protein steak and potatoes plate"
+  ],
+  "must_match": [
+    "steak",
+    "potatoes"
+  ],
+  "board": "High Protein Dinners",
+  "slug": "garlic-and-cottage-cheese-mashed-potatoes-with-lean-steak",
+  "protein_g": 35,
+  "photos": [
+    {
+      "id": "u-Heo3xM9mJug",
+      "width": 3840,
+      "height": 5197,
+      "alt": "Grilled steak with mashed potatoes, roasted vegetables, and balsamic glaze on a plate",
+      "photographer": "Jose Gaspar",
+      "photographer_url": "https://unsplash.com/@kingjoseph1?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/grilled-steak-dinner-with-mashed-potatoes-Heo3xM9mJug?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1786035925033-2f401c860177?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8c2VhcmVkJTIwZmxhbmslMjBzdGVhayUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTU5MDIxNDN8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1786035925033-2f401c860177?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8c2VhcmVkJTIwZmxhbmslMjBzdGVhayUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTU5MDIxNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/Heo3xM9mJug/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8c2VhcmVkJTIwZmxhbmslMjBzdGVhayUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTU5MDIxNDN8MA",
+      "score": 13
+    },
+    {
+      "id": "u-bVhYuH0wCf4",
+      "width": 3632,
+      "height": 5456,
+      "alt": "green and brown vegetable dish on white ceramic plate Steak with potatoes on pink plate at the gray background",
+      "photographer": "Hanna Balan",
+      "photographer_url": "https://unsplash.com/@fu_psi?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/green-and-brown-vegetable-dish-on-white-ceramic-plate-bVhYuH0wCf4?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/flagged/photo-1599837027686-511538541cb8?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fGhpZ2glMjBwcm90ZWluJTIwc3RlYWslMjBhbmQlMjBwb3RhdG9lcyUyMHBsYXRlfGVufDF8MXx8fDE3OTU5MDIxNDR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/flagged/photo-1599837027686-511538541cb8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fGhpZ2glMjBwcm90ZWluJTIwc3RlYWslMjBhbmQlMjBwb3RhdG9lcyUyMHBsYXRlfGVufDF8MXx8fDE3OTU5MDIxNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/bVhYuH0wCf4/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fGhpZ2glMjBwcm90ZWluJTIwc3RlYWslMjBhbmQlMjBwb3RhdG9lcyUyMHBsYXRlfGVufDF8MXx8fDE3OTU5MDIxNDR8MA",
+      "score": 13
+    },
+    {
+      "id": "u-Cuiu5jbtZtI",
+      "width": 3648,
+      "height": 5472,
+      "alt": "a piece of steak on a cutting board with a sprig of rosemary Thinly sliced eye fillet steak with homemade garlic & herb butter. Garnished with fresh Rosmary.",
+      "photographer": "Jeremy Gallagher",
+      "photographer_url": "https://unsplash.com/@jeremy_gallagher?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-piece-of-steak-on-a-cutting-board-with-a-sprig-of-rosemary-Cuiu5jbtZtI?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1674294997896-4d0db9f8a285?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fHNsaWNlZCUyMHN0ZWFrJTIwd2l0aCUyMGdhcmxpYyUyMG1hc2h8ZW58MXwxfHx8MTc5NTkwMjE0M3ww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1674294997896-4d0db9f8a285?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fHNsaWNlZCUyMHN0ZWFrJTIwd2l0aCUyMGdhcmxpYyUyMG1hc2h8ZW58MXwxfHx8MTc5NTkwMjE0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/Cuiu5jbtZtI/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fHNsaWNlZCUyMHN0ZWFrJTIwd2l0aCUyMGdhcmxpYyUyMG1hc2h8ZW58MXwxfHx8MTc5NTkwMjE0M3ww",
+      "score": 10
+    },
+    {
+      "id": "u-Cvv0tvTOSDo",
+      "width": 5825,
+      "height": 8233,
+      "alt": "a half eaten banana on a plate Looks like mashed potatoes and entrecote on a gray plate",
+      "photographer": "Arvid Skywalker",
+      "photographer_url": "https://unsplash.com/@brandad?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-half-eaten-banana-on-a-plate-Cvv0tvTOSDo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1638458744256-672ed233e426?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8c2VhcmVkJTIwZmxhbmslMjBzdGVhayUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTU5MDIxNDN8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1638458744256-672ed233e426?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8c2VhcmVkJTIwZmxhbmslMjBzdGVhayUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTU5MDIxNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/Cvv0tvTOSDo/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8c2VhcmVkJTIwZmxhbmslMjBzdGVhayUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTU5MDIxNDN8MA",
+      "score": 8
+    },
+    {
+      "id": "u-qH4wpWKlJII",
+      "width": 3492,
+      "height": 4656,
+      "alt": "a blue plate topped with food on top of a leaf covered table Calf cheeks with mashed potatoes and parmesan",
+      "photographer": "sunorwind",
+      "photographer_url": "https://unsplash.com/@sunorwind?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-blue-plate-topped-with-food-on-top-of-a-leaf-covered-table-qH4wpWKlJII?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1575912243276-cdde58667ee1?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8c2VhcmVkJTIwZmxhbmslMjBzdGVhayUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTU5MDIxNDN8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1575912243276-cdde58667ee1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8c2VhcmVkJTIwZmxhbmslMjBzdGVhayUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTU5MDIxNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/qH4wpWKlJII/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8c2VhcmVkJTIwZmxhbmslMjBzdGVhayUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTU5MDIxNDN8MA",
+      "score": 8
+    },
+    {
+      "id": "u-wrAVQv3pRZg",
+      "width": 4000,
+      "height": 6000,
+      "alt": "a blue plate topped with meat and mashed potatoes",
+      "photographer": "Fábio  Alves",
+      "photographer_url": "https://unsplash.com/@barncreative?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-blue-plate-topped-with-meat-and-mashed-potatoes-wrAVQv3pRZg?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1644447338949-b2538f4063c0?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8c2VhcmVkJTIwZmxhbmslMjBzdGVhayUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTU5MDIxNDN8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1644447338949-b2538f4063c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8c2VhcmVkJTIwZmxhbmslMjBzdGVhayUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTU5MDIxNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/wrAVQv3pRZg/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8c2VhcmVkJTIwZmxhbmslMjBzdGVhayUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTU5MDIxNDN8MA",
+      "score": 8
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Classic Mashed Potatoes",
+            "url": "https://www.seriouseats.com/classic-creamy-mashed-potatoes-recipe"
+          },
+          {
+            "name": "Bon Appetit - Pan-Seared Flank Steak with Garlic Butter",
+            "url": "https://www.bonappetit.com/recipe/pan-seared-flank-steak"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash"
+  },
+  "created": "2026-11-28"
+}

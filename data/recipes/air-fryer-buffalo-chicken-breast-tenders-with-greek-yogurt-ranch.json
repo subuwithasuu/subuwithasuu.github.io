@@ -1,0 +1,285 @@
+{
+  "title": "Air Fryer Buffalo Chicken Breast Tenders with Greek Yogurt Ranch",
+  "description": "Crispy, juicy air fryer buffalo chicken tenders paired with homemade Greek yogurt ranch dressing deliver 35g of protein in just 25 minutes. This easy meal prep favorite uses simple ingredients for a high-protein dinner.",
+  "cuisine": "American",
+  "category": "Dinner",
+  "servings": 4,
+  "protein_g_per_serving": 35,
+  "prep_minutes": 10,
+  "cook_minutes": 12,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "1 1/2",
+      "unit": "lbs",
+      "item": "skinless boneless chicken breast tenders",
+      "metric": "680 g",
+      "note": "cut into uniform strips"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "plain non-fat Greek yogurt",
+      "metric": "120 g",
+      "note": "for ranch dressing"
+    },
+    {
+      "qty": "1/3",
+      "unit": "cup",
+      "item": "buffalo hot sauce",
+      "metric": "80 ml",
+      "note": "divided"
+    },
+    {
+      "qty": "1",
+      "unit": "large",
+      "item": "egg",
+      "metric": "50 g",
+      "note": "beaten"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "panko breadcrumbs",
+      "metric": "45 g",
+      "note": "for coating"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "grated parmesan cheese",
+      "metric": "25 g",
+      "note": "mixed with breadcrumbs"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "garlic powder",
+      "metric": "3 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "smoked paprika",
+      "metric": "3 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "dried chives",
+      "metric": "3 g",
+      "note": "for ranch dressing"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "dried dill",
+      "metric": "3 g",
+      "note": "for ranch dressing"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "unsalted butter",
+      "metric": "14 g",
+      "note": "melted, for buffalo sauce"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "salt",
+      "metric": "3 g",
+      "note": "divided"
+    }
+  ],
+  "steps": [
+    "In a small bowl, whisk together the plain non-fat Greek yogurt, dried chives, dried dill, half the garlic powder, and a pinch of salt until smooth to make the ranch dressing; cover and refrigerate until serving.",
+    "In a shallow dish, whisk the beaten egg with 1 tablespoon of buffalo hot sauce. In a second shallow dish, combine the panko breadcrumbs, grated parmesan cheese, smoked paprika, remaining garlic powder, and remaining salt.",
+    "Dip each chicken breast tender into the egg mixture, allowing excess to drip off, then press firmly into the panko mixture until fully coated on all sides.",
+    "Preheat the air fryer to 400°F [200°C]. Arrange the coated chicken tenders in a single layer in the air fryer basket, leaving space between each piece.",
+    "Air fry at 400°F [200°C] for 10 to 12 minutes, flipping halfway through at 6 minutes, until the breading is golden brown and the internal temperature reaches 165°F [74°C].",
+    "In a large bowl, whisk together the melted unsalted butter and remaining buffalo hot sauce. Immediately toss the cooked chicken tenders in the buffalo sauce until evenly coated, then serve alongside the Greek yogurt ranch."
+  ],
+  "tips": [
+    "Do not overcrowd the air fryer basket; cook in two batches if necessary to ensure the breading gets crispy.",
+    "Store leftover chicken tenders in an airtight container in the refrigerator for up to 3 days.",
+    "Reheat leftover tenders in the air fryer at 375°F [190°C] for 4 minutes to restore crispiness."
+  ],
+  "storage": "Store in an airtight container in the refrigerator for up to 3 days. Reheat in the air fryer.",
+  "tools": [
+    "air fryer",
+    "mixing bowls",
+    "shallow dredging dishes",
+    "whisk",
+    "tongs"
+  ],
+  "keywords": [
+    "air fryer buffalo chicken tenders",
+    "high protein chicken recipes",
+    "greek yogurt ranch dressing",
+    "healthy air fryer chicken",
+    "high protein meal prep dinner",
+    "easy chicken breast tenders",
+    "buffalo chicken air fryer recipe"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "Air Fryer Buffalo Chicken Tenders | 35g Protein Dinner",
+      "description": "Get 35g of protein in 25 minutes with these crispy air fryer buffalo chicken breast tenders and homemade Greek yogurt ranch. This easy high-protein recipe uses simple ingredients for a satisfying weeknight meal. Save it for your next meal prep.",
+      "overlay": "35g Protein Buffalo Chicken Tenders",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "Crispy air fryer buffalo chicken tenders served with a side of Greek yogurt ranch dressing on a dark plate."
+    },
+    {
+      "hook_type": "speed",
+      "title": "25-Minute Air Fryer Buffalo Chicken Tenders",
+      "description": "Make crispy air fryer buffalo chicken breast tenders with Greek yogurt ranch in just 25 minutes. Delivering 35g of protein per serving, this quick dinner satisfies cravings without excess effort. Save it for your next meal prep.",
+      "overlay": "25-Minute Buffalo Chicken Tenders",
+      "subline": "35g Protein Per Serving",
+      "alt_text": "Golden brown buffalo chicken tenders coated in spicy sauce next to a dip."
+    },
+    {
+      "hook_type": "contrarian",
+      "title": "Skip Takeout: Air Fryer Buffalo Chicken Tenders",
+      "description": "Skip takeout and make crispy air fryer buffalo chicken breast tenders at home with a lighter Greek yogurt ranch. Each serving delivers 35g of protein in only 25 minutes. Save it for your next meal prep.",
+      "overlay": "Skip Takeout Buffalo Chicken Tenders",
+      "subline": "Lighter Ranch Dressing",
+      "alt_text": "Homemade crispy chicken tenders tossed in buffalo sauce arranged neatly on a plate."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Buffalo Chicken Tenders with Ranch",
+      "description": "Enjoy crispy air fryer buffalo chicken breast tenders paired with homemade Greek yogurt ranch for a 35g protein dinner. Ready in 25 minutes, this recipe fits perfectly into your macro-tracking goals. Save it for your next meal prep.",
+      "overlay": "Crispy High-Protein Chicken Tenders",
+      "subline": "Macro-Friendly Dinner",
+      "alt_text": "Close up of air fryer buffalo chicken tenders with a creamy dip and celery sticks."
+    }
+  ],
+  "video_script": {
+    "hook": "Make these crispy buffalo chicken tenders with 35 grams of protein.",
+    "steps_short": [
+      "Whisk Greek yogurt, chives, dill, garlic powder, and salt for the ranch.",
+      "Dip chicken tenders into beaten egg, then press into seasoned panko breadcrumbs.",
+      "Air fry at 400 degrees Fahrenheit for 12 minutes until 165 degrees internal temperature.",
+      "Toss the cooked tenders in melted butter and buffalo hot sauce.",
+      "Serve hot with the homemade Greek yogurt ranch dressing."
+    ],
+    "outro": "Find the full recipe details and measurements on our website."
+  },
+  "photo_queries": [
+    "air fryer buffalo chicken tenders with ranch",
+    "crispy chicken tenders in buffalo sauce",
+    "high protein chicken breast dinner"
+  ],
+  "must_match": [
+    "chicken",
+    "buffalo",
+    "tenders",
+    "ranch"
+  ],
+  "board": "High Protein Chicken Recipes",
+  "slug": "air-fryer-buffalo-chicken-breast-tenders-with-greek-yogurt-ranch",
+  "protein_g": 35,
+  "photos": [
+    {
+      "id": "u-R-7_ErUOLxw",
+      "width": 3024,
+      "height": 4032,
+      "alt": "fried chicken on black plate Buffalo hot wings with franks hot sauce",
+      "photographer": "Scott Eckersley",
+      "photographer_url": "https://unsplash.com/@scotteckersley?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/fried-chicken-on-black-plate-R-7_ErUOLxw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1608039755401-742074f0548d?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8Y3Jpc3B5JTIwY2hpY2tlbiUyMHRlbmRlcnMlMjBpbiUyMGJ1ZmZhbG8lMjBzYXVjZXxlbnwxfDF8fHwxNzk1OTAyMjgxfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1608039755401-742074f0548d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8Y3Jpc3B5JTIwY2hpY2tlbiUyMHRlbmRlcnMlMjBpbiUyMGJ1ZmZhbG8lMjBzYXVjZXxlbnwxfDF8fHwxNzk1OTAyMjgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/R-7_ErUOLxw/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8Y3Jpc3B5JTIwY2hpY2tlbiUyMHRlbmRlcnMlMjBpbiUyMGJ1ZmZhbG8lMjBzYXVjZXxlbnwxfDF8fHwxNzk1OTAyMjgxfDA",
+      "score": 13
+    },
+    {
+      "id": "u-3chCjpTDaEM",
+      "width": 3434,
+      "height": 4579,
+      "alt": "Crispy chicken wings with dipping sauce and vegetables",
+      "photographer": "joe boshra",
+      "photographer_url": "https://unsplash.com/@joestudios?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/crispy-chicken-wings-with-dipping-sauce-and-vegetables-3chCjpTDaEM?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1762631883174-6ea8c0cdc5ba?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwY2hpY2tlbiUyMHRlbmRlcnMlMjBpbiUyMGJ1ZmZhbG8lMjBzYXVjZXxlbnwxfDF8fHwxNzk1OTAyMjgxfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1762631883174-6ea8c0cdc5ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwY2hpY2tlbiUyMHRlbmRlcnMlMjBpbiUyMGJ1ZmZhbG8lMjBzYXVjZXxlbnwxfDF8fHwxNzk1OTAyMjgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/3chCjpTDaEM/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Y3Jpc3B5JTIwY2hpY2tlbiUyMHRlbmRlcnMlMjBpbiUyMGJ1ZmZhbG8lMjBzYXVjZXxlbnwxfDF8fHwxNzk1OTAyMjgxfDA",
+      "score": 10
+    },
+    {
+      "id": "u-uavpWQQz8nQ",
+      "width": 2000,
+      "height": 2997,
+      "alt": "Sauce being poured over fried chicken wings",
+      "photographer": "Diego Arenas de Rodrigo",
+      "photographer_url": "https://unsplash.com/@diegoarenasderodrigo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sauce-being-poured-over-fried-chicken-wings-uavpWQQz8nQ?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1766589221224-636d6113b5f8?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8Y3Jpc3B5JTIwY2hpY2tlbiUyMHRlbmRlcnMlMjBpbiUyMGJ1ZmZhbG8lMjBzYXVjZXxlbnwxfDF8fHwxNzk1OTAyMjgxfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1766589221224-636d6113b5f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8Y3Jpc3B5JTIwY2hpY2tlbiUyMHRlbmRlcnMlMjBpbiUyMGJ1ZmZhbG8lMjBzYXVjZXxlbnwxfDF8fHwxNzk1OTAyMjgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/uavpWQQz8nQ/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8Y3Jpc3B5JTIwY2hpY2tlbiUyMHRlbmRlcnMlMjBpbiUyMGJ1ZmZhbG8lMjBzYXVjZXxlbnwxfDF8fHwxNzk1OTAyMjgxfDA",
+      "score": 8
+    },
+    {
+      "id": "u-Nftx1PrXh1w",
+      "width": 4672,
+      "height": 7008,
+      "alt": "A plate of chicken, carrots, eggplant, and corn beside a laptop on a desk A plate of healthy food including chicken breast, corn, carrots, and eggplant next to a laptop streaming Netflix.",
+      "photographer": "Max Bvp",
+      "photographer_url": "https://unsplash.com/@maxbvp?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/lunch-plate-with-chicken-and-vegetables-Nftx1PrXh1w?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1788580210975-998673608c4e?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8aGlnaCUyMHByb3RlaW4lMjBjaGlja2VuJTIwYnJlYXN0JTIwZGlubmVyfGVufDF8MXx8fDE3OTU5MDIyODF8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1788580210975-998673608c4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8aGlnaCUyMHByb3RlaW4lMjBjaGlja2VuJTIwYnJlYXN0JTIwZGlubmVyfGVufDF8MXx8fDE3OTU5MDIyODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/Nftx1PrXh1w/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8aGlnaCUyMHByb3RlaW4lMjBjaGlja2VuJTIwYnJlYXN0JTIwZGlubmVyfGVufDF8MXx8fDE3OTU5MDIyODF8MA",
+      "score": 8
+    },
+    {
+      "id": "u-GOX0o9n2oPo",
+      "width": 3434,
+      "height": 4579,
+      "alt": "Crispy fried chicken wings with dipping sauce and vegetables",
+      "photographer": "joe boshra",
+      "photographer_url": "https://unsplash.com/@joestudios?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/crispy-fried-chicken-wings-with-dipping-sauce-and-vegetables-GOX0o9n2oPo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1762631934523-f91b18cbf81d?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8YWlyJTIwZnJ5ZXIlMjBidWZmYWxvJTIwY2hpY2tlbiUyMHRlbmRlcnMlMjB3aXRoJTIwcmFuY2h8ZW58MXwxfHx8MTc5NTkwMjI4MHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1762631934523-f91b18cbf81d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8YWlyJTIwZnJ5ZXIlMjBidWZmYWxvJTIwY2hpY2tlbiUyMHRlbmRlcnMlMjB3aXRoJTIwcmFuY2h8ZW58MXwxfHx8MTc5NTkwMjI4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/GOX0o9n2oPo/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8YWlyJTIwZnJ5ZXIlMjBidWZmYWxvJTIwY2hpY2tlbiUyMHRlbmRlcnMlMjB3aXRoJTIwcmFuY2h8ZW58MXwxfHx8MTc5NTkwMjI4MHww",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Air Fryer Buffalo Chicken Wings and Tenders Reference",
+            "url": "https://www.seriouseats.com"
+          },
+          {
+            "name": "Skinnytaste - Air Fryer Buffalo Chicken Tenders",
+            "url": "https://www.skinnytaste.com"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash"
+  },
+  "created": "2026-11-28"
+}
