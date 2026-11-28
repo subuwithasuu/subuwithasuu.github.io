@@ -658,5 +658,27 @@
     "category": "Dinner",
     "protein_g": 35,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-11-28-00",
+    "via": "rss",
+    "slot": "2026-11-28#00",
+    "slug": "quick-korean-lean-ground-beef-rice-bowl",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Dinners",
+    "title": "High Protein Korean Beef Rice Bowls for Meal Prep",
+    "description": "Prep high-protein dinners for the week with this easy Korean lean ground beef rice bowl recipe. Garlic-infused beef tossed in a light soy glaze gives you 35g of protein per bowl. Save it for your next meal prep.",
+    "alt_text": "Four glass meal prep containers filled with Korean ground beef and white rice.",
+    "link": "https://easyproteinkitchen.online/recipes/quick-korean-lean-ground-beef-rice-bowl/?pin=2026-11-28-00",
+    "image": "pins/2026-11-28-00.jpg",
+    "posted_at": "2026-11-28T13:01:31.895119+00:00",
+    "hook_type": "outcome",
+    "overlay": "Prep Once Eat All Week",
+    "layout": "single",
+    "palette": 1,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 25
   }
 ]
