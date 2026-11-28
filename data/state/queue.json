@@ -472,7 +472,7 @@
     {
       "slot": "2026-11-28#03",
       "due": "2026-11-28T17:02:07+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "spicy-cajun-salmon-and-asparagus-sheet-pan-25-minute-dinner",
         "board": "30 Minute High Protein Meals",
@@ -482,12 +482,15 @@
         "layout": "single",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-28-03",
+      "posted_at": "2026-11-28T18:01:29.981596+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-11-28#04",
       "due": "2026-11-28T17:44:00+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "lean-ground-beef-and-quinoa-power-bowls",
         "board": "High Protein Meal Prep",
@@ -497,7 +500,10 @@
         "layout": "single",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-28-04",
+      "posted_at": "2026-11-28T18:01:30.581178+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-11-28#05",
