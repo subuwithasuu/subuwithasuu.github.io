@@ -436,7 +436,7 @@
     {
       "slot": "2026-11-28#01",
       "due": "2026-11-28T13:10:16+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "crispy-ground-turkey-taco-bowl-with-black-beans",
         "board": "Budget High Protein Meals",
@@ -446,7 +446,10 @@
         "layout": "split",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-28-01",
+      "posted_at": "2026-11-28T13:11:56.136965+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-11-28#02",

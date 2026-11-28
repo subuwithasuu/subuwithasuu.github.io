@@ -680,5 +680,27 @@
     "category": "Dinner",
     "protein_g": 35,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-11-28-01",
+    "via": "rss",
+    "slot": "2026-11-28#01",
+    "slug": "crispy-ground-turkey-taco-bowl-with-black-beans",
+    "kind": "image",
+    "variant": 2,
+    "board": "Budget High Protein Meals",
+    "title": "High Protein Turkey Taco Bowls for Meal Prep",
+    "description": "Prep these high protein turkey taco bowls ahead of time for a reliable 35g protein meal. Takes just 25 minutes total with simple pantry ingredients. Save it for your next meal prep.",
+    "alt_text": "Meal prep containers filled with ground turkey taco bowls and black beans.",
+    "link": "https://easyproteinkitchen.online/recipes/crispy-ground-turkey-taco-bowl-with-black-beans/?pin=2026-11-28-01",
+    "image": "pins/2026-11-28-01.jpg",
+    "posted_at": "2026-11-28T13:11:56.136965+00:00",
+    "hook_type": "outcome",
+    "overlay": "Easy High Protein Meal Prep",
+    "layout": "split",
+    "palette": 4,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 25
   }
 ]
