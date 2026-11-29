@@ -944,5 +944,27 @@
     "category": "Meal Prep",
     "protein_g": 35,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-11-29-02",
+    "via": "rss",
+    "slot": "2026-11-29#02",
+    "slug": "savory-cottage-cheese-and-avocado-toast",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Breakfast",
+    "title": "High Protein Avocado Toast Without Protein Powder",
+    "description": "Learn how to make Savory Cottage Cheese and Avocado Toast with 22g of protein without using protein powder. This recipe uses real food for a satisfying breakfast in 10 minutes. Save it for your next meal prep.",
+    "alt_text": "A soft-boiled egg resting on top of avocado and cottage cheese toast.",
+    "link": "https://easyproteinkitchen.online/recipes/savory-cottage-cheese-and-avocado-toast/?pin=2026-11-29-02",
+    "image": "pins/2026-11-29-02.jpg",
+    "posted_at": "2026-11-29T15:01:34.054441+00:00",
+    "hook_type": "how_without",
+    "overlay": "High Protein Toast Without Powder",
+    "layout": "single",
+    "palette": 3,
+    "category": "Breakfast",
+    "protein_g": 22,
+    "total_minutes": 10
   }
 ]
