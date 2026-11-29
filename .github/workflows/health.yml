@@ -6,10 +6,16 @@ on:
   schedule:
     - cron: "41 */6 * * *"
   workflow_dispatch:
+    inputs:
+      test_email:
+        description: "Send a test alert email"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
   actions: read
+  issues: write
 
 concurrency:
   group: repo-write
@@ -31,11 +37,19 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
         run: python src/health.py
+      - name: Email the owner if needed (no Claude involved)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+        run: |
+          if [ "${{ inputs.test_email }}" = "true" ]; then python src/alert.py --test; fi
+          python src/alert.py
       - name: Save result
         run: |
           git config user.name "pin-bot"
           git config user.email "pin-bot@users.noreply.github.com"
-          git add data/state/health.json
+          git add data/state/health.json data/state/alerts.json
           git diff --cached --quiet && exit 0
           git commit -q -m "health check $(date -u +%FT%H:%MZ)"
           git pull -q --rebase && git push -q
