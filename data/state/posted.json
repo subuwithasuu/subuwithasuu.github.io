@@ -1010,5 +1010,27 @@
     "category": "Dinner",
     "protein_g": 37,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-11-29-05",
+    "via": "rss",
+    "slot": "2026-11-29#05",
+    "slug": "spicy-cajun-salmon-and-asparagus-sheet-pan-25-minute-dinner",
+    "kind": "image",
+    "variant": 2,
+    "board": "30 Minute High Protein Meals",
+    "title": "Easy Sheet Pan Salmon and Asparagus High Protein Dinner",
+    "description": "Make this spicy Cajun salmon and asparagus sheet pan for a fast, high-protein meal that delivers 34 grams of protein in under 30 minutes. Fresh salmon fillets and tender spears roast together with bold seasonings for an easy weeknight dinner. Save it for your next meal prep.",
+    "alt_text": "Finished spicy Cajun salmon dinner with tender asparagus spears and lemon",
+    "link": "https://easyproteinkitchen.online/recipes/spicy-cajun-salmon-and-asparagus-sheet-pan-25-minute-dinner/?pin=2026-11-29-05",
+    "image": "pins/2026-11-29-05.jpg",
+    "posted_at": "2026-11-29T23:01:29.148577+00:00",
+    "hook_type": "outcome",
+    "overlay": "Easy High-Protein Sheet Pan Dinner",
+    "layout": "split",
+    "palette": 0,
+    "category": "Dinner",
+    "protein_g": 34,
+    "total_minutes": 25
   }
 ]

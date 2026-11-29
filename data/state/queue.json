@@ -706,7 +706,7 @@
     {
       "slot": "2026-11-29#05",
       "due": "2026-11-29T22:23:01+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "spicy-cajun-salmon-and-asparagus-sheet-pan-25-minute-dinner",
         "board": "30 Minute High Protein Meals",
@@ -716,7 +716,10 @@
         "layout": "split",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-29-05",
+      "posted_at": "2026-11-29T23:01:29.148577+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-11-29#06",
