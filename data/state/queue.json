@@ -1107,6 +1107,156 @@
         "palette": 1
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-02#00",
+      "due": "2026-12-02T12:37:35+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "30-minute-high-protein-turkey-and-bean-chili",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "speed",
+        "layout": "single",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-02#01",
+      "due": "2026-12-02T13:32:12+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-cottage-cheese-pancakes",
+        "board": "High Protein Breakfast",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-02#02",
+      "due": "2026-12-02T14:26:37+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "air-fryer-buffalo-chicken-breast-tenders-with-greek-yogurt-ranch",
+        "board": "High Protein Chicken Recipes",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-02#03",
+      "due": "2026-12-02T17:26:52+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "garlic-and-cottage-cheese-mashed-potatoes-with-lean-steak",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-02#04",
+      "due": "2026-12-02T18:04:32+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "blended-cottage-cheese-alfredo-pasta-with-grilled-chicken",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "split",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-02#05",
+      "due": "2026-12-02T22:37:00+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-honey-roasted-peanut-butter-protein-balls",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-02#06",
+      "due": "2026-12-02T23:33:57+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "ground-turkey-egg-roll-in-a-bowl",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "budget",
+        "layout": "band",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-02#07",
+      "due": "2026-12-03T00:04:47+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "pan-seared-salmon-with-lemon-herb-quinoa",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "split",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-02#08",
+      "due": "2026-12-03T01:26:00+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-shakshuka-with-eggs-and-white-beans",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "split",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-02#09",
+      "due": "2026-12-03T01:53:08+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "sheet-pan-chicken-thighs-with-roasted-sweet-potatoes",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 0
+      },
+      "attempts": 0
     }
   ]
 }
