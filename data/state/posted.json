@@ -988,5 +988,27 @@
     "category": "Snack",
     "protein_g": 18,
     "total_minutes": 15
+  },
+  {
+    "pin_id": "2026-11-29-04",
+    "via": "rss",
+    "slot": "2026-11-29#04",
+    "slug": "sheet-pan-lemon-herb-chicken-breast-and-asparagus-easy-meal-prep",
+    "kind": "image",
+    "variant": 1,
+    "board": "High Protein Chicken Recipes",
+    "title": "37g Protein Sheet Pan Lemon Herb Chicken Breast and Asparagus",
+    "description": "Get 37g of protein from this sheet pan lemon herb chicken breast and asparagus recipe. Simple seasonings and fresh lemon make this a flavorful high protein dinner. Save it for your next meal prep.",
+    "alt_text": "Sheet pan meal featuring roasted chicken breast and tender asparagus",
+    "link": "https://easyproteinkitchen.online/recipes/sheet-pan-lemon-herb-chicken-breast-and-asparagus-easy-meal-prep/?pin=2026-11-29-04",
+    "image": "pins/2026-11-29-04.jpg",
+    "posted_at": "2026-11-29T18:53:17.778920+00:00",
+    "hook_type": "number",
+    "overlay": "37g Protein Sheet Pan Dinner",
+    "layout": "split",
+    "palette": 3,
+    "category": "Dinner",
+    "protein_g": 37,
+    "total_minutes": 25
   }
 ]
