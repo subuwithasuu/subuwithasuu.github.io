@@ -580,7 +580,7 @@
     {
       "slot": "2026-11-28#09",
       "due": "2026-11-29T01:10:19+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "crispy-ground-turkey-taco-bowl-with-black-beans",
         "board": "Budget High Protein Meals",
@@ -590,12 +590,15 @@
         "layout": "band",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-28-09",
+      "posted_at": "2026-11-29T02:01:27.303831+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-11-28#10",
       "due": "2026-11-29T01:55:35+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "mediterranean-chickpea-and-greek-yogurt-power-bowl",
         "board": "High Protein Vegetarian",
@@ -605,7 +608,10 @@
         "layout": "split",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-28-10",
+      "posted_at": "2026-11-29T02:01:27.698389+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-11-29#00",
