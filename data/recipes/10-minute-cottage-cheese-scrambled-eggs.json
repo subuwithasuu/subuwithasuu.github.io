@@ -1,0 +1,236 @@
+{
+  "title": "10-Minute Cottage Cheese Scrambled Eggs",
+  "description": "Fluffy, extra-creamy scrambled eggs folded with cottage cheese for a quick, high-protein morning meal. Cooks on the stovetop in under 10 minutes with minimal effort.",
+  "cuisine": "American",
+  "category": "Breakfast",
+  "servings": 2,
+  "protein_g_per_serving": 25,
+  "prep_minutes": 3,
+  "cook_minutes": 7,
+  "total_minutes": 10,
+  "ingredients": [
+    {
+      "qty": "6",
+      "unit": "large",
+      "item": "eggs",
+      "metric": "300 g"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "low-fat cottage cheese",
+      "metric": "115 g"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "unsalted butter",
+      "metric": "14 g"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "fine sea salt",
+      "metric": "1.5 g"
+    },
+    {
+      "qty": "1/8",
+      "unit": "tsp",
+      "item": "freshly cracked black pepper",
+      "metric": "0.5 g"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "fresh chives",
+      "metric": "3 g",
+      "note": "finely chopped"
+    }
+  ],
+  "steps": [
+    "In a medium bowl, whisk together 6 large eggs, 1/2 cup low-fat cottage cheese, 1/4 tsp fine sea salt, and 1/8 tsp freshly cracked black pepper for 30 seconds until uniformly combined.",
+    "Melt 1 tbsp unsalted butter in a 10-inch nonstick skillet over medium-low heat for 1 to 2 minutes until bubbling lightly without browning.",
+    "Pour the egg and cottage cheese mixture into the skillet and let sit undisturbed for 1 minute until the outer edges just begin to set.",
+    "Gently sweep a silicone spatula across the pan to form large, soft curds. Continue cooking over low heat for 3 to 4 minutes, folding gently every 15 seconds, until the eggs are set but still glossy and moist.",
+    "Remove the skillet from the heat immediately. Divide the eggs between 2 plates, garnish with 1 tbsp finely chopped chives, and serve warm."
+  ],
+  "tips": [
+    "Use small curd cottage cheese for a smoother texture that melts seamlessly into the eggs.",
+    "Do not overcook; remove the pan from heat while eggs still look slightly wet, as residual heat finishes the cooking.",
+    "For extra spice, add a pinch of red pepper flakes or hot sauce right before serving."
+  ],
+  "storage": "Best enjoyed immediately. Leftovers can be refrigerated in an airtight container for up to 2 days and gently reheated.",
+  "tools": [
+    "10-inch nonstick skillet",
+    "Medium mixing bowl",
+    "Whisk",
+    "Silicone spatula"
+  ],
+  "keywords": [
+    "cottage cheese scrambled eggs",
+    "high protein scrambled eggs",
+    "high protein breakfast ideas",
+    "10 minute breakfast",
+    "easy egg recipes",
+    "low carb high protein breakfast",
+    "cottage cheese recipes breakfast",
+    "healthy egg breakfast"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "24g Protein Cottage Cheese Scrambled Eggs",
+      "description": "These cottage cheese scrambled eggs pack 24g of protein per serving and come together in just 10 minutes. Soft, creamy curds cooked low and slow for a fast high-protein breakfast. Save it for your next morning meal.",
+      "overlay": "24g Protein Cottage Cheese Eggs",
+      "subline": "Ready in 10 Minutes",
+      "alt_text": "Plate of soft scrambled eggs with cottage cheese and chopped fresh chives."
+    },
+    {
+      "hook_type": "speed",
+      "title": "10-Minute Cottage Cheese Scrambled Eggs High Protein",
+      "description": "Learn how to make 10-minute cottage cheese scrambled eggs for a quick high-protein breakfast with 24g protein per serving. Soft, pillowy, and never dry. Save this idea for quick weekday mornings.",
+      "overlay": "10-Minute Creamy High-Protein Eggs",
+      "subline": "24g Protein Per Serving",
+      "alt_text": "Close-up of creamy scrambled eggs folded with cottage cheese in a nonstick skillet."
+    },
+    {
+      "hook_type": "contrarian",
+      "title": "Cottage Cheese Scrambled Eggs Fast Protein Breakfast",
+      "description": "Upgrade your morning routine with cottage cheese scrambled eggs containing 24g of protein in 10 minutes. Real food ingredients create rich, soft scrambled eggs without protein powder. Save it for your breakfast prep.",
+      "overlay": "Skip the Powder: Creamy Eggs",
+      "subline": "25g Real Food Protein",
+      "alt_text": "Fluffy scrambled eggs garnished with green chives on a white plate next to toast."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "How to Make Cottage Cheese Scrambled Eggs",
+      "description": "Discover how adding cottage cheese to scrambled eggs creates soft, extra creamy curds while boosting protein to 25g per serving in 10 minutes. Simple, fast, and satisfying. Save this recipe for tomorrow's breakfast.",
+      "overlay": "The Secret to Extra Soft Eggs",
+      "subline": "24g Protein Breakfast",
+      "alt_text": "Whisked eggs and cottage cheese mixture getting poured into a nonstick frying pan."
+    }
+  ],
+  "video_script": {
+    "hook": "Make these creamy scrambled eggs with 24 grams of protein.",
+    "steps_short": [
+      "Whisk six eggs with cottage cheese, salt, and pepper.",
+      "Melt butter in a nonstick skillet over medium-low heat.",
+      "Pour in the eggs and let edges set slightly.",
+      "Sweep gently with a spatula to form soft curds.",
+      "Remove from heat while glossy and top with chives."
+    ],
+    "outro": "Get the full high-protein breakfast recipe on our website."
+  },
+  "photo_queries": [
+    "cottage cheese scrambled eggs chives plate",
+    "soft scrambled eggs nonstick skillet fresh chives",
+    "creamy scrambled eggs high protein breakfast"
+  ],
+  "must_match": [
+    "eggs",
+    "scrambled",
+    "chives"
+  ],
+  "board": "High Protein Breakfast",
+  "slug": "10-minute-cottage-cheese-scrambled-eggs",
+  "protein_g": 24,
+  "photos": [
+    {
+      "id": "u-2h9_d8JPIO0",
+      "width": 4000,
+      "height": 6000,
+      "alt": "Healthy breakfast with toast, eggs, and vegetables Warm, cozy breakfast setting with scrambled eggs, sautéed vegetables, buttered sourdough toast, and a ceramic mug of coffee on a woven placemat.",
+      "photographer": "Lala Azizli",
+      "photographer_url": "https://unsplash.com/@lazizli?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/healthy-breakfast-with-toast-eggs-and-vegetables-2h9_d8JPIO0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1755364254450-00a7efd8ac45?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGNyZWFteSUyMHNjcmFtYmxlZCUyMGVnZ3MlMjBoaWdoJTIwcHJvdGVpbiUyMGJyZWFrZmFzdHxlbnwxfDF8fHwxNzk1OTQzMjQzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1755364254450-00a7efd8ac45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGNyZWFteSUyMHNjcmFtYmxlZCUyMGVnZ3MlMjBoaWdoJTIwcHJvdGVpbiUyMGJyZWFrZmFzdHxlbnwxfDF8fHwxNzk1OTQzMjQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/2h9_d8JPIO0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGNyZWFteSUyMHNjcmFtYmxlZCUyMGVnZ3MlMjBoaWdoJTIwcHJvdGVpbiUyMGJyZWFrZmFzdHxlbnwxfDF8fHwxNzk1OTQzMjQzfDA",
+      "score": 13
+    },
+    {
+      "id": "u-Sn11JEyECP8",
+      "width": 3024,
+      "height": 3896,
+      "alt": "fried food on black plate Scrambled eggs with Grilled Mushrooms and Cherry Tomatoes ❤️",
+      "photographer": "Sarthak Gumber",
+      "photographer_url": "https://unsplash.com/@clueless_22?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/fried-food-on-black-plate-Sn11JEyECP8?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1627747640749-9ba242c93b53?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y3JlYW15JTIwc2NyYW1ibGVkJTIwZWdncyUyMGhpZ2glMjBwcm90ZWluJTIwYnJlYWtmYXN0fGVufDF8MXx8fDE3OTU5NDMyNDN8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1627747640749-9ba242c93b53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y3JlYW15JTIwc2NyYW1ibGVkJTIwZWdncyUyMGhpZ2glMjBwcm90ZWluJTIwYnJlYWtmYXN0fGVufDF8MXx8fDE3OTU5NDMyNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/Sn11JEyECP8/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y3JlYW15JTIwc2NyYW1ibGVkJTIwZWdncyUyMGhpZ2glMjBwcm90ZWluJTIwYnJlYWtmYXN0fGVufDF8MXx8fDE3OTU5NDMyNDN8MA",
+      "score": 11
+    },
+    {
+      "id": "u-IiH5VtlEBDo",
+      "width": 3620,
+      "height": 4469,
+      "alt": "Scrambled eggs with potatoes and sauce on a plate with spinach and potatoes Desayuno de la Tierra: Armonía de Ingredientes y Arte de Emplatado",
+      "photographer": "David Marquez",
+      "photographer_url": "https://unsplash.com/@mark_ez_estudio?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/breakfast-plate-with-scrambled-eggs-IiH5VtlEBDo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1787761460205-8ff8c81b7558?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGNyZWFteSUyMHNjcmFtYmxlZCUyMGVnZ3MlMjBoaWdoJTIwcHJvdGVpbiUyMGJyZWFrZmFzdHxlbnwxfDF8fHwxNzk1OTQzMjQzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1787761460205-8ff8c81b7558?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGNyZWFteSUyMHNjcmFtYmxlZCUyMGVnZ3MlMjBoaWdoJTIwcHJvdGVpbiUyMGJyZWFrZmFzdHxlbnwxfDF8fHwxNzk1OTQzMjQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/IiH5VtlEBDo/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGNyZWFteSUyMHNjcmFtYmxlZCUyMGVnZ3MlMjBoaWdoJTIwcHJvdGVpbiUyMGJyZWFrZmFzdHxlbnwxfDF8fHwxNzk1OTQzMjQzfDA",
+      "score": 11
+    },
+    {
+      "id": "u-yWZuWcJLwak",
+      "width": 4000,
+      "height": 5000,
+      "alt": "a plate of food with eggs on top of it",
+      "photographer": "Stephanie Sarlos",
+      "photographer_url": "https://unsplash.com/@studiostephaniesarlos?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-plate-of-food-with-eggs-on-top-of-it-yWZuWcJLwak?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1710445458303-857b8cdab3d0?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Y3JlYW15JTIwc2NyYW1ibGVkJTIwZWdncyUyMGhpZ2glMjBwcm90ZWluJTIwYnJlYWtmYXN0fGVufDF8MXx8fDE3OTU5NDMyNDN8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1710445458303-857b8cdab3d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Y3JlYW15JTIwc2NyYW1ibGVkJTIwZWdncyUyMGhpZ2glMjBwcm90ZWluJTIwYnJlYWtmYXN0fGVufDF8MXx8fDE3OTU5NDMyNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/yWZuWcJLwak/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Y3JlYW15JTIwc2NyYW1ibGVkJTIwZWdncyUyMGhpZ2glMjBwcm90ZWluJTIwYnJlYWtmYXN0fGVufDF8MXx8fDE3OTU5NDMyNDN8MA",
+      "score": 6
+    },
+    {
+      "id": "u-z04UgR7o6wA",
+      "width": 3000,
+      "height": 4000,
+      "alt": "a white plate topped with eggs and vegetables",
+      "photographer": "gentilesco. ─ karolina ferretis",
+      "photographer_url": "https://unsplash.com/@gentilesco?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-white-plate-topped-with-eggs-and-vegetables-z04UgR7o6wA?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1673925962465-7bfd6339ab2e?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGNyZWFteSUyMHNjcmFtYmxlZCUyMGVnZ3MlMjBoaWdoJTIwcHJvdGVpbiUyMGJyZWFrZmFzdHxlbnwxfDF8fHwxNzk1OTQzMjQzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1673925962465-7bfd6339ab2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGNyZWFteSUyMHNjcmFtYmxlZCUyMGVnZ3MlMjBoaWdoJTIwcHJvdGVpbiUyMGJyZWFrZmFzdHxlbnwxfDF8fHwxNzk1OTQzMjQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/z04UgR7o6wA/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGNyZWFteSUyMHNjcmFtYmxlZCUyMGVnZ3MlMjBoaWdoJTIwcHJvdGVpbiUyMGJyZWFrZmFzdHxlbnwxfDF8fHwxNzk1OTQzMjQzfDA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "The Kitchn - How To Make Cottage Cheese Scrambled Eggs",
+            "url": "https://www.thekitchn.com/cottage-cheese-scrambled-eggs-recipe-23588936"
+          },
+          {
+            "name": "EatingWell - Cottage Cheese Scrambled Eggs",
+            "url": "https://www.eatingwell.com/recipe/8046757/cottage-cheese-scrambled-eggs/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash"
+  },
+  "created": "2026-11-29"
+}

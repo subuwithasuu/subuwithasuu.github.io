@@ -1,0 +1,292 @@
+{
+  "title": "High-Protein Egg White and Turkey Bacon Breakfast Burrito",
+  "description": "Flavorful egg white and turkey bacon breakfast burritos packed with 35g of protein each. Fast, meal-prep friendly, and ready in 25 minutes.",
+  "cuisine": "American",
+  "category": "Breakfast",
+  "servings": 4,
+  "protein_g_per_serving": 35,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "8",
+      "unit": "slices",
+      "item": "raw turkey bacon",
+      "metric": "200 g",
+      "note": "chopped"
+    },
+    {
+      "qty": "1 1/2",
+      "unit": "cups",
+      "item": "liquid egg whites",
+      "metric": "360 ml",
+      "note": ""
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "low-fat 2% cottage cheese",
+      "metric": "115 g",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "shredded reduced-fat cheddar cheese",
+      "metric": "112 g",
+      "note": ""
+    },
+    {
+      "qty": "4",
+      "unit": "large",
+      "item": "high-protein flour tortillas",
+      "metric": "280 g",
+      "note": "10-inch size"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "red bell pepper",
+      "metric": "75 g",
+      "note": "diced"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "red onion",
+      "metric": "40 g",
+      "note": "diced"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "olive oil",
+      "metric": "5 ml",
+      "note": ""
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "salt",
+      "metric": "1.5 g",
+      "note": ""
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "0.5 g",
+      "note": ""
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "garlic powder",
+      "metric": "0.7 g",
+      "note": ""
+    }
+  ],
+  "steps": [
+    "Heat 1 tsp olive oil in a nonstick 12-inch skillet over medium heat for 2 minutes. Add 1/2 cup diced red bell pepper and 1/4 cup diced red onion, sautéing for 3 to 4 minutes until soft and translucent.",
+    "Add 8 slices of chopped turkey bacon to the skillet and cook over medium heat for 5 to 6 minutes, stirring frequently, until browned and cooked through to an internal temperature of 165°F (74°C). Remove the bacon and vegetable mixture from the skillet and set aside on a plate.",
+    "In a medium bowl, whisk together 1 1/2 cups liquid egg whites, 1/2 cup low-fat cottage cheese, 1/4 tsp salt, 1/4 tsp black pepper, and 1/4 tsp garlic powder until blended.",
+    "Pour the egg white mixture into the warm skillet over medium-low heat. Scramble gently with a rubber spatula for 3 to 4 minutes until set, soft, and no longer runny.",
+    "Warm 4 large high-protein flour tortillas in a dry pan over medium heat for 30 seconds per side until pliable. Layer each tortilla with equal portions of scrambled egg whites, turkey bacon mixture, and 1 cup total shredded reduced-fat cheddar cheese.",
+    "Fold the sides of each tortilla inward over the filling, roll tightly from the bottom into a burrito, and sear seam-side down in the skillet over medium heat for 1 to 2 minutes until golden brown and crisp."
+  ],
+  "tips": [
+    "Blend the cottage cheese with the egg whites in a blender for a completely smooth, velvety egg structure.",
+    "Allow burritos to cool fully before wrapping individually in foil for meal prep freezing.",
+    "Reheat frozen burritos in an oven at 375°F (190°C) for 15-20 minutes or microwave for 2 minutes."
+  ],
+  "storage": "Store wrapped burritos in an airtight container in the fridge for up to 4 days, or freeze for up to 1 month.",
+  "tools": [
+    "12-inch nonstick skillet",
+    "medium mixing bowl",
+    "whisk",
+    "silicone spatula",
+    "instant-read meat thermometer"
+  ],
+  "keywords": [
+    "high protein breakfast burrito",
+    "egg white breakfast burrito",
+    "turkey bacon breakfast",
+    "meal prep breakfast burritos",
+    "high protein egg white scramble",
+    "high protein meal prep ideas",
+    "easy egg white burrito"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "35g Protein Egg White Turkey Bacon Breakfast Burrito",
+      "description": "Make high protein egg white and turkey bacon breakfast burritos with 35g protein per serving. Ready in just 25 minutes for an easy morning meal. Save it for your next meal prep.",
+      "overlay": "35g Protein Turkey Bacon Burrito",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "Four golden toasted breakfast burritos stuffed with egg whites, turkey bacon, and cheddar cheese on a wooden board."
+    },
+    {
+      "hook_type": "speed",
+      "title": "25-Minute High-Protein Egg White Breakfast Burritos",
+      "description": "Whip up these high protein egg white and turkey bacon breakfast burritos in 25 minutes. Packed with 35g of protein to start your day strong. Save it for your next meal prep.",
+      "overlay": "25-Minute High Protein Burritos",
+      "subline": "35g Protein Per Serving",
+      "alt_text": "A halved egg white and turkey bacon breakfast burrito showing melted cheddar cheese and diced red peppers."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High-Protein Egg White Breakfast Burrito Meal Prep",
+      "description": "Prep these egg white and turkey bacon breakfast burritos ahead of time for a quick 35g protein meal. Easy to freeze and reheat on busy weekdays. Save it for your next meal prep.",
+      "overlay": "Prep-Ahead 35g Protein Burritos",
+      "subline": "Easy Freezer Breakfast",
+      "alt_text": "Wrapped breakfast burritos stacked neatly on a tray for meal prep."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "The Secret to Fluffy High-Protein Egg White Burritos",
+      "description": "Whisking cottage cheese into egg whites creates a soft scramble with 35g protein per burrito. Combined with crispy turkey bacon in 25 minutes. Save it for your next meal prep.",
+      "overlay": "Fluffy Egg White Scramble Secret",
+      "subline": "35g Protein Breakfast",
+      "alt_text": "Close-up shot of fluffy egg white scramble cooking in a skillet with sautéed vegetables."
+    }
+  ],
+  "video_script": {
+    "hook": "These turkey bacon breakfast burritos pack 35 grams of protein.",
+    "steps_short": [
+      "Sauté peppers, onions, and turkey bacon until crispy.",
+      "Whisk egg whites with cottage cheese and simple spices.",
+      "Scramble gently in the pan until soft and set.",
+      "Fill warm tortillas with egg whites, bacon, and cheddar.",
+      "Roll tightly and sear seam-side down until golden."
+    ],
+    "outro": "Find the full recipe with macros on our website."
+  },
+  "photo_queries": [
+    "egg white turkey bacon breakfast burrito halved",
+    "high protein breakfast burritos stacked on wooden board",
+    "toasted egg white breakfast burrito slice close up"
+  ],
+  "must_match": [
+    "burrito",
+    "egg",
+    "bacon"
+  ],
+  "board": "High Protein Breakfast",
+  "slug": "high-protein-egg-white-and-turkey-bacon-breakfast-burrito",
+  "protein_g": 35,
+  "photos": [
+    {
+      "id": "u-esm002w4joM",
+      "width": 4000,
+      "height": 6000,
+      "alt": "Scrambled eggs with bacon and hot sauce",
+      "photographer": "Frederick Shaw",
+      "photographer_url": "https://unsplash.com/@dropfastcollective?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/scrambled-eggs-with-bacon-and-hot-sauce-esm002w4joM?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1755692879666-2632c723cbdd?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fGVnZyUyMHdoaXRlJTIwdHVya2V5JTIwYmFjb24lMjBicmVha2Zhc3QlMjBidXJyaXRvJTIwaGFsdmVkfGVufDF8MXx8fDE3OTU5NDMzMTZ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1755692879666-2632c723cbdd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fGVnZyUyMHdoaXRlJTIwdHVya2V5JTIwYmFjb24lMjBicmVha2Zhc3QlMjBidXJyaXRvJTIwaGFsdmVkfGVufDF8MXx8fDE3OTU5NDMzMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/esm002w4joM/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fGVnZyUyMHdoaXRlJTIwdHVya2V5JTIwYmFjb24lMjBicmVha2Zhc3QlMjBidXJyaXRvJTIwaGFsdmVkfGVufDF8MXx8fDE3OTU5NDMzMTZ8MA",
+      "score": 11
+    },
+    {
+      "id": "u-bmXDqfPf4Vo",
+      "width": 3456,
+      "height": 5184,
+      "alt": "a plate of food Breakfast Burritos",
+      "photographer": "Mikey Frost",
+      "photographer_url": "https://unsplash.com/@frostyfilmsandphoto?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-plate-of-food-bmXDqfPf4Vo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1662478839359-751ffc3cbbd8?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8ZWdnJTIwd2hpdGUlMjB0dXJrZXklMjBiYWNvbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBoYWx2ZWR8ZW58MXwxfHx8MTc5NTk0MzMxNnww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1662478839359-751ffc3cbbd8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8ZWdnJTIwd2hpdGUlMjB0dXJrZXklMjBiYWNvbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBoYWx2ZWR8ZW58MXwxfHx8MTc5NTk0MzMxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/bmXDqfPf4Vo/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8ZWdnJTIwd2hpdGUlMjB0dXJrZXklMjBiYWNvbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBoYWx2ZWR8ZW58MXwxfHx8MTc5NTk0MzMxNnww",
+      "score": 8
+    },
+    {
+      "id": "u-zv-e2fGS6Qo",
+      "width": 5464,
+      "height": 8192,
+      "alt": "a person holding a sandwich in their hand Breakfast Burrito",
+      "photographer": "Josh Duke",
+      "photographer_url": "https://unsplash.com/@joshduke10?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-person-holding-a-sandwich-in-their-hand-zv-e2fGS6Qo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1635099217696-34ab35b54008?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8ZWdnJTIwd2hpdGUlMjB0dXJrZXklMjBiYWNvbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBoYWx2ZWR8ZW58MXwxfHx8MTc5NTk0MzMxNnww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1635099217696-34ab35b54008?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8ZWdnJTIwd2hpdGUlMjB0dXJrZXklMjBiYWNvbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBoYWx2ZWR8ZW58MXwxfHx8MTc5NTk0MzMxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/zv-e2fGS6Qo/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8ZWdnJTIwd2hpdGUlMjB0dXJrZXklMjBiYWNvbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBoYWx2ZWR8ZW58MXwxfHx8MTc5NTk0MzMxNnww",
+      "score": 8
+    },
+    {
+      "id": "u-_Kmkc76IbJM",
+      "width": 3024,
+      "height": 4032,
+      "alt": "cooked food on grey saucer Aerial view of a breakfast burrito with salsa.",
+      "photographer": "Bret Kavanaugh",
+      "photographer_url": "https://unsplash.com/@bretkavanaugh?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/cooked-food-on-grey-saucer-_Kmkc76IbJM?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1574365361850-8e8aec561723?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8ZWdnJTIwd2hpdGUlMjB0dXJrZXklMjBiYWNvbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBoYWx2ZWR8ZW58MXwxfHx8MTc5NTk0MzMxNnww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1574365361850-8e8aec561723?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8ZWdnJTIwd2hpdGUlMjB0dXJrZXklMjBiYWNvbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBoYWx2ZWR8ZW58MXwxfHx8MTc5NTk0MzMxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/_Kmkc76IbJM/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8ZWdnJTIwd2hpdGUlMjB0dXJrZXklMjBiYWNvbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBoYWx2ZWR8ZW58MXwxfHx8MTc5NTk0MzMxNnww",
+      "score": 8
+    },
+    {
+      "id": "u-DgrrHdcPKQ8",
+      "width": 4160,
+      "height": 6240,
+      "alt": "a wooden plate topped with a burrito covered in toppings",
+      "photographer": "Parker Hilton",
+      "photographer_url": "https://unsplash.com/@philton88?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-wooden-plate-topped-with-a-burrito-covered-in-toppings-DgrrHdcPKQ8?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1671572579845-52270341950f?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8ZWdnJTIwd2hpdGUlMjB0dXJrZXklMjBiYWNvbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBoYWx2ZWR8ZW58MXwxfHx8MTc5NTk0MzMxNnww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1671572579845-52270341950f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8ZWdnJTIwd2hpdGUlMjB0dXJrZXklMjBiYWNvbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBoYWx2ZWR8ZW58MXwxfHx8MTc5NTk0MzMxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/DgrrHdcPKQ8/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8ZWdnJTIwd2hpdGUlMjB0dXJrZXklMjBiYWNvbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBoYWx2ZWR8ZW58MXwxfHx8MTc5NTk0MzMxNnww",
+      "score": 6
+    },
+    {
+      "id": "u-mp_IyJx1bgQ",
+      "width": 2988,
+      "height": 4181,
+      "alt": "a burrito wrapped in a wrapper on a plate Consider to support my work with a small donation at PayPal (link in bio!) Thank you!",
+      "photographer": "Inna Safa",
+      "photographer_url": "https://unsplash.com/@innasafa?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-burrito-wrapped-in-a-wrapper-on-a-plate-mp_IyJx1bgQ?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1707528903761-f63b970bd612?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8ZWdnJTIwd2hpdGUlMjB0dXJrZXklMjBiYWNvbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBoYWx2ZWR8ZW58MXwxfHx8MTc5NTk0MzMxNnww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1707528903761-f63b970bd612?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8ZWdnJTIwd2hpdGUlMjB0dXJrZXklMjBiYWNvbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBoYWx2ZWR8ZW58MXwxfHx8MTc5NTk0MzMxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/mp_IyJx1bgQ/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8ZWdnJTIwd2hpdGUlMjB0dXJrZXklMjBiYWNvbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBoYWx2ZWR8ZW58MXwxfHx8MTc5NTk0MzMxNnww",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "EatingWell - Turkey Bacon & Egg Breakfast Burritos",
+            "url": "https://www.eatingwell.com/recipe/276361/turkey-bacon-egg-breakfast-burrito/"
+          },
+          {
+            "name": "Skinnytaste - Loaded Egg White Bacon and Cheese Breakfast Burrito",
+            "url": "https://www.skinnytaste.com/loaded-egg-white-bacon-and-cheese-breakfast-burrito/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash"
+  },
+  "created": "2026-11-29"
+}

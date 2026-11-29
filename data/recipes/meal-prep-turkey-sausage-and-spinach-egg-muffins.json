@@ -1,0 +1,300 @@
+{
+  "title": "Meal Prep Turkey Sausage and Spinach Egg Muffins",
+  "description": "Savory meal prep turkey sausage and spinach egg muffins packed with 31g of protein per serving. Easy to make ahead for quick, high-protein weekday breakfasts.",
+  "cuisine": "American",
+  "category": "Breakfast",
+  "servings": 4,
+  "protein_g_per_serving": 35,
+  "prep_minutes": 15,
+  "cook_minutes": 25,
+  "total_minutes": 40,
+  "ingredients": [
+    {
+      "qty": "8",
+      "unit": "oz",
+      "item": "lean ground turkey sausage",
+      "metric": "227 g",
+      "note": "casing removed if using links"
+    },
+    {
+      "qty": "6",
+      "unit": "large",
+      "item": "eggs",
+      "metric": "300 g",
+      "note": "whole"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "liquid egg whites",
+      "metric": "240 g",
+      "note": "carton egg whites"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "2% low-fat cottage cheese",
+      "metric": "115 g",
+      "note": "blended or unblended"
+    },
+    {
+      "qty": "3/4",
+      "unit": "cup",
+      "item": "reduced-fat sharp cheddar cheese",
+      "metric": "84 g",
+      "note": "shredded"
+    },
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "fresh baby spinach",
+      "metric": "60 g",
+      "note": "coarsely chopped"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "red bell pepper",
+      "metric": "75 g",
+      "note": "finely diced"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "garlic powder",
+      "metric": "1 g",
+      "note": "seasoning"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "fine sea salt",
+      "metric": "1 g",
+      "note": "seasoning"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "ground black pepper",
+      "metric": "1 g",
+      "note": "seasoning"
+    },
+    {
+      "qty": "1",
+      "unit": "spray",
+      "item": "nonstick olive oil cooking spray",
+      "metric": "2 g",
+      "note": "for pan"
+    }
+  ],
+  "steps": [
+    "Preheat your oven to 375°F (190°C) and coat a standard 12-cup muffin tin thoroughly with nonstick cooking spray to prevent sticking.",
+    "Place a skillet over medium heat and spray lightly with cooking spray. Add 8 oz (227 g) lean turkey sausage and cook for 6 to 8 minutes, breaking it into small crumbles with a wooden spoon until browned and the internal temperature reaches 165°F (74°C).",
+    "Add 2 cups (60 g) chopped baby spinach and 1/2 cup (75 g) diced red bell pepper into the skillet. Cook for 1 to 2 minutes over medium heat until the spinach is fully wilted and peppers are softened, then remove from heat to cool for 3 minutes.",
+    "In a large bowl, whisk together 6 large eggs (300 g), 1 cup liquid egg whites (240 g), 1/2 cup cottage cheese (115 g), 1/4 tsp garlic powder, 1/4 tsp salt, and 1/4 tsp black pepper for 1 minute until well blended and light.",
+    "Divide the cooked turkey sausage and vegetable mixture evenly among the 12 muffin cups. Pour the egg mixture over the filling in each cup, filling them about 3/4 full.",
+    "Top each muffin cup evenly with 3/4 cup (84 g total) shredded reduced-fat cheddar cheese. Bake at 375°F (190°C) for 18 to 20 minutes until the egg center is completely set to the touch and tops are lightly golden.",
+    "Remove from the oven and allow to cool in the pan for 5 minutes before using a butter knife to gently loosen and transfer muffins to a wire rack."
+  ],
+  "tips": [
+    "Blending the cottage cheese with eggs creates an ultra-smooth, creamy texture without chunkiness.",
+    "Ensure the turkey sausage filling cools slightly before adding to the muffin cups to prevent premature egg cooking.",
+    "Reheat leftover egg muffins in the microwave for 30 to 45 seconds for a quick morning meal."
+  ],
+  "storage": "Store in an airtight container in the refrigerator for up to 4 days or freeze individually wrapped for up to 2 months.",
+  "tools": [
+    "12-cup muffin tin",
+    "10-inch skillet",
+    "large mixing bowl",
+    "whisk",
+    "meat thermometer"
+  ],
+  "keywords": [
+    "turkey sausage egg muffins",
+    "high protein meal prep breakfast",
+    "spinach egg bites recipe",
+    "turkey egg muffins",
+    "cottage cheese egg bites",
+    "healthy breakfast prep eggs",
+    "low carb egg muffins"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "31g Protein Turkey Sausage Egg Muffins for Meal Prep",
+      "description": "Make your morning routine easy with meal prep turkey sausage and spinach egg muffins delivering 31g protein per serving. Baked in 40 minutes total. Save it for your next meal prep.",
+      "overlay": "31g Protein Turkey Egg Muffins",
+      "subline": "High Protein Meal Prep",
+      "alt_text": "Baked turkey sausage and spinach egg muffins in a muffin tin topped with melted cheddar cheese."
+    },
+    {
+      "hook_type": "speed",
+      "title": "40-Minute Turkey Sausage and Spinach Egg Muffins",
+      "description": "These turkey sausage and spinach egg muffins take 40 minutes total and offer 31g of protein per serving. Perfect for busy weekday mornings. Save it for your next meal prep.",
+      "overlay": "40-Minute Breakfast Prep Egg Muffins",
+      "subline": "Quick High Protein Recipe",
+      "alt_text": "Golden baked egg muffins stuffed with turkey sausage, spinach, and red bell peppers."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "Meal Prep High Protein Turkey Sausage Egg Muffins",
+      "description": "Prep breakfast once and enjoy 31g of protein every morning with these turkey sausage and spinach egg muffins. Simple, macro-friendly, and delicious. Save it for your next meal prep.",
+      "overlay": "Prep High Protein Breakfast All Week",
+      "subline": "31g Protein Per Serving",
+      "alt_text": "Three meal prep egg muffins stacked neatly on a plate next to fresh spinach."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "Fluffy Turkey Sausage Egg Muffins Recipe",
+      "description": "Learn the simple whisking secret for fluffy egg muffins packed with turkey sausage, spinach, and 31g of protein per serving. Ready in 40 minutes. Save it for your next meal prep.",
+      "overlay": "The Secret to Fluffy Egg Muffins",
+      "subline": "Meal Prep Friendly",
+      "alt_text": "Close-up of a warm turkey sausage and spinach egg muffin cut open showing creamy interior."
+    }
+  ],
+  "video_script": {
+    "hook": "These turkey sausage egg muffins pack 31 grams of protein per serving!",
+    "steps_short": [
+      "Brown the turkey sausage with spinach and red bell peppers.",
+      "Whisk eggs, egg whites, and cottage cheese until smooth.",
+      "Divide the sausage mixture evenly into a greased muffin tin.",
+      "Pour egg mixture over the filling and top with cheese.",
+      "Bake at 375 degrees for 20 minutes until fully set."
+    ],
+    "outro": "Find the full printable recipe on our website for your meal prep!"
+  },
+  "photo_queries": [
+    "baked turkey sausage spinach egg muffins in pan",
+    "high protein egg bites meal prep containers",
+    "breakfast egg muffins turkey sausage cheddar cheese"
+  ],
+  "must_match": [
+    "egg",
+    "muffin",
+    "sausage",
+    "spinach"
+  ],
+  "board": "High Protein Meal Prep",
+  "slug": "meal-prep-turkey-sausage-and-spinach-egg-muffins",
+  "protein_g": 31,
+  "photos": [
+    {
+      "id": "u-p1sdBSnS3Qc",
+      "width": 2685,
+      "height": 3759,
+      "alt": "brown and white pastry on black tray Baked Egg Breakfast ",
+      "photographer": "Christian Coquet",
+      "photographer_url": "https://unsplash.com/@ccoquet?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/brown-and-white-pastry-on-black-tray-p1sdBSnS3Qc?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1593584785033-9c7604d0863f?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8YmFrZWQlMjB0dXJrZXklMjBzYXVzYWdlJTIwc3BpbmFjaCUyMGVnZyUyMG11ZmZpbnMlMjBpbiUyMHBhbnxlbnwxfDF8fHwxNzk1OTQzNDI5fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1593584785033-9c7604d0863f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8YmFrZWQlMjB0dXJrZXklMjBzYXVzYWdlJTIwc3BpbmFjaCUyMGVnZyUyMG11ZmZpbnMlMjBpbiUyMHBhbnxlbnwxfDF8fHwxNzk1OTQzNDI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/p1sdBSnS3Qc/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8YmFrZWQlMjB0dXJrZXklMjBzYXVzYWdlJTIwc3BpbmFjaCUyMGVnZyUyMG11ZmZpbnMlMjBpbiUyMHBhbnxlbnwxfDF8fHwxNzk1OTQzNDI5fDA",
+      "score": 8
+    },
+    {
+      "id": "u-_2OsINVzFXw",
+      "width": 7839,
+      "height": 11763,
+      "alt": "Small spinach quiches arranged in a row on a wooden serving tray Exquisite gourmet catering spreads, artisanal finger foods, and live on-site chef cuisine prepared for private and corporate events across Israel by Culinarissimo Catering.",
+      "photographer": "Culinarissimo",
+      "photographer_url": "https://unsplash.com/@culinarissimo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/spinach-quiches-on-wooden-tray-_2OsINVzFXw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1786918466294-e0c31774f2f5?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8YmFrZWQlMjB0dXJrZXklMjBzYXVzYWdlJTIwc3BpbmFjaCUyMGVnZyUyMG11ZmZpbnMlMjBpbiUyMHBhbnxlbnwxfDF8fHwxNzk1OTQzNDI5fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1786918466294-e0c31774f2f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8YmFrZWQlMjB0dXJrZXklMjBzYXVzYWdlJTIwc3BpbmFjaCUyMGVnZyUyMG11ZmZpbnMlMjBpbiUyMHBhbnxlbnwxfDF8fHwxNzk1OTQzNDI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/_2OsINVzFXw/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8YmFrZWQlMjB0dXJrZXklMjBzYXVzYWdlJTIwc3BpbmFjaCUyMGVnZyUyMG11ZmZpbnMlMjBpbiUyMHBhbnxlbnwxfDF8fHwxNzk1OTQzNDI5fDA",
+      "score": 6
+    },
+    {
+      "id": "u-X3zZsM3NIMU",
+      "width": 5824,
+      "height": 8738,
+      "alt": "Small round spinach quiches arranged in a row on a wooden serving tray Exquisite gourmet catering spreads, artisanal finger foods, and live on-site chef cuisine prepared for private and corporate events across Israel by Culinarissimo Catering.",
+      "photographer": "Culinarissimo",
+      "photographer_url": "https://unsplash.com/@culinarissimo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/spinach-quiches-on-wooden-tray-X3zZsM3NIMU?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1786918466290-941c64eae032?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8YmFrZWQlMjB0dXJrZXklMjBzYXVzYWdlJTIwc3BpbmFjaCUyMGVnZyUyMG11ZmZpbnMlMjBpbiUyMHBhbnxlbnwxfDF8fHwxNzk1OTQzNDI5fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1786918466290-941c64eae032?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8YmFrZWQlMjB0dXJrZXklMjBzYXVzYWdlJTIwc3BpbmFjaCUyMGVnZyUyMG11ZmZpbnMlMjBpbiUyMHBhbnxlbnwxfDF8fHwxNzk1OTQzNDI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/X3zZsM3NIMU/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8YmFrZWQlMjB0dXJrZXklMjBzYXVzYWdlJTIwc3BpbmFjaCUyMGVnZyUyMG11ZmZpbnMlMjBpbiUyMHBhbnxlbnwxfDF8fHwxNzk1OTQzNDI5fDA",
+      "score": 6
+    },
+    {
+      "id": "u-byOEZQQu99M",
+      "width": 5906,
+      "height": 8855,
+      "alt": "a muffin tin filled with muffins sitting on top of an oven",
+      "photographer": "Mia Truong",
+      "photographer_url": "https://unsplash.com/@miatruong?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-muffin-tin-filled-with-muffins-sitting-on-top-of-an-oven-byOEZQQu99M?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1678283006889-ba46c514f39e?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8YmFrZWQlMjB0dXJrZXklMjBzYXVzYWdlJTIwc3BpbmFjaCUyMGVnZyUyMG11ZmZpbnMlMjBpbiUyMHBhbnxlbnwxfDF8fHwxNzk1OTQzNDI5fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1678283006889-ba46c514f39e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8YmFrZWQlMjB0dXJrZXklMjBzYXVzYWdlJTIwc3BpbmFjaCUyMGVnZyUyMG11ZmZpbnMlMjBpbiUyMHBhbnxlbnwxfDF8fHwxNzk1OTQzNDI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/byOEZQQu99M/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8YmFrZWQlMjB0dXJrZXklMjBzYXVzYWdlJTIwc3BpbmFjaCUyMGVnZyUyMG11ZmZpbnMlMjBpbiUyMHBhbnxlbnwxfDF8fHwxNzk1OTQzNDI5fDA",
+      "score": 6
+    },
+    {
+      "id": "u-qn9SbalfuKY",
+      "width": 2531,
+      "height": 4500,
+      "alt": "white egg on brown wooden chopping board",
+      "photographer": "Saman Azh",
+      "photographer_url": "https://unsplash.com/@samanazh2?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/white-egg-on-brown-wooden-chopping-board-qn9SbalfuKY?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1609014542559-898b8b2184c5?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OHx8YnJlYWtmYXN0JTIwZWdnJTIwbXVmZmlucyUyMHR1cmtleSUyMHNhdXNhZ2UlMjBjaGVkZGFyJTIwY2hlZXNlfGVufDF8MXx8fDE3OTU5NDM0MzB8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1609014542559-898b8b2184c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OHx8YnJlYWtmYXN0JTIwZWdnJTIwbXVmZmlucyUyMHR1cmtleSUyMHNhdXNhZ2UlMjBjaGVkZGFyJTIwY2hlZXNlfGVufDF8MXx8fDE3OTU5NDM0MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/qn9SbalfuKY/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OHx8YnJlYWtmYXN0JTIwZWdnJTIwbXVmZmlucyUyMHR1cmtleSUyMHNhdXNhZ2UlMjBjaGVkZGFyJTIwY2hlZXNlfGVufDF8MXx8fDE3OTU5NDM0MzB8MA",
+      "score": 6
+    },
+    {
+      "id": "u-fMqL1pY5Dq0",
+      "width": 3024,
+      "height": 4032,
+      "alt": "fried food on white ceramic bowl Two pans of deviled eggs",
+      "photographer": "Tahirah Walker",
+      "photographer_url": "https://unsplash.com/@tahirahjwalker?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/fried-food-on-white-ceramic-bowl-fMqL1pY5Dq0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1623031843775-11ef477a7724?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGJyZWFrZmFzdCUyMGVnZyUyMG11ZmZpbnMlMjB0dXJrZXklMjBzYXVzYWdlJTIwY2hlZGRhciUyMGNoZWVzZXxlbnwxfDF8fHwxNzk1OTQzNDMwfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1623031843775-11ef477a7724?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGJyZWFrZmFzdCUyMGVnZyUyMG11ZmZpbnMlMjB0dXJrZXklMjBzYXVzYWdlJTIwY2hlZGRhciUyMGNoZWVzZXxlbnwxfDF8fHwxNzk1OTQzNDMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/fMqL1pY5Dq0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGJyZWFrZmFzdCUyMGVnZyUyMG11ZmZpbnMlMjB0dXJrZXklMjBzYXVzYWdlJTIwY2hlZGRhciUyMGNoZWVzZXxlbnwxfDF8fHwxNzk1OTQzNDMwfDA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "EatingWell - Turkey Sausage & Spinach Egg Muffins",
+            "url": "https://www.eatingwell.com/recipe/276326/turkey-sausage-spinach-egg-muffins/"
+          },
+          {
+            "name": "Skinnytaste - Loaded Baked Egg Muffins",
+            "url": "https://www.skinnytaste.com/loaded-baked-egg-muffins/"
+          },
+          {
+            "name": "Allrecipes - Breakfast Egg Muffins",
+            "url": "https://www.allrecipes.com/recipe/228833/breakfast-egg-muffins/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [
+      "unusual unit 'spray' for 'nonstick olive oil cooking spray'"
+    ],
+    "model": "gemini-3.5-flash"
+  },
+  "created": "2026-11-29"
+}

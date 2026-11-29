@@ -4239,5 +4239,422 @@
       ]
     },
     "date": "2026-11-28"
+  },
+  {
+    "title": "High-Protein Shepherd's Pie with Greek Yogurt Mashed Potatoes",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Missing flour or starch thickener for the filling gravy: 1 cup of beef broth with only tomato paste will not thicken sufficiently in 5 minutes, resulting in a watery meat layer. Standard recipes use 2 tbsp all-purpose flour cooked with the meat and veggies before adding broth.",
+            "Heating non-fat Greek yogurt over direct stove heat for 2 minutes causes the yogurt to curdle and separate due to its low fat content and high protein/acidity. Yogurt should be stirred into the mashed potatoes off the heat."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - Cottage Pie (Beef Shepherd's Pie)",
+              "url": "https://www.recipetineats.com/cottage-pie/"
+            },
+            {
+              "name": "BBC Good Food - Easy Cottage Pie",
+              "url": "https://www.bbcgoodfood.com/recipes/easy-cottage-pie"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Severely under-seasoned: 1 tsp salt total with half spent in potato boiling water leaves both the meat filling and mashed potatoes bland. Standard ratio requires at least 1.5 tsp salt divided between meat filling (3/4 tsp) and potato mash (1/2 tsp).",
+            "Vegetable and meat browning sequence: Cooking raw ground beef, onions, and hard carrots simultaneously causes the beef to steam in vegetable moisture rather than brown properly, while leaving carrots undercooked. Onions and carrots should be sautéed first to soften before browning the beef."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - Cottage Pie / Shepherd's Pie",
+              "url": "https://www.recipetineats.com/shepherds-pie/"
+            },
+            {
+              "name": "BBC Good Food - Healthy Shepherd's Pie",
+              "url": "https://www.bbcgoodfood.com/recipes/healthy-shepherds-pie"
+            },
+            {
+              "name": "Food Network - Alton Brown Shepherd's Pie",
+              "url": "https://www.foodnetwork.com/recipes/alton-brown/shepherds-pie-recipe-1913790"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Sheet Pan Harissa Chicken Breasts with Roasted Vegetables",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "rules": [
+        "variant 1: number 40 in pin text is not a fact of this recipe",
+        "variant 1: number 40 in pin text is not a fact of this recipe"
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Chimichurri Flank Steak Meal Prep Bowls",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "rules": [
+        "variant 0: claims 30-Minute but recipe takes 35 min",
+        "variant 1: claims 30-Minute but recipe takes 35 min",
+        "variant 1: claims 30-Minute but recipe takes 35 min",
+        "variant 1: number 30 in pin text is not a fact of this recipe",
+        "variant 1: number 30 in pin text is not a fact of this recipe"
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "High-Protein Smashed Edamame and White Bean Toast",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 21g, ingredients give ~15g",
+        "only ~14g protein per serving (board needs 20g+)"
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "High-Protein Red Lentil and Spinach Curry",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 22g, ingredients give ~12g",
+        "only ~12g protein per serving (board needs 20g+)",
+        "variant 0: claims 25 Minutes but recipe takes 32 min",
+        "variant 1: claims 25-Minute but recipe takes 32 min",
+        "variant 1: claims 25-Minute but recipe takes 32 min",
+        "variant 1: number 25 in pin text is not a fact of this recipe",
+        "variant 1: number 25 in pin text is not a fact of this recipe"
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Egg Salad",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "rules": [
+        "only ~18g protein per serving (board needs 20g+)"
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "High-Protein Greek Yogurt Chickpea Caesar Salad",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Roast time of 10 minutes at 400°F is insufficient to make 2 cans of chickpeas crispy; they will only be warm and slightly soft. Standard roasting time for crispy chickpeas is 25-30 minutes.",
+            "Lack of salt in the dressing and inadequate salt overall for 2 cans of chickpeas and 2 heads of romaine means the dish will taste bland.",
+            "Anchovy paste, Worcestershire sauce, or salt/capers are traditionally missing for Caesar flavor profile, though nutritional yeast/garlic/lemon provide a vegetarian proxy; however, salt must be explicitly added to the dressing."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Roasted Chickpeas",
+              "url": "https://www.seriouseats.com/crispy-roasted-chickpeas-recipe"
+            },
+            {
+              "name": "NYT Cooking - Caesar Salad",
+              "url": "https://cooking.nytimes.com/recipes/1018553-caesar-salad"
+            },
+            {
+              "name": "Cookie and Kate - Creamy Greek Yogurt Caesar Salad",
+              "url": "https://cookieandkate.com/healthy-caesar-salad-recipe/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The dressing lacks traditional Caesar flavor elements like anchovy paste, Worcestershire sauce, or black pepper, and needs an extra tablespoon of olive oil to emulsify the Greek yogurt properly.",
+            "Two cans of chickpeas (840g) roasted with only 1.5 tablespoons of oil will dry out and burn rather than crisp evenly at 400°F in 25 minutes; the oil should be increased to 2 tablespoons."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Caesar Salad",
+              "url": "https://www.seriouseats.com/classic-caesar-salad-recipe"
+            },
+            {
+              "name": "Minimalist Baker - Crispy Roasted Chickpea Caesar Salad",
+              "url": "https://minimalistbaker.com/crispy-roasted-chickpea-caesar-salad/"
+            },
+            {
+              "name": "BBC Good Food - Healthy Caesar Salad",
+              "url": "https://www.bbcgoodfood.com/recipes/healthy-caesar-salad"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Greek Yogurt Loaded Mashed Potatoes with Crispy Turkey Bacon",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Raw minced garlic added directly to warm mashed potatoes will remain pungent and harsh; standard technique requires simmering it with the potatoes or gently cooking it in the butter.",
+            "Step 1 boiling instruction is confusing ('Bring to a boil over high heat for 15 minutes, then reduce to medium and simmer'); standard method is to bring to a boil and immediately reduce to a simmer until fork-tender (approx. 15-20 minutes total)."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Creamy Foolproof Mashed Potatoes",
+              "url": "https://www.seriouseats.com/creamy-foolproof-mashed-potatoes-recipe"
+            },
+            {
+              "name": "BBC Good Food - Loaded Mashed Potatoes",
+              "url": "https://www.bbcgoodfood.com/recipes/loaded-mashed-potatoes"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Using 1 full cup of non-fat Greek yogurt with 1/4 cup skim milk and only 2 tbsp butter on 2 lbs of potatoes creates an excessively liquid and overly acidic/tart mash that fails to yield a creamy, rich texture compared to standard test kitchen ratios.",
+            "Raw minced garlic added directly at the mashing stage will taste harsh and pungent; it should be simmered with the potatoes or gently sautéed in butter first."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Ultra-Fluffy Mashed Potatoes",
+              "url": "https://www.seriouseats.com/ultra-fluffy-mashed-potatoes-recipe"
+            },
+            {
+              "name": "BBC Good Food - Sour Cream & Chive Mashed Potatoes",
+              "url": "https://www.bbcgoodfood.com/recipes/sour-cream-chive-mashed-potatoes"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Budget Spicy Tuna and White Bean Patties",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 35g, ingredients give ~7g",
+        "only ~7g protein per serving (board needs 25g+)"
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Crispy Garlic Butter Chicken Thighs with Lentil Pilaf",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Boneless skinless chicken thighs cannot achieve a crispy skin texture, and searing them smooth-side down with olive oil in 7 minutes will not yield traditional crispy skin without skin-on thighs.",
+            "Cooking 1 cup of dry brown lentils in only 2.5 cups of broth for 18 minutes will result in undercooked, crunchy lentils (dry brown lentils typically require a 1:2.5 or 1:3 ratio per cup, but take 25 to 30 minutes to cook through).",
+            "The cook time of 25 minutes is too short to cook both the chicken and thoroughly tenderize dry brown lentils consecutively in the same pan."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Skillet Chicken Thighs with Lentils",
+              "url": "https://www.seriouseats.com/"
+            },
+            {
+              "name": "NYT Cooking - Braised Lentils with Garlic and Chicken Thighs",
+              "url": "https://cooking.nytimes.com/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "1 cup (200g) of dry brown lentils requires about 2 to 2.5 cups of liquid to cook properly. Using 3 cups of broth will result in mushy, waterlogged lentils.",
+            "Browning minced garlic for 3 minutes directly in hot butter/oil before removing chicken will burn the garlic and turn it bitter; garlic should be added later or carefully bloomed."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Skillet Chicken Thighs with Lentils",
+              "url": "https://www.seriouseats.com/"
+            },
+            {
+              "name": "BBC Good Food - One-pan garlic butter chicken & lentils",
+              "url": "https://www.bbcgoodfood.com/recipes/"
+            },
+            {
+              "name": "NYT Cooking - Braised Chicken Thighs With Lentils and Garlic",
+              "url": "https://cooking.nytimes.com/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Spiced Crispy Chickpea and Sunflower Seed Protein Snack Pack",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Sunflower seeds are much smaller and burn easily compared to chickpeas; roasting them together at 400°F for the same duration will burn the seeds.",
+            "2 cans of chickpeas (480g drained) combined with 1 cup of sunflower seeds requires more than 2 tablespoons of oil and 1/2 tsp of salt to properly coat and season for 4 servings."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Roasted Chickpeas",
+              "url": "https://www.seriouseats.com/crispy-roasted-chickpeas-recipe"
+            },
+            {
+              "name": "Minimalist Baker - Crispy Roasted Chickpeas",
+              "url": "https://minimalistbaker.com/how-to-make-crispy-roasted-chickpeas/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Sunflower seeds are much smaller and burn easily compared to chickpeas; roasting them for 10-12 minutes at 375°F after a 15-minute head start for the chickpeas will burn the seeds. Sunflower seeds should be added much later in the baking process or roasted separately for a shorter duration (about 5-8 minutes total)."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Roasted Chickpeas",
+              "url": "https://www.seriouseats.com/crispy-roasted-chickpeas-vegan-snack-recipe"
+            },
+            {
+              "name": "NYT Cooking - Spiced Roasted Chickpeas",
+              "url": "https://cooking.nytimes.com/recipes/1015331-crispy-spiced-roasted-chickpeas"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Air Fryer Garlic Herb Chicken Breast and Broccoli",
+    "board": "High Protein Chicken Recipes",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cooking 1.5 lbs of chicken breast in a single layer for only 8 minutes at 380°F is insufficient to cook it thoroughly, especially when cut into bite-sized pieces.",
+            "Adding broccoli halfway through creates a sequential cooking method in the air fryer basket that is overcrowded, making it difficult to cook evenly without removing the chicken entirely or batch-cooking.",
+            "The original steps suggest cooking the chicken first, then adding broccoli for 7 minutes, which would drastically overcook the chicken or result in raw/undercooked broccoli if crowded."
+          ],
+          "sources": [
+            {
+              "name": "Allrecipes - Air Fryer Chicken and Broccoli",
+              "url": "https://www.allrecipes.com/"
+            },
+            {
+              "name": "Delish - Air Fryer Chicken and Broccoli",
+              "url": "https://www.delish.com/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Tossing raw chicken breast and fresh broccoli together at the same time and cooking for 12 minutes will overcook and burn the broccoli florets, since bite-sized chicken pieces take about 10-12 minutes in an air fryer while bite-sized broccoli florets typically only take 6-8 minutes. The broccoli needs to be added partway through the cooking time."
+          ],
+          "sources": [
+            {
+              "name": "Allrecipes - Air Fryer Chicken and Broccoli",
+              "url": "https://www.allrecipes.com/air-fryer-chicken-and-broccoli-recipe-7555026"
+            },
+            {
+              "name": "Skinnytaste - Air Fryer Chicken and Broccoli",
+              "url": "https://www.skinnytaste.com/air-fryer-chicken-and-broccoli/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Sheet Pan Balsamic Chicken Thighs with Brussels Sprouts",
+    "board": "High Protein Chicken Recipes",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cook time of 15-18 minutes at 425°F is too short for 1.5 lbs of thick boneless, skinless chicken thighs to safely reach 165°F. Standard time is 20-25 minutes."
+          ],
+          "sources": [
+            {
+              "name": "Skinnytaste - Sheet Pan Balsamic Chicken and Brussels Sprouts",
+              "url": "https://www.skinnytaste.com/sheet-pan-balsamic-chicken-and-brussels-sprouts/"
+            },
+            {
+              "name": "Damn Delicious - Sheet Pan Balsamic Chicken with Brussels Sprouts and Cranberries",
+              "url": "https://damndelicious.net/2018/10/01/sheet-pan-balsamic-chicken-with-brussels-sprouts-and-cranberries/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Total minutes cannot be less than prep minutes plus cook minutes (10 + 22 = 32 minutes total, recipe stated 25).",
+            "Cooking boneless, skinless chicken thighs and dense Brussels sprouts at 425°F for only 20-22 minutes is often too short for proper browning and safety, and parchment paper impedes the high-heat roasting/caramelization desired for Brussels sprouts and balsamic glazes. Standard practice is 25-30 minutes and roasting directly on a metal sheet or lightly oiled pan."
+          ],
+          "sources": [
+            {
+              "name": "Well Plated by Erin - Sheet Pan Balsamic Chicken and Brussels Sprouts",
+              "url": "https://www.wellplated.com/sheet-pan-balsamic-chicken-brussels-sprouts/"
+            },
+            {
+              "name": "Ambitious Kitchen - One Pan Balsamic Chicken Thighs with Brussels Sprouts",
+              "url": "https://www.ambitiouskitchen.com/balsamic-chicken-thighs-brussels-sprouts/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Blended Cottage Cheese Alfredo Chicken Pasta",
+    "board": "High Protein Chicken Recipes",
+    "reason": "only 0 matching real photos",
+    "date": "2026-11-29"
   }
 ]

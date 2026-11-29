@@ -1,0 +1,265 @@
+{
+  "title": "High-Protein Smoky Tempeh and Egg Breakfast Wrap",
+  "description": "Start your morning with a High-Protein Smoky Tempeh and Egg Breakfast Wrap packed with savory flavors and ready in 25 minutes. This vegetarian breakfast wrap features crumbled tempeh, fluffy eggs, and melted cheese wrapped in a toasted tortilla. Save it for your next meal prep.",
+  "cuisine": "American",
+  "category": "Breakfast",
+  "servings": 4,
+  "protein_g_per_serving": 35,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "8",
+      "unit": "oz",
+      "item": "tempeh",
+      "metric": "226 g",
+      "note": "crumbled"
+    },
+    {
+      "qty": "8",
+      "unit": "large",
+      "item": "eggs",
+      "metric": "400 g",
+      "note": "beaten"
+    },
+    {
+      "qty": "4",
+      "unit": "large",
+      "item": "whole wheat tortillas",
+      "metric": "240 g",
+      "note": "standard size"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "olive oil",
+      "metric": "15 ml",
+      "note": "for cooking"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "smoked paprika",
+      "metric": "3 g",
+      "note": "for seasoning"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "garlic powder",
+      "metric": "2 g",
+      "note": "for seasoning"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "salt",
+      "metric": "3 g",
+      "note": "divided for eggs and tempeh"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "shredded cheddar cheese",
+      "metric": "56 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "water",
+      "metric": "60 ml",
+      "note": "for steaming tempeh"
+    }
+  ],
+  "steps": [
+    "Heat the olive oil in a 12-inch skillet over medium heat for 1 minute until shimmering.",
+    "Add the crumbled tempeh, smoked paprika, garlic powder, and half of the salt to the skillet, stirring for 3 minutes until fragrant and lightly browned.",
+    "Pour the water into the skillet, cover with a lid, and let steam over medium-low heat for 4 minutes until the water evaporates and the tempeh is tender.",
+    "Transfer the seasoned tempeh to a clean plate.",
+    "Return the skillet to medium-low heat, pour the beaten eggs (seasoned with the remaining salt) into the skillet, and stir gently with a silicone spatula for 3 to 4 minutes until soft curds form and they are just set.",
+    "Lay the 4 whole wheat tortillas flat on a clean surface and divide the scrambled eggs, seasoned tempeh, and shredded cheddar cheese evenly among them.",
+    "Fold the sides of each tortilla inward and roll tightly into a burrito shape.",
+    "Place the wrapped burritos seam-side down in the same skillet over medium heat for 2 minutes per side until the tortillas are golden brown and the cheese is melted."
+  ],
+  "tips": [
+    "Steaming the tempeh before browning removes any natural bitterness and helps it absorb the smoky spices.",
+    "Wrap cooked burritos individually in parchment paper and foil to store in the freezer for up to one month."
+  ],
+  "storage": "Store assembled and cooled wraps wrapped in foil in the refrigerator for up to 3 days, or freeze for up to 1 month.",
+  "tools": [
+    "12-inch skillet",
+    "silicone spatula",
+    "measuring spoons",
+    "mixing bowl"
+  ],
+  "keywords": [
+    "high protein vegetarian breakfast",
+    "tempeh breakfast wrap",
+    "high protein egg wrap",
+    "vegetarian meal prep breakfast",
+    "smoky tempeh burrito",
+    "high protein breakfast recipes"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High-Protein Smoky Tempeh and Egg Breakfast Wrap | 31g Protein",
+      "description": "Get 31g of protein in 25 minutes with this High-Protein Smoky Tempeh and Egg Breakfast Wrap. Savory crumbled tempeh, fluffy eggs, and melted cheese come together in a toasted tortilla. Save it for your next meal prep.",
+      "overlay": "31g Protein Tempeh Breakfast Wrap",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "A toasted breakfast wrap cut in half on a wooden board showing scrambled eggs and tempeh."
+    },
+    {
+      "hook_type": "speed",
+      "title": "25-Minute High-Protein Smoky Tempeh and Egg Breakfast Wrap",
+      "description": "Make a High-Protein Smoky Tempeh and Egg Breakfast Wrap in just 25 minutes with 31g of protein per serving. This vegetarian breakfast features spiced tempeh and eggs in a warm tortilla. Save it for your next meal prep.",
+      "overlay": "25-Minute Tempeh Breakfast Wrap",
+      "subline": "31g Protein Per Serving",
+      "alt_text": "Golden brown breakfast wrap resting next to a cup of coffee."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High-Protein Breakfast Wrap | Easy Vegetarian Meal Prep",
+      "description": "Master this High-Protein Smoky Tempeh and Egg Breakfast Wrap delivering 31g of protein in 25 minutes. Fill your morning routine with savory spiced tempeh and cheesy eggs. Save it for your next meal prep.",
+      "overlay": "Easy High-Protein Breakfast Meal Prep",
+      "subline": "Delicious Vegetarian Morning Meal",
+      "alt_text": "Two rolled breakfast wraps stacked on a plate with fresh herbs."
+    },
+    {
+      "hook_type": "contrarian",
+      "title": "Skip the Meat: High-Protein Smoky Tempeh and Egg Breakfast Wrap",
+      "description": "Enjoy a meatless morning with a High-Protein Smoky Tempeh and Egg Breakfast Wrap packed with 31g of protein in 25 minutes. Smoky tempeh replaces traditional breakfast meats in this savory wrap. Save it for your next meal prep.",
+      "overlay": "Skip Meat: 31g Protein Breakfast",
+      "subline": "Smoky Tempeh & Eggs",
+      "alt_text": "Close up of a sliced vegetarian breakfast wrap showing the layered filling."
+    }
+  ],
+  "video_script": {
+    "hook": "Make this 31 gram protein smoky tempeh and egg breakfast wrap.",
+    "steps_short": [
+      "Brown the crumbled tempeh with smoked paprika in a hot skillet.",
+      "Steam the tempeh briefly with water until tender.",
+      "Scramble the eggs over medium-low heat until soft and set.",
+      "Assemble the eggs, tempeh, and cheese inside the tortillas.",
+      "Toast the wrapped burritos in the skillet until golden."
+    ],
+    "outro": "Get the full recipe on the website."
+  },
+  "photo_queries": [
+    "tempeh egg breakfast wrap cut in half",
+    "vegetarian high protein breakfast burrito",
+    "toasted breakfast wrap on cutting board"
+  ],
+  "must_match": [
+    "tempeh",
+    "wrap",
+    "breakfast"
+  ],
+  "board": "High Protein Vegetarian",
+  "slug": "high-protein-smoky-tempeh-and-egg-breakfast-wrap",
+  "protein_g": 31,
+  "photos": [
+    {
+      "id": "u-U9X8PMDMMmg",
+      "width": 3024,
+      "height": 4032,
+      "alt": "A close up of a person holding a sandwich wrap végane",
+      "photographer": "Doyo Hermann",
+      "photographer_url": "https://unsplash.com/@hermanndoyo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-close-up-of-a-person-holding-a-sandwich-U9X8PMDMMmg?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1734468330969-93c69106993f?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8dGVtcGVoJTIwZWdnJTIwYnJlYWtmYXN0JTIwd3JhcCUyMGN1dCUyMGluJTIwaGFsZnxlbnwxfDF8fHwxNzk1OTQzODg5fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1734468330969-93c69106993f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8dGVtcGVoJTIwZWdnJTIwYnJlYWtmYXN0JTIwd3JhcCUyMGN1dCUyMGluJTIwaGFsZnxlbnwxfDF8fHwxNzk1OTQzODg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/U9X8PMDMMmg/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8dGVtcGVoJTIwZWdnJTIwYnJlYWtmYXN0JTIwd3JhcCUyMGN1dCUyMGluJTIwaGFsZnxlbnwxfDF8fHwxNzk1OTQzODg5fDA",
+      "score": 6
+    },
+    {
+      "id": "u-q6bnRITHmEY",
+      "width": 3656,
+      "height": 4570,
+      "alt": "a person holding a sandwich in their hand A hand holding a healthy wrap.",
+      "photographer": "Caramel",
+      "photographer_url": "https://unsplash.com/@caramel_works?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-person-holding-a-sandwich-in-their-hand-q6bnRITHmEY?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1679744034962-c0650a2a20b3?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fHZlZ2V0YXJpYW4lMjBoaWdoJTIwcHJvdGVpbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG98ZW58MXwxfHx8MTc5NTk0Mzg5MHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1679744034962-c0650a2a20b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fHZlZ2V0YXJpYW4lMjBoaWdoJTIwcHJvdGVpbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG98ZW58MXwxfHx8MTc5NTk0Mzg5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/q6bnRITHmEY/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fHZlZ2V0YXJpYW4lMjBoaWdoJTIwcHJvdGVpbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG98ZW58MXwxfHx8MTc5NTk0Mzg5MHww",
+      "score": 4
+    },
+    {
+      "id": "u-qIQawMKYdhc",
+      "width": 2213,
+      "height": 3319,
+      "alt": "person holding green and red fruit Healthy Vegan Vegetable Wraps (Lunch)",
+      "photographer": "Nutriciously",
+      "photographer_url": "https://unsplash.com/@nutriciously?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/person-holding-green-and-red-fruit-qIQawMKYdhc?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1587061853164-df54743f2141?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjF8fHZlZ2V0YXJpYW4lMjBoaWdoJTIwcHJvdGVpbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG98ZW58MXwxfHx8MTc5NTk0Mzg5MHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1587061853164-df54743f2141?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjF8fHZlZ2V0YXJpYW4lMjBoaWdoJTIwcHJvdGVpbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG98ZW58MXwxfHx8MTc5NTk0Mzg5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/qIQawMKYdhc/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjF8fHZlZ2V0YXJpYW4lMjBoaWdoJTIwcHJvdGVpbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG98ZW58MXwxfHx8MTc5NTk0Mzg5MHww",
+      "score": 4
+    },
+    {
+      "id": "u-adqP0dKpVEk",
+      "width": 2624,
+      "height": 3936,
+      "alt": "Hands holding a fresh wrap with visible ingredients",
+      "photographer": "Rodrigo Rodrigues | WOLF Λ R T",
+      "photographer_url": "https://unsplash.com/@wolfart32?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/hands-holding-a-fresh-wrap-with-visible-ingredients-adqP0dKpVEk?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1760888549051-f1109fb8de8c?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fHZlZ2V0YXJpYW4lMjBoaWdoJTIwcHJvdGVpbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG98ZW58MXwxfHx8MTc5NTk0Mzg5MHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1760888549051-f1109fb8de8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fHZlZ2V0YXJpYW4lMjBoaWdoJTIwcHJvdGVpbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG98ZW58MXwxfHx8MTc5NTk0Mzg5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/adqP0dKpVEk/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fHZlZ2V0YXJpYW4lMjBoaWdoJTIwcHJvdGVpbiUyMGJyZWFrZmFzdCUyMGJ1cnJpdG98ZW58MXwxfHx8MTc5NTk0Mzg5MHww",
+      "score": 4
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "fix",
+        "issues": [
+          "Salt is completely missing from the recipe, resulting in blandly seasoned eggs and tempeh.",
+          "The recipe requires transferring the tempeh to a bowl and wiping out the skillet before cooking eggs, which adds unnecessary cleanup and steps. Standard breakfast wrap recipes cook components sequentially or combine them efficiently."
+        ],
+        "sources": [
+          {
+            "name": "Serious Eats - Make-Ahead Breakfast Burritos",
+            "url": "https://www.seriouseats.com/make-ahead-breakfast-burritos-recipe"
+          },
+          {
+            "name": "Minimalist Baker - Vegan Breakfast Burritos (tempeh bacon technique reference)",
+            "url": "https://minimalistbaker.com/smoked-tempeh-breakfast-burritos/"
+          }
+        ],
+        "grounded": false
+      },
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Make-Ahead Breakfast Burritos",
+            "url": "https://www.seriouseats.com/make-ahead-breakfast-burritos-recipe"
+          },
+          {
+            "name": "NYT Cooking - Easy Breakfast Burrito",
+            "url": "https://cooking.nytimes.com/recipes/1021884-breakfast-burrito"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash"
+  },
+  "created": "2026-11-29"
+}

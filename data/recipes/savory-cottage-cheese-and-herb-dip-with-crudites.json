@@ -1,0 +1,268 @@
+{
+  "title": "Savory Cottage Cheese and Herb Dip with Crudites",
+  "description": "Blend creamy cottage cheese with fresh herbs, lemon, and garlic for a high-protein dip served with crisp crudites. This quick snack provides 12 grams of protein per serving and takes only 10 minutes to prep.",
+  "cuisine": "American",
+  "category": "Snack",
+  "servings": 4,
+  "protein_g_per_serving": 16,
+  "prep_minutes": 10,
+  "cook_minutes": 0,
+  "total_minutes": 10,
+  "ingredients": [
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "low-fat cottage cheese",
+      "metric": "450 g",
+      "note": "high protein"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "fresh chives",
+      "metric": "10 g",
+      "note": "finely chopped"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "fresh dill",
+      "metric": "10 g",
+      "note": "finely chopped"
+    },
+    {
+      "qty": "1",
+      "unit": "clove",
+      "item": "garlic",
+      "metric": "3 g",
+      "note": "minced"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "lemon juice",
+      "metric": "15 ml",
+      "note": "freshly squeezed"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "kosher salt",
+      "metric": "3 g",
+      "note": "or to taste"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "1 g",
+      "note": "ground"
+    },
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "mixed crudites such as carrots, celery, and cucumber",
+      "metric": "300 g",
+      "note": "cut into sticks"
+    }
+  ],
+  "steps": [
+    "Place 2 cups (450 g) of low-fat cottage cheese, 1 clove (3 g) of minced garlic, and 1 tbsp (15 ml) of lemon juice into the bowl of a food processor. Process on high speed for 60 to 90 seconds until completely smooth and creamy with no curd lumps remaining.",
+    "Transfer the blended mixture to a medium mixing bowl. Fold in 2 tbsp (10 g) of finely chopped fresh chives, 2 tbsp (10 g) of finely chopped fresh dill, 1/2 tsp (3 g) of kosher salt, and 1/4 tsp (1 g) of ground black pepper until thoroughly combined and evenly distributed.",
+    "Cover the bowl with plastic wrap and refrigerate for 15 minutes to allow the flavors to meld and the dip to firm up slightly.",
+    "Serve the chilled herb dip alongside 2 cups (300 g) of crisp mixed crudites sticks."
+  ],
+  "tips": [
+    "Use full-fat or low-fat cottage cheese depending on your macro preference, but avoid fat-free as it can turn out watery.",
+    "Swap chives and dill for parsley, basil, or cilantro to change up the flavor profile.",
+    "Store any leftover dip in an airtight container in the refrigerator for up to 4 days."
+  ],
+  "storage": "Keeps well in an airtight container in the refrigerator for up to 4 days.",
+  "tools": [
+    "food processor",
+    "medium mixing bowl",
+    "silicone spatula",
+    "chef's knife"
+  ],
+  "keywords": [
+    "high protein snack",
+    "cottage cheese dip",
+    "savory cottage cheese recipes",
+    "healthy high protein snacks",
+    "herbed cottage cheese dip",
+    "easy meal prep snacks",
+    "protein snacks no powder",
+    "vegetable crudites and dip"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "12g Protein Cottage Cheese Dip with Crudites | Quick Snack",
+      "description": "Make this savory cottage cheese and herb dip with crudites for an easy snack with 12g of protein in 10 minutes. Blend cottage cheese with fresh herbs, lemon, and garlic for a creamy texture. Save it for your next meal prep.",
+      "overlay": "12g Protein Cottage Cheese Dip",
+      "subline": "Ready in 10 Minutes",
+      "alt_text": "A bowl of creamy blended green herb dip surrounded by fresh carrot and cucumber sticks."
+    },
+    {
+      "hook_type": "speed",
+      "title": "10-Minute High Protein Cottage Cheese Dip and Veggies",
+      "description": "Enjoy a 10-minute savory cottage cheese and herb dip with crudites delivering 12g of protein per serving. This simple snack whips up fast in a food processor with fresh herbs and lemon juice. Save it for your next meal prep.",
+      "overlay": "10-Minute High Protein Snack",
+      "subline": "12g Protein Per Serving",
+      "alt_text": "Close up of smooth herbed cottage cheese dip in a bowl with crisp vegetable sticks."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Savory Cottage Cheese Dip | Easy Snack",
+      "description": "Whip up a savory cottage cheese and herb dip with crudites for a delicious high-protein snack loaded with fresh herbs. This quick recipe yields 12g of protein and takes just 10 minutes from start to finish. Save it for your next meal prep.",
+      "overlay": "Creamy High Protein Snack Dip",
+      "subline": "Simple Meal Prep",
+      "alt_text": "Fresh vegetable crudites arranged around a bowl of green herb dip made with cottage cheese."
+    },
+    {
+      "hook_type": "how_without",
+      "title": "High-Protein Herb Dip Without Powder | Quick Snack",
+      "description": "Learn how to make a savory cottage cheese and herb dip with crudites without using any protein powder. This wholesome 10-minute snack provides 12g of protein using real dairy and fresh herbs. Save it for your next meal prep.",
+      "overlay": "High-Protein Dip Without Powder",
+      "subline": "Made With Real Food",
+      "alt_text": "A rustic bowl of whipped cottage cheese dip topped with fresh dill and chives next to raw vegetables."
+    }
+  ],
+  "video_script": {
+    "hook": "Make this creamy herb dip with 12 grams of protein in just 10 minutes.",
+    "steps_short": [
+      "Add cottage cheese, garlic, and lemon juice to a food processor.",
+      "Blend on high speed until completely smooth and creamy.",
+      "Transfer to a bowl and fold in fresh chives, dill, salt, and pepper.",
+      "Chill for 15 minutes before serving with crisp crudites."
+    ],
+    "outro": "Find the full recipe details and measurements on our website."
+  },
+  "photo_queries": [
+    "cottage cheese herb dip with vegetable crudites",
+    "blended cottage cheese dip in a bowl",
+    "high protein vegetable snack dip"
+  ],
+  "must_match": [
+    "dip",
+    "vegetables",
+    "bowl"
+  ],
+  "board": "High Protein Snacks",
+  "slug": "savory-cottage-cheese-and-herb-dip-with-crudites",
+  "protein_g": 12,
+  "photos": [
+    {
+      "id": "u-20v7RlVJyHw",
+      "width": 2560,
+      "height": 3840,
+      "alt": "A charcuterie board with mascarpone, crackers, caprese skewers, fruit, and vegetables Charcuterie mascarpone dip",
+      "photographer": "Travis Fish",
+      "photographer_url": "https://unsplash.com/@travisfishl?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/charcuterie-board-with-mascarpone-and-crackers-20v7RlVJyHw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1787797690864-d2be90546792?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fGNvdHRhZ2UlMjBjaGVlc2UlMjBoZXJiJTIwZGlwJTIwd2l0aCUyMHZlZ2V0YWJsZSUyMGNydWRpdGVzfGVufDF8MXx8fDE3OTU5NDQwMTZ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1787797690864-d2be90546792?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fGNvdHRhZ2UlMjBjaGVlc2UlMjBoZXJiJTIwZGlwJTIwd2l0aCUyMHZlZ2V0YWJsZSUyMGNydWRpdGVzfGVufDF8MXx8fDE3OTU5NDQwMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/20v7RlVJyHw/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fGNvdHRhZ2UlMjBjaGVlc2UlMjBoZXJiJTIwZGlwJTIwd2l0aCUyMHZlZ2V0YWJsZSUyMGNydWRpdGVzfGVufDF8MXx8fDE3OTU5NDQwMTZ8MA",
+      "score": 11
+    },
+    {
+      "id": "u-6LOlIW2Tmt4",
+      "width": 3625,
+      "height": 5431,
+      "alt": "Creamy, lumpy brown food in a white bowl Creamy eggplant dip with smoky flavor and rich texture, served as a classic Mediterranean appetizer.",
+      "photographer": "Monaz Hastam",
+      "photographer_url": "https://unsplash.com/@monazme?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/creamy-lumpy-brown-food-in-a-white-bowl-6LOlIW2Tmt4?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1779805795356-29bbe8a8c950?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8YmxlbmRlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBkaXAlMjBpbiUyMGElMjBib3dsfGVufDF8MXx8fDE3OTU5NDQwMTd8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1779805795356-29bbe8a8c950?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8YmxlbmRlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBkaXAlMjBpbiUyMGElMjBib3dsfGVufDF8MXx8fDE3OTU5NDQwMTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/6LOlIW2Tmt4/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8YmxlbmRlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBkaXAlMjBpbiUyMGElMjBib3dsfGVufDF8MXx8fDE3OTU5NDQwMTd8MA",
+      "score": 11
+    },
+    {
+      "id": "u-8Fr9Nm96t04",
+      "width": 2726,
+      "height": 4089,
+      "alt": "person holding black ceramic bowl with water Hand crumbling falling cotija cheese into brown and blue bowl on a wood table with a large block of cheese and a dark background.",
+      "photographer": "Quin Engle",
+      "photographer_url": "https://unsplash.com/@twistsandzests?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/person-holding-black-ceramic-bowl-with-water-8Fr9Nm96t04?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1579845141186-5993cf5dc06f?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fGJsZW5kZWQlMjBjb3R0YWdlJTIwY2hlZXNlJTIwZGlwJTIwaW4lMjBhJTIwYm93bHxlbnwxfDF8fHwxNzk1OTQ0MDE3fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1579845141186-5993cf5dc06f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fGJsZW5kZWQlMjBjb3R0YWdlJTIwY2hlZXNlJTIwZGlwJTIwaW4lMjBhJTIwYm93bHxlbnwxfDF8fHwxNzk1OTQ0MDE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/8Fr9Nm96t04/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fGJsZW5kZWQlMjBjb3R0YWdlJTIwY2hlZXNlJTIwZGlwJTIwaW4lMjBhJTIwYm93bHxlbnwxfDF8fHwxNzk1OTQ0MDE3fDA",
+      "score": 8
+    },
+    {
+      "id": "u-5O3PHRoaNtQ",
+      "width": 1920,
+      "height": 2880,
+      "alt": "red tomato and green vegetable on brown wooden chopping board Fry's Meat-Free, Healthy Veg Snack Platter",
+      "photographer": "The Fry Family Food Co.",
+      "photographer_url": "https://unsplash.com/@fryfamilyfoodco?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/red-tomato-and-green-vegetable-on-brown-wooden-chopping-board-5O3PHRoaNtQ?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1586865204993-461bb868d73c?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Y290dGFnZSUyMGNoZWVzZSUyMGhlcmIlMjBkaXAlMjB3aXRoJTIwdmVnZXRhYmxlJTIwY3J1ZGl0ZXN8ZW58MXwxfHx8MTc5NTk0NDAxNnww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1586865204993-461bb868d73c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Y290dGFnZSUyMGNoZWVzZSUyMGhlcmIlMjBkaXAlMjB3aXRoJTIwdmVnZXRhYmxlJTIwY3J1ZGl0ZXN8ZW58MXwxfHx8MTc5NTk0NDAxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/5O3PHRoaNtQ/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Y290dGFnZSUyMGNoZWVzZSUyMGhlcmIlMjBkaXAlMjB3aXRoJTIwdmVnZXRhYmxlJTIwY3J1ZGl0ZXN8ZW58MXwxfHx8MTc5NTk0NDAxNnww",
+      "score": 6
+    },
+    {
+      "id": "u-C_wdKVR78XU",
+      "width": 4000,
+      "height": 6016,
+      "alt": "sliced bell pepper This picture is part of a set of photos that were taken towards the end of the summer to realize one of my projects that was close to my heart: making a calendar for the coming year. Because I like to admire the colour and textures, vegetables are an excellent choice because they can offer a whole show for the eyes all year round!  Visit my website to find out ! Visit my website to find out this calendar named  Harvest Collection!",
+      "photographer": "Nadine Primeau",
+      "photographer_url": "https://unsplash.com/@nadineprimeau?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sliced-bell-pepper-C_wdKVR78XU?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1572357336425-25bb92c2dd0b?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8Y290dGFnZSUyMGNoZWVzZSUyMGhlcmIlMjBkaXAlMjB3aXRoJTIwdmVnZXRhYmxlJTIwY3J1ZGl0ZXN8ZW58MXwxfHx8MTc5NTk0NDAxNnww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1572357336425-25bb92c2dd0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8Y290dGFnZSUyMGNoZWVzZSUyMGhlcmIlMjBkaXAlMjB3aXRoJTIwdmVnZXRhYmxlJTIwY3J1ZGl0ZXN8ZW58MXwxfHx8MTc5NTk0NDAxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/C_wdKVR78XU/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8Y290dGFnZSUyMGNoZWVzZSUyMGhlcmIlMjBkaXAlMjB3aXRoJTIwdmVnZXRhYmxlJTIwY3J1ZGl0ZXN8ZW58MXwxfHx8MTc5NTk0NDAxNnww",
+      "score": 6
+    },
+    {
+      "id": "u-W2jvigOrE4I",
+      "width": 2048,
+      "height": 3072,
+      "alt": "assorted vegetables on brown wooden surface",
+      "photographer": "khloe arledge",
+      "photographer_url": "https://unsplash.com/@khloephoto?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/assorted-vegetables-on-brown-wooden-surface-W2jvigOrE4I?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1577576156366-14e9d9454511?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y290dGFnZSUyMGNoZWVzZSUyMGhlcmIlMjBkaXAlMjB3aXRoJTIwdmVnZXRhYmxlJTIwY3J1ZGl0ZXN8ZW58MXwxfHx8MTc5NTk0NDAxNnww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1577576156366-14e9d9454511?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y290dGFnZSUyMGNoZWVzZSUyMGhlcmIlMjBkaXAlMjB3aXRoJTIwdmVnZXRhYmxlJTIwY3J1ZGl0ZXN8ZW58MXwxfHx8MTc5NTk0NDAxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/W2jvigOrE4I/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y290dGFnZSUyMGNoZWVzZSUyMGhlcmIlMjBkaXAlMjB3aXRoJTIwdmVnZXRhYmxlJTIwY3J1ZGl0ZXN8ZW58MXwxfHx8MTc5NTk0NDAxNnww",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Whipped Cottage Cheese",
+            "url": "https://www.seriouseats.com/whipped-cottage-cheese-recipe"
+          },
+          {
+            "name": "NYT Cooking - Whipped Cottage Cheese With Herbs",
+            "url": "https://cooking.nytimes.com/recipes/1024316-whipped-cottage-cheese-with-herbs"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash"
+  },
+  "created": "2026-11-29"
+}

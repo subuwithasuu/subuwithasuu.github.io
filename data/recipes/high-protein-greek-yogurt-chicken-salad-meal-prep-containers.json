@@ -1,0 +1,296 @@
+{
+  "title": "High Protein Greek Yogurt Chicken Salad Meal Prep Containers",
+  "description": "This high-protein Greek yogurt chicken salad combines tender chicken breast, crisp celery, and sweet grapes in a creamy yogurt dressing. Packed with 42g of protein per serving, it stays fresh all week for easy lunches. Save it for your next meal prep.",
+  "cuisine": "American",
+  "category": "Lunch",
+  "servings": 4,
+  "protein_g_per_serving": 42,
+  "prep_minutes": 15,
+  "cook_minutes": 15,
+  "total_minutes": 30,
+  "ingredients": [
+    {
+      "qty": "1 1/2",
+      "unit": "lbs",
+      "item": "boneless skinless chicken breasts",
+      "metric": "680 g",
+      "note": "trimmed"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "non-fat plain Greek yogurt",
+      "metric": "245 g",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "Dijon mustard",
+      "metric": "15 g",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "fresh lemon juice",
+      "metric": "15 ml",
+      "note": ""
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "garlic powder",
+      "metric": "1.5 g",
+      "note": ""
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "fine sea salt",
+      "metric": "3 g",
+      "note": ""
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "ground black pepper",
+      "metric": "1 g",
+      "note": ""
+    },
+    {
+      "qty": "2",
+      "unit": "stalks",
+      "item": "celery",
+      "metric": "100 g",
+      "note": "diced"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "red seedless grapes",
+      "metric": "150 g",
+      "note": "halved"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "red onion",
+      "metric": "40 g",
+      "note": "finely diced"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "sliced almonds",
+      "metric": "30 g",
+      "note": "toasted"
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 400°F [200°C] and line a baking sheet with parchment paper.",
+    "Season the chicken breasts evenly with half of the sea salt and ground black pepper, then arrange on the baking sheet.",
+    "Bake chicken for 15 to 18 minutes until an instant-read meat thermometer inserted into the thickest part reaches 165°F (74°C).",
+    "Transfer cooked chicken to a cutting board, let rest for 10 minutes until cool enough to handle, then dice into bite-sized cubes.",
+    "In a large bowl, whisk together the Greek yogurt, Dijon mustard, lemon juice, garlic powder, and the remaining salt and black pepper until smooth.",
+    "Add the diced cooked chicken, diced celery, halved red grapes, finely diced red onion, and toasted sliced almonds to the bowl.",
+    "Fold gently with a spatula until all ingredients are evenly coated in the yogurt dressing.",
+    "Divide the chicken salad evenly into 4 meal prep storage containers, seal tightly, and refrigerate."
+  ],
+  "tips": [
+    "Chill the cooked chicken completely before mixing with yogurt dressing to keep the sauce thick and creamy.",
+    "Substitute halved cherry tomatoes and sliced cucumbers for grapes for a savory Mediterranean variation.",
+    "Store toasted almonds in a separate small container and sprinkle before eating to maintain maximum crunch."
+  ],
+  "storage": "Store in airtight containers in the refrigerator for up to 4 days. Freezing is not recommended.",
+  "tools": [
+    "Baking sheet",
+    "Meat thermometer",
+    "Cutting board",
+    "Chef's knife",
+    "Large mixing bowl",
+    "Whisk",
+    "4 meal prep containers"
+  ],
+  "keywords": [
+    "greek yogurt chicken salad",
+    "high protein meal prep",
+    "chicken salad meal prep containers",
+    "healthy chicken salad recipe",
+    "cold chicken lunch prep",
+    "high protein chicken salad",
+    "greek yogurt lunch prep"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Greek Yogurt Chicken Salad Meal Prep",
+      "description": "High protein Greek yogurt chicken salad meal prep containers deliver 42g of protein per serving. Easy, refreshing, and delicious for weekday lunches. Save it for your next meal prep.",
+      "overlay": "42g Protein Chicken Salad Prep",
+      "subline": "Ready in 30 Minutes",
+      "alt_text": "Four meal prep containers filled with Greek yogurt chicken salad made with grapes, celery, and sliced almonds."
+    },
+    {
+      "hook_type": "speed",
+      "title": "30 Minute Greek Yogurt Chicken Salad Meal Prep",
+      "description": "Prepare 4 days of high protein lunches in just 30 minutes with this easy Greek yogurt chicken salad. Creamy, crunchy, and packed with 42g of protein. Save it for your next meal prep.",
+      "overlay": "30 Minute High Protein Prep",
+      "subline": "42g Protein Per Serving",
+      "alt_text": "Four glass lunch containers holding diced chicken salad mixed with Greek yogurt, red grapes, and nuts."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "Greek Yogurt Chicken Salad Meal Prep Containers",
+      "description": "Prep 4 high-protein lunches in one quick session with this Greek yogurt chicken salad recipe. Provides 42g of protein per meal to keep you satisfied all afternoon. Save it for your next meal prep.",
+      "overlay": "Prep 4 High Protein Lunches",
+      "subline": "42g Protein Per Container",
+      "alt_text": "Overhead view of meal prep containers packed with vibrant chicken salad with red onion and celery."
+    },
+    {
+      "hook_type": "contrarian",
+      "title": "No Mayo Greek Yogurt Chicken Salad Meal Prep",
+      "description": "Swap mayonnaise for non-fat Greek yogurt to make a creamy, light chicken salad packed with 42g of protein per portion. Great for weekly lunch planning. Save it for your next meal prep.",
+      "overlay": "No Mayo High Protein Prep",
+      "subline": "42g Protein Per Serving",
+      "alt_text": "A close up shot of creamy diced chicken salad served in food storage containers with crisp vegetables."
+    }
+  ],
+  "video_script": {
+    "hook": "Make 4 high protein lunches with 42 grams of protein each.",
+    "steps_short": [
+      "Bake seasoned chicken breasts at 400 degrees until 165 degrees internal.",
+      "Dice the chicken into bite-sized cubes once fully rested.",
+      "Whisk Greek yogurt, mustard, lemon juice, and spices until smooth.",
+      "Fold in diced chicken, celery, grapes, red onion, and almonds.",
+      "Divide into four meal prep containers for easy weekly lunches."
+    ],
+    "outro": "Get the full recipe on the website."
+  },
+  "photo_queries": [
+    "greek yogurt chicken salad meal prep containers",
+    "chicken salad with grapes and almonds in meal prep glass containers",
+    "creamy chicken salad lunch prep"
+  ],
+  "must_match": [
+    "chicken",
+    "salad",
+    "containers"
+  ],
+  "board": "High Protein Meal Prep",
+  "slug": "high-protein-greek-yogurt-chicken-salad-meal-prep-containers",
+  "protein_g": 42,
+  "photos": [
+    {
+      "id": "u-b9jl-0FibNk",
+      "width": 3255,
+      "height": 4069,
+      "alt": "a salad with chicken, tomatoes, lettuce and cucumbers Advertising photography | Autumn 2021",
+      "photographer": "Negar Mz",
+      "photographer_url": "https://unsplash.com/@negar_mz?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-salad-with-chicken-tomatoes-lettuce-and-cucumbers-b9jl-0FibNk?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1671363465562-2428cbbb764a?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGNyZWFteSUyMGNoaWNrZW4lMjBzYWxhZCUyMGx1bmNoJTIwcHJlcHxlbnwxfDF8fHwxNzk1OTQzNzU3fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1671363465562-2428cbbb764a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGNyZWFteSUyMGNoaWNrZW4lMjBzYWxhZCUyMGx1bmNoJTIwcHJlcHxlbnwxfDF8fHwxNzk1OTQzNzU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/b9jl-0FibNk/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGNyZWFteSUyMGNoaWNrZW4lMjBzYWxhZCUyMGx1bmNoJTIwcHJlcHxlbnwxfDF8fHwxNzk1OTQzNzU3fDA",
+      "score": 11
+    },
+    {
+      "id": "u-IL66gadZmJc",
+      "width": 3024,
+      "height": 4032,
+      "alt": "white and green mushrooms in blue ceramic bowl Yummy chicken salad asian style",
+      "photographer": "Louis-Philippe Poitras",
+      "photographer_url": "https://unsplash.com/@lppoitras?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/white-and-green-mushrooms-in-blue-ceramic-bowl-IL66gadZmJc?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1591123884065-1196e19c8a55?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGNyZWFteSUyMGNoaWNrZW4lMjBzYWxhZCUyMGx1bmNoJTIwcHJlcHxlbnwxfDF8fHwxNzk1OTQzNzU3fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1591123884065-1196e19c8a55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGNyZWFteSUyMGNoaWNrZW4lMjBzYWxhZCUyMGx1bmNoJTIwcHJlcHxlbnwxfDF8fHwxNzk1OTQzNzU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/IL66gadZmJc/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGNyZWFteSUyMGNoaWNrZW4lMjBzYWxhZCUyMGx1bmNoJTIwcHJlcHxlbnwxfDF8fHwxNzk1OTQzNzU3fDA",
+      "score": 11
+    },
+    {
+      "id": "u-eOl11kJvAPI",
+      "width": 2945,
+      "height": 3927,
+      "alt": "a wooden table topped with a bowl of salad foodie",
+      "photographer": "Sam Persson",
+      "photographer_url": "https://unsplash.com/@sampersson?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-wooden-table-topped-with-a-bowl-of-salad-eOl11kJvAPI?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1632140274196-ca83222449d6?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y3JlYW15JTIwY2hpY2tlbiUyMHNhbGFkJTIwbHVuY2glMjBwcmVwfGVufDF8MXx8fDE3OTU5NDM3NTd8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1632140274196-ca83222449d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y3JlYW15JTIwY2hpY2tlbiUyMHNhbGFkJTIwbHVuY2glMjBwcmVwfGVufDF8MXx8fDE3OTU5NDM3NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/eOl11kJvAPI/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y3JlYW15JTIwY2hpY2tlbiUyMHNhbGFkJTIwbHVuY2glMjBwcmVwfGVufDF8MXx8fDE3OTU5NDM3NTd8MA",
+      "score": 6
+    },
+    {
+      "id": "u-FmR4egXKu-E",
+      "width": 3240,
+      "height": 5760,
+      "alt": "a plate of food and a bowl of salad",
+      "photographer": "Andrijana Bozic",
+      "photographer_url": "https://unsplash.com/@vesnikproleca?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-plate-of-food-and-a-bowl-of-salad-FmR4egXKu-E?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1662751283469-562f1c2afc8c?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8Y3JlYW15JTIwY2hpY2tlbiUyMHNhbGFkJTIwbHVuY2glMjBwcmVwfGVufDF8MXx8fDE3OTU5NDM3NTd8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1662751283469-562f1c2afc8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8Y3JlYW15JTIwY2hpY2tlbiUyMHNhbGFkJTIwbHVuY2glMjBwcmVwfGVufDF8MXx8fDE3OTU5NDM3NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/FmR4egXKu-E/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8Y3JlYW15JTIwY2hpY2tlbiUyMHNhbGFkJTIwbHVuY2glMjBwcmVwfGVufDF8MXx8fDE3OTU5NDM3NTd8MA",
+      "score": 6
+    },
+    {
+      "id": "u-e4WOuqc5SNY",
+      "width": 3840,
+      "height": 5760,
+      "alt": "a white bowl filled with a salad on top of a wooden cutting board food,salad",
+      "photographer": "Zhang liven",
+      "photographer_url": "https://unsplash.com/@lvenfoto?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-white-bowl-filled-with-a-salad-on-top-of-a-wooden-cutting-board-e4WOuqc5SNY?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1672501713256-2c2112e27b76?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTh8fGNyZWFteSUyMGNoaWNrZW4lMjBzYWxhZCUyMGx1bmNoJTIwcHJlcHxlbnwxfDF8fHwxNzk1OTQzNzU3fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1672501713256-2c2112e27b76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTh8fGNyZWFteSUyMGNoaWNrZW4lMjBzYWxhZCUyMGx1bmNoJTIwcHJlcHxlbnwxfDF8fHwxNzk1OTQzNzU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/e4WOuqc5SNY/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTh8fGNyZWFteSUyMGNoaWNrZW4lMjBzYWxhZCUyMGx1bmNoJTIwcHJlcHxlbnwxfDF8fHwxNzk1OTQzNzU3fDA",
+      "score": 6
+    },
+    {
+      "id": "u-HsSNbTSCdSs",
+      "width": 3940,
+      "height": 5254,
+      "alt": "green vegetable salad on green ceramic bowl caeser salad, fork, knife, wood board, towel, crutons, parmesian, dressing, lettuce",
+      "photographer": "Mariah Hewines",
+      "photographer_url": "https://unsplash.com/@mariahhewines?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/green-vegetable-salad-on-green-ceramic-bowl-HsSNbTSCdSs?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1612488261779-be3483951c46?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fGNyZWFteSUyMGNoaWNrZW4lMjBzYWxhZCUyMGx1bmNoJTIwcHJlcHxlbnwxfDF8fHwxNzk1OTQzNzU3fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1612488261779-be3483951c46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fGNyZWFteSUyMGNoaWNrZW4lMjBzYWxhZCUyMGx1bmNoJTIwcHJlcHxlbnwxfDF8fHwxNzk1OTQzNzU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/HsSNbTSCdSs/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fGNyZWFteSUyMGNoaWNrZW4lMjBzYWxhZCUyMGx1bmNoJTIwcHJlcHxlbnwxfDF8fHwxNzk1OTQzNzU3fDA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Ambitious Kitchen - Healthy Greek Yogurt Chicken Salad",
+            "url": "https://www.ambitiouskitchen.com/healthy-greek-yogurt-chicken-salad/"
+          },
+          {
+            "name": "EatingWell - Greek Yogurt Chicken Salad",
+            "url": "https://www.eatingwell.com/recipe/275685/greek-yogurt-chicken-salad/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash"
+  },
+  "created": "2026-11-29"
+}
