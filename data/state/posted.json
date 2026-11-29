@@ -922,5 +922,27 @@
     "category": "Dinner",
     "protein_g": 38,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-11-29-01",
+    "via": "rss",
+    "slot": "2026-11-29#01",
+    "slug": "high-protein-turkey-and-black-bean-burrito-bowls",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Meal Prep",
+    "title": "High-Protein Meal Prep: Turkey and Black Bean Burrito Bowls",
+    "description": "Prep once and eat high-protein all week with these turkey and black bean burrito bowls containing 35g protein. Ready in 25 minutes, they combine lean meat, beans, and rice for a satisfying meal. Save it for your next meal prep.",
+    "alt_text": "A neat row of meal prep containers featuring ground turkey, black beans, and rice.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-turkey-and-black-bean-burrito-bowls/?pin=2026-11-29-01",
+    "image": "pins/2026-11-29-01.jpg",
+    "posted_at": "2026-11-29T14:01:27.141057+00:00",
+    "hook_type": "outcome",
+    "overlay": "Prep Once, Eat High-Protein All Week",
+    "layout": "split",
+    "palette": 3,
+    "category": "Meal Prep",
+    "protein_g": 35,
+    "total_minutes": 25
   }
 ]
