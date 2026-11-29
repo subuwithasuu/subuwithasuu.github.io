@@ -4656,5 +4656,408 @@
     "board": "High Protein Chicken Recipes",
     "reason": "only 0 matching real photos",
     "date": "2026-11-29"
+  },
+  {
+    "title": "High-Protein Mason Jar Green Pea and Feta Salad",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Step 6 states to pack '2 cups fresh baby spinach tightly into the top of each mason jar' (totaling 8 cups for 4 jars), but the ingredients list only provides a total of '2 cups' (60 g) of fresh baby spinach for the entire recipe (0.5 cups per jar)."
+          ],
+          "sources": [
+            {
+              "name": "NYT Cooking - Quinoa Salad with Peas and Feta",
+              "url": "https://cooking.nytimes.com/"
+            },
+            {
+              "name": "BBC Good Food - Pea, quinoa & feta salad",
+              "url": "https://www.bbcgoodfood.com/recipes/pea-quinoa-feta-salad"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The original ingredient list yields only 1 cup of quinoa total (0.25 cups per serving), which is insufficient for 4 substantial meal-prep jars alongside the vegetables. Standard protein-grain jar salad proportions require about 2 cups of cooked quinoa (0.5 cups per serving).",
+            "The original salt quantity (1/4 tsp total) is too low for a batch yielding 4 servings, especially given the addition of feta cheese and bland grains; standard proportions call for about 3/4 tsp to 1 tsp salt across the dressing and ingredients.",
+            "In step 3, layering quinoa directly over the wet dressing in a mason jar can cause the quinoa to become soggy over 4 days. Standard mason jar salad technique places non-absorbing, sturdy ingredients (like beans, edamame, and peas) directly in the dressing, followed by grains, then cheese, and greens on top."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Quinoa Salad with Edamame, Peas, and Feta",
+              "url": "https://www.seriouseats.com"
+            },
+            {
+              "name": "BBC Good Food - Pea, Feta and Quinoa Salad",
+              "url": "https://www.bbcgoodfood.com"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "High-Protein Red Lentil and Spinach Dal",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 21g, ingredients give ~12g",
+        "only ~12g protein per serving (board needs 20g+)",
+        "variant 0: claims 25 Minutes but recipe takes 35 min",
+        "variant 1: claims 25-Minute but recipe takes 35 min",
+        "variant 1: claims 25-Minute but recipe takes 35 min"
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "High-Protein Cottage Cheese and Spinach Crustless Quiche",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 24g, ingredients give ~19g",
+        "only ~18g protein per serving (board needs 20g+)"
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "High-Protein Sheet Pan Tofu Fajitas with Black Beans",
+    "board": "High Protein Vegetarian",
+    "reason": "only 0 matching real photos",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Greek Yogurt Loaded Mashed Potatoes with Crispy Bacon and Chives",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "15 minutes is insufficient to cook 2 lbs of quartered potatoes through to fork-tender in boiling water; standard time is 20 to 25 minutes.",
+            "1.5 cups (360g) of non-fat Greek yogurt for 2 lbs of potatoes is an excessive liquid ratio that will make the mashed potatoes overly sour and watery, especially without added milk or cooking liquid. Standard yogurt ratios range from 1/2 cup to 3/4 cup."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Creamy Mashed Potatoes Recipe",
+              "url": "https://www.seriouseats.com/creamy-mashed-potatoes-recipe"
+            },
+            {
+              "name": "NYT Cooking - Greek Yogurt Mashed Potatoes",
+              "url": "https://cooking.nytimes.com/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cooking time of 20-25 minutes is too short for 2 lbs of quartered potatoes starting from cold water (typically takes 15-20 minutes after reaching a boil, or 25-30 minutes total).",
+            "Non-fat Greek yogurt lacks enough fat to create a truly rich, creamy texture without curdling or tasting overly tangy; whole milk or full-fat Greek yogurt is standard, or needs a splash of warm milk/potetoe cooking liquid to adjust consistency.",
+            "Folding cheese into warm mashed potatoes without adding liquid or applying gentle heat may result in unmelted cheese clumps rather than fully incorporated cheesy potatoes."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Creamy Make-Ahead Mashed Potatoes",
+              "url": "https://www.seriouseats.com"
+            },
+            {
+              "name": "NYT Cooking - Sour Cream and Bacon Mashed Potatoes",
+              "url": "https://cooking.nytimes.com"
+            },
+            {
+              "name": "Allrecipes - Loaded Mashed Potatoes",
+              "url": "https://www.allrecipes.com"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Spiced Chickpea and Seed Protein Snack Pack",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The total amount of olive oil called for in the steps (2 tsp + 1 tsp = 3 tsp = 1 tbsp) matches the ingredient list, but the step-by-step division is confusing and adding delicate seeds like pepitas for the entire 25 minutes of roasting can cause them to burn.",
+            "Dry roasted edamame is already fully cooked and roasted; exposing it to the full 25-10+12 minutes of baking can make it overly hard or burnt. It should be added near the end just to warm and toast slightly with the spices."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Roasted Chickpeas",
+              "url": "https://www.seriouseats.com/crispy-roasted-chickpeas-recipe"
+            },
+            {
+              "name": "Minimalist Baker - Crispy Roasted Chickpeas",
+              "url": "https://minimalistbaker.com/how-to-make-crispy-roasted-chickpeas/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Adding raw pumpkin seeds halfway through a 400°F oven for 8-10 minutes is sufficient to toast them, but adding already dry-roasted edamame and spices for that duration risks burning the spices (paprika, garlic powder) and over-roasting the edamame. Spices should either be tossed with the oil from the start or mixed in during the final minutes to prevent bitter burning, and pre-roasted edamame only needs warming or brief toasting.",
+            "Total cook time in steps (20 min + 8-10 min = 28-30 min) does not match the recipe header cook_minutes of 25."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Roasted Chickpeas",
+              "url": "https://www.seriouseats.com/crispy-roasted-chickpeas-recipe"
+            },
+            {
+              "name": "NYT Cooking - Spiced Roasted Chickpeas and Seeds",
+              "url": "https://cooking.nytimes.com/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Budget Crispy Tuna and White Bean Patties",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 35g, ingredients give ~8g",
+        "only ~8g protein per serving (board needs 25g+)"
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Spiced Brown Lentil and Ground Turkey Shepherd's Pie",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "1 cup of dry brown lentils requires about 2 to 2.5 cups of liquid and 30-40 minutes of simmering to cook through; the original recipe used only 1.5 cups of broth and 20 minutes, which is insufficient for 1 cup of dry lentils.",
+            "Total cooking time is listed as 30 minutes, but boiling potatoes (15 min), simmering lentils (20-30 min), browning meat and vegetables, and baking (15 min) takes significantly longer than 30 minutes. Prep and cook times should be adjusted to realistic values."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Easy Shepherd's Pie",
+              "url": "https://www.seriouseats.com/easy-shepherds-pie-recipe"
+            },
+            {
+              "name": "BBC Good Food - Classic Shepherd's Pie",
+              "url": "https://www.bbcgoodfood.com/recipes/classic-shepherds-pie"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Dry brown lentils (1 cup / 200g) require at least 2.5 to 3 cups of liquid to cook properly. Using only 2 cups of broth means the lentils will not fully soften and will remain crunchy.",
+            "Total cooking time is underestimated. Boiling potatoes, cooking lentils separately, browning meat, and baking require more than 45 minutes of cook time; total prep and cook will realistically take around 60-75 minutes."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Shepherd's Pie (or Cottage Pie) with Lamb and Vegetables",
+              "url": "https://www.seriouseats.com/shepherds-pie-cottage-pie-recipe"
+            },
+            {
+              "name": "BBC Good Food - Easy Cottage Pie",
+              "url": "https://www.bbcgoodfood.com/recipes/easy-cottage-pie"
+            },
+            {
+              "name": "RecipeTin Eats - Cottage Pie",
+              "url": "https://www.recipetineats.com/cottage-pie/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Protein Packed Peanut Butter Overnight Oats",
+    "board": "High Protein Breakfast",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 31g, ingredients give ~25g"
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Greek Yogurt Berry Parfait with Almonds",
+    "board": "High Protein Breakfast",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 22g, ingredients give ~14g",
+        "only ~13g protein per serving (board needs 20g+)"
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "High-Protein Vanilla Berry Greek Yogurt Bowl",
+    "board": "High Protein Snacks",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 32g, ingredients give ~18g"
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "High-Protein Greek Yogurt Loaded Mashed Potatoes with Grilled Chicken",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "600g of Russet potatoes for 4 servings is only 150g per person (about 1 small potato each), which is too small for a standard side portion; standard mashed potato recipes use roughly 200g-250g of potatoes per serving (800g-1000g total for 4 servings).",
+            "Cooking whole 150g chicken breasts in only 6-7 minutes per side on medium-high heat can result in undercooking or burning depending on thickness; adding a clear time range and verification step ensures food safety.",
+            "Adding cold cheddar cheese directly to meal prep containers without melting instructions makes for a poor culinary experience; cheese should either be melted into hot potatoes or instructed to melt upon reheating."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Fluffy Mashed Potatoes",
+              "url": "https://www.seriouseats.com/fluffy-olive-oil-mashed-potatoes-recipe"
+            },
+            {
+              "name": "BBC Good Food - Healthy chicken & mash",
+              "url": "https://www.bbcgoodfood.com/recipes/healthy-chicken-mash"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "900g of Russet potatoes is insufficient for 4 generous meal-prep servings as a main dish (approx. 225g raw per serving, yielding about 1/2 cup of mash). Standard main-dish potato recipes use 1.5 to 2 kg for 4 servings.",
+            "Potatoes cut into quarters and covered in cold water will take longer than 15 minutes to boil until fork tender; 20-25 minutes is realistic.",
+            "Non-fat Greek yogurt lacks fat, which can cause the mashed potatoes to have a slightly gluey texture and a tart flavor profile when used in large quantities without butter or milk. Adding a splash of warm milk or potato cooking water improves consistency."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Creamy Mashed Potatoes",
+              "url": "https://www.seriouseats.com/ creamy-mashed-potatoes-recipe"
+            },
+            {
+              "name": "BBC Good Food - Healthy chicken & garlic mash",
+              "url": "https://www.bbcgoodfood.com/recipes/healthy-chicken-garlic-mash"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "High-Protein Turkey and Vegetable Shepherd's Pie with Mashed Potato Crust",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "rules": [
+        "ingredient without name: {'qty': '1', 'unit': 'salt and black pepper', 'metric': 'to taste', 'note': 'seasoning'}",
+        "poultry recipe must state internal temp 165°F (74°C)",
+        "protein overclaimed: says 35g, ingredients give ~25g",
+        "only ~24g protein per serving (board needs 25g+)"
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Greek Yogurt Loaded Mashed Potatoes with Grilled Sirloin Steak",
+    "board": "High Protein Dinners",
+    "reason": {
+      "rules": [
+        "variant 0: claims 25 Minutes but recipe takes 35 min",
+        "variant 1: claims 25-Minute but recipe takes 35 min",
+        "variant 1: claims 25-Minute but recipe takes 35 min"
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "High-Protein Lemon Cottage Cheese Bowl with Grilled Chicken and Cucumbers",
+    "board": "High Protein Dinners",
+    "reason": "only 0 matching real photos",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Pan-Seared Salmon with Garlic Herb White Bean Mash",
+    "board": "High Protein Dinners",
+    "reason": "only 0 matching real photos",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Air Fryer Honey Garlic Chicken Breast Bites",
+    "board": "High Protein Chicken Recipes",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Raw minced garlic added directly to the stovetop glaze can easily burn and turn bitter over 2 minutes of medium heat; it is better to simmer briefly or let residual heat cook it, or infuse it properly.",
+            "Cornstarch slurry amount (1 tsp to 3 tbsp honey + 2 tbsp soy sauce) is slightly low for optimal gloss and thickening, but acceptable. More importantly, step 5 lists 'remaining olive oil' in the sauce saucepan, which is unnecessary and deviates from standard sticky honey garlic glaze formulas (which rely on pan drippings or just the honey/soy/garlic reduction)."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - Honey Garlic Chicken",
+              "url": "https://www.recipetineats.com/honey-garlic-chicken/"
+            },
+            {
+              "name": "Allrecipes - Air Fryer Honey Garlic Chicken Bites",
+              "url": "https://www.allrecipes.com/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The cornstarch slurry quantity (1 tsp cornstarch to 1 tbsp water) is slightly too low to properly thicken 3 tbsp of honey and 2 tbsp of soy sauce into a glossy coating for 1.5 lbs of chicken. Increasing the cornstarch to 1.5 tsp or 2 tsp provides a better cling.",
+            "Cooking 1.5 lbs of cubed chicken breast in a standard air fryer basket at 400°F for 10-12 minutes without overcrowding is practically impossible in a single batch. It must explicitly direct working in batches to ensure browning and food safety."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - Honey Garlic Chicken",
+              "url": "https://www.recipetineats.com/honey-garlic-chicken/"
+            },
+            {
+              "name": "Allrecipes - Air Fryer Honey Garlic Chicken Bites",
+              "url": "https://www.allrecipes.com/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Sheet Pan Garlic Herb Chicken Thighs with Roasted Broccoli",
+    "board": "High Protein Chicken Recipes",
+    "reason": "only 0 matching real photos",
+    "date": "2026-11-29"
   }
 ]

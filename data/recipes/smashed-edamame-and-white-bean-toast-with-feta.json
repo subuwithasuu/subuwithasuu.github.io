@@ -1,0 +1,292 @@
+{
+  "title": "Smashed Edamame and White Bean Toast with Feta",
+  "description": "Creamy smashed edamame and white beans tossed with lemon and mint, piled high on toasted whole grain bread and topped with salty crumbled feta. Packed with 27 grams of plant-based protein for a quick, filling breakfast or lunch.",
+  "cuisine": "American",
+  "category": "Lunch",
+  "servings": 2,
+  "protein_g_per_serving": 27,
+  "prep_minutes": 10,
+  "cook_minutes": 5,
+  "total_minutes": 15,
+  "ingredients": [
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "shelled edamame",
+      "metric": "150 g",
+      "note": "thawed or cooked"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "canned white cannellini beans",
+      "metric": "150 g",
+      "note": "drained and rinsed"
+    },
+    {
+      "qty": "4",
+      "unit": "slices",
+      "item": "high-protein seeded whole grain bread",
+      "metric": "180 g",
+      "note": "such as Ezekiel or Dave's Killer Bread"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "feta cheese",
+      "metric": "60 g",
+      "note": "crumbled"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "extra virgin olive oil",
+      "metric": "15 ml",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "lemon juice",
+      "metric": "15 ml",
+      "note": "freshly squeezed"
+    },
+    {
+      "qty": "1",
+      "unit": "clove",
+      "item": "garlic",
+      "metric": "5 g",
+      "note": "minced"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "fresh mint",
+      "metric": "8 g",
+      "note": "finely chopped"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "salt",
+      "metric": "1.5 g",
+      "note": ""
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "0.5 g",
+      "note": "freshly cracked"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "red pepper flakes",
+      "metric": "0.5 g",
+      "note": "for optional garnish"
+    }
+  ],
+  "steps": [
+    "Bring 2 cups of water to a boil in a small saucepan over high heat, add the edamame, and cook for 3 minutes until tender and bright green, then drain completely.",
+    "In a medium mixing bowl, combine the warm edamame, drained white beans, olive oil, lemon juice, and minced garlic, then mash with a potato masher for 1 to 2 minutes until coarsely crushed with some whole beans remaining.",
+    "Fold the chopped fresh mint, salt, and black pepper into the bean mixture until thoroughly mixed.",
+    "Toast the bread slices in a toaster on medium-high heat for 3 minutes until deeply golden brown and sturdy.",
+    "Divide the smashed bean mixture evenly over the 4 slices of toast, top each with 2 tablespoons of crumbled feta cheese, and sprinkle with red pepper flakes before serving immediately."
+  ],
+  "tips": [
+    "Use thawed frozen edamame to cut down prep time.",
+    "Swap fresh mint for fresh dill or basil depending on your flavor preference.",
+    "Prep the bean mash up to 3 days in advance; assemble toasts right before serving to keep the bread crisp."
+  ],
+  "storage": "Store leftover smashed bean mixture in an airtight container in the fridge for up to 3 days. Do not assemble toast until ready to eat.",
+  "tools": [
+    "Small saucepan",
+    "Medium mixing bowl",
+    "Potato masher",
+    "Toaster"
+  ],
+  "keywords": [
+    "edamame toast recipe",
+    "high protein vegetarian toast",
+    "smashed white bean toast",
+    "high protein vegetarian lunch",
+    "edamame feta toast",
+    "quick high protein breakfast",
+    "smashed bean toast",
+    "high protein toast toppings"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "Edamame and White Bean Toast with Feta (25g Protein)",
+      "description": "Smashed edamame and white bean toast topped with crumbled feta cheese delivers 25g of protein per serving. Fast, fresh, and perfectly seasoned with lemon and mint. Save it for your next meal prep.",
+      "overlay": "25g Protein Smashed Bean Toast",
+      "subline": "Ready in 15 Minutes",
+      "alt_text": "Thick toasted protein bread topped with green smashed edamame, white beans, lemon, and crumbled feta cheese."
+    },
+    {
+      "hook_type": "speed",
+      "title": "15-Minute Smashed Edamame White Bean Toast",
+      "description": "Need a fast high-protein vegetarian meal? This 15-minute smashed edamame and white bean toast is packed with feta, fresh mint, and 25g of protein per serving. Save it for your next quick lunch.",
+      "overlay": "15-Minute High-Protein Toast",
+      "subline": "25g Protein Per Serving",
+      "alt_text": "Two slices of toasted seed bread spread with crushed edamame and white beans, garnished with mint and feta."
+    },
+    {
+      "hook_type": "contrarian",
+      "title": "High Protein Edamame Toast (Ditch Avocado Toast)",
+      "description": "Trade low-protein avocado toast for this high-protein smashed edamame and white bean alternative. Packed with 27g of plant protein and rich feta cheese. Save it for your next post-workout meal.",
+      "overlay": "Ditch Avocado Toast for 25g Protein",
+      "subline": "Easy High-Protein Meal",
+      "alt_text": "Close-up of vibrant green smashed edamame toast topped with red pepper flakes and feta cheese."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Vegetarian Breakfast Smashed Bean Toast",
+      "description": "Fuel your morning with 27g of plant-based protein from this smashed edamame and white bean toast with feta. Simple ingredients and ready in just 15 minutes. Save it for your next meal prep.",
+      "overlay": "Quick 25g Protein Vegetarian Lunch",
+      "subline": "Loaded with Edamame & Feta",
+      "alt_text": "Smashed edamame and white bean toast sprinkled with crumbled feta cheese served on a plate."
+    }
+  ],
+  "video_script": {
+    "hook": "This smashed edamame toast packs 25 grams of protein per serving.",
+    "steps_short": [
+      "Boil shelled edamame for 3 minutes until tender.",
+      "Combine edamame, white beans, garlic, olive oil, and lemon juice.",
+      "Mash coarsely with a potato masher for extra texture.",
+      "Fold in fresh mint, salt, and black pepper.",
+      "Spread over warm toasted protein bread and top with feta."
+    ],
+    "outro": "Find the full high-protein recipe on our website!"
+  },
+  "photo_queries": [
+    "smashed edamame toast with feta cheese",
+    "white bean edamame toast mint lemon",
+    "high protein vegetarian avocado toast alternative"
+  ],
+  "must_match": [
+    "edamame",
+    "toast",
+    "feta",
+    "beans"
+  ],
+  "board": "High Protein Vegetarian",
+  "slug": "smashed-edamame-and-white-bean-toast-with-feta",
+  "protein_g": 25,
+  "photos": [
+    {
+      "id": "u--X92LoaIseQ",
+      "width": 1969,
+      "height": 2953,
+      "alt": "person holding knife slicing bread with vegetable on white ceramic plate Avocado on toast, Avocado, Tomatoes, Feta, Basil, Lemon, Sourdough bread, Breakfast, Cutting the avocado on toast",
+      "photographer": "Luisa Brimble",
+      "photographer_url": "https://unsplash.com/@luisabrimble?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/person-holding-knife-slicing-bread-with-vegetable-on-white-ceramic-plate--X92LoaIseQ?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1594486111425-c0b2b03bbab4?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fHdoaXRlJTIwYmVhbiUyMGVkYW1hbWUlMjB0b2FzdCUyMG1pbnQlMjBsZW1vbnxlbnwxfDF8fHwxNzk1OTg4NDA2fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1594486111425-c0b2b03bbab4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fHdoaXRlJTIwYmVhbiUyMGVkYW1hbWUlMjB0b2FzdCUyMG1pbnQlMjBsZW1vbnxlbnwxfDF8fHwxNzk1OTg4NDA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/-X92LoaIseQ/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fHdoaXRlJTIwYmVhbiUyMGVkYW1hbWUlMjB0b2FzdCUyMG1pbnQlMjBsZW1vbnxlbnwxfDF8fHwxNzk1OTg4NDA2fDA",
+      "score": 13
+    },
+    {
+      "id": "u-SaWYeuOqEdo",
+      "width": 4160,
+      "height": 5200,
+      "alt": "brown and green dish on black plate Avocado Toast",
+      "photographer": "Saymom Leão",
+      "photographer_url": "https://unsplash.com/@saymomleao?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/brown-and-green-dish-on-black-plate-SaWYeuOqEdo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1628556820645-63ba5f90e6a2?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8aGlnaCUyMHByb3RlaW4lMjB2ZWdldGFyaWFuJTIwYXZvY2FkbyUyMHRvYXN0JTIwYWx0ZXJuYXRpdmV8ZW58MXwxfHx8MTc5NTk4ODQwNnww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1628556820645-63ba5f90e6a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8aGlnaCUyMHByb3RlaW4lMjB2ZWdldGFyaWFuJTIwYXZvY2FkbyUyMHRvYXN0JTIwYWx0ZXJuYXRpdmV8ZW58MXwxfHx8MTc5NTk4ODQwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/SaWYeuOqEdo/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8aGlnaCUyMHByb3RlaW4lMjB2ZWdldGFyaWFuJTIwYXZvY2FkbyUyMHRvYXN0JTIwYWx0ZXJuYXRpdmV8ZW58MXwxfHx8MTc5NTk4ODQwNnww",
+      "score": 8
+    },
+    {
+      "id": "u-nM1FZ-SCXnE",
+      "width": 3268,
+      "height": 4357,
+      "alt": "wheat bread with avocado spread beside white plastic spoon and pressed lime on round white plate Perfect avocado toast for breakfast",
+      "photographer": "Mariana Medvedeva",
+      "photographer_url": "https://unsplash.com/@nobiteuntilphoto?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/wheat-bread-with-avocado-spread-beside-white-plastic-spoon-and-pressed-lime-on-round-white-plate-nM1FZ-SCXnE?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1505575156881-dd15ae275636?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGhpZ2glMjBwcm90ZWluJTIwdmVnZXRhcmlhbiUyMGF2b2NhZG8lMjB0b2FzdCUyMGFsdGVybmF0aXZlfGVufDF8MXx8fDE3OTU5ODg0MDZ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1505575156881-dd15ae275636?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGhpZ2glMjBwcm90ZWluJTIwdmVnZXRhcmlhbiUyMGF2b2NhZG8lMjB0b2FzdCUyMGFsdGVybmF0aXZlfGVufDF8MXx8fDE3OTU5ODg0MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/nM1FZ-SCXnE/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGhpZ2glMjBwcm90ZWluJTIwdmVnZXRhcmlhbiUyMGF2b2NhZG8lMjB0b2FzdCUyMGFsdGVybmF0aXZlfGVufDF8MXx8fDE3OTU5ODg0MDZ8MA",
+      "score": 8
+    },
+    {
+      "id": "u-qqHBM0MXaMY",
+      "width": 4480,
+      "height": 6720,
+      "alt": "a plate of food Healthy Avocado Toast with Blueberries by Bakd&Raw (Karolin Silja Baitinger)",
+      "photographer": "Bakd&Raw by Karolin Baitinger",
+      "photographer_url": "https://unsplash.com/@bakdandraw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-plate-of-food-qqHBM0MXaMY?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1662375750607-d6d17e77a5ca?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGhpZ2glMjBwcm90ZWluJTIwdmVnZXRhcmlhbiUyMGF2b2NhZG8lMjB0b2FzdCUyMGFsdGVybmF0aXZlfGVufDF8MXx8fDE3OTU5ODg0MDZ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1662375750607-d6d17e77a5ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGhpZ2glMjBwcm90ZWluJTIwdmVnZXRhcmlhbiUyMGF2b2NhZG8lMjB0b2FzdCUyMGFsdGVybmF0aXZlfGVufDF8MXx8fDE3OTU5ODg0MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/qqHBM0MXaMY/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGhpZ2glMjBwcm90ZWluJTIwdmVnZXRhcmlhbiUyMGF2b2NhZG8lMjB0b2FzdCUyMGFsdGVybmF0aXZlfGVufDF8MXx8fDE3OTU5ODg0MDZ8MA",
+      "score": 8
+    },
+    {
+      "id": "u-p9J8Wm_PY0Y",
+      "width": 2733,
+      "height": 3644,
+      "alt": "sliced bread with sliced cucumber on white ceramic plate Avocado Toast Brunch",
+      "photographer": "Alejandra Cifre González",
+      "photographer_url": "https://unsplash.com/@alexciland?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sliced-bread-with-sliced-cucumber-on-white-ceramic-plate-p9J8Wm_PY0Y?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1610662037089-70d7e77c1534?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fGhpZ2glMjBwcm90ZWluJTIwdmVnZXRhcmlhbiUyMGF2b2NhZG8lMjB0b2FzdCUyMGFsdGVybmF0aXZlfGVufDF8MXx8fDE3OTU5ODg0MDZ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1610662037089-70d7e77c1534?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fGhpZ2glMjBwcm90ZWluJTIwdmVnZXRhcmlhbiUyMGF2b2NhZG8lMjB0b2FzdCUyMGFsdGVybmF0aXZlfGVufDF8MXx8fDE3OTU5ODg0MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/p9J8Wm_PY0Y/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fGhpZ2glMjBwcm90ZWluJTIwdmVnZXRhcmlhbiUyMGF2b2NhZG8lMjB0b2FzdCUyMGFsdGVybmF0aXZlfGVufDF8MXx8fDE3OTU5ODg0MDZ8MA",
+      "score": 8
+    },
+    {
+      "id": "u-0ofpcHTdPSU",
+      "width": 5464,
+      "height": 8192,
+      "alt": "Avocado toast sits on a plate Sourdough slices of bread with pieces of avocado dressed with pepper and salt",
+      "photographer": "Joshua Wall",
+      "photographer_url": "https://unsplash.com/@digitwall?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/avocado-toast-sits-on-a-plate-0ofpcHTdPSU?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1741732666754-392caf4bea63?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGhpZ2glMjBwcm90ZWluJTIwdmVnZXRhcmlhbiUyMGF2b2NhZG8lMjB0b2FzdCUyMGFsdGVybmF0aXZlfGVufDF8MXx8fDE3OTU5ODg0MDZ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1741732666754-392caf4bea63?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGhpZ2glMjBwcm90ZWluJTIwdmVnZXRhcmlhbiUyMGF2b2NhZG8lMjB0b2FzdCUyMGFsdGVybmF0aXZlfGVufDF8MXx8fDE3OTU5ODg0MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/0ofpcHTdPSU/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGhpZ2glMjBwcm90ZWluJTIwdmVnZXRhcmlhbiUyMGF2b2NhZG8lMjB0b2FzdCUyMGFsdGVybmF0aXZlfGVufDF8MXx8fDE3OTU5ODg0MDZ8MA",
+      "score": 8
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "BBC Good Food - Smashed bean & feta toast",
+            "url": "https://www.bbcgoodfood.com/recipes/smashed-bean-feta-toast"
+          },
+          {
+            "name": "EatingWell - Smashed Edamame Toast",
+            "url": "https://www.eatingwell.com/recipe/279148/smashed-edamame-toast/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-11-29"
+}

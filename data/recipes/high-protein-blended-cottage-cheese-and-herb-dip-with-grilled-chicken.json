@@ -1,0 +1,301 @@
+{
+  "title": "High-Protein Blended Cottage Cheese and Herb Dip with Grilled Chicken Skewers",
+  "description": "Juicy seasoned chicken skewers served with a creamy, protein-packed whipped herb cottage cheese dip. Quick to prep and packed with 35 grams of protein per serving.",
+  "cuisine": "American",
+  "category": "Lunch",
+  "servings": 4,
+  "protein_g_per_serving": 35,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "1 1/2",
+      "unit": "lbs",
+      "item": "boneless skinless chicken breasts, cut into bite-sized pieces",
+      "metric": "680 g",
+      "note": "cut into cubes"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "olive oil",
+      "metric": "30 ml",
+      "note": "divided"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "garlic powder",
+      "metric": "3 g",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "smoked paprika",
+      "metric": "3 g",
+      "note": ""
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "salt",
+      "metric": "3 g",
+      "note": ""
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "1 g",
+      "note": ""
+    },
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "low-fat cottage cheese",
+      "metric": "450 g",
+      "note": ""
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "fresh parsley",
+      "metric": "15 g",
+      "note": "chopped"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "fresh chives",
+      "metric": "10 g",
+      "note": "chopped"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "lemon juice",
+      "metric": "15 ml",
+      "note": ""
+    }
+  ],
+  "steps": [
+    "Thread the cubed chicken pieces evenly onto wooden or metal skewers.",
+    "Brush the chicken skewers with 1 tablespoon of the olive oil and season all sides evenly with garlic powder, smoked paprika, salt, and black pepper.",
+    "Preheat a grill pan over medium-high heat for 3 minutes until hot.",
+    "Place the chicken skewers on the hot grill pan and cook for 3 to 4 minutes per side over medium-high heat until nicely charred and the internal temperature reaches 165°F (74°C). Remove from heat.",
+    "In a food processor, combine the cottage cheese, fresh parsley, fresh chives, lemon juice, and the remaining 1 tablespoon of olive oil. Process on high speed for 1 minute until completely smooth and creamy.",
+    "Transfer the whipped herb cottage cheese dip to a serving bowl and serve alongside the warm grilled chicken skewers."
+  ],
+  "tips": [
+    "Soak wooden skewers in water for 30 minutes before grilling to prevent burning.",
+    "Greek yogurt can be substituted for half of the cottage cheese if preferred.",
+    "Store leftover chicken and dip in separate airtight containers in the refrigerator."
+  ],
+  "storage": "Store in airtight containers in the refrigerator for up to 4 days.",
+  "tools": [
+    "food processor",
+    "grill pan",
+    "wooden skewers",
+    "measuring spoons"
+  ],
+  "keywords": [
+    "high protein meal prep",
+    "cottage cheese dip recipe",
+    "grilled chicken skewers",
+    "high protein lunch ideas",
+    "blended cottage cheese recipes",
+    "healthy chicken meal prep"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "35g Protein Blended Cottage Cheese Dip with Chicken Skewers",
+      "description": "Make this high-protein blended cottage cheese and herb dip with grilled chicken skewers for a quick lunch packed with 35g of protein and ready in 25 minutes. Smooth whipped cottage cheese meets juicy grilled chicken for easy meal prep. Save it for your next meal prep.",
+      "overlay": "35g Protein Chicken Skewers and Dip",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "Grilled chicken skewers served with a bowl of creamy green herb cottage cheese dip."
+    },
+    {
+      "hook_type": "speed",
+      "title": "25-Minute High-Protein Chicken Skewers and Herb Dip",
+      "description": "Whip up high-protein blended cottage cheese and herb dip with grilled chicken skewers in just 25 minutes with 35g of protein per serving. A fast, macro-friendly meal prep idea for busy days. Save it for your next meal prep.",
+      "overlay": "Ready in 25 Minutes",
+      "subline": "35g Protein Per Serving",
+      "alt_text": "Close-up of charred chicken skewers next to a smooth cottage cheese herb dip."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Meal Prep Chicken Skewers and Creamy Dip",
+      "description": "Achieve your macro goals with high-protein blended cottage cheese and herb dip paired with grilled chicken skewers, delivering 35g of protein in 25 minutes. A satisfying and savory high-protein lunch option. Save it for your next meal prep.",
+      "overlay": "High-Protein Lunch Meal Prep",
+      "subline": "Macro-Friendly and Savory",
+      "alt_text": "Overhead shot of grilled chicken skewers and whipped herb cottage cheese dip on a plate."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "How to Blend Cottage Cheese for a High-Protein Dip",
+      "description": "Learn the secret to smooth blended cottage cheese by combining it with fresh herbs and serving it with grilled chicken skewers for 35g of protein in 25 minutes. Transform plain cottage cheese into a creamy garlic and herb dip. Save it for your next meal prep.",
+      "overlay": "The Secret to Blended Cottage Cheese",
+      "subline": "Creamy Herb Dip Recipe",
+      "alt_text": "A spoon scooping up smooth whipped cottage cheese herb dip next to grilled chicken."
+    }
+  ],
+  "video_script": {
+    "hook": "Make these chicken skewers with a 35 gram protein herb dip.",
+    "steps_short": [
+      "Thread the seasoned chicken cubes onto skewers.",
+      "Cook on a hot grill pan until reaching 165°F.",
+      "Blend cottage cheese, herbs, and lemon until smooth.",
+      "Serve the creamy dip with the warm chicken skewers."
+    ],
+    "outro": "Find the full recipe and measurements on our website."
+  },
+  "photo_queries": [
+    "grilled chicken skewers with green herb dip",
+    "blended cottage cheese dip with chicken",
+    "high protein meal prep chicken skewers"
+  ],
+  "must_match": [
+    "chicken",
+    "dip",
+    "cheese",
+    "skewers"
+  ],
+  "board": "High Protein Meal Prep",
+  "slug": "high-protein-blended-cottage-cheese-and-herb-dip-with-grilled-chicken",
+  "protein_g": 35,
+  "photos": [
+    {
+      "id": "u-F8HtdiP9scs",
+      "width": 2971,
+      "height": 4160,
+      "alt": "Grilled chicken skewers on a white plate",
+      "photographer": "Kris Tian",
+      "photographer_url": "https://unsplash.com/@kris_tian?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/grilled-chicken-skewers-on-a-white-plate-F8HtdiP9scs?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1755438538555-4d35d743ebbd?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fGdyaWxsZWQlMjBjaGlja2VuJTIwc2tld2VycyUyMHdpdGglMjBncmVlbiUyMGhlcmIlMjBkaXB8ZW58MXwxfHx8MTc5NTk4ODc2OHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1755438538555-4d35d743ebbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fGdyaWxsZWQlMjBjaGlja2VuJTIwc2tld2VycyUyMHdpdGglMjBncmVlbiUyMGhlcmIlMjBkaXB8ZW58MXwxfHx8MTc5NTk4ODc2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/F8HtdiP9scs/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fGdyaWxsZWQlMjBjaGlja2VuJTIwc2tld2VycyUyMHdpdGglMjBncmVlbiUyMGhlcmIlMjBkaXB8ZW58MXwxfHx8MTc5NTk4ODc2OHww",
+      "score": 13
+    },
+    {
+      "id": "u-RDPDoNJmYko",
+      "width": 4791,
+      "height": 7186,
+      "alt": "Chicken skewers cooking on a barbecue grill",
+      "photographer": "Madeline Liu",
+      "photographer_url": "https://unsplash.com/@madeline_sd?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/chicken-skewers-cooking-on-a-barbecue-grill-RDPDoNJmYko?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1757961047505-13d5d2a3a911?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8aGlnaCUyMHByb3RlaW4lMjBtZWFsJTIwcHJlcCUyMGNoaWNrZW4lMjBza2V3ZXJzfGVufDF8MXx8fDE3OTU5ODg3Njl8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1757961047505-13d5d2a3a911?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8aGlnaCUyMHByb3RlaW4lMjBtZWFsJTIwcHJlcCUyMGNoaWNrZW4lMjBza2V3ZXJzfGVufDF8MXx8fDE3OTU5ODg3Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/RDPDoNJmYko/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8aGlnaCUyMHByb3RlaW4lMjBtZWFsJTIwcHJlcCUyMGNoaWNrZW4lMjBza2V3ZXJzfGVufDF8MXx8fDE3OTU5ODg3Njl8MA",
+      "score": 11
+    },
+    {
+      "id": "u-jkP5KFVbpGg",
+      "width": 2871,
+      "height": 4306,
+      "alt": "grilled meat on black metal grill Searing or Grilling skewers/kebabs on a BBQ pit",
+      "photographer": "Z Grills Australia",
+      "photographer_url": "https://unsplash.com/@zgrillsaustralia?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/grilled-meat-on-black-metal-grill-jkP5KFVbpGg?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1626323109252-0adb3b46692b?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGdyaWxsZWQlMjBjaGlja2VuJTIwc2tld2VycyUyMHdpdGglMjBncmVlbiUyMGhlcmIlMjBkaXB8ZW58MXwxfHx8MTc5NTk4ODc2OHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1626323109252-0adb3b46692b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGdyaWxsZWQlMjBjaGlja2VuJTIwc2tld2VycyUyMHdpdGglMjBncmVlbiUyMGhlcmIlMjBkaXB8ZW58MXwxfHx8MTc5NTk4ODc2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/jkP5KFVbpGg/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGdyaWxsZWQlMjBjaGlja2VuJTIwc2tld2VycyUyMHdpdGglMjBncmVlbiUyMGhlcmIlMjBkaXB8ZW58MXwxfHx8MTc5NTk4ODc2OHww",
+      "score": 8
+    },
+    {
+      "id": "u-PpHXk5lH_Uk",
+      "width": 4480,
+      "height": 6720,
+      "alt": "a grill with meat on it Juicy, spicy, well-cooked barbecue on skewers in the background of the barbecue and green grass. Vertical background with fried meat. Holiday dinner for the whole family",
+      "photographer": "Олег Мороз",
+      "photographer_url": "https://unsplash.com/@tengyart?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-grill-with-meat-on-it-PpHXk5lH_Uk?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1669907366240-365f02ceaf44?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGdyaWxsZWQlMjBjaGlja2VuJTIwc2tld2VycyUyMHdpdGglMjBncmVlbiUyMGhlcmIlMjBkaXB8ZW58MXwxfHx8MTc5NTk4ODc2OHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1669907366240-365f02ceaf44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGdyaWxsZWQlMjBjaGlja2VuJTIwc2tld2VycyUyMHdpdGglMjBncmVlbiUyMGhlcmIlMjBkaXB8ZW58MXwxfHx8MTc5NTk4ODc2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/PpHXk5lH_Uk/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGdyaWxsZWQlMjBjaGlja2VuJTIwc2tld2VycyUyMHdpdGglMjBncmVlbiUyMGhlcmIlMjBkaXB8ZW58MXwxfHx8MTc5NTk4ODc2OHww",
+      "score": 8
+    },
+    {
+      "id": "u-HIFIN24HB7k",
+      "width": 2755,
+      "height": 3673,
+      "alt": "a pink plate topped with meat covered in sauce Sliced grilled chicken ",
+      "photographer": "Thembi Johnson",
+      "photographer_url": "https://unsplash.com/@tastytin?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-pink-plate-topped-with-meat-covered-in-sauce-HIFIN24HB7k?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1643594462181-7667928d072e?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGdyaWxsZWQlMjBjaGlja2VuJTIwc2tld2VycyUyMHdpdGglMjBncmVlbiUyMGhlcmIlMjBkaXB8ZW58MXwxfHx8MTc5NTk4ODc2OHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1643594462181-7667928d072e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGdyaWxsZWQlMjBjaGlja2VuJTIwc2tld2VycyUyMHdpdGglMjBncmVlbiUyMGhlcmIlMjBkaXB8ZW58MXwxfHx8MTc5NTk4ODc2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/HIFIN24HB7k/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGdyaWxsZWQlMjBjaGlja2VuJTIwc2tld2VycyUyMHdpdGglMjBncmVlbiUyMGhlcmIlMjBkaXB8ZW58MXwxfHx8MTc5NTk4ODc2OHww",
+      "score": 8
+    },
+    {
+      "id": "u-G5dwdQweJCg",
+      "width": 4003,
+      "height": 5425,
+      "alt": "Caprese skewers with tomatoes, mozzarella, and basil",
+      "photographer": "Chetanya Sharma",
+      "photographer_url": "https://unsplash.com/@chetanya_designs?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/caprese-skewers-with-tomatoes-mozzarella-and-basil-G5dwdQweJCg?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1767114915957-2d2e61d59e7f?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGdyaWxsZWQlMjBjaGlja2VuJTIwc2tld2VycyUyMHdpdGglMjBncmVlbiUyMGhlcmIlMjBkaXB8ZW58MXwxfHx8MTc5NTk4ODc2OHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1767114915957-2d2e61d59e7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGdyaWxsZWQlMjBjaGlja2VuJTIwc2tld2VycyUyMHdpdGglMjBncmVlbiUyMGhlcmIlMjBkaXB8ZW58MXwxfHx8MTc5NTk4ODc2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/G5dwdQweJCg/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGdyaWxsZWQlMjBjaGlja2VuJTIwc2tld2VycyUyMHdpdGglMjBncmVlbiUyMGhlcmIlMjBkaXB8ZW58MXwxfHx8MTc5NTk4ODc2OHww",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "fix",
+        "issues": [
+          "Olive oil quantity is too low (1 tbsp total) for 1.5 lbs of chicken and a dip, leading to dry chicken and insufficient fat for emulsion.",
+          "Bite-sized chicken pieces threaded on skewers will overcook and dry out if cooked for 6 to 7 minutes per side (12-14 minutes total) over medium-high heat."
+        ],
+        "sources": [
+          {
+            "name": "Serious Eats - Grilled Chicken Skewers Ratio & Temp Standards",
+            "url": "https://www.seriouseats.com"
+          },
+          {
+            "name": "EatingWell - Whipped Cottage Cheese Dip Standards",
+            "url": "https://www.eatingWell.com"
+          }
+        ],
+        "grounded": false
+      },
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Grilled Chicken Skewers",
+            "url": "https://www.seriouseats.com/"
+          },
+          {
+            "name": "BBC Good Food - Blended Cottage Cheese Dip",
+            "url": "https://www.bbcgoodfood.com/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-11-29"
+}

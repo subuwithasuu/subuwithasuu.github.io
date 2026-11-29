@@ -1,0 +1,210 @@
+{
+  "title": "High-Protein Peanut Butter and Oat Protein Balls",
+  "description": "Combine wholesome rolled oats, creamy peanut butter, and vanilla protein powder for a quick, energizing snack that packs 12g of protein per serving.",
+  "cuisine": "American",
+  "category": "Snack",
+  "servings": 6,
+  "protein_g_per_serving": 12,
+  "prep_minutes": 15,
+  "cook_minutes": 0,
+  "total_minutes": 15,
+  "ingredients": [
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "rolled oats",
+      "metric": "90 g",
+      "note": "dry"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "creamy peanut butter",
+      "metric": "130 g",
+      "note": "natural style"
+    },
+    {
+      "qty": "1/3",
+      "unit": "cup",
+      "item": "honey",
+      "metric": "115 g",
+      "note": "liquid"
+    },
+    {
+      "qty": "1/3",
+      "unit": "cup",
+      "item": "vanilla protein powder",
+      "metric": "40 g",
+      "note": "whey or plant-based"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "chia seeds",
+      "metric": "20 g",
+      "note": "whole"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "mini chocolate chips",
+      "metric": "25 g",
+      "note": "semi-sweet"
+    }
+  ],
+  "steps": [
+    "In a medium mixing bowl, combine 90 g rolled oats, 130 g creamy peanut butter, 115 g honey, 40 g vanilla protein powder, and 20 g chia seeds, stirring with a rubber spatula until thoroughly incorporated and a thick, sticky dough forms.",
+    "Fold in 25 g mini chocolate chips until evenly distributed throughout the mixture.",
+    "Using a tablespoon or a small cookie scoop, portion the dough into 12 equal portions.",
+    "Roll each portion firmly between your palms until smooth, round protein balls are formed, then place them on a parchment-lined baking sheet.",
+    "Refrigerate the protein balls for at least 15 minutes until firm to the touch before serving or storing."
+  ],
+  "tips": [
+    "If the mixture feels too dry, add a few drops of water or an extra teaspoon of peanut butter.",
+    "Swap chia seeds for ground flaxseed if preferred.",
+    "Keep stored in an airtight container for easy grab-and-go access."
+  ],
+  "storage": "Store in an airtight container in the refrigerator for up to 1 week, or freeze for up to 2 months.",
+  "tools": [
+    "medium mixing bowl",
+    "rubber spatula",
+    "small cookie scoop",
+    "parchment-lined baking sheet"
+  ],
+  "keywords": [
+    "high protein snacks",
+    "protein balls recipe",
+    "peanut butter oat balls",
+    "easy meal prep snacks",
+    "no bake protein snacks",
+    "healthy energy bites"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High-Protein Peanut Butter and Oat Protein Balls - 12g Protein Snack",
+      "description": "Make these high-protein peanut butter and oat protein balls in just 15 minutes with 12g protein per serving. This no-bake recipe uses simple pantry staples for a fast gym snack. Save it for your next meal prep.",
+      "overlay": "12g Protein Peanut Butter Balls",
+      "subline": "Ready in 15 Minutes",
+      "alt_text": "A row of round peanut butter protein balls topped with oats and chocolate chips on parchment paper."
+    },
+    {
+      "hook_type": "speed",
+      "title": "15-Minute High-Protein Peanut Butter and Oat Protein Balls",
+      "description": "Whip up these 15-minute high-protein peanut butter and oat protein balls delivering 12g protein per serving. Combine oats, peanut butter, and protein powder for a quick bite. Save it for your next meal prep.",
+      "overlay": "15-Minute Energy Bites",
+      "subline": "12g Protein Per Serving",
+      "alt_text": "Close-up of a protein ball cut in half showing a dense oat and peanut butter texture."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High-Protein Peanut Butter and Oat Protein Balls for Meal Prep",
+      "description": "Prep once and enjoy these high-protein peanut butter and oat protein balls all week, featuring 12g protein and ready in 15 minutes. They make an ideal post-workout snack. Save it for your next meal prep.",
+      "overlay": "Meal Prep Snack Bites",
+      "subline": "12g Protein Per Serving",
+      "alt_text": "Several peanut butter protein balls arranged in a glass meal prep container."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Pantry-Friendly High-Protein Peanut Butter and Oat Protein Balls",
+      "description": "Use simple pantry ingredients to create these high-protein peanut butter and oat protein balls with 12g protein in 15 minutes. A satisfying snack without any baking required. Save it for your next meal prep.",
+      "overlay": "Pantry Protein Snacks",
+      "subline": "Ready in 15 Minutes",
+      "alt_text": "Bowl filled with peanut butter protein balls next to a jar of peanut butter and rolled oats."
+    }
+  ],
+  "video_script": {
+    "hook": "Make these peanut butter protein balls with 12 grams of protein!",
+    "steps_short": [
+      "Combine oats, peanut butter, honey, protein powder, and chia seeds in a bowl.",
+      "Stir the mixture thoroughly until a thick dough forms.",
+      "Fold in the mini chocolate chips until evenly mixed.",
+      "Scoop and roll the dough into twelve round balls.",
+      "Chill in the refrigerator for fifteen minutes until firm."
+    ],
+    "outro": "Find the full recipe and measurements on our website."
+  },
+  "photo_queries": [
+    "protein balls on parchment paper",
+    "peanut butter energy bites bowl",
+    "healthy snack meal prep"
+  ],
+  "must_match": [
+    "protein",
+    "peanut",
+    "balls",
+    "snack"
+  ],
+  "board": "High Protein Snacks",
+  "slug": "high-protein-peanut-butter-and-oat-protein-balls",
+  "protein_g": 12,
+  "photos": [
+    {
+      "id": "u-Utas0Nj3XNs",
+      "width": 4000,
+      "height": 6000,
+      "alt": "a bowl filled with oats, kiwi, and peanut butter Healthy breakfast with homemade granola ",
+      "photographer": "Kate Mishchankova",
+      "photographer_url": "https://unsplash.com/@katemi?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-filled-with-oats-kiwi-and-peanut-butter-Utas0Nj3XNs?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1635153513641-8f8d449b369b?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8cGVhbnV0JTIwYnV0dGVyJTIwZW5lcmd5JTIwYml0ZXMlMjBib3dsfGVufDF8MXx8fDE3OTU5ODg2Nzh8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1635153513641-8f8d449b369b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8cGVhbnV0JTIwYnV0dGVyJTIwZW5lcmd5JTIwYml0ZXMlMjBib3dsfGVufDF8MXx8fDE3OTU5ODg2Nzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/Utas0Nj3XNs/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8cGVhbnV0JTIwYnV0dGVyJTIwZW5lcmd5JTIwYml0ZXMlMjBib3dsfGVufDF8MXx8fDE3OTU5ODg2Nzh8MA",
+      "score": 10
+    },
+    {
+      "id": "u-x01y9gMew5k",
+      "width": 3024,
+      "height": 4032,
+      "alt": "sliced green fruit in white ceramic bowl Bowl of fruit and peanut butter ",
+      "photographer": "Guillermo Calderón",
+      "photographer_url": "https://unsplash.com/@aztec_2000?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sliced-green-fruit-in-white-ceramic-bowl-x01y9gMew5k?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1609216283882-a2c5ebbe33d1?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fHBlYW51dCUyMGJ1dHRlciUyMGVuZXJneSUyMGJpdGVzJTIwYm93bHxlbnwxfDF8fHwxNzk1OTg4Njc4fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1609216283882-a2c5ebbe33d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fHBlYW51dCUyMGJ1dHRlciUyMGVuZXJneSUyMGJpdGVzJTIwYm93bHxlbnwxfDF8fHwxNzk1OTg4Njc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/x01y9gMew5k/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fHBlYW51dCUyMGJ1dHRlciUyMGVuZXJneSUyMGJpdGVzJTIwYm93bHxlbnwxfDF8fHwxNzk1OTg4Njc4fDA",
+      "score": 10
+    },
+    {
+      "id": "u-CEKn3Soew34",
+      "width": 1920,
+      "height": 2880,
+      "alt": "a person preparing food Healthy Humus Snacks on the Table",
+      "photographer": "Roberto Shumski",
+      "photographer_url": "https://unsplash.com/@robshumski?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-person-preparing-food-CEKn3Soew34?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1669989146656-5d9d38995eba?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8aGVhbHRoeSUyMHNuYWNrJTIwbWVhbCUyMHByZXB8ZW58MXwxfHx8MTc5NTk4ODY3OXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1669989146656-5d9d38995eba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8aGVhbHRoeSUyMHNuYWNrJTIwbWVhbCUyMHByZXB8ZW58MXwxfHx8MTc5NTk4ODY3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/CEKn3Soew34/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8aGVhbHRoeSUyMHNuYWNrJTIwbWVhbCUyMHByZXB8ZW58MXwxfHx8MTc5NTk4ODY3OXww",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Allrecipes - Peanut Butter Protein Balls",
+            "url": "https://www.allrecipes.com/recipe/260580/peanut-butter-protein-balls/"
+          },
+          {
+            "name": "Gimme Some Oven - No-Bake Energy Bites",
+            "url": "https://www.gimmesomeoven.com/energy-bites-recipe/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-11-29"
+}

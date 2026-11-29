@@ -1,0 +1,276 @@
+{
+  "title": "High Protein Egg and Black Bean Breakfast Burrito",
+  "description": "Start your morning with a high protein egg and black bean breakfast burrito packed with 27g of protein and ready in 25 minutes. Fluffy eggs, savory black beans, and melted cheese are wrapped in flour tortillas for a satisfying meal prep breakfast.",
+  "cuisine": "American",
+  "category": "Breakfast",
+  "servings": 4,
+  "protein_g_per_serving": 32,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "8",
+      "unit": "large",
+      "item": "eggs",
+      "metric": "400 g",
+      "note": "beaten"
+    },
+    {
+      "qty": "1",
+      "unit": "can",
+      "item": "black beans",
+      "metric": "240 g",
+      "note": "rinsed and drained"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "shredded cheddar cheese",
+      "metric": "112 g",
+      "note": "divided"
+    },
+    {
+      "qty": "4",
+      "unit": "large",
+      "item": "flour tortillas",
+      "metric": "200 g",
+      "note": "warmed"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "butter",
+      "metric": "30 g",
+      "note": "for cooking"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "salsa",
+      "metric": "60 g",
+      "note": "for filling and serving"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "salt",
+      "metric": "3 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "1 g",
+      "note": "for eggs"
+    }
+  ],
+  "steps": [
+    "Rinse and drain the black beans, then place them in a small saucepan over medium heat with a pinch of salt for 4 minutes until warm, stirring occasionally. Remove from heat and set aside.",
+    "Whisk the eggs thoroughly in a medium bowl with 1/4 teaspoon salt and black pepper until fully combined and pale yellow.",
+    "Melt the butter in a 10-inch non-stick skillet over medium-low heat for 1 minute until bubbling slightly.",
+    "Pour the beaten eggs into the skillet and cook over medium-low heat for 4 to 5 minutes, stirring frequently with a rubber spatula, until soft curds form and eggs are just set but still glossy.",
+    "Warm the flour tortillas in a dry skillet over medium heat for 30 seconds per side until pliable and soft.",
+    "Assemble the burritos by dividing the warm black beans, scrambled eggs, shredded cheddar cheese, and salsa evenly across the center of each tortilla.",
+    "Fold the sides of each tortilla inward, then roll tightly from the bottom to enclose the filling completely.",
+    "Place the assembled burritos seam-side down in the skillet over medium-low heat (covered with a lid to trap heat and melt the cheese) and toast for 2 minutes per side until the tortillas are golden brown and the cheese inside is melted."
+  ],
+  "tips": [
+    "To meal prep, wrap each cooked burrito tightly in parchment paper and foil before freezing.",
+    "Reheat frozen burritos in the microwave for 2 minutes on high, removing the foil first.",
+    "Add diced bell peppers or onions to the eggs for extra texture."
+  ],
+  "storage": "Store wrapped in foil in the refrigerator for up to 4 days, or freeze for up to 3 months.",
+  "tools": [
+    "10-inch non-stick skillet",
+    "small saucepan",
+    "rubber spatula",
+    "whisk",
+    "medium mixing bowl"
+  ],
+  "keywords": [
+    "high protein breakfast burrito",
+    "egg and black bean burrito",
+    "high protein meal prep breakfast",
+    "easy breakfast burrito recipe",
+    "protein rich breakfast ideas",
+    "healthy frozen breakfast burritos"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Egg and Black Bean Breakfast Burrito - 27g Protein",
+      "description": "Make a high protein egg and black bean breakfast burrito delivering 27g of protein in just 25 minutes. This easy recipe features fluffy eggs, seasoned black beans, and melted cheese wrapped in warm tortillas. Save it for your next meal prep.",
+      "overlay": "27g Protein Breakfast Burrito",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "A golden brown toasted breakfast burrito cut in half to show fluffy eggs, black beans, and melted cheese."
+    },
+    {
+      "hook_type": "speed",
+      "title": "High Protein Egg and Black Bean Breakfast Burrito - 25-Minute Meal",
+      "description": "Whip up a high protein egg and black bean breakfast burrito in 25 minutes with 27g of protein per serving. Perfect for busy mornings and meal prep enthusiasts looking for a savory start. Save it for your next meal prep.",
+      "overlay": "25-Minute Breakfast Burritos",
+      "subline": "27g Protein Per Serving",
+      "alt_text": "Two rolled breakfast burritos sitting on a wooden cutting board with a small bowl of salsa."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Egg and Black Bean Breakfast Burrito - Easy Meal Prep",
+      "description": "Prep delicious high protein egg and black bean breakfast burritos ahead of time for quick mornings. Each serving delivers 27g of protein and comes together in 25 minutes. Save it for your next meal prep.",
+      "overlay": "Prep Ahead Breakfast Burritos",
+      "subline": "27g Protein",
+      "alt_text": "A stack of wrapped breakfast burritos ready for weekly meal prep in the refrigerator."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "High Protein Egg and Black Bean Breakfast Burrito - The Toasting Trick",
+      "description": "Learn how to make a high protein egg and black bean breakfast burrito with perfectly set eggs and toasted tortillas. This 25-minute recipe packs 27g of protein into every serving. Save it for your next meal prep.",
+      "overlay": "The Secret to Crispy Burritos",
+      "subline": "27g Protein",
+      "alt_text": "A close-up shot of a breakfast burrito being toasted in a skillet until golden brown."
+    }
+  ],
+  "video_script": {
+    "hook": "Make this high protein egg and black bean breakfast burrito with 27 grams of protein.",
+    "steps_short": [
+      "Warm the black beans in a saucepan until heated through.",
+      "Whisk the eggs and scramble them gently in butter over medium-low heat.",
+      "Warm the flour tortillas in a dry skillet until pliable.",
+      "Fill each tortilla with warm beans, fluffy eggs, and cheese.",
+      "Roll the burritos tightly and toast them in the skillet until golden."
+    ],
+    "outro": "Find the complete recipe details and measurements on our website."
+  },
+  "photo_queries": [
+    "breakfast burrito cut in half eggs black beans",
+    "toasted breakfast burrito on cutting board",
+    "high protein breakfast wrap meal prep"
+  ],
+  "must_match": [
+    "burrito",
+    "eggs",
+    "beans",
+    "breakfast"
+  ],
+  "board": "High Protein Breakfast",
+  "slug": "high-protein-egg-and-black-bean-breakfast-burrito",
+  "protein_g": 27,
+  "photos": [
+    {
+      "id": "u-A9_bxSSqYL0",
+      "width": 4480,
+      "height": 6720,
+      "alt": "a couple of burritos sitting on top of a table",
+      "photographer": "Tobias Rademacher",
+      "photographer_url": "https://unsplash.com/@tobbes_rd?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-couple-of-burritos-sitting-on-top-of-a-table-A9_bxSSqYL0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1683731516309-5283f65b4dd2?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OHx8YnJlYWtmYXN0JTIwYnVycml0byUyMGN1dCUyMGluJTIwaGFsZiUyMGVnZ3MlMjBibGFjayUyMGJlYW5zfGVufDF8MXx8fDE3OTU5ODg2MzZ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1683731516309-5283f65b4dd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OHx8YnJlYWtmYXN0JTIwYnVycml0byUyMGN1dCUyMGluJTIwaGFsZiUyMGVnZ3MlMjBibGFjayUyMGJlYW5zfGVufDF8MXx8fDE3OTU5ODg2MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/A9_bxSSqYL0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OHx8YnJlYWtmYXN0JTIwYnVycml0byUyMGN1dCUyMGluJTIwaGFsZiUyMGVnZ3MlMjBibGFjayUyMGJlYW5zfGVufDF8MXx8fDE3OTU5ODg2MzZ8MA",
+      "score": 6
+    },
+    {
+      "id": "u--GwxlG09pkg",
+      "width": 4000,
+      "height": 6000,
+      "alt": "A delicious burrito with meat and vegetables",
+      "photographer": "CALEBE SOUSA",
+      "photographer_url": "https://unsplash.com/@calebelima1101?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-delicious-burrito-with-meat-and-vegetables--GwxlG09pkg?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1762284513096-e411d20c1a4d?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBjdXQlMjBpbiUyMGhhbGYlMjBlZ2dzJTIwYmxhY2slMjBiZWFuc3xlbnwxfDF8fHwxNzk1OTg4NjM2fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1762284513096-e411d20c1a4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBjdXQlMjBpbiUyMGhhbGYlMjBlZ2dzJTIwYmxhY2slMjBiZWFuc3xlbnwxfDF8fHwxNzk1OTg4NjM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/-GwxlG09pkg/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBjdXQlMjBpbiUyMGhhbGYlMjBlZ2dzJTIwYmxhY2slMjBiZWFuc3xlbnwxfDF8fHwxNzk1OTg4NjM2fDA",
+      "score": 6
+    },
+    {
+      "id": "u-mkOpQDcFrx0",
+      "width": 3086,
+      "height": 4629,
+      "alt": "egg and vegetable dish on white ceramic plate brunch at La Cosecha — our last trip before quarantine",
+      "photographer": "Paul Hanaoka",
+      "photographer_url": "https://unsplash.com/@plhnk?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/egg-and-vegetable-dish-on-white-ceramic-plate-mkOpQDcFrx0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1585975754487-25489eabf36a?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBjdXQlMjBpbiUyMGhhbGYlMjBlZ2dzJTIwYmxhY2slMjBiZWFuc3xlbnwxfDF8fHwxNzk1OTg4NjM2fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1585975754487-25489eabf36a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBjdXQlMjBpbiUyMGhhbGYlMjBlZ2dzJTIwYmxhY2slMjBiZWFuc3xlbnwxfDF8fHwxNzk1OTg4NjM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/mkOpQDcFrx0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBjdXQlMjBpbiUyMGhhbGYlMjBlZ2dzJTIwYmxhY2slMjBiZWFuc3xlbnwxfDF8fHwxNzk1OTg4NjM2fDA",
+      "score": 6
+    },
+    {
+      "id": "u-404H5MkHMrw",
+      "width": 3376,
+      "height": 6000,
+      "alt": "a close up of a burrito on a plate",
+      "photographer": "Cosmin Ursea",
+      "photographer_url": "https://unsplash.com/@cosminursea?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-close-up-of-a-burrito-on-a-plate-404H5MkHMrw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1690194553068-ccabc9856884?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBjdXQlMjBpbiUyMGhhbGYlMjBlZ2dzJTIwYmxhY2slMjBiZWFuc3xlbnwxfDF8fHwxNzk1OTg4NjM2fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1690194553068-ccabc9856884?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBjdXQlMjBpbiUyMGhhbGYlMjBlZ2dzJTIwYmxhY2slMjBiZWFuc3xlbnwxfDF8fHwxNzk1OTg4NjM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/404H5MkHMrw/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBjdXQlMjBpbiUyMGhhbGYlMjBlZ2dzJTIwYmxhY2slMjBiZWFuc3xlbnwxfDF8fHwxNzk1OTg4NjM2fDA",
+      "score": 6
+    },
+    {
+      "id": "u-cAKpOtsl2Rw",
+      "width": 4000,
+      "height": 6000,
+      "alt": "A person holding a burrito in their hand",
+      "photographer": "Khanh Nguyen",
+      "photographer_url": "https://unsplash.com/@thejourneyofframes?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-person-holding-a-burrito-in-their-hand-cAKpOtsl2Rw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1740377015738-b0f49643d468?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBjdXQlMjBpbiUyMGhhbGYlMjBlZ2dzJTIwYmxhY2slMjBiZWFuc3xlbnwxfDF8fHwxNzk1OTg4NjM2fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1740377015738-b0f49643d468?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBjdXQlMjBpbiUyMGhhbGYlMjBlZ2dzJTIwYmxhY2slMjBiZWFuc3xlbnwxfDF8fHwxNzk1OTg4NjM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/cAKpOtsl2Rw/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fGJyZWFrZmFzdCUyMGJ1cnJpdG8lMjBjdXQlMjBpbiUyMGhhbGYlMjBlZ2dzJTIwYmxhY2slMjBiZWFuc3xlbnwxfDF8fHwxNzk1OTg4NjM2fDA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "fix",
+        "issues": [
+          "Missing salt or seasoning in the ingredient list and steps, resulting in bland eggs and beans.",
+          "The step to toast the assembled burritos in a skillet (Step 8) is performed after the cold/warm ingredients are wrapped, which may not provide enough sustained heat to melt 1/4 cup of cheddar cheese per burrito without burning the tortilla."
+        ],
+        "sources": [
+          {
+            "name": "Serious Eats - Make-Ahead Breakfast Burritos",
+            "url": "https://www.seriouseats.com/make-ahead-breakfast-burritos-recipe"
+          },
+          {
+            "name": "NYT Cooking - Black Bean and Egg Breakfast Burrito",
+            "url": "https://cooking.nytimes.com/"
+          }
+        ],
+        "grounded": false
+      },
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Make-Ahead Breakfast Burritos",
+            "url": "https://www.seriouseats.com/make-ahead-breakfast-burritos-recipe"
+          },
+          {
+            "name": "Budget Bytes - Black Bean and Cheese Breakfast Burritos",
+            "url": "https://www.budgetbytes.com/black-bean-avocado-breakfast-burritos/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-11-29"
+}

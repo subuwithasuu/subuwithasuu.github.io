@@ -1,0 +1,293 @@
+{
+  "title": "Blended Cottage Cheese Alfredo Pasta with Shrimp",
+  "description": "Creamy garlic Alfredo sauce made light with blended cottage cheese tossed with tender shrimp and fettuccine pasta.",
+  "cuisine": "Italian-American",
+  "category": "Dinner",
+  "servings": 4,
+  "protein_g_per_serving": 38,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "8",
+      "unit": "oz",
+      "item": "fettuccine pasta",
+      "metric": "225 g",
+      "note": "dry weight"
+    },
+    {
+      "qty": "1 1/2",
+      "unit": "cups",
+      "item": "low-fat cottage cheese",
+      "metric": "340 g",
+      "note": "smooth or small curd"
+    },
+    {
+      "qty": "1/3",
+      "unit": "cup",
+      "item": "parmesan cheese",
+      "metric": "35 g",
+      "note": "grated"
+    },
+    {
+      "qty": "2",
+      "unit": "cloves",
+      "item": "garlic",
+      "metric": "6 g",
+      "note": "minced"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "pasta water",
+      "metric": "120 ml",
+      "note": "reserved from boiling"
+    },
+    {
+      "qty": "1",
+      "unit": "lb",
+      "item": "large shrimp",
+      "metric": "454 g",
+      "note": "peeled and deveined"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "olive oil",
+      "metric": "15 ml",
+      "note": "divided"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "salt",
+      "metric": "3 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "1 g",
+      "note": "divided"
+    }
+  ],
+  "steps": [
+    "Bring a large pot of salted water to a boil over high heat. Add the fettuccine pasta and cook for 9 to 11 minutes until al dente, stirring occasionally. Reserve 1/2 cup (120 ml) of the pasta water before draining the pasta.",
+    "While the pasta boils, add the cottage cheese, grated parmesan cheese, minced garlic, half of the salt, and half of the black pepper to a high-speed blender. Blend on high for 60 seconds until completely smooth and creamy.",
+    "Heat a 12-inch skillet over medium-high heat with 1/2 tablespoon (8 ml) of olive oil for 1 minute. Add the peeled shrimp, remaining salt, and remaining black pepper. Cook for 2 to 3 minutes per side without crowding, flipping once, until the shrimp turn pink and opaque throughout (internal temperature reaches 145°F / 63°C). Remove the shrimp from the skillet and set aside on a plate.",
+    "Turn the heat off under the skillet (or reduce to very low). Add the drained fettuccine pasta, the blended cottage cheese Alfredo sauce, and the reserved pasta water directly to the warm skillet.",
+    "Toss the pasta continuously for 1 to 2 minutes off the direct heat, allowing the residual heat to gently warm the sauce without curdling it. Return the cooked shrimp to the skillet, toss to combine, and serve immediately while steaming hot."
+  ],
+  "tips": [
+    "Do not let the cottage cheese sauce come to a rolling boil over high heat, as high heat can cause dairy to curdle.",
+    "Use small-curd or whipped cottage cheese for the smoothest possible sauce texture in the blender."
+  ],
+  "storage": "Store leftovers in an airtight container in the refrigerator for up to 3 days. Reheat gently on the stovetop over low heat with a splash of water to loosen the sauce.",
+  "tools": [
+    "large pot",
+    "colander",
+    "blender",
+    "12-inch skillet",
+    "measuring cups and spoons"
+  ],
+  "keywords": [
+    "high protein cottage cheese alfredo pasta",
+    "shrimp alfredo meal prep",
+    "healthy shrimp pasta recipe",
+    "blended cottage cheese sauce",
+    "high protein dinner ideas",
+    "30 minute high protein meals"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Cottage Cheese Alfredo Pasta with Shrimp | 38g Protein",
+      "description": "Make high protein cottage cheese alfredo pasta with shrimp in just 25 minutes. Delivering 38g protein per serving, this creamy garlic pasta uses blended cottage cheese for a lighter, protein-packed sauce. Save it for your next meal prep.",
+      "overlay": "38g Protein Shrimp Alfredo Pasta",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "A bowl of creamy fettuccine Alfredo topped with tender pink shrimp and fresh parsley."
+    },
+    {
+      "hook_type": "speed",
+      "title": "25-Minute High Protein Cottage Cheese Alfredo Pasta with Shrimp",
+      "description": "Whip up a 25-minute high protein cottage cheese alfredo pasta with shrimp loaded with 38g protein. This quick weeknight dinner features a velvety blended cottage cheese sauce tossed with succulent shrimp and fettuccine. Save it for your next meal prep.",
+      "overlay": "25-Minute High Protein Shrimp Pasta",
+      "subline": "Quick Weeknight Dinner",
+      "alt_text": "Close-up of shrimp and creamy pasta in a skillet."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Cottage Cheese Alfredo Pasta with Shrimp for Dinner",
+      "description": "Achieve your macro goals with high protein cottage cheese alfredo pasta with shrimp, ready in 25 minutes. Each serving provides 38g protein using real cottage cheese whipped into a rich, creamy garlic sauce. Save it for your next meal prep.",
+      "overlay": "Creamy High Protein Shrimp Pasta",
+      "subline": "Macro Friendly Dinner",
+      "alt_text": "Plated cottage cheese alfredo pasta garnished with cracked black pepper."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "High Protein Cottage Cheese Alfredo Pasta with Shrimp Trick",
+      "description": "Learn how to make high protein cottage cheese alfredo pasta with shrimp by blending cottage cheese into a creamy sauce. This 25-minute meal delivers 38g protein per serving with zero heavy cream needed. Save it for your next meal prep.",
+      "overlay": "Blend Cottage Cheese for Alfredo",
+      "subline": "Secret Creamy Sauce",
+      "alt_text": "A blender filled with smooth white cottage cheese Alfredo sauce."
+    }
+  ],
+  "video_script": {
+    "hook": "Make this creamy shrimp alfredo with 38 grams of protein.",
+    "steps_short": [
+      "Boil the fettuccine pasta in salted water until al dente.",
+      "Blend the cottage cheese, parmesan, garlic, and seasonings until smooth.",
+      "Cook the shrimp in a hot skillet for 3 minutes per side.",
+      "Pour the blended sauce and pasta water into the skillet.",
+      "Toss the cooked pasta in the warm sauce until coated."
+    ],
+    "outro": "Find the full recipe on the website."
+  },
+  "photo_queries": [
+    "shrimp fettuccine alfredo pasta",
+    "creamy cottage cheese pasta bowl",
+    "garlic shrimp pasta dinner"
+  ],
+  "must_match": [
+    "shrimp",
+    "pasta",
+    "alfredo"
+  ],
+  "board": "30 Minute High Protein Meals",
+  "slug": "blended-cottage-cheese-alfredo-pasta-with-shrimp",
+  "protein_g": 38,
+  "photos": [
+    {
+      "id": "u-WGY9XvzMQ5s",
+      "width": 4000,
+      "height": 6000,
+      "alt": "a plate of pasta with shrimp and parsley",
+      "photographer": "Ellie Ellien",
+      "photographer_url": "https://unsplash.com/@ellienelie?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-plate-of-pasta-with-shrimp-and-parsley-WGY9XvzMQ5s?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1677681483419-e18aa1376db7?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8c2hyaW1wJTIwZmV0dHVjY2luZSUyMGFsZnJlZG8lMjBwYXN0YXxlbnwxfDF8fHwxNzk1OTg4NzA4fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1677681483419-e18aa1376db7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8c2hyaW1wJTIwZmV0dHVjY2luZSUyMGFsZnJlZG8lMjBwYXN0YXxlbnwxfDF8fHwxNzk1OTg4NzA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/WGY9XvzMQ5s/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8c2hyaW1wJTIwZmV0dHVjY2luZSUyMGFsZnJlZG8lMjBwYXN0YXxlbnwxfDF8fHwxNzk1OTg4NzA4fDA",
+      "score": 11
+    },
+    {
+      "id": "u-pNh64ChvSxI",
+      "width": 4000,
+      "height": 6000,
+      "alt": "a plate of pasta with shrimp and broccoli",
+      "photographer": "Ellie Ellien",
+      "photographer_url": "https://unsplash.com/@ellienelie?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-plate-of-pasta-with-shrimp-and-broccoli-pNh64ChvSxI?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1677681487902-ab0476cc8564?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8c2hyaW1wJTIwZmV0dHVjY2luZSUyMGFsZnJlZG8lMjBwYXN0YXxlbnwxfDF8fHwxNzk1OTg4NzA4fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1677681487902-ab0476cc8564?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8c2hyaW1wJTIwZmV0dHVjY2luZSUyMGFsZnJlZG8lMjBwYXN0YXxlbnwxfDF8fHwxNzk1OTg4NzA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/pNh64ChvSxI/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8c2hyaW1wJTIwZmV0dHVjY2luZSUyMGFsZnJlZG8lMjBwYXN0YXxlbnwxfDF8fHwxNzk1OTg4NzA4fDA",
+      "score": 11
+    },
+    {
+      "id": "u-BpUJthGD9Us",
+      "width": 4163,
+      "height": 5551,
+      "alt": "a white plate topped with pasta and greens SHRIMP ROSE CREAM PASTA",
+      "photographer": "COSMOH",
+      "photographer_url": "https://unsplash.com/@cosmoh?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-white-plate-topped-with-pasta-and-greens-BpUJthGD9Us?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1642555198500-52314d081026?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8c2hyaW1wJTIwZmV0dHVjY2luZSUyMGFsZnJlZG8lMjBwYXN0YXxlbnwxfDF8fHwxNzk1OTg4NzA4fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1642555198500-52314d081026?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8c2hyaW1wJTIwZmV0dHVjY2luZSUyMGFsZnJlZG8lMjBwYXN0YXxlbnwxfDF8fHwxNzk1OTg4NzA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/BpUJthGD9Us/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8c2hyaW1wJTIwZmV0dHVjY2luZSUyMGFsZnJlZG8lMjBwYXN0YXxlbnwxfDF8fHwxNzk1OTg4NzA4fDA",
+      "score": 11
+    },
+    {
+      "id": "u-_9z0iErDrdk",
+      "width": 3771,
+      "height": 5671,
+      "alt": "shrimp pasta and half-filled wine glass",
+      "photographer": "karelys Ruiz",
+      "photographer_url": "https://unsplash.com/@karelysruiz?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/shrimp-pasta-and-half-filled-wine-glass-_9z0iErDrdk?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1567068630170-d83de37e7c5e?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fHNocmltcCUyMGZldHR1Y2NpbmUlMjBhbGZyZWRvJTIwcGFzdGF8ZW58MXwxfHx8MTc5NTk4ODcwOHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1567068630170-d83de37e7c5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fHNocmltcCUyMGZldHR1Y2NpbmUlMjBhbGZyZWRvJTIwcGFzdGF8ZW58MXwxfHx8MTc5NTk4ODcwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/_9z0iErDrdk/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fHNocmltcCUyMGZldHR1Y2NpbmUlMjBhbGZyZWRvJTIwcGFzdGF8ZW58MXwxfHx8MTc5NTk4ODcwOHww",
+      "score": 11
+    },
+    {
+      "id": "u-nCHzHaJandM",
+      "width": 4000,
+      "height": 6000,
+      "alt": "a bowl of pasta with shrimp and tomato sauce",
+      "photographer": "Kateryna T",
+      "photographer_url": "https://unsplash.com/@katerryna?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-pasta-with-shrimp-and-tomato-sauce-nCHzHaJandM?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1635475556713-8d3ff880d9ba?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fHNocmltcCUyMGZldHR1Y2NpbmUlMjBhbGZyZWRvJTIwcGFzdGF8ZW58MXwxfHx8MTc5NTk4ODcwOHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1635475556713-8d3ff880d9ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fHNocmltcCUyMGZldHR1Y2NpbmUlMjBhbGZyZWRvJTIwcGFzdGF8ZW58MXwxfHx8MTc5NTk4ODcwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/nCHzHaJandM/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fHNocmltcCUyMGZldHR1Y2NpbmUlMjBhbGZyZWRvJTIwcGFzdGF8ZW58MXwxfHx8MTc5NTk4ODcwOHww",
+      "score": 11
+    },
+    {
+      "id": "u-cxW0FwCbXII",
+      "width": 4000,
+      "height": 6000,
+      "alt": "Someone is eating pasta with shrimp",
+      "photographer": "Benjamin Jauregui",
+      "photographer_url": "https://unsplash.com/@maplelabmx?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/someone-is-eating-pasta-with-shrimp-cxW0FwCbXII?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1749169422616-e46c0e98978e?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fHNocmltcCUyMGZldHR1Y2NpbmUlMjBhbGZyZWRvJTIwcGFzdGF8ZW58MXwxfHx8MTc5NTk4ODcwOHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1749169422616-e46c0e98978e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fHNocmltcCUyMGZldHR1Y2NpbmUlMjBhbGZyZWRvJTIwcGFzdGF8ZW58MXwxfHx8MTc5NTk4ODcwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/cxW0FwCbXII/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fHNocmltcCUyMGZldHR1Y2NpbmUlMjBhbGZyZWRvJTIwcGFzdGF8ZW58MXwxfHx8MTc5NTk4ODcwOHww",
+      "score": 11
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "fix",
+        "issues": [
+          "Pasta water amount (1/4 cup) is insufficient to thin out and emulsify 1.5 cups of cottage cheese into a smooth Alfredo sauce; standard recipes use 1/2 to 3/4 cup.",
+          "Heating the blended cottage cheese directly over low heat in a shrimp skillet can cause it to curdle or separate; blending it with hot pasta water or tossing it off-heat with the hot pasta is safer for a silky texture."
+        ],
+        "sources": [
+          {
+            "name": "EatingWell - Healthy Shrimp Alfredo with Cottage Cheese",
+            "url": "https://www.eatingwell.com/"
+          },
+          {
+            "name": "Two Peas & Their Pod - Cottage Cheese Alfredo",
+            "url": "https://www.twopeasandtheirpod.com/"
+          }
+        ],
+        "grounded": false
+      },
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "EatingWell - Blended Cottage Cheese Alfredo",
+            "url": "https://www.eatingwell.com/"
+          },
+          {
+            "name": "Delish - Cottage Cheese Alfredo",
+            "url": "https://www.delish.com/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-11-29"
+}

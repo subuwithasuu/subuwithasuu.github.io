@@ -1,0 +1,279 @@
+{
+  "title": "One-Skillet Honey Soy Chicken Thighs with Steamed Edamame",
+  "description": "Make One-Skillet Honey Soy Chicken Thighs with Steamed Edamame for a high-protein dinner that comes together fast. Juicy chicken thighs simmer in a savory glaze alongside vibrant green edamame. Save it for your next meal prep.",
+  "cuisine": "Asian-Inspired",
+  "category": "Dinner",
+  "servings": 4,
+  "protein_g_per_serving": 38,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "1 1/2",
+      "unit": "lbs",
+      "item": "boneless skinless chicken thighs",
+      "metric": "680 g",
+      "note": "trimmed of excess fat"
+    },
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "shelled edamame",
+      "metric": "300 g",
+      "note": "thawed if frozen"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "low-sodium soy sauce",
+      "metric": "60 ml",
+      "note": ""
+    },
+    {
+      "qty": "3",
+      "unit": "tbsp",
+      "item": "honey",
+      "metric": "60 g",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "rice vinegar",
+      "metric": "15 ml",
+      "note": ""
+    },
+    {
+      "qty": "2",
+      "unit": "cloves",
+      "item": "garlic",
+      "metric": "6 g",
+      "note": "minced"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "fresh ginger",
+      "metric": "5 g",
+      "note": "minced"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "olive oil",
+      "metric": "15 ml",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "cornstarch",
+      "metric": "3 g",
+      "note": "mixed with 1 tbsp water"
+    }
+  ],
+  "steps": [
+    "Whisk together the soy sauce, honey, rice vinegar, minced garlic, minced ginger, and cornstarch slurry in a small bowl until smooth.",
+    "Heat the olive oil in a large skillet over medium-high heat for 2 minutes until shimmering.",
+    "Add the chicken thighs in a single layer and sear for 5 minutes without moving them until golden brown on the bottom.",
+    "Flip the chicken thighs and cook for another 3 minutes until browned on the second side.",
+    "Pour the honey soy sauce mixture directly into the skillet around the chicken.",
+    "Reduce the heat to medium-low, cover the skillet, and simmer for 5 minutes until the chicken reaches an internal temperature of 165°F (74°C) and the sauce thickens into a glossy glaze.",
+    "Toss the shelled edamame into the skillet around the chicken, cover, and steam for 2 to 3 minutes until heated through and bright green."
+  ],
+  "tips": [
+    "Use chicken breasts if preferred, but reduce cooking time slightly to avoid drying out.",
+    "Store leftovers in an airtight container in the refrigerator for up to 4 days.",
+    "Serve over brown rice, quinoa, or cauliflower rice to soak up the extra sauce."
+  ],
+  "storage": "Store in an airtight container in the refrigerator for up to 4 days.",
+  "tools": [
+    "12-inch skillet with lid",
+    "measuring cups and spoons",
+    "small mixing bowl",
+    "whisk",
+    "instant-read meat thermometer"
+  ],
+  "keywords": [
+    "high protein chicken dinner",
+    "honey soy chicken thighs",
+    "one skillet chicken recipe",
+    "edamame chicken recipe",
+    "high protein meal prep",
+    "easy chicken thighs",
+    "macro friendly dinner"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "38g Protein Honey Soy Chicken Thighs with Edamame",
+      "description": "Get 38g of protein in just 25 minutes with these One-Skillet Honey Soy Chicken Thighs with Steamed Edamame. Juicy chicken and tender green edamame are coated in a savory-sweet glaze. Save it for your next meal prep.",
+      "overlay": "38g Protein Honey Soy Chicken",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "Glazed chicken thighs and green edamame in a skillet."
+    },
+    {
+      "hook_type": "speed",
+      "title": "25-Minute Honey Soy Chicken Thighs and Edamame",
+      "description": "Make these One-Skillet Honey Soy Chicken Thighs with Steamed Edamame in only 25 minutes for a 38g protein dinner. Every bite is packed with sweet and savory flavor from a simple glaze. Save it for your next meal prep.",
+      "overlay": "25-Minute High Protein Dinner",
+      "subline": "One Skillet Meal",
+      "alt_text": "Close up of glossy glazed chicken thighs with edamame."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Meal Prep: Honey Soy Chicken and Edamame",
+      "description": "Master this One-Skillet Honey Soy Chicken Thighs with Steamed Edamame recipe for easy high-protein meal prep. Delivering 38g of protein per serving, it cooks entirely in one pan in 25 minutes. Save it for your next meal prep.",
+      "overlay": "Easy High Protein Meal Prep",
+      "subline": "38g Protein Per Serving",
+      "alt_text": "Skillet filled with cooked chicken thighs and bright green edamame."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "The One-Skillet Method for Honey Soy Chicken Thighs",
+      "description": "Learn how to make One-Skillet Honey Soy Chicken Thighs with Steamed Edamame in 25 minutes. This quick dinner delivers 38g of protein using simple pantry sauces and fresh edamame. Save it for your next meal prep.",
+      "overlay": "The 25-Minute One-Pan Method",
+      "subline": "38g Protein Dinner",
+      "alt_text": "Overhead view of chicken thighs and edamame in a cast iron skillet."
+    }
+  ],
+  "video_script": {
+    "hook": "Make these honey soy chicken thighs with 38 grams of protein.",
+    "steps_short": [
+      "Whisk together the soy sauce, honey, rice vinegar, and aromatics.",
+      "Sear the chicken thighs in a hot skillet for five minutes per side.",
+      "Pour in the glaze and simmer until the chicken reaches 165°F (74°C).",
+      "Add the edamame and steam until hot and bright green."
+    ],
+    "outro": "Get the full recipe on the website."
+  },
+  "photo_queries": [
+    "honey soy chicken thighs with edamame in skillet",
+    "glazed chicken thighs in pan",
+    "high protein chicken dinner"
+  ],
+  "must_match": [
+    "chicken",
+    "edamame",
+    "skillet",
+    "dinner"
+  ],
+  "board": "Budget High Protein Meals",
+  "slug": "one-skillet-honey-soy-chicken-thighs-with-steamed-edamame",
+  "protein_g": 38,
+  "photos": [
+    {
+      "id": "u-tBUgcNRubXA",
+      "width": 5304,
+      "height": 7952,
+      "alt": "Roasted chicken drumsticks in a glass baking dish",
+      "photographer": "Phil Hearing",
+      "photographer_url": "https://unsplash.com/@philhearing?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/roasted-chicken-drumsticks-in-a-glass-baking-dish-tBUgcNRubXA?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1764756995069-4a0b5f31d792?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Z2xhemVkJTIwY2hpY2tlbiUyMHRoaWdocyUyMGluJTIwcGFufGVufDF8MXx8fDE3OTU5ODg1NjV8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1764756995069-4a0b5f31d792?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Z2xhemVkJTIwY2hpY2tlbiUyMHRoaWdocyUyMGluJTIwcGFufGVufDF8MXx8fDE3OTU5ODg1NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/tBUgcNRubXA/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Z2xhemVkJTIwY2hpY2tlbiUyMHRoaWdocyUyMGluJTIwcGFufGVufDF8MXx8fDE3OTU5ODg1NjV8MA",
+      "score": 6
+    },
+    {
+      "id": "u-orgDZeGJ4bw",
+      "width": 4000,
+      "height": 6000,
+      "alt": "a piece of meat on a grill Grilled chicken on bbq",
+      "photographer": "Brian Wegman 🎃",
+      "photographer_url": "https://unsplash.com/@trytoscareme?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-piece-of-meat-on-a-grill-orgDZeGJ4bw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1657048465421-087063313187?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8Z2xhemVkJTIwY2hpY2tlbiUyMHRoaWdocyUyMGluJTIwcGFufGVufDF8MXx8fDE3OTU5ODg1NjV8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1657048465421-087063313187?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8Z2xhemVkJTIwY2hpY2tlbiUyMHRoaWdocyUyMGluJTIwcGFufGVufDF8MXx8fDE3OTU5ODg1NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/orgDZeGJ4bw/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8Z2xhemVkJTIwY2hpY2tlbiUyMHRoaWdocyUyMGluJTIwcGFufGVufDF8MXx8fDE3OTU5ODg1NjV8MA",
+      "score": 6
+    },
+    {
+      "id": "u-TLOHHQ3tjCM",
+      "width": 4878,
+      "height": 7314,
+      "alt": "roasted chicken on bowl",
+      "photographer": "Naitian（Tony） Wang",
+      "photographer_url": "https://unsplash.com/@tonywang7?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/roasted-chicken-on-bowl-TLOHHQ3tjCM?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1572265045111-69a78b458fa6?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8Z2xhemVkJTIwY2hpY2tlbiUyMHRoaWdocyUyMGluJTIwcGFufGVufDF8MXx8fDE3OTU5ODg1NjV8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1572265045111-69a78b458fa6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8Z2xhemVkJTIwY2hpY2tlbiUyMHRoaWdocyUyMGluJTIwcGFufGVufDF8MXx8fDE3OTU5ODg1NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/TLOHHQ3tjCM/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8Z2xhemVkJTIwY2hpY2tlbiUyMHRoaWdocyUyMGluJTIwcGFufGVufDF8MXx8fDE3OTU5ODg1NjV8MA",
+      "score": 6
+    },
+    {
+      "id": "u-yW9kmhPFjTE",
+      "width": 3024,
+      "height": 4032,
+      "alt": "Chicken pieces grilling on a barbecue Summer outdoor grilling chicken legs juicy and delicious",
+      "photographer": "Sheik Mohaideen",
+      "photographer_url": "https://unsplash.com/@shapesift?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/chicken-pieces-grilling-on-a-barbecue-yW9kmhPFjTE?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1753988059147-519073e45402?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGdsYXplZCUyMGNoaWNrZW4lMjB0aGlnaHMlMjBpbiUyMHBhbnxlbnwxfDF8fHwxNzk1OTg4NTY1fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1753988059147-519073e45402?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGdsYXplZCUyMGNoaWNrZW4lMjB0aGlnaHMlMjBpbiUyMHBhbnxlbnwxfDF8fHwxNzk1OTg4NTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/yW9kmhPFjTE/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGdsYXplZCUyMGNoaWNrZW4lMjB0aGlnaHMlMjBpbiUyMHBhbnxlbnwxfDF8fHwxNzk1OTg4NTY1fDA",
+      "score": 6
+    },
+    {
+      "id": "u-O8OZsmNWSsg",
+      "width": 3024,
+      "height": 4032,
+      "alt": "frying pan of chicken",
+      "photographer": "Faris Mohammed",
+      "photographer_url": "https://unsplash.com/@pkmfaris?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/frying-pan-of-chicken-O8OZsmNWSsg?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1577110633798-8d4439305952?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fGdsYXplZCUyMGNoaWNrZW4lMjB0aGlnaHMlMjBpbiUyMHBhbnxlbnwxfDF8fHwxNzk1OTg4NTY1fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1577110633798-8d4439305952?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fGdsYXplZCUyMGNoaWNrZW4lMjB0aGlnaHMlMjBpbiUyMHBhbnxlbnwxfDF8fHwxNzk1OTg4NTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/O8OZsmNWSsg/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fGdsYXplZCUyMGNoaWNrZW4lMjB0aGlnaHMlMjBpbiUyMHBhbnxlbnwxfDF8fHwxNzk1OTg4NTY1fDA",
+      "score": 6
+    },
+    {
+      "id": "u-w5YL9XQSob4",
+      "width": 2948,
+      "height": 3931,
+      "alt": "dish on white ceramic bowl Lunch or maybe dinner? An imperfectly set table with utensils matching the food. ",
+      "photographer": "Hristina Šatalova",
+      "photographer_url": "https://unsplash.com/@hristinash?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/dish-on-white-ceramic-bowl-w5YL9XQSob4?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1570971759545-b1227d378e59?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGhpZ2glMjBwcm90ZWluJTIwY2hpY2tlbiUyMGRpbm5lcnxlbnwxfDF8fHwxNzk1OTg4NTY1fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1570971759545-b1227d378e59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGhpZ2glMjBwcm90ZWluJTIwY2hpY2tlbiUyMGRpbm5lcnxlbnwxfDF8fHwxNzk1OTg4NTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/w5YL9XQSob4/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGhpZ2glMjBwcm90ZWluJTIwY2hpY2tlbiUyMGRpbm5lcnxlbnwxfDF8fHwxNzk1OTg4NTY1fDA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "RecipeTin Eats - Honey Garlic Chicken",
+            "url": "https://www.recipetineats.com/honey-garlic-chicken-breasts-thighs/"
+          },
+          {
+            "name": "Serious Eats - Easy Glazed Soy-Ginger Chicken Thighs",
+            "url": "https://www.seriouseats.com/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-11-29"
+}
