@@ -544,7 +544,7 @@
     {
       "slot": "2026-11-28#07",
       "due": "2026-11-28T23:28:16+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "honey-garlic-glazed-chicken-thighs",
         "board": "High Protein Chicken Recipes",
@@ -554,7 +554,10 @@
         "layout": "split",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-28-07",
+      "posted_at": "2026-11-29T00:01:33.503848+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-11-28#08",
