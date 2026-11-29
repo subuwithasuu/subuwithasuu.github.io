@@ -900,5 +900,27 @@
     "category": "Lunch",
     "protein_g": 22,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-11-29-00",
+    "via": "rss",
+    "slot": "2026-11-29#00",
+    "slug": "high-protein-chicken-teriyaki-stir-fry",
+    "kind": "image",
+    "variant": 2,
+    "board": "30 Minute High Protein Meals",
+    "title": "High-Protein Chicken Teriyaki Stir-Fry for Meal Prep",
+    "description": "Master this High-Protein Chicken Teriyaki Stir-Fry for an easy dinner that delivers 38g of protein in only 25 minutes. Satisfying, savory, and quick to put together on a busy weeknight. Save it for your next meal prep.",
+    "alt_text": "Close-up of glazed chicken teriyaki pieces with sesame seeds.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-chicken-teriyaki-stir-fry/?pin=2026-11-29-00",
+    "image": "pins/2026-11-29-00.jpg",
+    "posted_at": "2026-11-29T13:01:28.382546+00:00",
+    "hook_type": "outcome",
+    "overlay": "Easy High-Protein Chicken Dinner",
+    "layout": "band",
+    "palette": 0,
+    "category": "Dinner",
+    "protein_g": 38,
+    "total_minutes": 25
   }
 ]
