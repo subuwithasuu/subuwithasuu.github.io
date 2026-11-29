@@ -966,5 +966,27 @@
     "category": "Breakfast",
     "protein_g": 22,
     "total_minutes": 10
+  },
+  {
+    "pin_id": "2026-11-29-03",
+    "via": "rss",
+    "slot": "2026-11-29#03",
+    "slug": "no-bake-peanut-butter-oatmeal-protein-balls",
+    "kind": "image",
+    "variant": 1,
+    "board": "High Protein Snacks",
+    "title": "15-Minute Peanut Butter Oatmeal Protein Balls",
+    "description": "Make 15-minute peanut butter oatmeal protein balls for your post-workout snack. Simple ingredients stirred together in one bowl with 18g protein per serving. Save it for your next meal prep.",
+    "alt_text": "Close-up of no-bake peanut butter oat protein balls stacked in a glass storage container.",
+    "link": "https://easyproteinkitchen.online/recipes/no-bake-peanut-butter-oatmeal-protein-balls/?pin=2026-11-29-03",
+    "image": "pins/2026-11-29-03.jpg",
+    "posted_at": "2026-11-29T18:01:26.815822+00:00",
+    "hook_type": "speed",
+    "overlay": "15-Minute High-Protein Snack Bites",
+    "layout": "band",
+    "palette": 4,
+    "category": "Snack",
+    "protein_g": 18,
+    "total_minutes": 15
   }
 ]
