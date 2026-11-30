@@ -814,7 +814,7 @@
     {
       "slot": "2026-11-30#01",
       "due": "2026-11-30T13:23:38+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "one-pan-honey-mustard-salmon-and-asparagus-quick-dinner",
         "board": "High Protein Dinners",
@@ -824,12 +824,15 @@
         "layout": "split",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-30-01",
+      "posted_at": "2026-11-30T14:01:36.981129+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-11-30#02",
       "due": "2026-11-30T13:45:26+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-peanut-butter-banana-overnight-oats-30g-protein",
         "board": "High Protein Breakfast",
@@ -839,7 +842,10 @@
         "layout": "band",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-30-02",
+      "posted_at": "2026-11-30T14:01:39.387779+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-11-30#03",
