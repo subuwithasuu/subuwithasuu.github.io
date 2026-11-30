@@ -724,7 +724,7 @@
     {
       "slot": "2026-11-29#06",
       "due": "2026-11-29T23:06:03+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "lean-ground-beef-and-quinoa-power-bowls",
         "board": "High Protein Meal Prep",
@@ -734,7 +734,10 @@
         "layout": "band",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-29-06",
+      "posted_at": "2026-11-30T00:01:30.828218+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-11-29#07",

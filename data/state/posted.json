@@ -1032,5 +1032,27 @@
     "category": "Dinner",
     "protein_g": 34,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-11-29-06",
+    "via": "rss",
+    "slot": "2026-11-29#06",
+    "slug": "lean-ground-beef-and-quinoa-power-bowls",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Meal Prep",
+    "title": "Prep Once, Eat High-Protein All Week",
+    "description": "Simplify your nutrition with these Ground Beef and Quinoa Power Bowls. One batch makes four high-protein servings that stay fresh in the fridge for days. Save it for your next meal prep.",
+    "alt_text": "A stack of four glass meal prep containers showing layers of quinoa and beef.",
+    "link": "https://easyproteinkitchen.online/recipes/lean-ground-beef-and-quinoa-power-bowls/?pin=2026-11-29-06",
+    "image": "pins/2026-11-29-06.jpg",
+    "posted_at": "2026-11-30T00:01:30.828218+00:00",
+    "hook_type": "outcome",
+    "overlay": "Prep Once, Eat All Week",
+    "layout": "band",
+    "palette": 0,
+    "category": "Dinner | Lunch",
+    "protein_g": 34,
+    "total_minutes": 30
   }
 ]
