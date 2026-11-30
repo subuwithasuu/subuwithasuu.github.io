@@ -796,7 +796,7 @@
     {
       "slot": "2026-11-30#00",
       "due": "2026-11-30T12:27:12+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-crispy-peanut-tofu-and-edamame-stir-fry",
         "board": "High Protein Vegetarian",
@@ -806,7 +806,10 @@
         "layout": "band",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-30-00",
+      "posted_at": "2026-11-30T13:01:35.983913+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-11-30#01",

@@ -1120,5 +1120,27 @@
     "category": "Dinner",
     "protein_g": 35,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-11-30-00",
+    "via": "rss",
+    "slot": "2026-11-30#00",
+    "slug": "high-protein-crispy-peanut-tofu-and-edamame-stir-fry",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Vegetarian",
+    "title": "Crispy Peanut Tofu and Edamame Stir-Fry (26g Protein)",
+    "description": "This Crispy Peanut Tofu and Edamame Stir-Fry packs 26g of plant-based protein per serving in a creamy garlic-ginger peanut sauce. Crisp tofu and tender edamame make this high-protein vegetarian dinner quick and satisfying. Save it for your next meal prep.",
+    "alt_text": "Crispy browned tofu cubes and green edamame stir-fried with broccoli and red pepper in a rich peanut sauce.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-crispy-peanut-tofu-and-edamame-stir-fry/?pin=2026-11-30-00",
+    "image": "pins/2026-11-30-00.jpg",
+    "posted_at": "2026-11-30T13:01:35.983913+00:00",
+    "hook_type": "number",
+    "overlay": "26g Protein Peanut Tofu Stir-Fry",
+    "layout": "band",
+    "palette": 0,
+    "category": "Dinner",
+    "protein_g": 26,
+    "total_minutes": 30
   }
 ]
