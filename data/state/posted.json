@@ -1186,5 +1186,27 @@
     "category": "Breakfast",
     "protein_g": 25,
     "total_minutes": 10
+  },
+  {
+    "pin_id": "2026-11-30-03",
+    "via": "rss",
+    "slot": "2026-11-30#03",
+    "slug": "high-protein-peanut-butter-protein-balls",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Snacks",
+    "title": "High-Protein Peanut Butter Protein Balls (11g Protein)",
+    "description": "Fuel your day with high-protein peanut butter protein balls made with simple pantry ingredients in just 10 minutes. Packed with 11g of protein per serving, these no-bake snacks are ideal for quick energy. Save it for your next meal prep.",
+    "alt_text": "A close-up shot of rolled peanut butter protein balls on parchment paper sprinkled with chocolate chips.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-peanut-butter-protein-balls/?pin=2026-11-30-03",
+    "image": "pins/2026-11-30-03.jpg",
+    "posted_at": "2026-11-30T17:01:44.413760+00:00",
+    "hook_type": "number",
+    "overlay": "11g Protein Peanut Butter Balls",
+    "layout": "split",
+    "palette": 1,
+    "category": "Snack",
+    "protein_g": 11,
+    "total_minutes": 10
   }
 ]
