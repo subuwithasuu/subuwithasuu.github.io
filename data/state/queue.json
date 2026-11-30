@@ -778,7 +778,7 @@
     {
       "slot": "2026-11-29#09",
       "due": "2026-11-30T02:13:02+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "air-fryer-crispy-chicken-breast-nuggets",
         "board": "High Protein Chicken Recipes",
@@ -788,7 +788,10 @@
         "layout": "band",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-29-09",
+      "posted_at": "2026-11-30T03:01:29.218559+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-11-30#00",

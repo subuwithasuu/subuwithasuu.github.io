@@ -1098,5 +1098,27 @@
     "category": "Snack",
     "protein_g": 30,
     "total_minutes": 10
+  },
+  {
+    "pin_id": "2026-11-29-09",
+    "via": "rss",
+    "slot": "2026-11-29#09",
+    "slug": "air-fryer-crispy-chicken-breast-nuggets",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Chicken Recipes",
+    "title": "Air Fryer Crispy Chicken Breast Nuggets for Meal Prep",
+    "description": "Prepare wholesome air fryer crispy chicken breast nuggets yielding 35g of protein and ready in 25 minutes. They reheat wonderfully for quick weekday lunches and dinners. Save it for your next meal prep.",
+    "alt_text": "A batch of homemade chicken nuggets arranged neatly on a plate.",
+    "link": "https://easyproteinkitchen.online/recipes/air-fryer-crispy-chicken-breast-nuggets/?pin=2026-11-29-09",
+    "image": "pins/2026-11-29-09.jpg",
+    "posted_at": "2026-11-30T03:01:29.218559+00:00",
+    "hook_type": "outcome",
+    "overlay": "Make High-Protein Chicken Nuggets",
+    "layout": "band",
+    "palette": 4,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 25
   }
 ]
