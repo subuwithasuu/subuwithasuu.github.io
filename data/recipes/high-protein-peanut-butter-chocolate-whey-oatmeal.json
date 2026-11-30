@@ -1,0 +1,268 @@
+{
+  "title": "High-Protein Peanut Butter Chocolate Whey Oatmeal",
+  "description": "Rich peanut butter chocolate whey oatmeal delivers 32g of protein per serving in just 10 minutes. This easy breakfast warms you up and fits right into your high-protein meal prep routine. Save it for your next meal prep.",
+  "cuisine": "American",
+  "category": "Breakfast",
+  "servings": 4,
+  "protein_g_per_serving": 32,
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "total_minutes": 15,
+  "ingredients": [
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "rolled oats",
+      "metric": "160 g",
+      "note": "standard whole grain"
+    },
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "skim milk",
+      "metric": "480 ml",
+      "note": "or dairy-free milk"
+    },
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "water",
+      "metric": "480 ml",
+      "note": "for cooking oats"
+    },
+    {
+      "qty": "4",
+      "unit": "scoops",
+      "item": "chocolate whey protein powder",
+      "metric": "120 g",
+      "note": "divided"
+    },
+    {
+      "qty": "4",
+      "unit": "tbsp",
+      "item": "natural peanut butter",
+      "metric": "64 g",
+      "note": "smooth or crunchy"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "unsweetened cocoa powder",
+      "metric": "10 g",
+      "note": "for extra chocolate flavor"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "salt",
+      "metric": "3 g",
+      "note": "to balance flavors"
+    }
+  ],
+  "steps": [
+    "Combine rolled oats, skim milk, water, cocoa powder, and salt in a large saucepan over medium-high heat. Bring the mixture to a gentle boil, stirring frequently, about 3 to 4 minutes.",
+    "Reduce the heat to low and simmer for 5 to 6 minutes, stirring often, until the oats absorb the liquid and thicken to a creamy consistency.",
+    "Remove the saucepan from the heat and let it cool slightly for 2 minutes so the whey powder does not clump.",
+    "Stir in the chocolate whey protein powder until completely smooth and incorporated.",
+    "Divide the oatmeal evenly into 4 bowls, swirl 1 tablespoon of peanut butter into each bowl, and serve hot."
+  ],
+  "tips": [
+    "Let the oatmeal cool slightly off the heat before stirring in the whey powder to prevent a grainy texture.",
+    "Store portions in airtight meal prep containers in the refrigerator for up to 4 days.",
+    "Reheat in the microwave with a splash of milk to restore creamy consistency."
+  ],
+  "storage": "Keeps well in airtight containers in the refrigerator for up to 4 days.",
+  "tools": [
+    "large saucepan",
+    "measuring cups",
+    "measuring spoons",
+    "wooden spoon",
+    "meal prep containers"
+  ],
+  "keywords": [
+    "high protein oatmeal recipe",
+    "peanut butter chocolate protein oats",
+    "protein powder oatmeal breakfast",
+    "high protein meal prep breakfast",
+    "chocolate whey oats",
+    "healthy protein oatmeal"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High-Protein Peanut Butter Chocolate Whey Oatmeal | 32g Protein",
+      "description": "High-protein peanut butter chocolate whey oatmeal provides 32g of protein and is ready in just 15 minutes. This satisfying breakfast keeps you full and fueled for your morning workout. Save it for your next meal prep.",
+      "overlay": "32g Protein Peanut Butter Chocolate Oats",
+      "subline": "Ready in 15 Minutes",
+      "alt_text": "Bowl of thick chocolate oatmeal topped with a swirl of creamy peanut butter."
+    },
+    {
+      "hook_type": "speed",
+      "title": "15-Minute High-Protein Peanut Butter Chocolate Whey Oatmeal",
+      "description": "15-minute high-protein peanut butter chocolate whey oatmeal delivers 32g of protein using simple pantry staples. Whip up a batch of creamy chocolate oats for an effortless morning meal. Save it for your next meal prep.",
+      "overlay": "15-Minute Protein Oatmeal Breakfast",
+      "subline": "32g Protein Per Serving",
+      "alt_text": "Warm chocolate protein oats in a bowl with peanut butter drizzle."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High-Protein Peanut Butter Chocolate Whey Oatmeal for Meal Prep",
+      "description": "High-protein peanut butter chocolate whey oatmeal makes breakfast meal prep easy with 32g of protein per serving. Enjoy a rich chocolate and peanut butter bowl that tastes like dessert. Save it for your next meal prep.",
+      "overlay": "Prep Once: High-Protein Chocolate Oats",
+      "subline": "Meal Prep Friendly",
+      "alt_text": "Portioned meal prep containers filled with chocolate peanut butter oatmeal."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Pantry High-Protein Peanut Butter Chocolate Whey Oatmeal",
+      "description": "Pantry-friendly high-protein peanut butter chocolate whey oatmeal combines oats, peanut butter, and protein powder for 32g of protein. This budget-friendly breakfast takes only 15 minutes to cook. Save it for your next meal prep.",
+      "overlay": "Pantry Staples High-Protein Breakfast",
+      "subline": "Budget Friendly Prep",
+      "alt_text": "Overhead shot of oats, cocoa powder, and peanut butter next to a bowl of protein oatmeal."
+    }
+  ],
+  "video_script": {
+    "hook": "Make this 32 gram protein peanut butter chocolate oatmeal in 15 minutes.",
+    "steps_short": [
+      "Simmer oats, milk, water, cocoa powder, and salt in a saucepan.",
+      "Stir frequently until the mixture thickens and absorbs the liquid.",
+      "Remove from heat and stir in the chocolate whey protein powder.",
+      "Portion into bowls and swirl in the natural peanut butter."
+    ],
+    "outro": "Find the full recipe and meal prep instructions on our website."
+  },
+  "photo_queries": [
+    "chocolate peanut butter protein oatmeal bowl",
+    "high protein oatmeal meal prep",
+    "chocolate whey protein oats breakfast"
+  ],
+  "must_match": [
+    "oatmeal",
+    "peanut",
+    "chocolate",
+    "bowl"
+  ],
+  "board": "High Protein Meal Prep",
+  "slug": "high-protein-peanut-butter-chocolate-whey-oatmeal",
+  "protein_g": 32,
+  "photos": [
+    {
+      "id": "u-ibFvdszg748",
+      "width": 4000,
+      "height": 6000,
+      "alt": "a bowl of cereal with chocolate and bananas Healthy breakfast with granola and greek yogurt ",
+      "photographer": "Kate Mishchankova",
+      "photographer_url": "https://unsplash.com/@katemi?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-cereal-with-chocolate-and-bananas-ibFvdszg748?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1640458348210-6c46cc136f18?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8Y2hvY29sYXRlJTIwcGVhbnV0JTIwYnV0dGVyJTIwcHJvdGVpbiUyMG9hdG1lYWwlMjBib3dsfGVufDF8MXx8fDE3OTYwNzc3MDN8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1640458348210-6c46cc136f18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8Y2hvY29sYXRlJTIwcGVhbnV0JTIwYnV0dGVyJTIwcHJvdGVpbiUyMG9hdG1lYWwlMjBib3dsfGVufDF8MXx8fDE3OTYwNzc3MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/ibFvdszg748/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8Y2hvY29sYXRlJTIwcGVhbnV0JTIwYnV0dGVyJTIwcHJvdGVpbiUyMG9hdG1lYWwlMjBib3dsfGVufDF8MXx8fDE3OTYwNzc3MDN8MA",
+      "score": 11
+    },
+    {
+      "id": "u-ptwYjJvCl9o",
+      "width": 3024,
+      "height": 4032,
+      "alt": "banana fruit on white ceramic bowl caramelized banana oatmeal bowl ",
+      "photographer": "Denisa Zamfir",
+      "photographer_url": "https://unsplash.com/@thegardenbowl?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/banana-fruit-on-white-ceramic-bowl-ptwYjJvCl9o?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1603128663198-31073b909d39?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8Y2hvY29sYXRlJTIwcGVhbnV0JTIwYnV0dGVyJTIwcHJvdGVpbiUyMG9hdG1lYWwlMjBib3dsfGVufDF8MXx8fDE3OTYwNzc3MDN8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1603128663198-31073b909d39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8Y2hvY29sYXRlJTIwcGVhbnV0JTIwYnV0dGVyJTIwcHJvdGVpbiUyMG9hdG1lYWwlMjBib3dsfGVufDF8MXx8fDE3OTYwNzc3MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/ptwYjJvCl9o/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8Y2hvY29sYXRlJTIwcGVhbnV0JTIwYnV0dGVyJTIwcHJvdGVpbiUyMG9hdG1lYWwlMjBib3dsfGVufDF8MXx8fDE3OTYwNzc3MDN8MA",
+      "score": 11
+    },
+    {
+      "id": "u-Vk044I3w1gI",
+      "width": 4000,
+      "height": 6000,
+      "alt": "oatmeal in white bowl",
+      "photographer": "Alexandru Acea",
+      "photographer_url": "https://unsplash.com/@alexacea?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/oatmeal-in-white-bowl-Vk044I3w1gI?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1548807371-30dc1bbe6cb5?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGNob2NvbGF0ZSUyMHBlYW51dCUyMGJ1dHRlciUyMHByb3RlaW4lMjBvYXRtZWFsJTIwYm93bHxlbnwxfDF8fHwxNzk2MDc3NzAzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1548807371-30dc1bbe6cb5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGNob2NvbGF0ZSUyMHBlYW51dCUyMGJ1dHRlciUyMHByb3RlaW4lMjBvYXRtZWFsJTIwYm93bHxlbnwxfDF8fHwxNzk2MDc3NzAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/Vk044I3w1gI/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGNob2NvbGF0ZSUyMHBlYW51dCUyMGJ1dHRlciUyMHByb3RlaW4lMjBvYXRtZWFsJTIwYm93bHxlbnwxfDF8fHwxNzk2MDc3NzAzfDA",
+      "score": 11
+    },
+    {
+      "id": "u-03XDFVtBgfk",
+      "width": 3888,
+      "height": 5184,
+      "alt": "a bowl of oatmeal topped with fruit and nuts",
+      "photographer": "Chris Curry",
+      "photographer_url": "https://unsplash.com/@chriscurry92?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-oatmeal-topped-with-fruit-and-nuts-03XDFVtBgfk?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1654171569419-68baf12fc6cd?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGNob2NvbGF0ZSUyMHBlYW51dCUyMGJ1dHRlciUyMHByb3RlaW4lMjBvYXRtZWFsJTIwYm93bHxlbnwxfDF8fHwxNzk2MDc3NzAzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1654171569419-68baf12fc6cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGNob2NvbGF0ZSUyMHBlYW51dCUyMGJ1dHRlciUyMHByb3RlaW4lMjBvYXRtZWFsJTIwYm93bHxlbnwxfDF8fHwxNzk2MDc3NzAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/03XDFVtBgfk/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGNob2NvbGF0ZSUyMHBlYW51dCUyMGJ1dHRlciUyMHByb3RlaW4lMjBvYXRtZWFsJTIwYm93bHxlbnwxfDF8fHwxNzk2MDc3NzAzfDA",
+      "score": 11
+    },
+    {
+      "id": "u-opJ-TlLYu4Q",
+      "width": 4480,
+      "height": 6720,
+      "alt": "a bowl of fruit and cereal on a towel",
+      "photographer": "Abdelrahman Sarayreh",
+      "photographer_url": "https://unsplash.com/@sarayra?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-fruit-and-cereal-on-a-towel-opJ-TlLYu4Q?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1684403731883-67a71a793d2d?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwcGVhbnV0JTIwYnV0dGVyJTIwcHJvdGVpbiUyMG9hdG1lYWwlMjBib3dsfGVufDF8MXx8fDE3OTYwNzc3MDN8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1684403731883-67a71a793d2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwcGVhbnV0JTIwYnV0dGVyJTIwcHJvdGVpbiUyMG9hdG1lYWwlMjBib3dsfGVufDF8MXx8fDE3OTYwNzc3MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/opJ-TlLYu4Q/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Y2hvY29sYXRlJTIwcGVhbnV0JTIwYnV0dGVyJTIwcHJvdGVpbiUyMG9hdG1lYWwlMjBib3dsfGVufDF8MXx8fDE3OTYwNzc3MDN8MA",
+      "score": 6
+    },
+    {
+      "id": "u-8xpBgjyuMCQ",
+      "width": 3827,
+      "height": 5089,
+      "alt": "white ceramic bowl with white rice",
+      "photographer": "Damian Barczak",
+      "photographer_url": "https://unsplash.com/@barczakshoots?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/white-ceramic-bowl-with-white-rice-8xpBgjyuMCQ?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1618049478680-28202c4d6630?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8Y2hvY29sYXRlJTIwcGVhbnV0JTIwYnV0dGVyJTIwcHJvdGVpbiUyMG9hdG1lYWwlMjBib3dsfGVufDF8MXx8fDE3OTYwNzc3MDN8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1618049478680-28202c4d6630?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8Y2hvY29sYXRlJTIwcGVhbnV0JTIwYnV0dGVyJTIwcHJvdGVpbiUyMG9hdG1lYWwlMjBib3dsfGVufDF8MXx8fDE3OTYwNzc3MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/8xpBgjyuMCQ/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8Y2hvY29sYXRlJTIwcGVhbnV0JTIwYnV0dGVyJTIwcHJvdGVpbiUyMG9hdG1lYWwlMjBib3dsfGVufDF8MXx8fDE3OTYwNzc3MDN8MA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Creamy Stovetop Oatmeal",
+            "url": "https://www.seriouseats.com"
+          },
+          {
+            "name": "BBC Good Food - Peanut butter & banana oatmeal",
+            "url": "https://www.bbcgoodfood.com"
+          },
+          {
+            "name": "Bodybuilding.com - High Protein Peanut Butter Chocolate Oatmeal",
+            "url": "https://www.bodybuilding.com"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [
+      "unusual unit 'scoops' for 'chocolate whey protein powder'"
+    ],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-11-30"
+}

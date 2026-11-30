@@ -5244,5 +5244,172 @@
     "board": "High Protein Breakfast",
     "reason": "only 0 matching real photos",
     "date": "2026-11-30"
+  },
+  {
+    "title": "Creamy Cottage Cheese Alfredo Pasta with Roasted Broccoli",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 26g, ingredients give ~20g",
+        "only ~19g protein per serving (board needs 20g+)"
+      ]
+    },
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Air-Fryer Crispy Parmesan Edamame Snack",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 20g, ingredients give ~10g",
+        "only ~10g protein per serving (board needs 20g+)"
+      ]
+    },
+    "date": "2026-11-30"
+  },
+  {
+    "title": "High-Protein Lentil and Walnut Vegetarian Shepherd's Pie",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "1 cup of dry brown lentils (200g) yields about 2.5 to 3 cups of cooked lentils, which is far too much for a 4-serving 8x8-inch baking dish alongside the walnuts and vegetables, throwing off the filling-to-potato ratio. Standard recipes use about 3/4 cup (135g) to 1 cup of *cooked* lentils (or roughly 1/3 to 1/2 cup dry) for a 4-serving pie.",
+            "Cooking dry lentils for only 20 minutes is insufficient; standard brown lentils typically require 25-30 minutes to become fully tender.",
+            "The recipe calls for simmering the lentil mixture for only 5 minutes with 1 1/2 cups of liquid, which will not adequately reduce or thicken the sauce, resulting in a runny, watery filling."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Vegan Shepherd's Pie with Lentils and Mushrooms",
+              "url": "https://www.seriouseats.com/vegan-shepherds-pie-recipe"
+            },
+            {
+              "name": "BBC Good Food - Lentil & sweet potato cottage pie",
+              "url": "https://www.bbcgoodfood.com/recipes/lentil-sweet-potato-cottage-pie"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "1 pound of russet potatoes is insufficient for 4 servings and to top an 8x8-inch baking dish; it should be increased to 1.5 to 2 pounds (approx. 700g to 900g).",
+            "The amount of salt is completely missing from both the filling and the mashed potatoes, which will result in a bland dish."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Vegan Shepherd's Pie",
+              "url": "https://www.seriouseats.com/vegan-vegetarian-shepherds-pie-recipe"
+            },
+            {
+              "name": "BBC Good Food - Lentil & sweet potato cottage pie",
+              "url": "https://www.bbcgoodfood.com/recipes/lentil-sweet-potato-cottage-pie"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Greek Yogurt Protein Mashed Potatoes with Grilled Chicken Meal Prep",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "2 lbs (900 g) of potatoes is only enough for about 3 small servings or is severely under-proportioned for 4 meal-prep portions when paired with only 600g of chicken (150g per breast), but standard 4-serving mashed potato recipes call for at least 2.5 to 3 lbs (1.1 to 1.4 kg) of potatoes.",
+            "1/2 tsp of salt for 2 lbs of potatoes and 4 chicken breasts results in severely under-salted, bland food. Standard ratios are closer to 1 tsp to 1.5 tsp total salt for this volume."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Creamy Mashed Potatoes",
+              "url": "https://www.seriouseats.com/silky-smooth-mashed-potatoes-recipe"
+            },
+            {
+              "name": "Allrecipes - Grilled Chicken Breasts",
+              "url": "https://www.allrecipes.com/recipe/8499/basic-grilled-chicken-breasts/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Potato quantity is too low for 4 generous meal prep servings (3 lbs is typically 6 servings; standard for 4 servings is 2 lbs or 900g, or alternatively servings should be increased to 6).",
+            "Cooking time for 3 lbs of cubed potatoes in 15 minutes is too short; large batches usually require 20-25 minutes to become fork-tender.",
+            "Chicken breast weight (600g total for 4 servings) is correct, but 1 tbsp of olive oil split between chicken and potatoes is insufficient for grilling and richness."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Fluffy Mashed Potatoes",
+              "url": "https://www.seriouseats.com/fluffy-mashed-potatoes-recipe"
+            },
+            {
+              "name": "BBC Good Food - Healthy Chicken & Mash Meal Prep",
+              "url": "https://www.bbcgoodfood.com/recipes/healthy-chicken-mash-meal-prep"
+            },
+            {
+              "name": "Allrecipes - Greek Yogurt Mashed Potatoes",
+              "url": "https://www.allrecipes.com/recipe/269152/greek-yogurt-mashed-potatoes/ "
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Whipped Egg White and Feta Breakfast Wrap",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Whipped liquid egg whites and whole eggs combined cannot form a stable whip with an electric mixer for 2 minutes to be folded like an omelette without a stabilizing agent (like cream of tartar) or sugar; instead, it will deflate into a watery, uneven batter.",
+            "Cooking a massive volume of eggs (2 cups egg whites + 4 whole eggs) all at once in a single 12-inch pan to then divide into 4 wraps is structurally flawed for an even wrap distribution and risks burning the bottom before the top sets.",
+            "Salt content (1/4 tsp for 4 servings) is far too low for 4 whole eggs, 2 cups of egg whites, and salty feta, resulting in a bland dish."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Fluffy Scrambled Eggs",
+              "url": "https://www.seriouseats.com/fluffy-scrambled-eggs-recipe"
+            },
+            {
+              "name": "BBC Good Food - Feta and spinach omelette",
+              "url": "https://www.bbcgoodfood.com/recipes/feta-spinach-omelette"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe title claims 'Whipped Egg White' but the ingredients list whole eggs and no instructions for whipping egg whites separately.",
+            "Using whole eggs instead of egg whites contradicts the title, and the preparation method does not match a 'whipped egg white' soufflé or cloud-style wrap."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Fluffy Scrambled Eggs",
+              "url": "https://www.seriouseats.com/fluffy-scrambled-eggs-recipe"
+            },
+            {
+              "name": "Allrecipes - Mediterranean Breakfast Wrap",
+              "url": "https://www.allrecipes.com/recipe/269151/mediterranean-breakfast-wrap/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-30"
   }
 ]
