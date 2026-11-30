@@ -1208,5 +1208,27 @@
     "category": "Snack",
     "protein_g": 11,
     "total_minutes": 10
+  },
+  {
+    "pin_id": "2026-11-30-04",
+    "via": "rss",
+    "slot": "2026-11-30#04",
+    "slug": "high-protein-chicken-burrito-bowl-with-greek-yogurt-crema",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Chicken Recipes",
+    "title": "High-Protein Chicken Burrito Bowls | 42g Protein Meal Prep",
+    "description": "Make these high-protein chicken burrito bowls with 42g protein and 25-minute total time. Packed with seasoned chicken, black beans, and a creamy Greek yogurt sauce. Save it for your next meal prep.",
+    "alt_text": "A bowl filled with seasoned chicken, rice, black beans, corn, and a drizzle of white crema.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-chicken-burrito-bowl-with-greek-yogurt-crema/?pin=2026-11-30-04",
+    "image": "pins/2026-11-30-04.jpg",
+    "posted_at": "2026-11-30T18:01:30.702377+00:00",
+    "hook_type": "number",
+    "overlay": "42g Protein Chicken Burrito Bowl",
+    "layout": "band",
+    "palette": 1,
+    "category": "Lunch",
+    "protein_g": 42,
+    "total_minutes": 25
   }
 ]
