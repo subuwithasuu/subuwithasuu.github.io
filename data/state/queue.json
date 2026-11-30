@@ -886,7 +886,7 @@
     {
       "slot": "2026-11-30#05",
       "due": "2026-11-30T18:11:17+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-chicken-teriyaki-stir-fry",
         "board": "30 Minute High Protein Meals",
@@ -896,7 +896,10 @@
         "layout": "single",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-30-05",
+      "posted_at": "2026-11-30T19:01:34.506904+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-11-30#06",

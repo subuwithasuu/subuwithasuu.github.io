@@ -1230,5 +1230,27 @@
     "category": "Lunch",
     "protein_g": 42,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-11-30-05",
+    "via": "rss",
+    "slot": "2026-11-30#05",
+    "slug": "high-protein-chicken-teriyaki-stir-fry",
+    "kind": "image",
+    "variant": 3,
+    "board": "30 Minute High Protein Meals",
+    "title": "The Trick to Juicy Chicken Teriyaki Stir-Fry",
+    "description": "Learn the secret to tender chicken in this High-Protein Chicken Teriyaki Stir-Fry ready in 25 minutes with 38g of protein. Packed with lean meat and crisp veggies in a glossy glaze. Save it for your next meal prep.",
+    "alt_text": "Serving of chicken teriyaki stir-fry plated next to steamed rice.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-chicken-teriyaki-stir-fry/?pin=2026-11-30-05",
+    "image": "pins/2026-11-30-05.jpg",
+    "posted_at": "2026-11-30T19:01:34.506904+00:00",
+    "hook_type": "teacher",
+    "overlay": "How to Make Juicy Chicken Stir-Fry",
+    "layout": "single",
+    "palette": 4,
+    "category": "Dinner",
+    "protein_g": 38,
+    "total_minutes": 25
   }
 ]
