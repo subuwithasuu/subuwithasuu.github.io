@@ -922,7 +922,7 @@
     {
       "slot": "2026-11-30#07",
       "due": "2026-11-30T23:17:59+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-crispy-peanut-tofu-and-edamame-stir-fry",
         "board": "High Protein Vegetarian",
@@ -932,12 +932,15 @@
         "layout": "band",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-30-07",
+      "posted_at": "2026-11-30T23:42:50.811070+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-11-30#08",
       "due": "2026-11-30T23:41:21+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "one-pan-honey-mustard-salmon-and-asparagus-quick-dinner",
         "board": "High Protein Dinners",
@@ -947,7 +950,10 @@
         "layout": "band",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-30-08",
+      "posted_at": "2026-11-30T23:42:51.154095+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-11-30#09",
