@@ -1,0 +1,234 @@
+{
+  "title": "High-Protein Cottage Cheese Mac and Cheese with Grilled Chicken",
+  "description": "Creamy blended cottage cheese creates a smooth, cheesy sauce paired with seasoned grilled chicken and tender pasta. This easy 30-minute recipe yields 44g of protein per serving.",
+  "cuisine": "American",
+  "category": "Dinner",
+  "servings": 4,
+  "protein_g_per_serving": 46,
+  "prep_minutes": 15,
+  "cook_minutes": 15,
+  "total_minutes": 30,
+  "ingredients": [
+    {
+      "qty": "8",
+      "unit": "oz",
+      "item": "dry elbow macaroni",
+      "metric": "225 g"
+    },
+    {
+      "qty": "1",
+      "unit": "lb",
+      "item": "boneless skinless chicken breasts",
+      "metric": "450 g",
+      "note": "diced into bite-sized pieces"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "2% cottage cheese",
+      "metric": "225 g"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "sharp cheddar cheese",
+      "metric": "115 g",
+      "note": "shredded"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "2% milk",
+      "metric": "60 ml"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "olive oil",
+      "metric": "15 ml"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "garlic powder",
+      "metric": "1.5 g"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "onion powder",
+      "metric": "1.5 g"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "smoked paprika",
+      "metric": "1.5 g"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "kosher salt",
+      "metric": "3 g"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "0.5 g"
+    }
+  ],
+  "steps": [
+    "Bring a large pot of salted water to a rolling boil over high heat. Add 8 oz (225 g) dry elbow macaroni and cook for 8 to 9 minutes until al dente. Reserve 1/4 cup pasta water, then drain and set pasta aside.",
+    "Heat 1 tbsp (15 ml) olive oil in a skillet over medium-high heat. Season 1 lb (450 g) diced chicken breasts with garlic powder, onion powder, smoked paprika, salt, and black pepper. Cook for 6 to 8 minutes, stirring occasionally, until golden brown and cooked to an internal temperature of 165°F (74°C).",
+    "Combine 1 cup (225 g) cottage cheese, 1 cup (115 g) shredded cheddar cheese, and 1/4 cup (60 ml) 2% milk in a high-speed blender. Blend on high for 30 to 45 seconds until completely smooth, silky, and free of lumps.",
+    "Return the cooked pasta to the pot over low heat. Pour in the blended cheese sauce and stir gently for 1 to 2 minutes until heated through and well coated, adding reserved pasta water 1 tbsp at a time if needed for texture. Fold in the cooked grilled chicken and serve warm."
+  ],
+  "tips": [
+    "Blend the cheese sauce thoroughly while warm so the cottage cheese curd breaks down completely into a smooth sauce.",
+    "Shred your own cheddar cheese from a block for a smoother sauce melt, as pre-shredded cheese contains anti-caking agents."
+  ],
+  "storage": "Store leftovers in an airtight container in the refrigerator for up to 4 days. Reheat gently on the stove or microwave with a splash of milk.",
+  "tools": [
+    "large pot",
+    "12-inch skillet",
+    "high-speed blender",
+    "instant-read digital meat thermometer"
+  ],
+  "keywords": [
+    "high protein mac and cheese",
+    "cottage cheese mac and cheese",
+    "chicken mac and cheese recipe",
+    "high protein dinner meal prep",
+    "healthy mac and cheese recipe",
+    "high protein chicken pasta",
+    "blended cottage cheese sauce"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High-Protein Cottage Cheese Mac and Cheese | 44g Protein",
+      "description": "This high-protein cottage cheese mac and cheese with grilled chicken delivers 44g of protein in just 30 minutes. Creamy, cheesy pasta paired with juicy seasoned chicken breast makes an easy weeknight meal prep option. Save it for your next meal prep.",
+      "overlay": "44g Protein Mac and Cheese",
+      "subline": "Ready in 30 Minutes",
+      "alt_text": "A bowl of high-protein cottage cheese mac and cheese topped with seasoned grilled chicken breast."
+    },
+    {
+      "hook_type": "speed",
+      "title": "30-Minute High-Protein Mac and Cheese with Chicken",
+      "description": "Make this 30-minute high-protein cottage cheese mac and cheese with grilled chicken for a fast dinner that hits your macros. Blended cottage cheese gives you a rich cheese sauce with 44g of protein per serving. Save it for your next meal prep.",
+      "overlay": "30-Minute High-Protein Dinner",
+      "subline": "44g Protein Per Serving",
+      "alt_text": "Creamy macaroni and cheese tossed with grilled chicken served in a skillet."
+    },
+    {
+      "hook_type": "contrarian",
+      "title": "Cottage Cheese Mac and Cheese with Grilled Chicken",
+      "description": "Skip heavy cream and boost your macros with high-protein cottage cheese mac and cheese with grilled chicken. Blending cottage cheese creates a creamy cheese sauce with 44g protein per serving. Save it for your next high-protein dinner.",
+      "overlay": "Skip Heavy Cream: Protein Mac",
+      "subline": "44g Protein Per Bowl",
+      "alt_text": "High protein mac and cheese made with blended cottage cheese and sliced chicken breast."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "Blended Cottage Cheese Mac and Cheese with Chicken",
+      "description": "The secret to smooth high-protein mac and cheese with grilled chicken is blending cottage cheese with milk before mixing. This easy recipe packs 44g protein per serving and takes just 30 minutes. Save it to your high-protein dinners board.",
+      "overlay": "The Blender Trick for Protein Mac",
+      "subline": "44g Protein Dinner",
+      "alt_text": "Bowl of blended cottage cheese mac and cheese with juicy chicken pieces on top."
+    }
+  ],
+  "video_script": {
+    "hook": "This high-protein chicken mac and cheese has 44 grams of protein.",
+    "steps_short": [
+      "Boil macaroni until al dente for 8 minutes.",
+      "Sear seasoned chicken until it reaches 165 degrees.",
+      "Blend cottage cheese, cheddar, and milk until completely smooth.",
+      "Stir the creamy cheese sauce and cooked chicken into warm pasta."
+    ],
+    "outro": "Find the full high-protein recipe details on our website."
+  },
+  "photo_queries": [
+    "cottage cheese mac and cheese with grilled chicken breast",
+    "high protein chicken macaroni and cheese bowl",
+    "creamy mac and cheese with chicken top view"
+  ],
+  "must_match": [
+    "chicken",
+    "macaroni",
+    "cheese",
+    "pasta"
+  ],
+  "board": "High Protein Dinners",
+  "slug": "high-protein-cottage-cheese-mac-and-cheese-with-grilled-chicken",
+  "protein_g": 44,
+  "photos": [
+    {
+      "id": "u-VKI3lU4GA1w",
+      "width": 3149,
+      "height": 3799,
+      "alt": "a dish of macaroni and cheese with a spoon in it Mac and Cheese",
+      "photographer": "Keith Hanson Jr",
+      "photographer_url": "https://unsplash.com/@khjphoto12?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-dish-of-macaroni-and-cheese-with-a-spoon-in-it-VKI3lU4GA1w?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1701484185547-a71576b65e1a?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8aGlnaCUyMHByb3RlaW4lMjBjaGlja2VuJTIwbWFjYXJvbmklMjBhbmQlMjBjaGVlc2UlMjBib3dsfGVufDF8MXx8fDE3OTYwMzAyNTJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1701484185547-a71576b65e1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8aGlnaCUyMHByb3RlaW4lMjBjaGlja2VuJTIwbWFjYXJvbmklMjBhbmQlMjBjaGVlc2UlMjBib3dsfGVufDF8MXx8fDE3OTYwMzAyNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/VKI3lU4GA1w/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8aGlnaCUyMHByb3RlaW4lMjBjaGlja2VuJTIwbWFjYXJvbmklMjBhbmQlMjBjaGVlc2UlMjBib3dsfGVufDF8MXx8fDE3OTYwMzAyNTJ8MA",
+      "score": 11
+    },
+    {
+      "id": "u-JNXCLQPwvxE",
+      "width": 3024,
+      "height": 4032,
+      "alt": "brown and white pie on white ceramic bowl beside silver fork and knife Just a hearty portion of Mac n Cheese with a side of truffle oil of course, for one?! 🧀 ",
+      "photographer": "Priyanka Aggarwal",
+      "photographer_url": "https://unsplash.com/@priyankaaggarwal?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/brown-and-white-pie-on-white-ceramic-bowl-beside-silver-fork-and-knife-JNXCLQPwvxE?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1592931919197-9a0e7ed89b80?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fGNyZWFteSUyMG1hYyUyMGFuZCUyMGNoZWVzZSUyMHdpdGglMjBjaGlja2VuJTIwdG9wJTIwdmlld3xlbnwxfDF8fHwxNzk2MDMwMjUzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1592931919197-9a0e7ed89b80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fGNyZWFteSUyMG1hYyUyMGFuZCUyMGNoZWVzZSUyMHdpdGglMjBjaGlja2VuJTIwdG9wJTIwdmlld3xlbnwxfDF8fHwxNzk2MDMwMjUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/JNXCLQPwvxE/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fGNyZWFteSUyMG1hYyUyMGFuZCUyMGNoZWVzZSUyMHdpdGglMjBjaGlja2VuJTIwdG9wJTIwdmlld3xlbnwxfDF8fHwxNzk2MDMwMjUzfDA",
+      "score": 8
+    },
+    {
+      "id": "u-wFyvmts_PRs",
+      "width": 3718,
+      "height": 5577,
+      "alt": "cheesy macaroni Spritz Cafe Bistro",
+      "photographer": "Ronise daluz",
+      "photographer_url": "https://unsplash.com/@ronisefoodie?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/cheesy-macaroni-wFyvmts_PRs?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1568600980985-3996d38364cb?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fGhpZ2glMjBwcm90ZWluJTIwY2hpY2tlbiUyMG1hY2Fyb25pJTIwYW5kJTIwY2hlZXNlJTIwYm93bHxlbnwxfDF8fHwxNzk2MDMwMjUyfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1568600980985-3996d38364cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fGhpZ2glMjBwcm90ZWluJTIwY2hpY2tlbiUyMG1hY2Fyb25pJTIwYW5kJTIwY2hlZXNlJTIwYm93bHxlbnwxfDF8fHwxNzk2MDMwMjUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/wFyvmts_PRs/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fGhpZ2glMjBwcm90ZWluJTIwY2hpY2tlbiUyMG1hY2Fyb25pJTIwYW5kJTIwY2hlZXNlJTIwYm93bHxlbnwxfDF8fHwxNzk2MDMwMjUyfDA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "EatingWell - Cottage Cheese Mac & Cheese",
+            "url": "https://www.eatingwell.com/recipe/8046894/cottage-cheese-mac-and-cheese/"
+          },
+          {
+            "name": "Fit Foodie Finds - High Protein Cottage Cheese Mac and Cheese",
+            "url": "https://fitfoodiefinds.com/cottage-cheese-mac-and-cheese/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-11-30"
+}

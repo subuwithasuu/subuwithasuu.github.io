@@ -1,0 +1,338 @@
+{
+  "title": "High-Protein Ground Turkey Shepherd's Pie",
+  "description": "This high-protein ground turkey shepherd's pie blends lean ground turkey, mixed vegetables, and a creamy Greek yogurt potato mash. Yielding 35g of protein per serving, it offers classic comfort food built for meal prep.",
+  "cuisine": "British",
+  "category": "Dinner",
+  "servings": 4,
+  "protein_g_per_serving": 35,
+  "prep_minutes": 15,
+  "cook_minutes": 30,
+  "total_minutes": 45,
+  "ingredients": [
+    {
+      "qty": "1 1/2",
+      "unit": "lbs",
+      "item": "93% lean ground turkey",
+      "metric": "680 g",
+      "note": "raw"
+    },
+    {
+      "qty": "1 1/2",
+      "unit": "lbs",
+      "item": "Yukon Gold potatoes",
+      "metric": "680 g",
+      "note": "peeled and cubed"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "plain nonfat Greek yogurt",
+      "metric": "120 g",
+      "note": "at room temperature"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "skim milk",
+      "metric": "60 ml",
+      "note": "warmed"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "shredded reduced-fat cheddar cheese",
+      "metric": "28 g",
+      "note": "for topping"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "olive oil",
+      "metric": "15 ml",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "medium",
+      "item": "yellow onion",
+      "metric": "150 g",
+      "note": "diced"
+    },
+    {
+      "qty": "2",
+      "unit": "cloves",
+      "item": "garlic",
+      "metric": "6 g",
+      "note": "minced"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "all-purpose flour",
+      "metric": "16 g",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "tomato paste",
+      "metric": "15 g",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "low-sodium chicken broth",
+      "metric": "240 ml",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "Worcestershire sauce",
+      "metric": "15 ml",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "frozen peas and carrots blend",
+      "metric": "150 g",
+      "note": "thawed"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "salt",
+      "metric": "6 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "1 g",
+      "note": "divided"
+    }
+  ],
+  "steps": [
+    "Place 1 1/2 lbs peeled, cubed potatoes into a pot of salted water over high heat. Bring to a boil, then reduce heat to medium and cook for 12 to 15 minutes until fork-tender; drain thoroughly.",
+    "While potatoes cook, heat 1 tbsp olive oil in a 12-inch skillet over medium-high heat. Add 1 diced onion and cook for 3 to 4 minutes until translucent.",
+    "Add 1 1/2 lbs ground turkey and 2 minced garlic cloves to the skillet. Cook for 6 to 8 minutes over medium-high heat, breaking up meat, until fully browned and internal temperature reaches 165°F (74°C).",
+    "Sprinkle 2 tbsp flour over the turkey and stir for 1 minute. Add 1 tbsp tomato paste, 1 cup chicken broth, 1 tbsp Worcestershire sauce, 1/2 tsp salt, and 1/8 tsp pepper. Simmer over medium heat for 3 to 4 minutes until thickened, then fold in 1 cup peas and carrots and remove from heat.",
+    "Preheat oven to 400°F (200°C). Mash warm drained potatoes with 1/2 cup nonfat Greek yogurt, 1/4 cup skim milk, 1/2 tsp salt, and 1/8 tsp pepper using a potato masher until smooth and creamy.",
+    "Transfer turkey filling to an 8x8-inch (2-quart) baking dish. Spread mashed potatoes evenly over the meat layer using a spatula and sprinkle with 1/4 cup shredded reduced-fat cheddar cheese. Bake at 400°F (200°C) for 15 minutes until gravy bubbles at edges and cheese is melted."
+  ],
+  "tips": [
+    "Swap Yukon Gold potatoes with russet potatoes or cauliflower mash to alter the starch content.",
+    "Allow pie to cool completely before portioning into airtight containers for seamless weekly meal prep.",
+    "Ensure ground turkey reaches 165°F (74°C) before adding liquids to guarantee safety and optimal browning."
+  ],
+  "storage": "Refrigerate in an airtight container for up to 4 days or freeze individual portions for up to 2 months.",
+  "tools": [
+    "12-inch skillet",
+    "large pot",
+    "potato masher",
+    "9x13-inch baking dish",
+    "meat thermometer"
+  ],
+  "keywords": [
+    "ground turkey shepherd's pie",
+    "high protein shepherd's pie",
+    "turkey shepherd pie recipe",
+    "high protein meal prep",
+    "budget high protein dinner",
+    "lean ground turkey recipes",
+    "greek yogurt shepherd pie"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High-Protein Ground Turkey Shepherd's Pie (35g Protein)",
+      "description": "This high-protein ground turkey shepherd's pie features savory seasoned turkey, classic vegetables, and a creamy Greek yogurt potato topping. It packs 35g of protein per serving in just 45 minutes total time. Save it for your next meal prep.",
+      "overlay": "35g Protein Turkey Shepherd's Pie",
+      "subline": "35g Protein Per Serving",
+      "alt_text": "Ground turkey shepherd's pie topped with golden mashed potatoes and melted cheddar cheese in a baking dish."
+    },
+    {
+      "hook_type": "speed",
+      "title": "45-Minute Ground Turkey Shepherd's Pie Meal Prep",
+      "description": "Make this ground turkey shepherd's pie in 45 minutes for a warm comfort food dinner loaded with 35g of protein per serving. Creamy Greek yogurt mash meets rich turkey gravy. Save it for your next meal prep.",
+      "overlay": "45-Minute High Protein Shepherd's Pie",
+      "subline": "Ready in 45 Minutes",
+      "alt_text": "A slice of ground turkey shepherd's pie served on a white plate showing meat and potato layers."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Budget High-Protein Ground Turkey Shepherd's Pie",
+      "description": "Learn how to make a budget-friendly high-protein ground turkey shepherd's pie using pantry staples and lean turkey. Delivers 35g of protein per serving with a rich gravy and mashed potato topping. Save it for your next meal prep.",
+      "overlay": "Budget High Protein Shepherd's Pie",
+      "subline": "Budget Friendly Meal Prep",
+      "alt_text": "Budget ground turkey shepherd's pie in a casserole dish ready for serving."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "High-Protein Ground Turkey Shepherd's Pie Trick",
+      "description": "Discover how to make high-protein ground turkey shepherd's pie by swapping heavy cream for plain Greek yogurt in the mash while browning lean turkey. Packs 35g of protein in 45 minutes. Save it for your next meal prep.",
+      "overlay": "The Secret to High Protein Shepherd's Pie",
+      "subline": "Creamy Greek Yogurt Swap",
+      "alt_text": "Close-up of high-protein ground turkey shepherd's pie showing mashed potato topping."
+    }
+  ],
+  "video_script": {
+    "hook": "Make this ground turkey shepherd's pie with 35 grams of protein.",
+    "steps_short": [
+      "Boil Yukon Gold potatoes until fork-tender, about 12 minutes.",
+      "Brown lean ground turkey with onions and garlic until 165 degrees.",
+      "Stir in flour, broth, Worcestershire sauce, and mixed vegetables.",
+      "Mash cooked potatoes with plain Greek yogurt for extra protein.",
+      "Spread mash over turkey filling and bake at 400 degrees."
+    ],
+    "outro": "Find the full high-protein shepherd's pie recipe on our website."
+  },
+  "photo_queries": [
+    "ground turkey shepherd's pie casserole dish",
+    "baked turkey shepherd's pie slice on plate",
+    "shepherds pie ground turkey mashed potatoes"
+  ],
+  "must_match": [
+    "pie",
+    "turkey",
+    "shepherd"
+  ],
+  "board": "Budget High Protein Meals",
+  "slug": "high-protein-ground-turkey-shepherd-s-pie",
+  "protein_g": 35,
+  "photos": [
+    {
+      "id": "u-sB64xza-AX8",
+      "width": 3329,
+      "height": 4995,
+      "alt": "a dish of food on a wooden table Vegetable Pie with basil on wood background.",
+      "photographer": "Monika Borys",
+      "photographer_url": "https://unsplash.com/@fotoinshadows?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-dish-of-food-on-a-wooden-table-sB64xza-AX8?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1690919826634-516a688d4fb0?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Z3JvdW5kJTIwdHVya2V5JTIwc2hlcGhlcmQlMjdzJTIwcGllJTIwY2Fzc2Vyb2xlJTIwZGlzaHxlbnwxfDF8fHwxNzk2MDMwMDk1fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1690919826634-516a688d4fb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Z3JvdW5kJTIwdHVya2V5JTIwc2hlcGhlcmQlMjdzJTIwcGllJTIwY2Fzc2Vyb2xlJTIwZGlzaHxlbnwxfDF8fHwxNzk2MDMwMDk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/sB64xza-AX8/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Z3JvdW5kJTIwdHVya2V5JTIwc2hlcGhlcmQlMjdzJTIwcGllJTIwY2Fzc2Vyb2xlJTIwZGlzaHxlbnwxfDF8fHwxNzk2MDMwMDk1fDA",
+      "score": 8
+    },
+    {
+      "id": "u-P4spaLivkOc",
+      "width": 3329,
+      "height": 4995,
+      "alt": "a dish of food sitting on top of a wooden table Vegan pie with mushrooms decorated with fresh herbs on a board - wood background.",
+      "photographer": "Monika Borys",
+      "photographer_url": "https://unsplash.com/@fotoinshadows?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-dish-of-food-sitting-on-top-of-a-wooden-table-P4spaLivkOc?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1690919650982-68c3702354cd?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjF8fGdyb3VuZCUyMHR1cmtleSUyMHNoZXBoZXJkJTI3cyUyMHBpZSUyMGNhc3Nlcm9sZSUyMGRpc2h8ZW58MXwxfHx8MTc5NjAzMDA5NXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1690919650982-68c3702354cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjF8fGdyb3VuZCUyMHR1cmtleSUyMHNoZXBoZXJkJTI3cyUyMHBpZSUyMGNhc3Nlcm9sZSUyMGRpc2h8ZW58MXwxfHx8MTc5NjAzMDA5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/P4spaLivkOc/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjF8fGdyb3VuZCUyMHR1cmtleSUyMHNoZXBoZXJkJTI3cyUyMHBpZSUyMGNhc3Nlcm9sZSUyMGRpc2h8ZW58MXwxfHx8MTc5NjAzMDA5NXww",
+      "score": 8
+    },
+    {
+      "id": "u-H3RfDqVEq-4",
+      "width": 5304,
+      "height": 7952,
+      "alt": "a piece of pie on a plate next to a glass of milk",
+      "photographer": "Zac Wolff",
+      "photographer_url": "https://unsplash.com/@zacwolff?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-piece-of-pie-on-a-plate-next-to-a-glass-of-milk-H3RfDqVEq-4?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1647363402108-a31bfd6198d4?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8YmFrZWQlMjB0dXJrZXklMjBzaGVwaGVyZCUyN3MlMjBwaWUlMjBzbGljZSUyMG9uJTIwcGxhdGV8ZW58MXwxfHx8MTc5NjAzMDA5NXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1647363402108-a31bfd6198d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8YmFrZWQlMjB0dXJrZXklMjBzaGVwaGVyZCUyN3MlMjBwaWUlMjBzbGljZSUyMG9uJTIwcGxhdGV8ZW58MXwxfHx8MTc5NjAzMDA5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/H3RfDqVEq-4/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8YmFrZWQlMjB0dXJrZXklMjBzaGVwaGVyZCUyN3MlMjBwaWUlMjBzbGljZSUyMG9uJTIwcGxhdGV8ZW58MXwxfHx8MTc5NjAzMDA5NXww",
+      "score": 8
+    },
+    {
+      "id": "u-AmrO93lfBBE",
+      "width": 3752,
+      "height": 5639,
+      "alt": "brown and white pie on blue ceramic plate",
+      "photographer": "Gaelle Marcel",
+      "photographer_url": "https://unsplash.com/@gaellemarcel?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/brown-and-white-pie-on-blue-ceramic-plate-AmrO93lfBBE?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1584289134474-2123caf15113?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OHx8YmFrZWQlMjB0dXJrZXklMjBzaGVwaGVyZCUyN3MlMjBwaWUlMjBzbGljZSUyMG9uJTIwcGxhdGV8ZW58MXwxfHx8MTc5NjAzMDA5NXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1584289134474-2123caf15113?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OHx8YmFrZWQlMjB0dXJrZXklMjBzaGVwaGVyZCUyN3MlMjBwaWUlMjBzbGljZSUyMG9uJTIwcGxhdGV8ZW58MXwxfHx8MTc5NjAzMDA5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/AmrO93lfBBE/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OHx8YmFrZWQlMjB0dXJrZXklMjBzaGVwaGVyZCUyN3MlMjBwaWUlMjBzbGljZSUyMG9uJTIwcGxhdGV8ZW58MXwxfHx8MTc5NjAzMDA5NXww",
+      "score": 8
+    },
+    {
+      "id": "u-rH9wHoLHulg",
+      "width": 4032,
+      "height": 5376,
+      "alt": "A delicious slice of apple pie Buko Pie Serenity MountainCafe @ Streetscape Cebu CIty",
+      "photographer": "Brian Kairuz",
+      "photographer_url": "https://unsplash.com/@briankairuz?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-delicious-slice-of-apple-pie-rH9wHoLHulg?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1746155157923-8dfc00baba55?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGJha2VkJTIwdHVya2V5JTIwc2hlcGhlcmQlMjdzJTIwcGllJTIwc2xpY2UlMjBvbiUyMHBsYXRlfGVufDF8MXx8fDE3OTYwMzAwOTV8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1746155157923-8dfc00baba55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGJha2VkJTIwdHVya2V5JTIwc2hlcGhlcmQlMjdzJTIwcGllJTIwc2xpY2UlMjBvbiUyMHBsYXRlfGVufDF8MXx8fDE3OTYwMzAwOTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/rH9wHoLHulg/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGJha2VkJTIwdHVya2V5JTIwc2hlcGhlcmQlMjdzJTIwcGllJTIwc2xpY2UlMjBvbiUyMHBsYXRlfGVufDF8MXx8fDE3OTYwMzAwOTV8MA",
+      "score": 8
+    },
+    {
+      "id": "u-jnsiBIGUT_Q",
+      "width": 4000,
+      "height": 6000,
+      "alt": "pie on white ceramic plate beside white ceramic plate with stainless steel fork",
+      "photographer": "Stefen Tan",
+      "photographer_url": "https://unsplash.com/@stefentan?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/pie-on-white-ceramic-plate-beside-white-ceramic-plate-with-stainless-steel-fork-jnsiBIGUT_Q?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1625555898020-ff24802a5628?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Z3JvdW5kJTIwdHVya2V5JTIwc2hlcGhlcmQlMjdzJTIwcGllJTIwY2Fzc2Vyb2xlJTIwZGlzaHxlbnwxfDF8fHwxNzk2MDMwMDk1fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1625555898020-ff24802a5628?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Z3JvdW5kJTIwdHVya2V5JTIwc2hlcGhlcmQlMjdzJTIwcGllJTIwY2Fzc2Vyb2xlJTIwZGlzaHxlbnwxfDF8fHwxNzk2MDMwMDk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/jnsiBIGUT_Q/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Z3JvdW5kJTIwdHVya2V5JTIwc2hlcGhlcmQlMjdzJTIwcGllJTIwY2Fzc2Vyb2xlJTIwZGlzaHxlbnwxfDF8fHwxNzk2MDMwMDk1fDA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "fix",
+        "issues": [
+          "A 9x13-inch baking dish is too large for 1.5 lbs of ground turkey and 1.5 lbs of potatoes; the filling and potato layers will be spread too thin and dry out. An 8x8-inch (2-quart) baking dish is standard for 4 servings.",
+          "1/2 tsp total salt across 3 lbs of combined meat, potatoes, and vegetables is severely under-seasoned. The minimum standard requirement is 1 tsp divided between the filling and mashed potatoes."
+        ],
+        "sources": [
+          {
+            "name": "Skinnytaste - Shepherd's Pie Lightened Up",
+            "url": "https://www.skinnytaste.com/shepherds-pie-lightened-up/"
+          },
+          {
+            "name": "RecipeTin Eats - Shepherd's Pie",
+            "url": "https://www.recipetineats.com/shepherds-pie/"
+          }
+        ],
+        "grounded": false
+      },
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "BBC Good Food - Turkey cottage pie",
+            "url": "https://www.bbcgoodfood.com/recipes/turkey-cottage-pie"
+          },
+          {
+            "name": "Skinnytaste - Turkey Shepherd's Pie",
+            "url": "https://www.skinnytaste.com/turkey-shepherds-pie/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-11-30"
+}

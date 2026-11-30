@@ -1,0 +1,299 @@
+{
+  "title": "High-Protein Mongolian Ground Beef Rice Bowls",
+  "description": "Savory, sweet, and sticky beef served over fluffy rice, packing 32 grams of protein per serving and ready in 25 minutes. A quick skillet dinner that satisfies cravings and fits your macros.",
+  "cuisine": "Asian-Inspired",
+  "category": "Dinner",
+  "servings": 4,
+  "protein_g_per_serving": 35,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "1",
+      "unit": "lb",
+      "item": "96% lean ground beef",
+      "metric": "454 g",
+      "note": "excess fat drained if needed"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "avocado oil",
+      "metric": "15 ml",
+      "note": "divided"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "fresh ginger",
+      "metric": "5 g",
+      "note": "minced"
+    },
+    {
+      "qty": "3",
+      "unit": "cloves",
+      "item": "garlic",
+      "metric": "9 g",
+      "note": "minced"
+    },
+    {
+      "qty": "1/3",
+      "unit": "cup",
+      "item": "low-sodium soy sauce",
+      "metric": "80 ml",
+      "note": ""
+    },
+    {
+      "qty": "1/3",
+      "unit": "cup",
+      "item": "water",
+      "metric": "80 ml",
+      "note": ""
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "brown sugar",
+      "metric": "50 g",
+      "note": "packed"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "cornstarch",
+      "metric": "8 g",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "cold water",
+      "metric": "15 ml",
+      "note": "for cornstarch slurry"
+    },
+    {
+      "qty": "4",
+      "unit": "cups",
+      "item": "cooked jasmine rice",
+      "metric": "640 g",
+      "note": "warm"
+    },
+    {
+      "qty": "1",
+      "unit": "bunch",
+      "item": "green onions",
+      "metric": "50 g",
+      "note": "sliced"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "sesame seeds",
+      "metric": "9 g",
+      "note": "garnish"
+    }
+  ],
+  "steps": [
+    "In a small bowl, whisk together the low-sodium soy sauce, 1/3 cup water, and brown sugar until the sugar dissolves. Set the sauce aside.",
+    "In a separate small dish, mix the cornstarch with 1 tablespoon of cold water to create a smooth slurry; set aside.",
+    "Heat a 12-inch skillet over medium-high heat with 1/2 tablespoon of avocado oil. Add the 96% lean ground beef and cook for 6 to 8 minutes, breaking it apart with a wooden spoon, until fully browned and internal temperature reaches 160°F (71°C).",
+    "Reduce the heat to medium-low. Add the remaining 1/2 tablespoon of avocado oil, minced ginger, and minced garlic to the skillet with the beef. Sauté for 1 minute, stirring constantly, until aromatic and golden without burning.",
+    "Pour the soy sauce mixture into the skillet over the beef. Bring it to a gentle simmer over medium heat for 2 minutes.",
+    "Stir the cornstarch slurry once more, then pour it into the simmering beef mixture. Cook, stirring frequently, for 2 to 3 minutes until the sauce thickens and coats the back of a spoon.",
+    "Remove the skillet from the heat. Divide the warm cooked jasmine rice evenly among 4 bowls, top each with the Mongolian ground beef, and garnish with sliced green onions and sesame seeds."
+  ],
+  "tips": [
+    "Use ground turkey or lean ground chicken as a direct substitute for beef if preferred.",
+    "Store leftovers in an airtight container in the refrigerator for up to 4 days.",
+    "Pair with steamed broccoli or edamame to add extra volume and micronutrients."
+  ],
+  "storage": "Refrigerate in an airtight container for up to 4 days. Reheat in the microwave until steaming hot.",
+  "tools": [
+    "12-inch skillet",
+    "small mixing bowls",
+    "measuring cups and spoons",
+    "wooden spoon"
+  ],
+  "keywords": [
+    "High-Protein Mongolian Ground Beef Rice Bowls",
+    "Mongolian beef meal prep",
+    "high protein ground beef recipes",
+    "easy beef rice bowls",
+    "healthy beef dinner",
+    "quick high protein dinner",
+    "macro friendly beef bowls"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High-Protein Mongolian Ground Beef Rice Bowls (32g Protein)",
+      "description": "High-Protein Mongolian Ground Beef Rice Bowls deliver 32 grams of protein and come together in just 25 minutes. This savory skillet dinner features lean beef in a sticky garlic-ginger sauce over fluffy rice. Save it for your next meal prep.",
+      "overlay": "32g Protein Mongolian Beef Bowls",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "A bowl of jasmine rice topped with savory Mongolian ground beef, sliced green onions, and sesame seeds."
+    },
+    {
+      "hook_type": "speed",
+      "title": "25-Minute High-Protein Mongolian Ground Beef Rice Bowls",
+      "description": "High-Protein Mongolian Ground Beef Rice Bowls take only 25 minutes from start to finish while packing 32 grams of protein per serving. Make this fast, macro-friendly skillet meal for an easy weeknight dinner. Save it for your next meal prep.",
+      "overlay": "25-Minute Mongolian Beef Bowls",
+      "subline": "32g Protein Per Serving",
+      "alt_text": "Close up of a skillet filled with sticky, savory ground beef, garlic, and sliced green onions."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High-Protein Mongolian Ground Beef Rice Bowls for Meal Prep",
+      "description": "High-Protein Mongolian Ground Beef Rice Bowls give you a macro-friendly 32 grams of protein in a quick 25-minute dinner. Enjoy tender lean beef and a sweet-savory glaze over warm rice. Save it for your next meal prep.",
+      "overlay": "Macro-Friendly Mongolian Beef Rice Bowls",
+      "subline": "Easy 25-Minute Dinner",
+      "alt_text": "Four meal prep containers filled with rice and Mongolian ground beef garnished with sesame seeds."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "How to Make High-Protein Mongolian Ground Beef Rice Bowls",
+      "description": "High-Protein Mongolian Ground Beef Rice Bowls combine lean beef and a quick cornstarch-thickened glaze for 32 grams of protein in 25 minutes. Master this easy skillet technique for fast weeknight cooking. Save it for your next meal prep.",
+      "overlay": "The Secret to Sticky Mongolian Beef",
+      "subline": "Packed With 32g Protein",
+      "alt_text": "A wooden spoon scooping savory Mongolian ground beef from a skillet onto a bed of white rice."
+    }
+  ],
+  "video_script": {
+    "hook": "Make these High-Protein Mongolian Ground Beef Rice Bowls with 32 grams of protein.",
+    "steps_short": [
+      "Whisk together soy sauce, water, and brown sugar in a bowl.",
+      "Brown the lean ground beef in a hot skillet until cooked through.",
+      "Sauté fresh ginger and garlic with the beef until fragrant.",
+      "Pour in the sauce and cornstarch slurry to thicken.",
+      "Serve the savory beef over warm rice and garnish."
+    ],
+    "outro": "Find the complete recipe and macro breakdown on our website."
+  },
+  "photo_queries": [
+    "Mongolian ground beef rice bowl with green onions",
+    "savory ground beef skillet meal prep",
+    "high protein beef and rice bowl"
+  ],
+  "must_match": [
+    "beef",
+    "rice",
+    "bowl"
+  ],
+  "board": "High Protein Dinners",
+  "slug": "high-protein-mongolian-ground-beef-rice-bowls",
+  "protein_g": 32,
+  "photos": [
+    {
+      "id": "u-aWtg3mUBuy0",
+      "width": 4004,
+      "height": 6006,
+      "alt": "a bowl filled with rice and meat with chopsticks",
+      "photographer": "Anna Jakutajc-Wojtalik",
+      "photographer_url": "https://unsplash.com/@annajakwoj?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-filled-with-rice-and-meat-with-chopsticks-aWtg3mUBuy0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1710106687822-999dbeb73dee?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fE1vbmdvbGlhbiUyMGdyb3VuZCUyMGJlZWYlMjByaWNlJTIwYm93bCUyMHdpdGglMjBncmVlbiUyMG9uaW9uc3xlbnwxfDF8fHwxNzk2MDMwMjcyfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1710106687822-999dbeb73dee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fE1vbmdvbGlhbiUyMGdyb3VuZCUyMGJlZWYlMjByaWNlJTIwYm93bCUyMHdpdGglMjBncmVlbiUyMG9uaW9uc3xlbnwxfDF8fHwxNzk2MDMwMjcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/aWtg3mUBuy0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fE1vbmdvbGlhbiUyMGdyb3VuZCUyMGJlZWYlMjByaWNlJTIwYm93bCUyMHdpdGglMjBncmVlbiUyMG9uaW9uc3xlbnwxfDF8fHwxNzk2MDMwMjcyfDA",
+      "score": 11
+    },
+    {
+      "id": "u-oD8mFUmUeMs",
+      "width": 3795,
+      "height": 4744,
+      "alt": "Delicious beef dish with green vegetables",
+      "photographer": "Harrison Chang",
+      "photographer_url": "https://unsplash.com/@harrisonchang?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/delicious-beef-dish-with-green-vegetables-oD8mFUmUeMs?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1743297907248-e91256e0039e?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fE1vbmdvbGlhbiUyMGdyb3VuZCUyMGJlZWYlMjByaWNlJTIwYm93bCUyMHdpdGglMjBncmVlbiUyMG9uaW9uc3xlbnwxfDF8fHwxNzk2MDMwMjcyfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1743297907248-e91256e0039e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fE1vbmdvbGlhbiUyMGdyb3VuZCUyMGJlZWYlMjByaWNlJTIwYm93bCUyMHdpdGglMjBncmVlbiUyMG9uaW9uc3xlbnwxfDF8fHwxNzk2MDMwMjcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/oD8mFUmUeMs/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fE1vbmdvbGlhbiUyMGdyb3VuZCUyMGJlZWYlMjByaWNlJTIwYm93bCUyMHdpdGglMjBncmVlbiUyMG9uaW9uc3xlbnwxfDF8fHwxNzk2MDMwMjcyfDA",
+      "score": 8
+    },
+    {
+      "id": "u-l1UAukXq1PE",
+      "width": 3875,
+      "height": 5812,
+      "alt": "a plate of food Portrait of delicious and nutritious clam side dish rice",
+      "photographer": "Hyang Imant",
+      "photographer_url": "https://unsplash.com/@hyang95?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-plate-of-food-l1UAukXq1PE?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1662050890689-6f1e9183787f?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8TW9uZ29saWFuJTIwZ3JvdW5kJTIwYmVlZiUyMHJpY2UlMjBib3dsJTIwd2l0aCUyMGdyZWVuJTIwb25pb25zfGVufDF8MXx8fDE3OTYwMzAyNzJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1662050890689-6f1e9183787f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8TW9uZ29saWFuJTIwZ3JvdW5kJTIwYmVlZiUyMHJpY2UlMjBib3dsJTIwd2l0aCUyMGdyZWVuJTIwb25pb25zfGVufDF8MXx8fDE3OTYwMzAyNzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/l1UAukXq1PE/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8TW9uZ29saWFuJTIwZ3JvdW5kJTIwYmVlZiUyMHJpY2UlMjBib3dsJTIwd2l0aCUyMGdyZWVuJTIwb25pb25zfGVufDF8MXx8fDE3OTYwMzAyNzJ8MA",
+      "score": 6
+    },
+    {
+      "id": "u-2q_VZ3JFMdY",
+      "width": 4016,
+      "height": 6016,
+      "alt": "a person holding a bowl of food with chopsticks",
+      "photographer": "Christian Dala",
+      "photographer_url": "https://unsplash.com/@kurisuchanxx?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-person-holding-a-bowl-of-food-with-chopsticks-2q_VZ3JFMdY?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1688431512427-36a359510de2?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8TW9uZ29saWFuJTIwZ3JvdW5kJTIwYmVlZiUyMHJpY2UlMjBib3dsJTIwd2l0aCUyMGdyZWVuJTIwb25pb25zfGVufDF8MXx8fDE3OTYwMzAyNzJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1688431512427-36a359510de2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8TW9uZ29saWFuJTIwZ3JvdW5kJTIwYmVlZiUyMHJpY2UlMjBib3dsJTIwd2l0aCUyMGdyZWVuJTIwb25pb25zfGVufDF8MXx8fDE3OTYwMzAyNzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/2q_VZ3JFMdY/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8TW9uZ29saWFuJTIwZ3JvdW5kJTIwYmVlZiUyMHJpY2UlMjBib3dsJTIwd2l0aCUyMGdyZWVuJTIwb25pb25zfGVufDF8MXx8fDE3OTYwMzAyNzJ8MA",
+      "score": 6
+    },
+    {
+      "id": "u-s-iOh90qK90",
+      "width": 2942,
+      "height": 3677,
+      "alt": "sliced carrots in stainless steel bowl Preparing vegetarian food.",
+      "photographer": "Gilberto Olimpio",
+      "photographer_url": "https://unsplash.com/@golimpio?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sliced-carrots-in-stainless-steel-bowl-s-iOh90qK90?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1623194911233-9cb30e7ed6db?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8TW9uZ29saWFuJTIwZ3JvdW5kJTIwYmVlZiUyMHJpY2UlMjBib3dsJTIwd2l0aCUyMGdyZWVuJTIwb25pb25zfGVufDF8MXx8fDE3OTYwMzAyNzJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1623194911233-9cb30e7ed6db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8TW9uZ29saWFuJTIwZ3JvdW5kJTIwYmVlZiUyMHJpY2UlMjBib3dsJTIwd2l0aCUyMGdyZWVuJTIwb25pb25zfGVufDF8MXx8fDE3OTYwMzAyNzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/s-iOh90qK90/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8TW9uZ29saWFuJTIwZ3JvdW5kJTIwYmVlZiUyMHJpY2UlMjBib3dsJTIwd2l0aCUyMGdyZWVuJTIwb25pb25zfGVufDF8MXx8fDE3OTYwMzAyNzJ8MA",
+      "score": 6
+    },
+    {
+      "id": "u-TTuYs8aZlns",
+      "width": 2624,
+      "height": 3936,
+      "alt": "brown food on white ceramic bowl",
+      "photographer": "Tomoyo S",
+      "photographer_url": "https://unsplash.com/@lifetofood?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/brown-food-on-white-ceramic-bowl-TTuYs8aZlns?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1609183556292-f208be1a9644?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OHx8TW9uZ29saWFuJTIwZ3JvdW5kJTIwYmVlZiUyMHJpY2UlMjBib3dsJTIwd2l0aCUyMGdyZWVuJTIwb25pb25zfGVufDF8MXx8fDE3OTYwMzAyNzJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1609183556292-f208be1a9644?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OHx8TW9uZ29saWFuJTIwZ3JvdW5kJTIwYmVlZiUyMHJpY2UlMjBib3dsJTIwd2l0aCUyMGdyZWVuJTIwb25pb25zfGVufDF8MXx8fDE3OTYwMzAyNzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/TTuYs8aZlns/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OHx8TW9uZ29saWFuJTIwZ3JvdW5kJTIwYmVlZiUyMHJpY2UlMjBib3dsJTIwd2l0aCUyMGdyZWVuJTIwb25pb25zfGVufDF8MXx8fDE3OTYwMzAyNzJ8MA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "RecipeTin Eats - Mongolian Beef",
+            "url": "https://www.recipetineats.com/mongolian-beef/"
+          },
+          {
+            "name": "Allrecipes - Quick Mongolian Beef",
+            "url": "https://www.allrecipes.com/recipe/219923/quick-mongolian-beef/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-11-30"
+}

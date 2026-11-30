@@ -5059,5 +5059,190 @@
     "board": "High Protein Chicken Recipes",
     "reason": "only 0 matching real photos",
     "date": "2026-11-29"
+  },
+  {
+    "title": "Air Fryer Blackened Chicken Breast with Cottage Cheese Mashed Potatoes",
+    "board": "High Protein Chicken Recipes",
+    "reason": {
+      "rules": [
+        "variant 1: number 35 in pin text is not a fact of this recipe",
+        "variant 1: number 35 in pin text is not a fact of this recipe"
+      ]
+    },
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Crispy Air Fryer Tofu and Peanut Edamame Bowl",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The ingredient list calls for 1 tbsp avocado oil, but the steps use 'half of the avocado oil' (which implies 0.5 tbsp on the tofu) and 'the remaining avocado oil' for the edamame. Furthermore, tossing the tofu with soy sauce before adding cornstarch can make the cornstarch gummy rather than crispy, or require more oil to crisp properly. Standard air fryer tofu recipes toss the cubed tofu in oil and soy sauce first, then coat with cornstarch, using at least 1-2 tbsp total oil across the recipe."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Air Fryer Tofu",
+              "url": "https://www.seriouseats.com/air-fryer-tofu-recipe-8550186"
+            },
+            {
+              "name": "Minimalist Baker - Peanut Tofu Edamame Bowl",
+              "url": "https://minimalistbaker.com/crispy-peanut-tofu-bowls/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Tossing the tofu in wet soy sauce and oil before adding cornstarch creates a pasty clump rather than a light, even crust; standard method is to coat with oil and soy sauce, then toss with cornstarch.",
+            "The warm water listed for thinning the peanut dressing is insufficient (2 tbsp for 1/4 cup peanut butter makes a very thick paste rather than a pourable sauce), and the sauce lacks basic balancing aromatics like garlic, ginger, and a touch of sweetener (maple syrup or honey) standard in peanut sauces.",
+            "Edamame is already fully cooked and does not need to be sautéed in a separate skillet with extra oil; it can be warmed directly in the microwave or added straight to the bowl since the rice, tofu, and warm sauce provide enough heat."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Air Fryer Tofu",
+              "url": "https://www.seriouseats.com/air-fryer-crispy-tofu-recipe"
+            },
+            {
+              "name": "BBC Good Food - Peanut Tofu Bowls",
+              "url": "https://www.bbcgoodfood.com/recipes/peanut-tofu-bowls"
+            },
+            {
+              "name": "Minimalist Baker - Peanut Tofu Edamame Bowls",
+              "url": "https://minimalistbaker.com/crispy-peanut-tofu-cauliflower-rice-bowls/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-30"
+  },
+  {
+    "title": "High-Protein Greek Yogurt Mac and Cheese",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Putting the pot back on direct medium-low heat after adding cold Greek yogurt will cause the yogurt to curdle and break due to high acid and direct heat. Yogurt sauces should be mixed off-heat utilizing residual heat or tempered properly."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Stovetop Macaroni and Cheese",
+              "url": "https://www.seriouseats.com/ingredient-stovetop-mac-and-cheese-recipe"
+            },
+            {
+              "name": "EatingWell - Healthy Mac & Cheese with Broccoli & Greek Yogurt",
+              "url": "https://www.eatingWell.com"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Adding cold or room temperature Greek yogurt and large amounts of cheese directly into pasta off the heat will not generate enough residual heat to melt 2.5 cups of cheese, resulting in a grainy, separated, and clumpy sauce because Greek yogurt curdles easily under direct heat or insufficient melting temperature.",
+            "The method should create a gentle warming base (or temper the yogurt) to ensure the cheese melts properly without splitting the yogurt proteins."
+          ],
+          "sources": [
+            {
+              "name": "Budget Bytes - Homemade Macaroni and Cheese",
+              "url": "https://www.budgetbytes.com/creamy-homemade-macaroni-and-cheese/"
+            },
+            {
+              "name": "Cookie and Kate - Healthy Homemade Mac and Cheese with Greek Yogurt",
+              "url": "https://cookieandkate.com/healthy-mac-and-cheese-recipe/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-30"
+  },
+  {
+    "title": "High-Protein Vanilla Berry Greek Yogurt Bowl",
+    "board": "High Protein Snacks",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 24g, ingredients give ~17g"
+      ]
+    },
+    "date": "2026-11-30"
+  },
+  {
+    "title": "High-Protein White Bean and Peanut Butter Energy Balls",
+    "board": "High Protein Snacks",
+    "reason": "only 1 matching real photos",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "High-Protein Cinnamon Apple Protein Oats",
+    "board": "High Protein Breakfast",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Liquid ratio is too low for 2 cups of rolled oats. Standard ratio is 2:1 liquid-to-oats, but adding egg whites and yogurt thickens it heavily. 2 cups almond milk plus 1 cup egg whites provides 3 cups liquid for 2 cups oats (1.5:1 ratio), which will become overly pasty/dry during cooking before adding yogurt.",
+            "Adding cold Greek yogurt directly off the heat into a thick oat mixture can cause separation and curdling, and drops the temperature of the dish too much. It should be tempered or stirred in gently."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Creamy Stovetop Oatmeal",
+              "url": "https://www.seriouseats.com/"
+            },
+            {
+              "name": "BBC Good Food - Apple & cinnamon porridge",
+              "url": "https://www.bbcgoodfood.com/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Liquid ratio is insufficient for 2 cups of rolled oats plus cooking down apples and adding egg whites; standard ratio for 2 cups rolled oats is at least 3.5 to 4 cups of total liquid to prevent scorching and ensure fully cooked, tender oats.",
+            "Adding cold Greek yogurt directly to hot oatmeal off the heat can cause the yogurt to curdle and break due to the high heat and acidity; it should either be stirred in more cautiously or tempered, or recommended as a topping."
+          ],
+          "sources": [
+            {
+              "name": "EatingWell - Apple Cinnamon Oatmeal",
+              "url": "https://www.eatingwell.com/recipe/270425/apple-cinnamon-oatmeal/"
+            },
+            {
+              "name": "Feel Good Foodie - Egg White Oatmeal",
+              "url": "https://feelgoodfoodie.com/egg-white-oatmeal/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Greek Yogurt Berry Parfait Bowl",
+    "board": "High Protein Breakfast",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 25g, ingredients give ~14g",
+        "only ~14g protein per serving (board needs 20g+)"
+      ]
+    },
+    "date": "2026-11-30"
+  },
+  {
+    "title": "High-Protein Loaded Egg and Turkey Bacon Burrito",
+    "board": "High Protein Breakfast",
+    "reason": "only 0 matching real photos",
+    "date": "2026-11-30"
   }
 ]
