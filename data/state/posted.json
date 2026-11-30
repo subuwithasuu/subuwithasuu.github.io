@@ -1252,5 +1252,27 @@
     "category": "Dinner",
     "protein_g": 38,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-11-30-06",
+    "via": "rss",
+    "slot": "2026-11-30#06",
+    "slug": "high-protein-turkey-and-black-bean-burrito-bowls",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Meal Prep",
+    "title": "Pantry-Friendly Turkey and Black Bean Burrito Bowls | High Protein",
+    "description": "Make cheap high-protein dinners using pantry staples like canned black beans and ground turkey for 35g protein per serving. This recipe takes 25 minutes from start to finish. Save it for your next meal prep.",
+    "alt_text": "A rustic bowl of turkey burrito bowls garnished with shredded cheese and black beans.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-turkey-and-black-bean-burrito-bowls/?pin=2026-11-30-06",
+    "image": "pins/2026-11-30-06.jpg",
+    "posted_at": "2026-11-30T23:01:34.635701+00:00",
+    "hook_type": "budget",
+    "overlay": "Cheap High-Protein Turkey Dinner",
+    "layout": "band",
+    "palette": 3,
+    "category": "Meal Prep",
+    "protein_g": 35,
+    "total_minutes": 25
   }
 ]
