@@ -976,7 +976,7 @@
     {
       "slot": "2026-11-30#10",
       "due": "2026-12-01T01:19:31+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-peanut-butter-protein-balls",
         "board": "High Protein Snacks",
@@ -986,12 +986,15 @@
         "layout": "single",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-30-10",
+      "posted_at": "2026-12-01T02:01:41.785611+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-11-30#11",
       "due": "2026-12-01T01:51:06+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-chicken-burrito-bowl-with-greek-yogurt-crema",
         "board": "High Protein Chicken Recipes",
@@ -1001,7 +1004,10 @@
         "layout": "single",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-11-30-11",
+      "posted_at": "2026-12-01T02:01:42.430203+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-01#00",
