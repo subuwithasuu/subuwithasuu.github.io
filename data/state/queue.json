@@ -1012,7 +1012,7 @@
     {
       "slot": "2026-12-01#00",
       "due": "2026-12-01T12:28:46+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "garlic-butter-shrimp-and-zucchini-noodles",
         "board": "30 Minute High Protein Meals",
@@ -1022,7 +1022,10 @@
         "layout": "split",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-01-00",
+      "posted_at": "2026-12-01T13:01:45.100586+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-01#01",
