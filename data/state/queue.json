@@ -1488,6 +1488,171 @@
         "palette": 4
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-04#00",
+      "due": "2026-12-04T12:27:10+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-cottage-cheese-mac-and-cheese-with-grilled-chicken",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-04#01",
+      "due": "2026-12-04T13:21:26+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-ground-turkey-shepherd-s-pie",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-04#02",
+      "due": "2026-12-04T14:14:47+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-egg-white-and-turkey-bacon-breakfast-burrito",
+        "board": "High Protein Breakfast",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-04#03",
+      "due": "2026-12-04T16:53:07+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "meal-prep-turkey-sausage-and-spinach-egg-muffins",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-04#04",
+      "due": "2026-12-04T17:36:16+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "air-fryer-parmesan-crusted-chicken-breasts",
+        "board": "High Protein Chicken Recipes",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-04#05",
+      "due": "2026-12-04T22:07:37+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-savory-cottage-cheese-and-herb-dip-with-vegetable-crudite",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-04#06",
+      "due": "2026-12-04T22:57:03+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "spicy-cajun-salmon-and-asparagus-sheet-pan-25-minute-dinner",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "teacher",
+        "layout": "split",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-04#07",
+      "due": "2026-12-04T23:47:09+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-mongolian-ground-beef-rice-bowls",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-04#08",
+      "due": "2026-12-05T00:15:30+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "savory-cottage-cheese-and-avocado-toast",
+        "board": "High Protein Breakfast",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "teacher",
+        "layout": "band",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-04#09",
+      "due": "2026-12-05T01:02:27+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-peanut-butter-chocolate-whey-oatmeal",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "split",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-04#10",
+      "due": "2026-12-05T02:21:13+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "sheet-pan-chicken-fajitas-with-bell-peppers-and-onions",
+        "board": "High Protein Chicken Recipes",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 1
+      },
+      "attempts": 0
     }
   ]
 }
