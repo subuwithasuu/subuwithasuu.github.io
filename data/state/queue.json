@@ -1030,7 +1030,7 @@
     {
       "slot": "2026-12-01#01",
       "due": "2026-12-01T13:07:56+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "greek-lemon-herb-chicken-and-quinoa-meal-prep-bowls",
         "board": "High Protein Meal Prep",
@@ -1040,12 +1040,15 @@
         "layout": "band",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-01-01",
+      "posted_at": "2026-12-01T14:01:37.973038+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-01#02",
       "due": "2026-12-01T13:58:09+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-crispy-air-fryer-tofu-bowls-with-peanut-sauce",
         "board": "High Protein Vegetarian",
@@ -1055,7 +1058,10 @@
         "layout": "band",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-01-02",
+      "posted_at": "2026-12-01T14:01:40.490821+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-01#03",
