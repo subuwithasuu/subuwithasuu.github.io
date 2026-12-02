@@ -1538,5 +1538,27 @@
     "category": "Lunch",
     "protein_g": 37,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-01-07",
+    "via": "rss",
+    "slot": "2026-12-01#07",
+    "slug": "spicy-edamame-and-crispy-tempeh-buddha-bowl",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Vegetarian",
+    "title": "High Protein Edamame & Tempeh Buddha Bowl (24g Protein)",
+    "description": "Get 24g of protein per serving with this vibrant spicy edamame and crispy tempeh Buddha bowl ready in just 25 minutes. Packed with fresh veggies and bold flavors for an easy plant-based meal. Save it for your next meal prep.",
+    "alt_text": "A colorful vegetarian Buddha bowl filled with crispy tempeh, green edamame, purple cabbage, and carrots over rice.",
+    "link": "https://easyproteinkitchen.online/recipes/spicy-edamame-and-crispy-tempeh-buddha-bowl/?pin=2026-12-01-07",
+    "image": "pins/2026-12-01-07.jpg",
+    "posted_at": "2026-12-02T00:01:39.509761+00:00",
+    "hook_type": "number",
+    "overlay": "24g Protein Tempeh Buddha Bowl",
+    "layout": "single",
+    "palette": 1,
+    "category": "Lunch",
+    "protein_g": 24,
+    "total_minutes": 25
   }
 ]

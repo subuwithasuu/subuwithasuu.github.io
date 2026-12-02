@@ -1138,7 +1138,7 @@
     {
       "slot": "2026-12-01#07",
       "due": "2026-12-01T23:53:41+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "spicy-edamame-and-crispy-tempeh-buddha-bowl",
         "board": "High Protein Vegetarian",
@@ -1148,7 +1148,10 @@
         "layout": "single",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-01-07",
+      "posted_at": "2026-12-02T00:01:39.509761+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-01#08",
