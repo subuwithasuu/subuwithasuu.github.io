@@ -1626,5 +1626,27 @@
     "category": "Snack",
     "protein_g": 19,
     "total_minutes": 10
+  },
+  {
+    "pin_id": "2026-12-02-00",
+    "via": "rss",
+    "slot": "2026-12-02#00",
+    "slug": "30-minute-high-protein-turkey-and-bean-chili",
+    "kind": "image",
+    "variant": 0,
+    "board": "Budget High Protein Meals",
+    "title": "30-Minute High-Protein Turkey and Bean Chili",
+    "description": "This 30-minute high-protein turkey and bean chili packs 29 grams of protein per serving into a rich, hearty stew. Made with lean ground turkey, kidney beans, and warm spices, it comes together quickly in one pot. Save it for your next meal prep.",
+    "alt_text": "A warm bowl of ground turkey and bean chili garnished with fresh herbs and served in a ceramic bowl.",
+    "link": "https://easyproteinkitchen.online/recipes/30-minute-high-protein-turkey-and-bean-chili/?pin=2026-12-02-00",
+    "image": "pins/2026-12-02-00.jpg",
+    "posted_at": "2026-12-02T13:01:41.014499+00:00",
+    "hook_type": "speed",
+    "overlay": "30-Minute Turkey Bean Chili",
+    "layout": "single",
+    "palette": 4,
+    "category": "Dinner",
+    "protein_g": 29,
+    "total_minutes": 30
   }
 ]
