@@ -1246,7 +1246,7 @@
     {
       "slot": "2026-12-02#02",
       "due": "2026-12-02T14:26:37+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "air-fryer-buffalo-chicken-breast-tenders-with-greek-yogurt-ranch",
         "board": "High Protein Chicken Recipes",
@@ -1256,7 +1256,10 @@
         "layout": "band",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-02-02",
+      "posted_at": "2026-12-02T15:01:52.291105+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-02#03",
