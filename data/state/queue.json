@@ -1686,6 +1686,156 @@
         "palette": 1
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-05#00",
+      "due": "2026-12-05T12:32:20+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "no-bake-peanut-butter-oatmeal-protein-balls",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "single",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-05#01",
+      "due": "2026-12-05T13:39:47+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "vanilla-berry-greek-yogurt-protein-bowl",
+        "board": "High Protein Breakfast",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "outcome",
+        "layout": "band",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-05#02",
+      "due": "2026-12-05T14:01:52+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "lean-ground-beef-and-quinoa-power-bowls",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "teacher",
+        "layout": "split",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-05#03",
+      "due": "2026-12-05T17:08:29+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "sheet-pan-lemon-herb-chicken-breast-and-asparagus-easy-meal-prep",
+        "board": "High Protein Chicken Recipes",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "split",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-05#04",
+      "due": "2026-12-05T18:09:41+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-chocolate-peanut-butter-mousse",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "outcome",
+        "layout": "single",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-05#05",
+      "due": "2026-12-05T22:08:32+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "air-fryer-crispy-chicken-breast-nuggets",
+        "board": "High Protein Chicken Recipes",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "teacher",
+        "layout": "single",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-05#06",
+      "due": "2026-12-05T23:23:13+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-crispy-peanut-tofu-and-edamame-stir-fry",
+        "board": "High Protein Vegetarian",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "how_without",
+        "layout": "band",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-05#07",
+      "due": "2026-12-06T00:15:58+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "one-pan-honey-mustard-salmon-and-asparagus-quick-dinner",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "band",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-05#08",
+      "due": "2026-12-06T01:19:45+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-peanut-butter-banana-overnight-oats-30g-protein",
+        "board": "High Protein Breakfast",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "single",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-05#09",
+      "due": "2026-12-06T02:12:48+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-peanut-butter-protein-balls",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "how_without",
+        "layout": "single",
+        "palette": 1
+      },
+      "attempts": 0
     }
   ]
 }
