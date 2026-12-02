@@ -1174,7 +1174,7 @@
     {
       "slot": "2026-12-01#09",
       "due": "2026-12-02T01:16:24+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "quick-lemon-garlic-shrimp-and-white-bean-skillet",
         "board": "30 Minute High Protein Meals",
@@ -1184,12 +1184,15 @@
         "layout": "split",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-01-09",
+      "posted_at": "2026-12-02T02:01:31.915216+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-01#10",
       "due": "2026-12-02T01:57:48+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-cottage-cheese-cookie-dough",
         "board": "High Protein Snacks",
@@ -1199,7 +1202,10 @@
         "layout": "single",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-01-10",
+      "posted_at": "2026-12-02T02:01:33.430992+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-02#00",
