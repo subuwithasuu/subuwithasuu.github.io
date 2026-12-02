@@ -1648,5 +1648,27 @@
     "category": "Dinner",
     "protein_g": 29,
     "total_minutes": 30
+  },
+  {
+    "pin_id": "2026-12-02-01",
+    "via": "rss",
+    "slot": "2026-12-02#01",
+    "slug": "high-protein-cottage-cheese-pancakes",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Breakfast",
+    "title": "High Protein Cottage Cheese Pancakes (27g Protein)",
+    "description": "These cottage cheese pancakes deliver 27 grams of protein per serving into a fluffy, tender stack. Quick to blend and cook in just 20 minutes for a fast morning meal. Save it for your next meal prep.",
+    "alt_text": "Stack of golden brown cottage cheese pancakes topped with fresh berries on a white plate",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-cottage-cheese-pancakes/?pin=2026-12-02-01",
+    "image": "pins/2026-12-02-01.jpg",
+    "posted_at": "2026-12-02T14:01:38.344297+00:00",
+    "hook_type": "number",
+    "overlay": "27g Protein Cottage Cheese Pancakes",
+    "layout": "band",
+    "palette": 3,
+    "category": "Breakfast",
+    "protein_g": 27,
+    "total_minutes": 20
   }
 ]
