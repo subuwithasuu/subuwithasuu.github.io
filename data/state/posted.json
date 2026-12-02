@@ -1692,5 +1692,27 @@
     "category": "Dinner",
     "protein_g": 35,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-02-03",
+    "via": "rss",
+    "slot": "2026-12-02#03",
+    "slug": "garlic-and-cottage-cheese-mashed-potatoes-with-lean-steak",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Dinners",
+    "title": "High Protein Steak Dinner: 35g Protein Garlic Mashed Potatoes",
+    "description": "Get 35g of protein in this 30-minute high protein steak dinner featuring creamy garlic and cottage cheese mashed potatoes and tender flank steak. Perfect for meal prep or a post-workout meal. Save it for your next meal prep.",
+    "alt_text": "Sliced flank steak next to creamy garlic mashed potatoes on a plate",
+    "link": "https://easyproteinkitchen.online/recipes/garlic-and-cottage-cheese-mashed-potatoes-with-lean-steak/?pin=2026-12-02-03",
+    "image": "pins/2026-12-02-03.jpg",
+    "posted_at": "2026-12-02T18:01:36.641701+00:00",
+    "hook_type": "number",
+    "overlay": "35g Protein Steak And Potatoes",
+    "layout": "band",
+    "palette": 4,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 30
   }
 ]
