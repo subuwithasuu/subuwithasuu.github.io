@@ -1714,5 +1714,27 @@
     "category": "Dinner",
     "protein_g": 35,
     "total_minutes": 30
+  },
+  {
+    "pin_id": "2026-12-02-04",
+    "via": "rss",
+    "slot": "2026-12-02#04",
+    "slug": "blended-cottage-cheese-alfredo-pasta-with-grilled-chicken",
+    "kind": "image",
+    "variant": 0,
+    "board": "30 Minute High Protein Meals",
+    "title": "Blended Cottage Cheese Alfredo Pasta | 42g Protein",
+    "description": "Blended cottage cheese alfredo pasta with grilled chicken packs 42g of protein into a creamy 25-minute dinner. Toss tender fettuccine with a smooth high-protein sauce and juicy sliced chicken. Save it for your next meal prep.",
+    "alt_text": "A bowl of creamy fettuccine alfredo topped with sliced grilled chicken and fresh parsley.",
+    "link": "https://easyproteinkitchen.online/recipes/blended-cottage-cheese-alfredo-pasta-with-grilled-chicken/?pin=2026-12-02-04",
+    "image": "pins/2026-12-02-04.jpg",
+    "posted_at": "2026-12-02T19:01:51.694531+00:00",
+    "hook_type": "number",
+    "overlay": "42g Protein Creamy Chicken Alfredo",
+    "layout": "split",
+    "palette": 3,
+    "category": "Dinner",
+    "protein_g": 42,
+    "total_minutes": 25
   }
 ]
