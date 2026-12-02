@@ -1,14 +1,14 @@
 {
-  "checked": "2026-12-02T03:26:53.680461+00:00",
+  "checked": "2026-12-02T10:01:40.387378+00:00",
   "where": "github",
   "ok": false,
   "issues": [
     {
       "id": "wf-content.yml",
       "who": "auto",
-      "title": "'New recipes (twice a day)' failed 3 times in a row",
-      "detail": "latest run id 46720916757",
-      "fix": "Claude: read the log (gh run view 46720916757 --log-failed) and fix"
+      "title": "'New recipes (twice a day)' failed 4 times in a row",
+      "detail": "latest run id 46821406711",
+      "fix": "Claude: read the log (gh run view 46821406711 --log-failed) and fix"
     }
   ]
 }
