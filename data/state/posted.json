@@ -1780,5 +1780,27 @@
     "category": "Dinner",
     "protein_g": 31,
     "total_minutes": 22
+  },
+  {
+    "pin_id": "2026-12-02-07",
+    "via": "rss",
+    "slot": "2026-12-02#07",
+    "slug": "pan-seared-salmon-with-lemon-herb-quinoa",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Dinners",
+    "title": "High Protein Salmon Dinner: 35g Protein Quinoa Recipe",
+    "description": "Make this 35g protein pan-seared salmon with lemon herb quinoa in just 25 minutes for an easy weeknight meal. Tender fish and protein-rich grains come together effortlessly. Save it for your next meal prep.",
+    "alt_text": "Pan-seared salmon fillet served over a bed of lemon herb quinoa garnished with parsley.",
+    "link": "https://easyproteinkitchen.online/recipes/pan-seared-salmon-with-lemon-herb-quinoa/?pin=2026-12-02-07",
+    "image": "pins/2026-12-02-07.jpg",
+    "posted_at": "2026-12-03T01:01:30.993058+00:00",
+    "hook_type": "number",
+    "overlay": "35g Protein Pan-Seared Salmon Dinner",
+    "layout": "split",
+    "palette": 2,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 25
   }
 ]

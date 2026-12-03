@@ -1336,7 +1336,7 @@
     {
       "slot": "2026-12-02#07",
       "due": "2026-12-03T00:04:47+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "pan-seared-salmon-with-lemon-herb-quinoa",
         "board": "High Protein Dinners",
@@ -1346,7 +1346,10 @@
         "layout": "split",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-02-07",
+      "posted_at": "2026-12-03T01:01:30.993058+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-02#08",
