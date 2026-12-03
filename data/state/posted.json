@@ -2000,5 +2000,27 @@
     "link": "https://easyproteinkitchen.online/recipes/high-protein-honey-roasted-peanut-butter-protein-balls/?pin=v-high-protein-honey-roasted-peanut-butter-protein-balls",
     "variant": 3,
     "posted_at": "2026-12-10T01:00:00+00:00"
+  },
+  {
+    "pin_id": "2026-12-03-00",
+    "via": "rss",
+    "slot": "2026-12-03#00",
+    "slug": "10-minute-cottage-cheese-scrambled-eggs",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Breakfast",
+    "title": "24g Protein Cottage Cheese Scrambled Eggs",
+    "description": "These cottage cheese scrambled eggs pack 24g of protein per serving and come together in just 10 minutes. Soft, creamy curds cooked low and slow for a fast high-protein breakfast. Save it for your next morning meal.",
+    "alt_text": "Plate of soft scrambled eggs with cottage cheese and chopped fresh chives.",
+    "link": "https://easyproteinkitchen.online/recipes/10-minute-cottage-cheese-scrambled-eggs/?pin=2026-12-03-00",
+    "image": "pins/2026-12-03-00.jpg",
+    "posted_at": "2026-12-03T13:04:05.775960+00:00",
+    "hook_type": "number",
+    "overlay": "24g Protein Cottage Cheese Eggs",
+    "layout": "split",
+    "palette": 0,
+    "category": "Breakfast",
+    "protein_g": 24,
+    "total_minutes": 10
   }
 ]
