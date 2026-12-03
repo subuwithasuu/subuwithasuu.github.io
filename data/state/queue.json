@@ -1866,6 +1866,111 @@
         "palette": 1
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-06#00",
+      "due": "2026-12-06T13:01:16+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "garlic-butter-shrimp-and-zucchini-noodles",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-06#01",
+      "due": "2026-12-06T13:46:54+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "greek-lemon-herb-chicken-and-quinoa-meal-prep-bowls",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-06#02",
+      "due": "2026-12-06T17:07:01+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-chicken-burrito-bowl-with-greek-yogurt-crema",
+        "board": "High Protein Chicken Recipes",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "split",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-06#03",
+      "due": "2026-12-06T22:03:48+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-crispy-air-fryer-tofu-bowls-with-peanut-sauce",
+        "board": "High Protein Vegetarian",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "band",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-06#04",
+      "due": "2026-12-06T23:34:25+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "blackened-salmon-with-quinoa-and-roasted-asparagus-high-protein-dinner",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "single",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-06#05",
+      "due": "2026-12-07T00:50:31+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-creamy-tuscan-chicken-skillet",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "band",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-06#06",
+      "due": "2026-12-07T02:04:29+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-cottage-cheese-cookie-dough",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "outcome",
+        "layout": "split",
+        "palette": 0
+      },
+      "attempts": 0
     }
   ]
 }
