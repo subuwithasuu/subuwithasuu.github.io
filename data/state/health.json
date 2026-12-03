@@ -1,6 +1,14 @@
 {
-  "checked": "2026-12-03T08:08:48.918469+00:00",
+  "checked": "2026-12-03T15:01:47.653298+00:00",
   "where": "github",
-  "ok": true,
-  "issues": []
+  "ok": false,
+  "issues": [
+    {
+      "id": "feeds",
+      "who": "auto",
+      "title": "RSS feeds broken",
+      "detail": "https://easyproteinkitchen.online/feeds/budget-high-protein-meals.xml -> HTTP 503",
+      "fix": "Claude: rebuild the site, check build_site.write_feeds"
+    }
+  ]
 }
