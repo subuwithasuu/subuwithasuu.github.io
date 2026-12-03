@@ -1492,7 +1492,7 @@
     {
       "slot": "2026-12-03#06",
       "due": "2026-12-03T22:50:44+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-egg-and-black-bean-breakfast-burrito",
         "board": "High Protein Breakfast",
@@ -1502,7 +1502,10 @@
         "layout": "single",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-03-06",
+      "posted_at": "2026-12-03T23:03:45.688628+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-03#07",
