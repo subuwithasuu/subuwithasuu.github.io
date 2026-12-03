@@ -1354,7 +1354,7 @@
     {
       "slot": "2026-12-02#08",
       "due": "2026-12-03T01:26:00+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-shakshuka-with-eggs-and-white-beans",
         "board": "Budget High Protein Meals",
@@ -1364,12 +1364,15 @@
         "layout": "split",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-02-08",
+      "posted_at": "2026-12-03T02:01:37.906713+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-02#09",
       "due": "2026-12-03T01:53:08+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "sheet-pan-chicken-thighs-with-roasted-sweet-potatoes",
         "board": "Budget High Protein Meals",
@@ -1379,7 +1382,10 @@
         "layout": "single",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-02-09",
+      "posted_at": "2026-12-03T02:01:39.563254+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-03#00",
