@@ -1474,7 +1474,7 @@
     {
       "slot": "2026-12-03#05",
       "due": "2026-12-03T18:23:43+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "one-skillet-honey-soy-chicken-thighs-with-steamed-edamame",
         "board": "Budget High Protein Meals",
@@ -1484,7 +1484,10 @@
         "layout": "split",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-03-05",
+      "posted_at": "2026-12-03T19:03:37.648900+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-03#06",

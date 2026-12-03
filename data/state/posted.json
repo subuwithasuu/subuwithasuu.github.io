@@ -2064,5 +2064,27 @@
     "category": "Dinner",
     "protein_g": 38,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-03-05",
+    "via": "rss",
+    "slot": "2026-12-03#05",
+    "slug": "one-skillet-honey-soy-chicken-thighs-with-steamed-edamame",
+    "kind": "image",
+    "variant": 0,
+    "board": "Budget High Protein Meals",
+    "title": "38g Protein Honey Soy Chicken Thighs with Edamame",
+    "description": "Get 38g of protein in just 25 minutes with these One-Skillet Honey Soy Chicken Thighs with Steamed Edamame. Juicy chicken and tender green edamame are coated in a savory-sweet glaze. Save it for your next meal prep.",
+    "alt_text": "Glazed chicken thighs and green edamame in a skillet.",
+    "link": "https://easyproteinkitchen.online/recipes/one-skillet-honey-soy-chicken-thighs-with-steamed-edamame/?pin=2026-12-03-05",
+    "image": "pins/2026-12-03-05.jpg",
+    "posted_at": "2026-12-03T19:03:37.648900+00:00",
+    "hook_type": "number",
+    "overlay": "38g Protein Honey Soy Chicken",
+    "layout": "split",
+    "palette": 1,
+    "category": "Dinner",
+    "protein_g": 38,
+    "total_minutes": 25
   }
 ]
