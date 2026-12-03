@@ -110,7 +110,7 @@ def main() -> int:
     if roundup_due and not dry:                  # top Pinterest format: see roundups.py
         try:
             from common import load_recipes
-            entry = roundups.make(cfg, load_recipes(), posted, now)
+            entry = roundups.make(cfg, load_recipes(), posted, now, checks)
             if entry:
                 posted.append(entry)
                 done += 1

@@ -53,9 +53,10 @@ def good_photos(gem, recipe: dict, cache: dict, need: int = 1) -> list[dict]:
                     f'Is this photo clearly the finished dish "{recipe["title"]}" (or a very close '
                     'version of it), appetizing, with the food as the main subject? Strict: a raw '
                     'ingredient, a different dish, product packaging or brand logos, or a scene where '
-                    'the food is small is false. Reply JSON {"match": true|false}.',
+                    'the food is small is false. Reply JSON {"match": true|false, '
+                    '"has_text_logo_or_packaging": true|false}.',
                     image=img, temperature=0.0)
-                cache[key] = bool(ans.get("match"))
+                cache[key] = bool(ans.get("match")) and ans.get("has_text_logo_or_packaging") is False
             except Exception as e:
                 log(f"photo check failed ({str(e)[:80]}); using photo unchecked")
                 out.append(ph)
@@ -96,12 +97,13 @@ def due(posted: list[dict], now: datetime) -> bool:
     return n_today < sum(1 for h in SLOT_HOURS if now.hour >= h)
 
 
-def make(cfg: dict, recipes: list[dict], posted: list[dict], now: datetime) -> dict | None:
+def make(cfg: dict, recipes: list[dict], posted: list[dict], now: datetime,
+         cache: dict | None = None) -> dict | None:
     """Render one roundup into data/pins and return its posted.json entry (or None)."""
     import make_pin
     import pexels
     gem = get_gem(cfg)
-    cache = read_json(CHECKS_FILE, {})
+    cache = read_json(CHECKS_FILE, {}) if cache is None else cache   # share the caller's dict
     used_kw = [p.get("hook_type_kw") for p in posted if p.get("layout") == "roundup"]
     order = sorted(range(len(KEYWORDS)), key=lambda i: (used_kw.count(KEYWORDS[i][0]),
                                                        -max([j for j, k in enumerate(used_kw) if k == KEYWORDS[i][0]] or [-1])))
