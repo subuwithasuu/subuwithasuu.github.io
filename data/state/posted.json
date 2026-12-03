@@ -1846,5 +1846,159 @@
     "category": "Dinner",
     "protein_g": 32,
     "total_minutes": 45
+  },
+  {
+    "pin_id": "v-high-protein-smoky-tempeh-and-egg-breakfast-wrap",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-smoky-tempeh-and-egg-breakfast-wrap",
+    "board": "High Protein Vegetarian",
+    "title": "25-Minute High-Protein Smoky Tempeh and Egg Breakfast Wrap",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-smoky-tempeh-and-egg-breakfast-wrap/?pin=v-high-protein-smoky-tempeh-and-egg-breakfast-wrap",
+    "variant": 1,
+    "posted_at": "2026-12-03T19:00:00+00:00"
+  },
+  {
+    "pin_id": "v-30-minute-high-protein-turkey-and-bean-chili",
+    "via": "csv",
+    "kind": "video",
+    "slug": "30-minute-high-protein-turkey-and-bean-chili",
+    "board": "Budget High Protein Meals",
+    "title": "High-Protein Turkey Chili (29g Protein Per Serving)",
+    "link": "https://easyproteinkitchen.online/recipes/30-minute-high-protein-turkey-and-bean-chili/?pin=v-30-minute-high-protein-turkey-and-bean-chili",
+    "variant": 1,
+    "posted_at": "2026-12-04T01:00:00+00:00"
+  },
+  {
+    "pin_id": "v-garlic-and-cottage-cheese-mashed-potatoes-with-lean-steak",
+    "via": "csv",
+    "kind": "video",
+    "slug": "garlic-and-cottage-cheese-mashed-potatoes-with-lean-steak",
+    "board": "High Protein Dinners",
+    "title": "30-Minute High Protein Steak and Garlic Mashed Potatoes",
+    "link": "https://easyproteinkitchen.online/recipes/garlic-and-cottage-cheese-mashed-potatoes-with-lean-steak/?pin=v-garlic-and-cottage-cheese-mashed-potatoes-with-lean-steak",
+    "variant": 1,
+    "posted_at": "2026-12-04T19:00:00+00:00"
+  },
+  {
+    "pin_id": "v-10-minute-cottage-cheese-scrambled-eggs",
+    "via": "csv",
+    "kind": "video",
+    "slug": "10-minute-cottage-cheese-scrambled-eggs",
+    "board": "High Protein Breakfast",
+    "title": "Cottage Cheese Scrambled Eggs Fast Protein Breakfast",
+    "link": "https://easyproteinkitchen.online/recipes/10-minute-cottage-cheese-scrambled-eggs/?pin=v-10-minute-cottage-cheese-scrambled-eggs",
+    "variant": 2,
+    "posted_at": "2026-12-05T01:00:00+00:00"
+  },
+  {
+    "pin_id": "v-high-protein-greek-yogurt-chicken-salad-meal-prep-containers",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-greek-yogurt-chicken-salad-meal-prep-containers",
+    "board": "High Protein Meal Prep",
+    "title": "Greek Yogurt Chicken Salad Meal Prep Containers",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-greek-yogurt-chicken-salad-meal-prep-containers/?pin=v-high-protein-greek-yogurt-chicken-salad-meal-prep-containers",
+    "variant": 2,
+    "posted_at": "2026-12-05T19:00:00+00:00"
+  },
+  {
+    "pin_id": "v-savory-cottage-cheese-and-herb-dip-with-crudites",
+    "via": "csv",
+    "kind": "video",
+    "slug": "savory-cottage-cheese-and-herb-dip-with-crudites",
+    "board": "High Protein Snacks",
+    "title": "High Protein Savory Cottage Cheese Dip | Easy Snack",
+    "link": "https://easyproteinkitchen.online/recipes/savory-cottage-cheese-and-herb-dip-with-crudites/?pin=v-savory-cottage-cheese-and-herb-dip-with-crudites",
+    "variant": 2,
+    "posted_at": "2026-12-06T01:00:00+00:00"
+  },
+  {
+    "pin_id": "v-blended-cottage-cheese-alfredo-pasta-with-grilled-chicken",
+    "via": "csv",
+    "kind": "video",
+    "slug": "blended-cottage-cheese-alfredo-pasta-with-grilled-chicken",
+    "board": "30 Minute High Protein Meals",
+    "title": "How to Make Alfredo Without Heavy Cream | High Protein",
+    "link": "https://easyproteinkitchen.online/recipes/blended-cottage-cheese-alfredo-pasta-with-grilled-chicken/?pin=v-blended-cottage-cheese-alfredo-pasta-with-grilled-chicken",
+    "variant": 2,
+    "posted_at": "2026-12-06T19:00:00+00:00"
+  },
+  {
+    "pin_id": "v-ground-turkey-egg-roll-in-a-bowl",
+    "via": "csv",
+    "kind": "video",
+    "slug": "ground-turkey-egg-roll-in-a-bowl",
+    "board": "Budget High Protein Meals",
+    "title": "22-Minute Ground Turkey Egg Roll in a Bowl",
+    "link": "https://easyproteinkitchen.online/recipes/ground-turkey-egg-roll-in-a-bowl/?pin=v-ground-turkey-egg-roll-in-a-bowl",
+    "variant": 2,
+    "posted_at": "2026-12-07T01:00:00+00:00"
+  },
+  {
+    "pin_id": "v-pan-seared-salmon-with-lemon-herb-quinoa",
+    "via": "csv",
+    "kind": "video",
+    "slug": "pan-seared-salmon-with-lemon-herb-quinoa",
+    "board": "High Protein Dinners",
+    "title": "High Protein Dinner: Pan-Seared Salmon & Quinoa",
+    "link": "https://easyproteinkitchen.online/recipes/pan-seared-salmon-with-lemon-herb-quinoa/?pin=v-pan-seared-salmon-with-lemon-herb-quinoa",
+    "variant": 2,
+    "posted_at": "2026-12-07T19:00:00+00:00"
+  },
+  {
+    "pin_id": "v-high-protein-crispy-air-fryer-tofu-bowls-with-peanut-sauce",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-crispy-air-fryer-tofu-bowls-with-peanut-sauce",
+    "board": "High Protein Vegetarian",
+    "title": "High-Protein Vegetarian Meal Prep: Air Fryer Tofu Bowls",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-crispy-air-fryer-tofu-bowls-with-peanut-sauce/?pin=v-high-protein-crispy-air-fryer-tofu-bowls-with-peanut-sauce",
+    "variant": 2,
+    "posted_at": "2026-12-08T01:00:00+00:00"
+  },
+  {
+    "pin_id": "v-high-protein-egg-white-and-turkey-bacon-breakfast-burrito",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-egg-white-and-turkey-bacon-breakfast-burrito",
+    "board": "High Protein Breakfast",
+    "title": "The Secret to Fluffy High-Protein Egg White Burritos",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-egg-white-and-turkey-bacon-breakfast-burrito/?pin=v-high-protein-egg-white-and-turkey-bacon-breakfast-burrito",
+    "variant": 3,
+    "posted_at": "2026-12-08T19:00:00+00:00"
+  },
+  {
+    "pin_id": "v-meal-prep-turkey-sausage-and-spinach-egg-muffins",
+    "via": "csv",
+    "kind": "video",
+    "slug": "meal-prep-turkey-sausage-and-spinach-egg-muffins",
+    "board": "High Protein Meal Prep",
+    "title": "Fluffy Turkey Sausage Egg Muffins Recipe",
+    "link": "https://easyproteinkitchen.online/recipes/meal-prep-turkey-sausage-and-spinach-egg-muffins/?pin=v-meal-prep-turkey-sausage-and-spinach-egg-muffins",
+    "variant": 3,
+    "posted_at": "2026-12-09T01:00:00+00:00"
+  },
+  {
+    "pin_id": "v-air-fryer-buffalo-chicken-breast-tenders-with-greek-yogurt-r",
+    "via": "csv",
+    "kind": "video",
+    "slug": "air-fryer-buffalo-chicken-breast-tenders-with-greek-yogurt-ranch",
+    "board": "High Protein Chicken Recipes",
+    "title": "High Protein Buffalo Chicken Tenders with Ranch",
+    "link": "https://easyproteinkitchen.online/recipes/air-fryer-buffalo-chicken-breast-tenders-with-greek-yogurt-ranch/?pin=v-air-fryer-buffalo-chicken-breast-tenders-with-greek-yogurt-r",
+    "variant": 3,
+    "posted_at": "2026-12-09T19:00:00+00:00"
+  },
+  {
+    "pin_id": "v-high-protein-honey-roasted-peanut-butter-protein-balls",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-honey-roasted-peanut-butter-protein-balls",
+    "board": "High Protein Snacks",
+    "title": "Pantry-Friendly Honey Roasted Peanut Butter Protein Balls - High Protein",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-honey-roasted-peanut-butter-protein-balls/?pin=v-high-protein-honey-roasted-peanut-butter-protein-balls",
+    "variant": 3,
+    "posted_at": "2026-12-10T01:00:00+00:00"
   }
 ]
