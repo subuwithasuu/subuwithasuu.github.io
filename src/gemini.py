@@ -131,13 +131,17 @@ class Gemini:
         raise RateLimited(f"{model}: busy after retries")
 
     def generate(self, prompt: str, *, system: str = "", json_mode: bool = True,
-                 grounded: bool = False, temperature: float = 0.6) -> str:
+                 grounded: bool = False, temperature: float = 0.6, image: bytes | None = None) -> str:
         if grounded and not self.grounding_ok:
             raise GeminiError("web-search grounding quota used up for this run")
         body: dict = {
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": temperature},
         }
+        if image:                               # a JPEG to look at (photo checks)
+            import base64
+            body["contents"][0]["parts"].insert(0, {"inline_data": {
+                "mime_type": "image/jpeg", "data": base64.b64encode(image).decode()}})
         if system:
             body["systemInstruction"] = {"parts": [{"text": system}]}
         if grounded:

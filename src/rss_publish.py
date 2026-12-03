@@ -37,7 +37,10 @@ def main() -> int:
     q = plan(cfg, now, persist=not dry)
     due = [s for s in q["slots"] if s["status"] == "planned" and s.get("item")
            and s["due"] <= now.isoformat()]
-    if not due:
+    import roundups
+    posted = read_json(POSTED_FILE, [])
+    roundup_due = roundups.due(posted, now)
+    if not due and not roundup_due:
         log("nothing due")
         return 0
     if not dry:
@@ -45,7 +48,6 @@ def main() -> int:
         if problem:
             log(f"NOT PUBLISHING: {problem}")
             return 1
-    posted = read_json(POSTED_FILE, [])
     PINS_DIR.mkdir(parents=True, exist_ok=True)
     done = 0
     for slot in due:
@@ -97,6 +99,15 @@ def main() -> int:
         })
         log(f"PUBLISHED {slot['slot']} -> feed of '{recipe['board']}' | {v['title']}")
         done += 1
+    if roundup_due and not dry:                  # top Pinterest format: see roundups.py
+        try:
+            from common import load_recipes
+            entry = roundups.make(cfg, load_recipes(), posted, now)
+            if entry:
+                posted.append(entry)
+                done += 1
+        except Exception as e:                   # never block the normal pins
+            log(f"ERROR roundup: {e}")
     if not dry:
         write_json(POSTED_FILE, posted)
         write_json(QUEUE_FILE, q)

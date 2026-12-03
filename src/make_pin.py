@@ -234,6 +234,63 @@ def _band(c, cfg, pal, v, protein, p1, _p2):
 RENDER = {"split": _split, "single": _single, "band": _band}
 
 
+def render_roundup(cfg: dict, title: str, subtitle: str, items: list[tuple[str, int | None, Path]],
+                   out: Path, palette: int = 0) -> Path:
+    """Roundup pin, the format that dominates high-protein search on Pinterest:
+    big '8 HIGH PROTEIN BREAKFASTS' header + numbered photo grid with dish name and grams.
+    items: (short dish name, protein g, photo path); 4 -> 2x2, 6 -> 2x3."""
+    W, H = cfg["pin_design"]["width"], cfg["pin_design"]["height"]
+    pal = cfg["pin_design"]["palettes"][palette % len(cfg["pin_design"]["palettes"])]
+    bg, acc = hex2rgb(pal["box"]), hex2rgb(pal["accent"])
+    ink = readable(hex2rgb(pal["text"]), bg)
+    c = Image.new("RGBA", (W, H), bg + (255,))
+    d = ImageDraw.Draw(c)
+    f, lines, lh = wrap_fit(d, title.upper(), "impact", W - 2 * M, 250, 132, 84, max_lines=2, spacing=1.04)
+    y = 44
+    draw_lines(d, lines, f, W / 2, y, lh, ink)
+    y += block_h(f, lines, lh) + 30            # measured, so the pill never touches the title
+    sf, slines, slh = wrap_fit(d, subtitle.upper(), "caps", W - 2 * M - 40, 70, 40, 30, max_lines=1)
+    sw = d.textlength(slines[0], font=sf)
+    sy = y
+    head_h = sy + slh + 40
+    d.rounded_rectangle((W / 2 - sw / 2 - 26, sy - 10, W / 2 + sw / 2 + 26, sy + slh + 8), 30, fill=acc + (255,))
+    draw_lines(d, slines, sf, W / 2, sy - 2, slh, readable((255, 255, 255), acc))
+    cols, rows = 2, (len(items) + 1) // 2
+    gap, foot = 14, 70
+    gw = (W - 2 * 28 - gap) // cols
+    gh = (H - head_h - foot - (rows - 1) * gap) // rows
+    nf, pf = font("impact", 44), font("impact", 34)
+    for i, (name, grams, photo) in enumerate(items):
+        x0 = 28 + (i % cols) * (gw + gap)
+        y0 = head_h + (i // cols) * (gh + gap)
+        tile = cover(Image.open(photo).convert("RGB"), gw, gh).convert("RGBA")
+        mask = Image.new("L", (gw, gh), 0)
+        ImageDraw.Draw(mask).rounded_rectangle((0, 0, gw, gh), 22, fill=255)
+        c.paste(tile, (x0, y0), mask)
+        # label strip at the bottom of the tile (dark scrim keeps it readable on any photo)
+        tw = gw - 36 - (100 if grams else 0)
+        lf, llines, llh = wrap_fit(d, name, "caps", tw, 70, 30, 24, max_lines=2, spacing=1.12)
+        strip = block_h(lf, llines, llh) + 36
+        sc = Image.new("RGBA", (gw, strip), (0, 0, 0, 170))
+        sm = Image.new("L", (gw, strip), 0)
+        ImageDraw.Draw(sm).rounded_rectangle((0, -30, gw, strip), 22, fill=255)
+        c.paste(sc, (x0, y0 + gh - strip), sm)
+        draw_lines(d, llines, lf, x0 + 18, y0 + gh - strip + 16, llh, (255, 255, 255), align="left")
+        if grams:
+            t = f"{grams}g"
+            d.text((x0 + gw - 18 - d.textlength(t, font=pf), y0 + gh - strip / 2 - 22), t, font=pf, fill=acc)
+        # number bubble
+        d.ellipse((x0 + 14, y0 + 14, x0 + 78, y0 + 78), fill=acc + (255,))
+        n = str(i + 1)
+        d.text((x0 + 46 - d.textlength(n, font=nf) / 2, y0 + 18), n, font=nf, fill=readable((255, 255, 255), acc))
+    bf = font("caps", 30)
+    b = f"FULL RECIPES  •  {site_label(cfg).upper()}"
+    d.text((W / 2 - d.textlength(b, font=bf) / 2, H - foot + 18), b, font=bf, fill=ink)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    c.convert("RGB").save(out, "JPEG", quality=88, optimize=True, progressive=True)
+    return out
+
+
 def render_pin(cfg: dict, recipe: dict, variant: int, photo_paths: list[Path], out: Path,
                layout: str | None = None, palette: int | None = None) -> Path:
     W, H = cfg["pin_design"]["width"], cfg["pin_design"]["height"]

@@ -80,7 +80,7 @@ schedule:
   timezone: "America/New_York"       # US audience
   start_date: null                    # null = the day of the first real post run
   ramp_days: 24                       # phase 1: build the boards
-  ramp_pins_per_day: [10, 12]         # 10-12/day (random each day) -> ~30+ pins per board by day 24
+  ramp_pins_per_day: [6, 8]   # + 2 roundup pins/day (roundups.py); 10-12 repeated recipes too often
   steady_pins_per_day: 4              # phase 2: 3-5/day
   total_days: 150                     # ~5 months
   windows: ["07:00-09:30", "11:30-13:30", "17:00-21:30"]

@@ -120,14 +120,16 @@ per_day = Counter(s["slot"].split("#")[0] for s in q["slots"])
 days = sorted(per_day)
 ramp = [per_day[d] for d in days[:24]]
 print(f"   ramp pins/day: {ramp}")
-check("ramp days have 10-12 pins", all(10 <= n <= 12 for n in ramp))
+lo, hi = cfg["schedule"]["ramp_pins_per_day"]
+check(f"ramp days have {lo}-{hi} pins", all(lo <= n <= hi for n in ramp))
 check(f"steady days 3-5 slots (day 30: {per_day[days[30]]})", 3 <= per_day[days[30]] <= 5)
 check(f"stops after {cfg['schedule']['total_days']} days ({len(days)} days planned)", len(days) == cfg["schedule"]["total_days"])
 boards = Counter(s["item"]["board"] for s in posted)
 print("   pins per board:", dict(boards))
 ramp_boards = Counter(s["item"]["board"] for s in posted if s["slot"] < days[24])
 print("   pins per board after ramp:", dict(ramp_boards))
-check("ramp gives every board 30+ pins", all(c >= 30 for c in ramp_boards.values()))
+need = int(lo * 24 / len(cfg["boards"]) * 0.75)   # fair share of the ramp, with slack
+check(f"ramp gives every board {need}+ pins", all(c >= need for c in ramp_boards.values()))
 vid = sum(1 for s in posted if s["item"]["kind"] == "video") / len(posted)
 want_vid = cfg["mix"]["video_share"]
 if want_vid:

@@ -1,0 +1,139 @@
+"""Roundup pins: "6 High Protein Breakfast Ideas (25g+ Protein Each)".
+
+Why: searching Pinterest for our keywords (Dec 2026) shows the top results are
+almost all roundups - a big number, a grid of 4-12 dish photos, "30g+ protein".
+Single-recipe pins barely show up. So each day rss_publish adds `per_day`
+roundup pins on top of the normal queue. Each roundup:
+  * targets one real Pinterest search keyword (Pinterest Trends, US, top monthly)
+  * shows 6 (or 4) of our recipes from the matching board, rotated daily
+  * links to that board's page on the site (all the recipes, one click each)
+The learning loop sees them as layout="roundup", so it can compare them with
+single pins once there is click data.
+"""
+from __future__ import annotations
+
+import random
+import re
+from datetime import datetime
+
+from common import DATA, STATE_DIR, board_slug, log, read_json, write_json
+
+CHECKS_FILE = STATE_DIR / "photo_checks.json"   # {photo_id: true/false} - Gemini looked once
+
+
+def good_photo(gem, recipe: dict, cache: dict):
+    """First of the recipe's photos that Gemini confirms shows this dish (cached).
+    No Gemini key/quota: fall back to the first photo."""
+    import pexels
+    for ph in recipe["photos"][:4]:
+        key = str(ph["id"])
+        if key not in cache:
+            if gem is None:
+                return ph
+            try:
+                img = pexels.download(ph, width=512).read_bytes()
+                ans = gem.generate_json(
+                    f'Is this photo clearly the finished dish "{recipe["title"]}" (or a very close '
+                    'version of it), appetizing, with the food as the main subject? Strict: a raw '
+                    'ingredient, a different dish, or a scene where the food is small is false. '
+                    'Reply JSON {"match": true|false}.', image=img, temperature=0.0)
+                cache[key] = bool(ans.get("match"))
+            except Exception as e:
+                log(f"roundup: photo check failed ({str(e)[:80]}); using photo unchecked")
+                return ph
+        if cache[key]:
+            return ph
+    return None
+
+# keyword (pin headline) -> boards to pull recipes from. First board = feed it goes to.
+KEYWORDS = [
+    ("High Protein Breakfast Ideas", ["High Protein Breakfast"]),
+    ("High Protein Dinner Ideas", ["High Protein Dinners", "High Protein Chicken Recipes"]),
+    ("High Protein Meal Prep Recipes", ["High Protein Meal Prep"]),
+    ("High Protein Snacks", ["High Protein Snacks"]),
+    ("Cheap High Protein Meal Prep", ["Budget High Protein Meals"]),
+    ("30 Minute High Protein Meals", ["30 Minute High Protein Meals"]),
+    ("High Protein Chicken Recipes", ["High Protein Chicken Recipes"]),
+    ("High Protein Vegetarian Meals", ["High Protein Vegetarian"]),
+    ("High Protein Lunch Ideas", ["High Protein Meal Prep", "30 Minute High Protein Meals"]),
+    ("Easy High Protein Meals", ["High Protein Dinners", "30 Minute High Protein Meals",
+                                 "Budget High Protein Meals"]),
+]
+SLOT_HOURS = [14, 21]          # UTC: US morning + US afternoon
+
+
+def short_name(title: str) -> str:
+    """'High-Protein Crispy Peanut Tofu Stir-Fry (35g Protein)' -> 'Crispy Peanut Tofu Stir-Fry'."""
+    t = re.split(r"\s[|(:–-]\s|\(", title)[0]
+    t = re.sub(r"(?i)\b(high[- ]protein|protein[- ]packed|\d+g\s*protein|\d+[- ]minute|easy|quick|healthy)\b", "", t)
+    t = re.sub(r"\s+", " ", t).strip(" -,")
+    return t or title
+
+
+def due(posted: list[dict], now: datetime) -> bool:
+    today = now.date().isoformat()
+    n_today = sum(1 for p in posted if p.get("layout") == "roundup" and p["posted_at"][:10] == today)
+    return n_today < sum(1 for h in SLOT_HOURS if now.hour >= h)
+
+
+def make(cfg: dict, recipes: list[dict], posted: list[dict], now: datetime) -> dict | None:
+    """Render one roundup into data/pins and return its posted.json entry (or None)."""
+    import os
+    import make_pin
+    import pexels
+    gem = None
+    if os.environ.get("GEMINI_API_KEY"):
+        try:
+            from gemini import Gemini
+            gem = Gemini(cfg)
+        except Exception as e:
+            log(f"roundup: no Gemini ({e}); photos unchecked")
+    cache = read_json(CHECKS_FILE, {})
+    used_kw = [p.get("hook_type_kw") for p in posted if p.get("layout") == "roundup"]
+    order = sorted(range(len(KEYWORDS)), key=lambda i: (used_kw.count(KEYWORDS[i][0]),
+                                                       -max([j for j, k in enumerate(used_kw) if k == KEYWORDS[i][0]] or [-1])))
+    rng = random.Random(now.strftime("%Y%m%d%H"))
+    for i in order:
+        kw, boards = KEYWORDS[i]
+        pool = [r for r in recipes if r["board"] in boards and r.get("photos") and r.get("protein_g")]
+        if len(pool) < 4:
+            continue
+        rng.shuffle(pool)
+        items = []
+        for r in pool:                                   # walk the shuffled pool until 6 good photos
+            if len(items) >= 6:
+                break
+            ph = good_photo(gem, r, cache)
+            if not ph:
+                continue
+            try:
+                items.append((short_name(r["title"]), r["protein_g"], pexels.download(ph, width=800)))
+            except Exception as e:                       # a photo hiccup: skip that recipe
+                log(f"roundup: photo failed for {r['slug']}: {e}")
+        write_json(CHECKS_FILE, cache)
+        if len(items) < 4:
+            continue
+        items = items[:6] if len(items) >= 6 else items[:4]
+        n, minp = len(items), min(g for _, g, _ in items)
+        floor = max(10, minp // 5 * 5)
+        guid = f"roundup-{now:%Y%m%d-%H}"
+        out = DATA / "pins" / f"{guid}.jpg"
+        make_pin.render_roundup(cfg, f"{n} {kw}", f"{floor}g+ protein each  •  easy recipes",
+                                items, out, palette=len(used_kw))
+        names = ", ".join(nm for nm, _, _ in items)
+        slug = board_slug(boards[0])
+        log(f"ROUNDUP {guid}: {n} {kw}")
+        return {
+            "pin_id": guid, "via": "rss", "slot": guid, "slug": f"c/{slug}", "kind": "image",
+            "variant": 0, "board": boards[0],
+            "title": f"{n} {kw} ({floor}g+ Protein Each)"[:100],
+            "description": (f"{n} easy {kw.lower()} with {floor}g+ protein per serving: {names}. "
+                            f"Real recipes with exact amounts and protein per serving. Save this pin for "
+                            f"your next meal plan.")[:500],
+            "alt_text": f"Collage of {n} high-protein dishes: {names}"[:500],
+            "link": f"{cfg['site']['base_url']}/c/{slug}/?pin={guid}", "image": f"pins/{guid}.jpg",
+            "posted_at": now.isoformat(), "hook_type": "roundup", "hook_type_kw": kw,
+            "layout": "roundup", "palette": len(used_kw), "protein_g": floor,
+        }
+    log("roundup: not enough recipes with photos yet")
+    return None

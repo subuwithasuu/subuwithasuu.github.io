@@ -44,6 +44,8 @@ jobs:
         if: env.MODE == 'rss'
         env:
           DRY_RUN: ${{ inputs.dry_run && '1' || vars.DRY_RUN || '0' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}     # roundup photo checks
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: python src/rss_publish.py
 
       # ---------- API route (only with an approved app) ----------
