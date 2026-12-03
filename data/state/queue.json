@@ -1458,7 +1458,7 @@
     {
       "slot": "2026-12-03#04",
       "due": "2026-12-03T17:24:05+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "high-protein-peanut-butter-and-oat-protein-balls",
         "board": "High Protein Snacks",
@@ -1468,7 +1468,8 @@
         "layout": "single",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-03#05",
