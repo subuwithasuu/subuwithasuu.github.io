@@ -1424,7 +1424,7 @@
     {
       "slot": "2026-12-03#02",
       "due": "2026-12-03T13:50:58+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "high-protein-smoky-tempeh-and-egg-breakfast-wrap",
         "board": "High Protein Vegetarian",
@@ -1434,7 +1434,8 @@
         "layout": "single",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-03#03",
