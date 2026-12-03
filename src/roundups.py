@@ -21,29 +21,49 @@ from common import DATA, STATE_DIR, board_slug, log, read_json, write_json
 CHECKS_FILE = STATE_DIR / "photo_checks.json"   # {photo_id: true/false} - Gemini looked once
 
 
-def good_photo(gem, recipe: dict, cache: dict):
-    """First of the recipe's photos that Gemini confirms shows this dish (cached).
-    No Gemini key/quota: fall back to the first photo."""
+def get_gem(cfg: dict):
+    """Gemini for photo checks, or None (no key / no quota) -> photos used unchecked."""
+    import os
+    if not os.environ.get("GEMINI_API_KEY"):
+        return None
+    try:
+        from gemini import Gemini
+        return Gemini(cfg)
+    except Exception as e:
+        log(f"photo check: no Gemini ({e}); photos unchecked")
+        return None
+
+
+def good_photos(gem, recipe: dict, cache: dict, need: int = 1) -> list[dict]:
+    """Up to `need` of the recipe's photos that Gemini confirms show this dish (verdicts cached
+    in photo_checks.json, so each photo is looked at once). gem None / check error: unchecked."""
     import pexels
+    out = []
     for ph in recipe["photos"][:4]:
+        if len(out) >= need:
+            break
         key = str(ph["id"])
         if key not in cache:
             if gem is None:
-                return ph
+                out.append(ph)
+                continue
             try:
                 img = pexels.download(ph, width=512).read_bytes()
                 ans = gem.generate_json(
                     f'Is this photo clearly the finished dish "{recipe["title"]}" (or a very close '
                     'version of it), appetizing, with the food as the main subject? Strict: a raw '
-                    'ingredient, a different dish, or a scene where the food is small is false. '
-                    'Reply JSON {"match": true|false}.', image=img, temperature=0.0)
+                    'ingredient, a different dish, product packaging or brand logos, or a scene where '
+                    'the food is small is false. Reply JSON {"match": true|false}.',
+                    image=img, temperature=0.0)
                 cache[key] = bool(ans.get("match"))
             except Exception as e:
-                log(f"roundup: photo check failed ({str(e)[:80]}); using photo unchecked")
-                return ph
+                log(f"photo check failed ({str(e)[:80]}); using photo unchecked")
+                out.append(ph)
+                continue
         if cache[key]:
-            return ph
-    return None
+            out.append(ph)
+    return out
+
 
 # keyword (pin headline) -> boards to pull recipes from. First board = feed it goes to.
 KEYWORDS = [
@@ -78,16 +98,9 @@ def due(posted: list[dict], now: datetime) -> bool:
 
 def make(cfg: dict, recipes: list[dict], posted: list[dict], now: datetime) -> dict | None:
     """Render one roundup into data/pins and return its posted.json entry (or None)."""
-    import os
     import make_pin
     import pexels
-    gem = None
-    if os.environ.get("GEMINI_API_KEY"):
-        try:
-            from gemini import Gemini
-            gem = Gemini(cfg)
-        except Exception as e:
-            log(f"roundup: no Gemini ({e}); photos unchecked")
+    gem = get_gem(cfg)
     cache = read_json(CHECKS_FILE, {})
     used_kw = [p.get("hook_type_kw") for p in posted if p.get("layout") == "roundup"]
     order = sorted(range(len(KEYWORDS)), key=lambda i: (used_kw.count(KEYWORDS[i][0]),
@@ -103,9 +116,10 @@ def make(cfg: dict, recipes: list[dict], posted: list[dict], now: datetime) -> d
         for r in pool:                                   # walk the shuffled pool until 6 good photos
             if len(items) >= 6:
                 break
-            ph = good_photo(gem, r, cache)
-            if not ph:
+            ok = good_photos(gem, r, cache, need=1)
+            if not ok:
                 continue
+            ph = ok[0]
             try:
                 items.append((short_name(r["title"]), r["protein_g"], pexels.download(ph, width=800)))
             except Exception as e:                       # a photo hiccup: skip that recipe

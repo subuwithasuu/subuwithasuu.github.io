@@ -50,6 +50,8 @@ def main() -> int:
             return 1
     PINS_DIR.mkdir(parents=True, exist_ok=True)
     done = 0
+    gem = roundups.get_gem(cfg) if due and not dry else None
+    checks = read_json(roundups.CHECKS_FILE, {})
     for slot in due:
         if done >= cfg["schedule"].get("rss_max_posts_per_run", 12):
             break
@@ -66,6 +68,12 @@ def main() -> int:
             slot.update(status="failed", error="recipe file missing")
             continue
         v = recipe["pin_variants"][it["variant"] % len(recipe["pin_variants"])]
+        photos = roundups.good_photos(gem, recipe, checks, need=2)
+        if not photos:                               # better no pin than a photo of the wrong dish
+            slot.update(status="skipped", error="no photo shows this dish (Gemini check)")
+            log(f"SKIPPED {slot['slot']}: no matching photo for {recipe['slug']}")
+            continue
+        recipe = {**recipe, "photos": photos}
         try:
             img = make_pin.render_for_recipe(cfg, recipe, it["variant"], it.get("layout"), it.get("palette"))
         except Exception as e:                       # photo download hiccup etc.: retry next hour
@@ -109,6 +117,7 @@ def main() -> int:
         except Exception as e:                   # never block the normal pins
             log(f"ERROR roundup: {e}")
     if not dry:
+        write_json(roundups.CHECKS_FILE, checks)
         write_json(POSTED_FILE, posted)
         write_json(QUEUE_FILE, q)
     log(f"run finished: {done} {'rendered' if dry else 'published to RSS'}")
