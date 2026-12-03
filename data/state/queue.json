@@ -1440,7 +1440,7 @@
     {
       "slot": "2026-12-03#03",
       "due": "2026-12-03T16:56:29+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "blended-cottage-cheese-alfredo-pasta-with-shrimp",
         "board": "30 Minute High Protein Meals",
@@ -1450,7 +1450,10 @@
         "layout": "split",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-03-03",
+      "posted_at": "2026-12-03T17:04:24.559777+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-03#04",
