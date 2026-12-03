@@ -1758,5 +1758,27 @@
     "category": "Snack",
     "protein_g": 12,
     "total_minutes": 15
+  },
+  {
+    "pin_id": "2026-12-02-06",
+    "via": "rss",
+    "slot": "2026-12-02#06",
+    "slug": "ground-turkey-egg-roll-in-a-bowl",
+    "kind": "image",
+    "variant": 0,
+    "board": "Budget High Protein Meals",
+    "title": "Budget Ground Turkey Egg Roll in a Bowl - High Protein",
+    "description": "Make this budget ground turkey egg roll in a bowl for a easy high-protein dinner. Packed with 31g of protein and ready in 22 minutes using simple ingredients. Save it for your next meal prep.",
+    "alt_text": "Ground turkey egg roll in a bowl garnished with green onions and sesame seeds in a black skillet.",
+    "link": "https://easyproteinkitchen.online/recipes/ground-turkey-egg-roll-in-a-bowl/?pin=2026-12-02-06",
+    "image": "pins/2026-12-02-06.jpg",
+    "posted_at": "2026-12-03T00:01:34.537661+00:00",
+    "hook_type": "budget",
+    "overlay": "Budget Ground Turkey Egg Roll Bowl",
+    "layout": "band",
+    "palette": 3,
+    "category": "Dinner",
+    "protein_g": 31,
+    "total_minutes": 22
   }
 ]
