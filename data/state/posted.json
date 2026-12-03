@@ -2086,5 +2086,25 @@
     "category": "Dinner",
     "protein_g": 38,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "roundup-20261203-21",
+    "via": "rss",
+    "slot": "roundup-20261203-21",
+    "slug": "c/high-protein-dinners",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Dinners",
+    "title": "6 High Protein Dinner Ideas (30g+ Protein Each)",
+    "description": "6 easy high protein dinner ideas with 30g+ protein per serving: Mongolian Ground Beef Rice Bowls, Turkey Meatball Marinara with Chickpea Pasta, Korean Lean Ground Beef Rice Bowl, Pan-Seared Salmon with Lemon Herb Quinoa, Air Fryer Buffalo Chicken Breast Tenders with Greek Yogurt Ranch, Garlic and Cottage Cheese Mashed Potatoes with Lean Steak. Real recipes with exact amounts and protein per serving. Save this pin for your next meal plan.",
+    "alt_text": "Collage of 6 high-protein dishes: Mongolian Ground Beef Rice Bowls, Turkey Meatball Marinara with Chickpea Pasta, Korean Lean Ground Beef Rice Bowl, Pan-Seared Salmon with Lemon Herb Quinoa, Air Fryer Buffalo Chicken Breast Tenders with Greek Yogurt Ranch, Garlic and Cottage Cheese Mashed Potatoes with Lean Steak",
+    "link": "https://easyproteinkitchen.online/c/high-protein-dinners/?pin=roundup-20261203-21",
+    "image": "pins/roundup-20261203-21.jpg",
+    "posted_at": "2026-12-03T21:01:29.701984+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "High Protein Dinner Ideas",
+    "layout": "roundup",
+    "palette": 1,
+    "protein_g": 30
   }
 ]
