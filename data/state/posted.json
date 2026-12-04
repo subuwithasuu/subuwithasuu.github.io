@@ -2194,5 +2194,27 @@
     "category": "Lunch",
     "protein_g": 25,
     "total_minutes": 15
+  },
+  {
+    "pin_id": "2026-12-03-10",
+    "via": "rss",
+    "slot": "2026-12-03#10",
+    "slug": "savory-cottage-cheese-and-herb-dip-with-crudites",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Snacks",
+    "title": "12g Protein Cottage Cheese Dip with Crudites | Quick Snack",
+    "description": "Make this savory cottage cheese and herb dip with crudites for an easy snack with 12g of protein in 10 minutes. Blend cottage cheese with fresh herbs, lemon, and garlic for a creamy texture. Save it for your next meal prep.",
+    "alt_text": "A bowl of creamy blended green herb dip surrounded by fresh carrot and cucumber sticks.",
+    "link": "https://easyproteinkitchen.online/recipes/savory-cottage-cheese-and-herb-dip-with-crudites/?pin=2026-12-03-10",
+    "image": "pins/2026-12-03-10.jpg",
+    "posted_at": "2026-12-04T03:05:00.504920+00:00",
+    "hook_type": "number",
+    "overlay": "12g Protein Cottage Cheese Dip",
+    "layout": "split",
+    "palette": 4,
+    "category": "Snack",
+    "protein_g": 12,
+    "total_minutes": 10
   }
 ]

@@ -1564,7 +1564,7 @@
     {
       "slot": "2026-12-03#10",
       "due": "2026-12-04T02:11:25+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "savory-cottage-cheese-and-herb-dip-with-crudites",
         "board": "High Protein Snacks",
@@ -1574,7 +1574,10 @@
         "layout": "split",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-03-10",
+      "posted_at": "2026-12-04T03:05:00.504920+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-04#00",
