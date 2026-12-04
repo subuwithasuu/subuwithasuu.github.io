@@ -2128,5 +2128,27 @@
     "category": "Breakfast",
     "protein_g": 27,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-03-07",
+    "via": "rss",
+    "slot": "2026-12-03#07",
+    "slug": "high-protein-greek-yogurt-chicken-salad-meal-prep-containers",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Meal Prep",
+    "title": "High Protein Greek Yogurt Chicken Salad Meal Prep",
+    "description": "High protein Greek yogurt chicken salad meal prep containers deliver 42g of protein per serving. Easy, refreshing, and delicious for weekday lunches. Save it for your next meal prep.",
+    "alt_text": "Four meal prep containers filled with Greek yogurt chicken salad made with grapes, celery, and sliced almonds.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-greek-yogurt-chicken-salad-meal-prep-containers/?pin=2026-12-03-07",
+    "image": "pins/2026-12-03-07.jpg",
+    "posted_at": "2026-12-04T00:04:07.699713+00:00",
+    "hook_type": "number",
+    "overlay": "42g Protein Chicken Salad Prep",
+    "layout": "band",
+    "palette": 3,
+    "category": "Lunch",
+    "protein_g": 42,
+    "total_minutes": 30
   }
 ]
