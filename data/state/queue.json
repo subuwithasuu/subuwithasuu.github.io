@@ -1650,7 +1650,7 @@
     {
       "slot": "2026-12-04#04",
       "due": "2026-12-04T17:36:16+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "air-fryer-parmesan-crusted-chicken-breasts",
         "board": "High Protein Chicken Recipes",
@@ -1660,7 +1660,10 @@
         "layout": "single",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-04-04",
+      "posted_at": "2026-12-04T18:21:49.782195+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-04#05",
