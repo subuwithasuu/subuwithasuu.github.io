@@ -2172,5 +2172,27 @@
     "category": "Dinner",
     "protein_g": 32,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-03-09",
+    "via": "rss",
+    "slot": "2026-12-03#09",
+    "slug": "smashed-edamame-and-white-bean-toast-with-feta",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Vegetarian",
+    "title": "Edamame and White Bean Toast with Feta (25g Protein)",
+    "description": "Smashed edamame and white bean toast topped with crumbled feta cheese delivers 25g of protein per serving. Fast, fresh, and perfectly seasoned with lemon and mint. Save it for your next meal prep.",
+    "alt_text": "Thick toasted protein bread topped with green smashed edamame, white beans, lemon, and crumbled feta cheese.",
+    "link": "https://easyproteinkitchen.online/recipes/smashed-edamame-and-white-bean-toast-with-feta/?pin=2026-12-03-09",
+    "image": "pins/2026-12-03-09.jpg",
+    "posted_at": "2026-12-04T02:02:06.454393+00:00",
+    "hook_type": "number",
+    "overlay": "25g Protein Smashed Bean Toast",
+    "layout": "band",
+    "palette": 3,
+    "category": "Lunch",
+    "protein_g": 25,
+    "total_minutes": 15
   }
 ]
