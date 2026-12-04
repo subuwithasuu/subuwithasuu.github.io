@@ -2150,5 +2150,27 @@
     "category": "Lunch",
     "protein_g": 42,
     "total_minutes": 30
+  },
+  {
+    "pin_id": "2026-12-03-08",
+    "via": "rss",
+    "slot": "2026-12-03#08",
+    "slug": "honey-garlic-glazed-chicken-thighs",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Chicken Recipes",
+    "title": "Sticky Honey Garlic Chicken Meal Prep",
+    "description": "Get the perfect sticky glaze every time with this high protein Honey Garlic Chicken recipe. Each serving provides 32g of protein and pairs perfectly with rice and steamed broccoli. Save it for your next meal prep.",
+    "alt_text": "Four meal prep containers filled with honey garlic chicken, white rice, and green broccoli florets.",
+    "link": "https://easyproteinkitchen.online/recipes/honey-garlic-glazed-chicken-thighs/?pin=2026-12-03-08",
+    "image": "pins/2026-12-03-08.jpg",
+    "posted_at": "2026-12-04T01:06:29.655336+00:00",
+    "hook_type": "outcome",
+    "overlay": "Sticky Honey Garlic Chicken Prep",
+    "layout": "split",
+    "palette": 4,
+    "category": "Dinner",
+    "protein_g": 32,
+    "total_minutes": 25
   }
 ]
