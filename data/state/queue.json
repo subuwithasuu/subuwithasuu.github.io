@@ -1614,7 +1614,7 @@
     {
       "slot": "2026-12-04#02",
       "due": "2026-12-04T14:14:47+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-egg-white-and-turkey-bacon-breakfast-burrito",
         "board": "High Protein Breakfast",
@@ -1624,7 +1624,10 @@
         "layout": "band",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-04-02",
+      "posted_at": "2026-12-04T15:05:55.112430+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-04#03",
