@@ -1998,6 +1998,126 @@
         "palette": 0
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-07#00",
+      "due": "2026-12-07T12:50:51+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "30-minute-high-protein-turkey-and-bean-chili",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-07#01",
+      "due": "2026-12-07T14:01:42+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-cottage-cheese-pancakes",
+        "board": "High Protein Breakfast",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "split",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-07#02",
+      "due": "2026-12-07T16:59:56+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-cajun-chicken-and-quinoa-meal-prep-containers",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "split",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-07#03",
+      "due": "2026-12-07T17:37:58+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-chicken-and-broccoli-stir-fry-with-brown-rice",
+        "board": "High Protein Chicken Recipes",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "band",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-07#04",
+      "due": "2026-12-07T22:22:48+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "spicy-edamame-and-crispy-tempeh-buddha-bowl",
+        "board": "High Protein Vegetarian",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "single",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-07#05",
+      "due": "2026-12-08T00:01:20+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-turkey-meatball-marinara-with-chickpea-pasta",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "split",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-07#06",
+      "due": "2026-12-08T01:10:15+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "quick-lemon-garlic-shrimp-and-white-bean-skillet",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "band",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-07#07",
+      "due": "2026-12-08T02:05:27+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-honey-roasted-peanut-butter-protein-balls",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "single",
+        "palette": 0
+      },
+      "attempts": 0
     }
   ]
 }
