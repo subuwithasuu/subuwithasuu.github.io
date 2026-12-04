@@ -2302,5 +2302,25 @@
     "category": "Dinner",
     "protein_g": 42,
     "total_minutes": 22
+  },
+  {
+    "pin_id": "roundup-20261204-21",
+    "via": "rss",
+    "slot": "roundup-20261204-21",
+    "slug": "c/high-protein-snacks",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Snacks",
+    "title": "6 High Protein Snacks (10g+ Protein Each)",
+    "description": "6 easy high protein snacks with 10g+ protein per serving: Savory Cottage Cheese and Herb Dip with Crudites, Chocolate Peanut Butter Mousse, Honey Roasted Peanut Butter Protein Balls, Savory Cottage Cheese and Herb Dip with Vegetable Crudites, Peanut Butter Protein Balls, No-Bake Peanut Butter Oatmeal Protein Balls. Real recipes with exact amounts and protein per serving. Save this pin for your next meal plan.",
+    "alt_text": "Collage of 6 high-protein dishes: Savory Cottage Cheese and Herb Dip with Crudites, Chocolate Peanut Butter Mousse, Honey Roasted Peanut Butter Protein Balls, Savory Cottage Cheese and Herb Dip with Vegetable Crudites, Peanut Butter Protein Balls, No-Bake Peanut Butter Oatmeal Protein Balls",
+    "link": "https://easyproteinkitchen.online/c/high-protein-snacks/?pin=roundup-20261204-21",
+    "image": "pins/roundup-20261204-21.jpg",
+    "posted_at": "2026-12-04T21:20:29.833997+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "High Protein Snacks",
+    "layout": "roundup",
+    "palette": 3,
+    "protein_g": 10
   }
 ]
