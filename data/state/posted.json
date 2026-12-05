@@ -2432,5 +2432,27 @@
     "category": "Snack",
     "protein_g": 18,
     "total_minutes": 15
+  },
+  {
+    "pin_id": "2026-12-05-01",
+    "via": "rss",
+    "slot": "2026-12-05#01",
+    "slug": "vanilla-berry-greek-yogurt-protein-bowl",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Breakfast",
+    "title": "High Protein Breakfast for Busy Mornings",
+    "description": "Fuel your day with this High Protein Breakfast for Busy Mornings, delivering 35g of protein in 5 minutes. It is a delicious, no-cook meal that fits perfectly into your routine. Save it for your next meal prep.",
+    "alt_text": "A healthy protein yogurt bowl garnished with fresh fruit and seeds.",
+    "link": "https://easyproteinkitchen.online/recipes/vanilla-berry-greek-yogurt-protein-bowl/?pin=2026-12-05-01",
+    "image": "pins/2026-12-05-01.jpg",
+    "posted_at": "2026-12-05T13:42:22.885234+00:00",
+    "hook_type": "outcome",
+    "overlay": "35g Protein Breakfast Prep",
+    "layout": "band",
+    "palette": 4,
+    "category": "Breakfast",
+    "protein_g": 35,
+    "total_minutes": 5
   }
 ]
