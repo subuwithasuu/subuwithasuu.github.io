@@ -1826,7 +1826,7 @@
     {
       "slot": "2026-12-05#03",
       "due": "2026-12-05T17:08:29+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "sheet-pan-lemon-herb-chicken-breast-and-asparagus-easy-meal-prep",
         "board": "High Protein Chicken Recipes",
@@ -1836,7 +1836,8 @@
         "layout": "split",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-05#04",
