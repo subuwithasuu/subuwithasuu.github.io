@@ -2388,5 +2388,27 @@
     "category": "Breakfast",
     "protein_g": 22,
     "total_minutes": 10
+  },
+  {
+    "pin_id": "2026-12-04-09",
+    "via": "rss",
+    "slot": "2026-12-04#09",
+    "slug": "high-protein-peanut-butter-chocolate-whey-oatmeal",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Meal Prep",
+    "title": "High-Protein Peanut Butter Chocolate Whey Oatmeal | 32g Protein",
+    "description": "High-protein peanut butter chocolate whey oatmeal provides 32g of protein and is ready in just 15 minutes. This satisfying breakfast keeps you full and fueled for your morning workout. Save it for your next meal prep.",
+    "alt_text": "Bowl of thick chocolate oatmeal topped with a swirl of creamy peanut butter.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-peanut-butter-chocolate-whey-oatmeal/?pin=2026-12-04-09",
+    "image": "pins/2026-12-04-09.jpg",
+    "posted_at": "2026-12-05T02:01:40.605844+00:00",
+    "hook_type": "number",
+    "overlay": "32g Protein Peanut Butter Chocolate Oats",
+    "layout": "split",
+    "palette": 2,
+    "category": "Breakfast",
+    "protein_g": 32,
+    "total_minutes": 15
   }
 ]
