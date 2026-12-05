@@ -1772,7 +1772,7 @@
     {
       "slot": "2026-12-05#00",
       "due": "2026-12-05T12:32:20+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "no-bake-peanut-butter-oatmeal-protein-balls",
         "board": "High Protein Snacks",
@@ -1782,7 +1782,10 @@
         "layout": "single",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-05-00",
+      "posted_at": "2026-12-05T12:40:40.859762+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-05#01",

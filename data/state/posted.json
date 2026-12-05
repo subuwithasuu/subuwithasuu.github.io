@@ -2410,5 +2410,27 @@
     "category": "Breakfast",
     "protein_g": 32,
     "total_minutes": 15
+  },
+  {
+    "pin_id": "2026-12-05-00",
+    "via": "rss",
+    "slot": "2026-12-05#00",
+    "slug": "no-bake-peanut-butter-oatmeal-protein-balls",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Snacks",
+    "title": "Peanut Butter Oatmeal Protein Balls for Meal Prep",
+    "description": "Prep your high-protein snacks for the week with these no-bake peanut butter oatmeal protein balls. Packing 18g protein per serving with zero cooking required. Save it for your next meal prep.",
+    "alt_text": "Multiple peanut butter protein bites displayed on a parchment-lined sheet.",
+    "link": "https://easyproteinkitchen.online/recipes/no-bake-peanut-butter-oatmeal-protein-balls/?pin=2026-12-05-00",
+    "image": "pins/2026-12-05-00.jpg",
+    "posted_at": "2026-12-05T12:40:40.859762+00:00",
+    "hook_type": "outcome",
+    "overlay": "Prep High-Protein Snacks For The Week",
+    "layout": "single",
+    "palette": 0,
+    "category": "Snack",
+    "protein_g": 18,
+    "total_minutes": 15
   }
 ]
