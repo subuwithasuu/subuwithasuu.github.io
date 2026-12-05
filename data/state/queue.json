@@ -1720,7 +1720,7 @@
     {
       "slot": "2026-12-04#08",
       "due": "2026-12-05T00:15:30+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "savory-cottage-cheese-and-avocado-toast",
         "board": "High Protein Breakfast",
@@ -1730,7 +1730,10 @@
         "layout": "band",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-04-08",
+      "posted_at": "2026-12-05T01:02:12.715004+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-04#09",
