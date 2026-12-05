@@ -2538,5 +2538,27 @@
     "layout": "roundup",
     "palette": 5,
     "protein_g": 35
+  },
+  {
+    "pin_id": "2026-12-05-05",
+    "via": "rss",
+    "slot": "2026-12-05#05",
+    "slug": "air-fryer-crispy-chicken-breast-nuggets",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Chicken Recipes",
+    "title": "How to Make Air Fryer Crispy Chicken Breast Nuggets",
+    "description": "Learn the secret to making air fryer crispy chicken breast nuggets with 35g of protein in 25 minutes. A seasoned cornflake crust keeps the lean chicken exceptionally juicy. Save it for your next meal prep.",
+    "alt_text": "Golden brown chicken nuggets fresh from the air fryer.",
+    "link": "https://easyproteinkitchen.online/recipes/air-fryer-crispy-chicken-breast-nuggets/?pin=2026-12-05-05",
+    "image": "pins/2026-12-05-05.jpg",
+    "posted_at": "2026-12-05T23:03:37.853901+00:00",
+    "hook_type": "teacher",
+    "overlay": "The Secret to Crispy Nuggets",
+    "layout": "single",
+    "palette": 4,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 25
   }
 ]
