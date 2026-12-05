@@ -2143,6 +2143,96 @@
         "palette": 0
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-08#00",
+      "due": "2026-12-08T12:55:37+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "ground-turkey-egg-roll-in-a-bowl",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-08#01",
+      "due": "2026-12-08T14:01:02+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "10-minute-cottage-cheese-scrambled-eggs",
+        "board": "High Protein Breakfast",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "split",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-08#02",
+      "due": "2026-12-08T18:00:08+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-blended-cottage-cheese-and-herb-dip-with-grilled-chicken",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "band",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-08#03",
+      "due": "2026-12-08T22:32:16+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "air-fryer-buffalo-chicken-breast-tenders-with-greek-yogurt-ranch",
+        "board": "High Protein Chicken Recipes",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "band",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-08#04",
+      "due": "2026-12-09T00:36:29+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-smoky-tempeh-and-egg-breakfast-wrap",
+        "board": "High Protein Vegetarian",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "band",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-08#05",
+      "due": "2026-12-09T01:33:54+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "garlic-and-cottage-cheese-mashed-potatoes-with-lean-steak",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "single",
+        "palette": 3
+      },
+      "attempts": 0
     }
   ]
 }
