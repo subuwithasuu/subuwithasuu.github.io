@@ -1842,7 +1842,7 @@
     {
       "slot": "2026-12-05#04",
       "due": "2026-12-05T18:09:41+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-chocolate-peanut-butter-mousse",
         "board": "High Protein Snacks",
@@ -1852,7 +1852,10 @@
         "layout": "single",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-05-04",
+      "posted_at": "2026-12-05T19:02:21.361733+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-05#05",

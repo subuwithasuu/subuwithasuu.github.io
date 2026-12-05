@@ -2496,5 +2496,27 @@
     "layout": "roundup",
     "palette": 4,
     "protein_g": 25
+  },
+  {
+    "pin_id": "2026-12-05-04",
+    "via": "rss",
+    "slot": "2026-12-05#04",
+    "slug": "high-protein-chocolate-peanut-butter-mousse",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Snacks",
+    "title": "Silky Chocolate Peanut Butter Mousse with 30g Protein",
+    "description": "Prepare a thick, creamy snack with 30g of protein in only 10 minutes. This quick chocolate peanut butter mousse requires standard blender prep. Save it for your next meal prep.",
+    "alt_text": "Close up shot of rich chocolate peanut butter mousse garnished with cocoa powder.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-chocolate-peanut-butter-mousse/?pin=2026-12-05-04",
+    "image": "pins/2026-12-05-04.jpg",
+    "posted_at": "2026-12-05T19:02:21.361733+00:00",
+    "hook_type": "outcome",
+    "overlay": "Silky Chocolate Peanut Butter Mousse",
+    "layout": "single",
+    "palette": 3,
+    "category": "Snack",
+    "protein_g": 30,
+    "total_minutes": 10
   }
 ]
