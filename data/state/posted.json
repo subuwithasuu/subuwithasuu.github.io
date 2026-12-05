@@ -2344,5 +2344,27 @@
     "category": "Snack",
     "protein_g": 12,
     "total_minutes": 10
+  },
+  {
+    "pin_id": "2026-12-04-07",
+    "via": "rss",
+    "slot": "2026-12-04#07",
+    "slug": "high-protein-mongolian-ground-beef-rice-bowls",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Dinners",
+    "title": "High-Protein Mongolian Ground Beef Rice Bowls (32g Protein)",
+    "description": "High-Protein Mongolian Ground Beef Rice Bowls deliver 32 grams of protein and come together in just 25 minutes. This savory skillet dinner features lean beef in a sticky garlic-ginger sauce over fluffy rice. Save it for your next meal prep.",
+    "alt_text": "A bowl of jasmine rice topped with savory Mongolian ground beef, sliced green onions, and sesame seeds.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-mongolian-ground-beef-rice-bowls/?pin=2026-12-04-07",
+    "image": "pins/2026-12-04-07.jpg",
+    "posted_at": "2026-12-05T00:14:10.697636+00:00",
+    "hook_type": "number",
+    "overlay": "32g Protein Mongolian Beef Bowls",
+    "layout": "single",
+    "palette": 1,
+    "category": "Dinner",
+    "protein_g": 32,
+    "total_minutes": 25
   }
 ]
