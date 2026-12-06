@@ -2648,5 +2648,27 @@
     "category": "Snack",
     "protein_g": 11,
     "total_minutes": 10
+  },
+  {
+    "pin_id": "2026-12-06-00",
+    "via": "rss",
+    "slot": "2026-12-06#00",
+    "slug": "garlic-butter-shrimp-and-zucchini-noodles",
+    "kind": "image",
+    "variant": 1,
+    "board": "30 Minute High Protein Meals",
+    "title": "35g Protein Garlic Butter Shrimp and Zucchini Noodles",
+    "description": "Reach your macro goals with this 35g protein Garlic Butter Shrimp and Zucchini Noodles recipe that cooks in only 25 minutes. Featuring succulent shrimp and tender zoodles in a vibrant lemon garlic sauce. Save it for your next meal prep.",
+    "alt_text": "Close up of cooked shrimp and zucchini noodles garnished with parsley.",
+    "link": "https://easyproteinkitchen.online/recipes/garlic-butter-shrimp-and-zucchini-noodles/?pin=2026-12-06-00",
+    "image": "pins/2026-12-06-00.jpg",
+    "posted_at": "2026-12-06T13:31:30.728966+00:00",
+    "hook_type": "number",
+    "overlay": "35g Protein Garlic Butter Shrimp",
+    "layout": "band",
+    "palette": 0,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 25
   }
 ]
