@@ -1,0 +1,216 @@
+{
+  "title": "Air Fryer Crispy Garlic Parmesan Edamame",
+  "description": "Crispy air-fried edamame tossed in garlic, black pepper, and melted Parmesan cheese. A high-protein vegetarian snack with 20g of protein that cooks in just 15 minutes.",
+  "cuisine": "American",
+  "category": "Snack",
+  "servings": 3,
+  "protein_g_per_serving": 22,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "16",
+      "unit": "oz",
+      "item": "frozen shelled edamame",
+      "metric": "450 g",
+      "note": "thawed and thoroughly dried"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "olive oil",
+      "metric": "15 ml",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "garlic powder",
+      "metric": "3 g",
+      "note": ""
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "onion powder",
+      "metric": "1.5 g",
+      "note": ""
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "fine sea salt",
+      "metric": "3 g",
+      "note": ""
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "freshly cracked black pepper",
+      "metric": "0.5 g",
+      "note": ""
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "finely grated Parmesan cheese",
+      "metric": "45 g",
+      "note": "freshly grated"
+    }
+  ],
+  "steps": [
+    "Preheat the air fryer to 380°F [193°C] for 3 minutes. Press the thawed edamame firmly between clean paper towels until completely dry.",
+    "In a medium mixing bowl, toss the dried edamame with olive oil, garlic powder, onion powder, sea salt, and black pepper until every bean is evenly coated.",
+    "Spread the edamame into an even layer in the air fryer basket. Air fry at 380°F [193°C] for 12 to 14 minutes, shaking the basket every 4 minutes, until the skin is lightly blistered and crunchy.",
+    "Remove the basket, sprinkle the grated Parmesan cheese evenly over the hot edamame, and toss to combine. Air fry for 1 to 2 additional minutes at 380°F [193°C] until the cheese melts into a golden crust. Serve immediately."
+  ],
+  "tips": [
+    "Thoroughly drying the edamame before adding oil is the key to achieving maximum crispiness in the air fryer.",
+    "Use microplaned freshly grated Parmesan instead of pre-shredded cheese so it melts and adheres directly to the edamame.",
+    "For extra spice, add 1/4 teaspoon of red pepper flakes along with the garlic powder."
+  ],
+  "storage": "Store leftovers in an airtight container in the fridge for up to 3 days. Crisp up in the air fryer at 350°F [177°C] for 3 minutes before serving.",
+  "tools": [
+    "Air fryer",
+    "Medium mixing bowl",
+    "Paper towels",
+    "Measuring spoons",
+    "Measuring cups"
+  ],
+  "keywords": [
+    "air fryer edamame",
+    "high protein vegetarian snack",
+    "crispy garlic parmesan edamame",
+    "edamame recipes air fryer",
+    "healthy high protein snacks",
+    "crispy edamame snack",
+    "vegetarian macro friendly recipes"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "Air Fryer Crispy Garlic Parmesan Edamame (20g Protein)",
+      "description": "Make crispy garlic parmesan edamame in the air fryer with 20g of protein per serving. This easy vegetarian snack takes just 25 minutes. Save it for your next high protein meal prep.",
+      "overlay": "20g Protein Crispy Edamame",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "Bowl of crispy air fryer garlic parmesan edamame garnished with herbs"
+    },
+    {
+      "hook_type": "speed",
+      "title": "25-Minute Air Fryer Garlic Parmesan Edamame",
+      "description": "Whip up this 25-minute air fryer garlic parmesan edamame for a fast high-protein snack with 20g protein. Perfectly seasoned and golden brown. Save this easy recipe for snack cravings.",
+      "overlay": "25 Minute Crispy Garlic Edamame",
+      "subline": "High Protein Vegetarian Snack",
+      "alt_text": "Air fryer basket filled with crunchy garlic parmesan edamame"
+    },
+    {
+      "hook_type": "how_without",
+      "title": "Crispy Garlic Parmesan Edamame Without Deep Frying",
+      "description": "Learn how to make ultra-crispy garlic parmesan edamame without deep frying. Packed with 20g of protein per serving in just 25 minutes. Save it for your high protein snack collection.",
+      "overlay": "How to Make Crispy Edamame Without Frying",
+      "subline": "Easy 25-Minute Recipe",
+      "alt_text": "Close-up of golden crispy parmesan coated edamame beans"
+    },
+    {
+      "hook_type": "contrarian",
+      "title": "High Protein Air Fryer Garlic Parmesan Edamame",
+      "description": "Skip the potato chips and make this crispy garlic parmesan edamame in the air fryer instead. Delivers 20g of protein per serving in under 30 minutes. Save it for your weekday snacking.",
+      "overlay": "Skip the Chips: 20g Protein Snack",
+      "subline": "Crispy Garlic Parmesan Edamame",
+      "alt_text": "Hand grabbing a portion of air-fried garlic parmesan edamame from a ceramic dish"
+    }
+  ],
+  "video_script": {
+    "hook": "Make this crispy garlic parmesan edamame with 20 grams of protein.",
+    "steps_short": [
+      "Dry the thawed shelled edamame completely with paper towels.",
+      "Toss with olive oil, garlic powder, onion powder, salt, and pepper.",
+      "Air fry at 380 degrees Fahrenheit for 12 to 14 minutes.",
+      "Toss with grated parmesan cheese and fry 2 minutes until golden."
+    ],
+    "outro": "Find the full printed recipe on our website!"
+  },
+  "photo_queries": [
+    "air fryer crispy garlic parmesan edamame",
+    "roasted green edamame beans parmesan cheese",
+    "crispy edamame snack bowl"
+  ],
+  "must_match": [
+    "edamame",
+    "parmesan",
+    "crispy"
+  ],
+  "board": "High Protein Vegetarian",
+  "slug": "air-fryer-crispy-garlic-parmesan-edamame",
+  "protein_g": 20,
+  "photos": [
+    {
+      "id": "u-LytvDg3S4Ns",
+      "width": 4000,
+      "height": 6000,
+      "alt": "Chef grates parmesan cheese over a green dish",
+      "photographer": "Rahul Himkar",
+      "photographer_url": "https://unsplash.com/@rahulhimkar?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/chef-grates-parmesan-cheese-over-a-green-dish-LytvDg3S4Ns?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1743439256019-4fd2b1712642?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fHJvYXN0ZWQlMjBncmVlbiUyMGVkYW1hbWUlMjBiZWFucyUyMHBhcm1lc2FuJTIwY2hlZXNlfGVufDF8MXx8fDE3OTY1NDc5MDZ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1743439256019-4fd2b1712642?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fHJvYXN0ZWQlMjBncmVlbiUyMGVkYW1hbWUlMjBiZWFucyUyMHBhcm1lc2FuJTIwY2hlZXNlfGVufDF8MXx8fDE3OTY1NDc5MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/LytvDg3S4Ns/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fHJvYXN0ZWQlMjBncmVlbiUyMGVkYW1hbWUlMjBiZWFucyUyMHBhcm1lc2FuJTIwY2hlZXNlfGVufDF8MXx8fDE3OTY1NDc5MDZ8MA",
+      "score": 10
+    },
+    {
+      "id": "u-Ivl9AEH769k",
+      "width": 2075,
+      "height": 3130,
+      "alt": "Hand reaching for crispy fried snacks in a black bowl",
+      "photographer": "T",
+      "photographer_url": "https://unsplash.com/@tanyabarrow?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/hand-reaching-for-crispy-fried-snacks-in-a-black-bowl-Ivl9AEH769k?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1770818743743-6e4813e5ac84?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGNyaXNweSUyMGVkYW1hbWUlMjBzbmFjayUyMGJvd2x8ZW58MXwxfHx8MTc5NjU0NzkwN3ww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1770818743743-6e4813e5ac84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGNyaXNweSUyMGVkYW1hbWUlMjBzbmFjayUyMGJvd2x8ZW58MXwxfHx8MTc5NjU0NzkwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/Ivl9AEH769k/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGNyaXNweSUyMGVkYW1hbWUlMjBzbmFjayUyMGJvd2x8ZW58MXwxfHx8MTc5NjU0NzkwN3ww",
+      "score": 10
+    },
+    {
+      "id": "u-uHggZfKi8Ks",
+      "width": 5304,
+      "height": 7952,
+      "alt": "Creamy green bean casserole with crispy topping",
+      "photographer": "Phil Hearing",
+      "photographer_url": "https://unsplash.com/@philhearing?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/creamy-green-bean-casserole-with-crispy-topping-uHggZfKi8Ks?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1764756994789-ca8a2b4c99a1?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fHJvYXN0ZWQlMjBncmVlbiUyMGVkYW1hbWUlMjBiZWFucyUyMHBhcm1lc2FuJTIwY2hlZXNlfGVufDF8MXx8fDE3OTY1NDc5MDZ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1764756994789-ca8a2b4c99a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fHJvYXN0ZWQlMjBncmVlbiUyMGVkYW1hbWUlMjBiZWFucyUyMHBhcm1lc2FuJTIwY2hlZXNlfGVufDF8MXx8fDE3OTY1NDc5MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/uHggZfKi8Ks/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fHJvYXN0ZWQlMjBncmVlbiUyMGVkYW1hbWUlMjBiZWFucyUyMHBhcm1lc2FuJTIwY2hlZXNlfGVufDF8MXx8fDE3OTY1NDc5MDZ8MA",
+      "score": 8
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Skinnytaste - Air Fryer Edamame",
+            "url": "https://www.skinnytaste.com/air-fryer-edamame/"
+          },
+          {
+            "name": "Allrecipes - Crispy Air Fryer Edamame",
+            "url": "https://www.allrecipes.com/recipe/282245/crispy-air-fryer-edamame/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-12-06"
+}
