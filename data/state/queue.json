@@ -2261,6 +2261,96 @@
         "palette": 3
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-09#00",
+      "due": "2026-12-09T12:14:29+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "blended-cottage-cheese-alfredo-pasta-with-grilled-chicken",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "band",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-09#01",
+      "due": "2026-12-09T14:02:06+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-peanut-butter-and-oat-protein-balls",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "single",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-09#02",
+      "due": "2026-12-09T18:08:08+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-shakshuka-with-eggs-and-white-beans",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "split",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-09#03",
+      "due": "2026-12-09T22:36:12+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-egg-and-black-bean-breakfast-burrito",
+        "board": "High Protein Breakfast",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "single",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-09#04",
+      "due": "2026-12-10T00:00:56+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-greek-yogurt-chicken-salad-meal-prep-containers",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "split",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-09#05",
+      "due": "2026-12-10T01:56:59+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "air-fryer-parmesan-crusted-chicken-breasts",
+        "board": "High Protein Chicken Recipes",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "single",
+        "palette": 1
+      },
+      "attempts": 0
     }
   ]
 }
