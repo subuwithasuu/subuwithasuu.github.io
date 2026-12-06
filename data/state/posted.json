@@ -2626,5 +2626,27 @@
     "category": "Breakfast",
     "protein_g": 25,
     "total_minutes": 10
+  },
+  {
+    "pin_id": "2026-12-05-09",
+    "via": "rss",
+    "slot": "2026-12-05#09",
+    "slug": "high-protein-peanut-butter-protein-balls",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Snacks",
+    "title": "High-Protein Peanut Butter Balls Without Artificial Ingredients",
+    "description": "Learn how to make high-protein peanut butter balls without any artificial additives or baking required. Each serving provides 11g of protein and takes only 10 minutes to assemble. Save it for your next meal prep.",
+    "alt_text": "Overhead view of hands rolling peanut butter protein balls on a wooden board.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-peanut-butter-protein-balls/?pin=2026-12-05-09",
+    "image": "pins/2026-12-05-09.jpg",
+    "posted_at": "2026-12-06T02:18:40.725030+00:00",
+    "hook_type": "how_without",
+    "overlay": "Peanut Butter Balls Without Baking",
+    "layout": "single",
+    "palette": 1,
+    "category": "Snack",
+    "protein_g": 11,
+    "total_minutes": 10
   }
 ]
