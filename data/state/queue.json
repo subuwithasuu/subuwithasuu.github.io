@@ -1914,7 +1914,7 @@
     {
       "slot": "2026-12-05#08",
       "due": "2026-12-06T01:19:45+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-peanut-butter-banana-overnight-oats-30g-protein",
         "board": "High Protein Breakfast",
@@ -1924,7 +1924,10 @@
         "layout": "single",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-05-08",
+      "posted_at": "2026-12-06T01:22:14.852386+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-05#09",
