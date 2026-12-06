@@ -2712,5 +2712,27 @@
     "layout": "roundup",
     "palette": 6,
     "protein_g": 30
+  },
+  {
+    "pin_id": "2026-12-06-02",
+    "via": "rss",
+    "slot": "2026-12-06#02",
+    "slug": "high-protein-chicken-burrito-bowl-with-greek-yogurt-crema",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Chicken Recipes",
+    "title": "High-Protein Chicken Burrito Bowls for Easy Meal Prep",
+    "description": "Prep once and eat high-protein all week with these delicious chicken burrito bowls. Each serving packs 42g protein and comes together in 25 minutes. Save it for your next meal prep.",
+    "alt_text": "Four meal prep containers filled with chicken burrito bowls ready for the week.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-chicken-burrito-bowl-with-greek-yogurt-crema/?pin=2026-12-06-02",
+    "image": "pins/2026-12-06-02.jpg",
+    "posted_at": "2026-12-06T17:44:30.270153+00:00",
+    "hook_type": "outcome",
+    "overlay": "Easy High-Protein Meal Prep Bowls",
+    "layout": "split",
+    "palette": 1,
+    "category": "Lunch",
+    "protein_g": 42,
+    "total_minutes": 25
   }
 ]

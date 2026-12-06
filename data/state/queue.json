@@ -1986,7 +1986,7 @@
     {
       "slot": "2026-12-06#02",
       "due": "2026-12-06T17:07:01+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-chicken-burrito-bowl-with-greek-yogurt-crema",
         "board": "High Protein Chicken Recipes",
@@ -1996,7 +1996,10 @@
         "layout": "split",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-06-02",
+      "posted_at": "2026-12-06T17:44:30.270153+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-06#03",
