@@ -2004,7 +2004,7 @@
     {
       "slot": "2026-12-06#03",
       "due": "2026-12-06T22:03:48+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-crispy-air-fryer-tofu-bowls-with-peanut-sauce",
         "board": "High Protein Vegetarian",
@@ -2014,7 +2014,10 @@
         "layout": "band",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-06-03",
+      "posted_at": "2026-12-06T22:43:41.085490+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-06#04",

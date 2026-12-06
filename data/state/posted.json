@@ -2754,5 +2754,27 @@
     "layout": "roundup",
     "palette": 7,
     "protein_g": 20
+  },
+  {
+    "pin_id": "2026-12-06-03",
+    "via": "rss",
+    "slot": "2026-12-06#03",
+    "slug": "high-protein-crispy-air-fryer-tofu-bowls-with-peanut-sauce",
+    "kind": "image",
+    "variant": 1,
+    "board": "High Protein Vegetarian",
+    "title": "25-Minute High-Protein Air Fryer Tofu Bowls",
+    "description": "25-Minute High-Protein Air Fryer Tofu Bowls with Peanut Sauce pack 24g of protein using simple vegetarian ingredients. Toss together crispy air-fried tofu, edamame, and a homemade peanut dressing for a fast weeknight dinner. Save it for your next meal prep.",
+    "alt_text": "Close-up of crispy air fryer tofu cubes in a bowl with rice, cabbage, and a rich peanut sauce.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-crispy-air-fryer-tofu-bowls-with-peanut-sauce/?pin=2026-12-06-03",
+    "image": "pins/2026-12-06-03.jpg",
+    "posted_at": "2026-12-06T22:43:41.085490+00:00",
+    "hook_type": "speed",
+    "overlay": "25-Minute High-Protein Tofu Bowls",
+    "layout": "band",
+    "palette": 4,
+    "category": "Dinner",
+    "protein_g": 24,
+    "total_minutes": 25
   }
 ]
