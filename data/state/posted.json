@@ -2884,5 +2884,27 @@
     "layout": "roundup",
     "palette": 8,
     "protein_g": 35
+  },
+  {
+    "pin_id": "2026-12-07-03",
+    "via": "rss",
+    "slot": "2026-12-07#03",
+    "slug": "high-protein-chicken-and-broccoli-stir-fry-with-brown-rice",
+    "kind": "image",
+    "variant": 1,
+    "board": "High Protein Chicken Recipes",
+    "title": "35-Minute Chicken and Broccoli Stir-Fry | High Protein Dinner",
+    "description": "Whip up a high-protein chicken and broccoli stir-fry served over brown rice in just 35 minutes. Packed with 35 grams of protein per serving, this skillet meal uses simple ingredients for maximum flavor. Save it for your next meal prep.",
+    "alt_text": "Close-up of glazed chicken breast pieces and crisp green broccoli florets in a skillet.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-chicken-and-broccoli-stir-fry-with-brown-rice/?pin=2026-12-07-03",
+    "image": "pins/2026-12-07-03.jpg",
+    "posted_at": "2026-12-07T18:21:22.156078+00:00",
+    "hook_type": "speed",
+    "overlay": "35-Minute Chicken Stir-Fry",
+    "layout": "band",
+    "palette": 4,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 35
   }
 ]
