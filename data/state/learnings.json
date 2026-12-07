@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T00:01:30.914985+00:00",
-  "n_scored": 46,
+  "updated": "2026-12-07T13:57:24.515800+00:00",
+  "n_scored": 51,
   "enough_data": true,
   "weights": {
     "hook_type": {
@@ -9,7 +9,8 @@
       "outcome": 0.5,
       "teacher": 0.714,
       "budget": 0.833,
-      "how_without": 0.833
+      "how_without": 0.714,
+      "contrarian": 0.833
     },
     "layout": {
       "band": 0.5,
@@ -19,7 +20,7 @@
     },
     "palette": {
       "3": 0.5,
-      "2": 0.556,
+      "2": 0.5,
       "4": 0.5,
       "1": 0.5,
       "0": 0.5
@@ -53,7 +54,7 @@
       "attr": "hook_type",
       "value": "number",
       "top": 10,
-      "bottom": 1,
+      "bottom": 2,
       "weight": 0.5,
       "winner": true
     },
@@ -66,20 +67,28 @@
       "winner": false
     },
     {
-      "attr": "palette",
-      "value": "0",
-      "top": 0,
-      "bottom": 4,
+      "attr": "layout",
+      "value": "single",
+      "top": 5,
+      "bottom": 1,
+      "weight": 0.5,
+      "winner": true
+    },
+    {
+      "attr": "layout",
+      "value": "band",
+      "top": 2,
+      "bottom": 5,
       "weight": 0.5,
       "winner": false
     },
     {
-      "attr": "layout",
-      "value": "single",
-      "top": 5,
-      "bottom": 2,
+      "attr": "palette",
+      "value": "0",
+      "top": 0,
+      "bottom": 3,
       "weight": 0.5,
-      "winner": true
+      "winner": false
     }
   ],
   "top10": [
@@ -206,54 +215,6 @@
   ],
   "bottom10": [
     {
-      "pin_id": "2026-11-28-08",
-      "title": "The Trick to Quick High Protein Korean Beef Bowls",
-      "board": "High Protein Dinners",
-      "kind": "image",
-      "hook_type": "teacher",
-      "layout": "single",
-      "palette": "3",
-      "saves": 0,
-      "clicks": 0,
-      "score": 0
-    },
-    {
-      "pin_id": "2026-11-28-09",
-      "title": "Ground Turkey Taco Bowl Recipe with Black Beans",
-      "board": "Budget High Protein Meals",
-      "kind": "image",
-      "hook_type": "budget",
-      "layout": "band",
-      "palette": "3",
-      "saves": 0,
-      "clicks": 0,
-      "score": 0
-    },
-    {
-      "pin_id": "2026-11-28-10",
-      "title": "How to Make Mediterranean Chickpea Bowls",
-      "board": "High Protein Vegetarian",
-      "kind": "image",
-      "hook_type": "teacher",
-      "layout": "split",
-      "palette": "0",
-      "saves": 0,
-      "clicks": 0,
-      "score": 0
-    },
-    {
-      "pin_id": "2026-11-29-00",
-      "title": "High-Protein Chicken Teriyaki Stir-Fry for Meal Prep",
-      "board": "30 Minute High Protein Meals",
-      "kind": "image",
-      "hook_type": "outcome",
-      "layout": "band",
-      "palette": "0",
-      "saves": 0,
-      "clicks": 0,
-      "score": 0
-    },
-    {
       "pin_id": "2026-11-29-01",
       "title": "High-Protein Meal Prep: Turkey and Black Bean Burrito Bowls",
       "board": "High Protein Meal Prep",
@@ -319,6 +280,54 @@
       "board": "High Protein Meal Prep",
       "kind": "image",
       "hook_type": "outcome",
+      "layout": "band",
+      "palette": "0",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-29-07",
+      "title": "High Protein Breakfast Without Eggs: Yogurt Bowl",
+      "board": "High Protein Breakfast",
+      "kind": "image",
+      "hook_type": "how_without",
+      "layout": "band",
+      "palette": "2",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-29-08",
+      "title": "Skip the Shake: 30g Protein Chocolate Peanut Butter Mousse",
+      "board": "High Protein Snacks",
+      "kind": "image",
+      "hook_type": "contrarian",
+      "layout": "split",
+      "palette": "2",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-29-09",
+      "title": "Air Fryer Crispy Chicken Breast Nuggets for Meal Prep",
+      "board": "High Protein Chicken Recipes",
+      "kind": "image",
+      "hook_type": "outcome",
+      "layout": "band",
+      "palette": "4",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-30-00",
+      "title": "Crispy Peanut Tofu and Edamame Stir-Fry (26g Protein)",
+      "board": "High Protein Vegetarian",
+      "kind": "image",
+      "hook_type": "number",
       "layout": "band",
       "palette": "0",
       "saves": 0,
