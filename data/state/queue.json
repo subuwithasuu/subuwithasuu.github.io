@@ -2092,7 +2092,7 @@
     {
       "slot": "2026-12-07#01",
       "due": "2026-12-07T14:01:42+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-cottage-cheese-pancakes",
         "board": "High Protein Breakfast",
@@ -2102,7 +2102,10 @@
         "layout": "split",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-07-01",
+      "posted_at": "2026-12-07T14:22:47.143401+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-07#02",
