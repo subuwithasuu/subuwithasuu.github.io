@@ -2776,5 +2776,27 @@
     "category": "Dinner",
     "protein_g": 24,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-06-05",
+    "via": "rss",
+    "slot": "2026-12-06#05",
+    "slug": "high-protein-creamy-tuscan-chicken-skillet",
+    "kind": "image",
+    "variant": 1,
+    "board": "30 Minute High Protein Meals",
+    "title": "25-Minute High-Protein Creamy Tuscan Chicken Skillet",
+    "description": "Whip up a 25-minute high-protein creamy Tuscan chicken skillet delivering 35g protein per serving. Simple ingredients come together in one pan for a flavorful weeknight dinner. Save it for your next meal prep.",
+    "alt_text": "Overhead view of a one-pan Tuscan chicken dinner garnished with fresh spinach and sun-dried tomatoes.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-creamy-tuscan-chicken-skillet/?pin=2026-12-06-05",
+    "image": "pins/2026-12-06-05.jpg",
+    "posted_at": "2026-12-07T01:42:15.041484+00:00",
+    "hook_type": "speed",
+    "overlay": "25-Minute Tuscan Chicken Skillet",
+    "layout": "band",
+    "palette": 1,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 25
   }
 ]

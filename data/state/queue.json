@@ -2038,7 +2038,7 @@
     {
       "slot": "2026-12-06#05",
       "due": "2026-12-07T00:50:31+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-creamy-tuscan-chicken-skillet",
         "board": "30 Minute High Protein Meals",
@@ -2048,7 +2048,10 @@
         "layout": "band",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-06-05",
+      "posted_at": "2026-12-07T01:42:15.041484+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-06#06",
