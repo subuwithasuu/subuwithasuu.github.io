@@ -1,91 +1,79 @@
 {
-  "updated": "2026-12-07T09:05:55.579295+00:00",
+  "updated": "2026-12-07T22:10:23.583799+00:00",
   "source": "news headlines",
   "trends": [
     {
       "trend": "Cottage Cheese Toast & Savory Spreads",
-      "why_now": "Cottage cheese sales are surging with grocery stores struggling to keep up, driving viral trends like cottage cheese toast.",
+      "why_now": "Cottage cheese is surging in grocery sales and going viral across platforms like Verywell Health reporting 'Cottage Cheese Toast Is Viral for a Reason'.",
       "dish_ideas": [
-        "Whipped Cottage Cheese & Avocado Toast with Everything Bagel Seasoning",
-        "Savory Cottage Cheese Toast with Cherry Tomatoes and Balsamic Glaze",
-        "High-Protein Cottage Cheese & Smoked Salmon Toast"
+        "Whipped cottage cheese avocado toast with everything bagel seasoning",
+        "Savory tomato and basil whipped cottage cheese toast on sourdough",
+        "Cottage cheese and smoked salmon high-protein breakfast toast"
       ],
       "boards": [
         "High Protein Breakfast",
         "High Protein Snacks",
         "30 Minute High Protein Meals"
       ],
-      "source": "https://www.verywellhealth.com/cottage-cheese-toast-is-viral-for-a-reason-8743152"
+      "source": "https://www.verywell health.com/ (Cottage Cheese Toast Is Viral for a Reason—Plus 2 Other Dietitian-Approved Food Trends)"
     },
     {
-      "trend": "High-Protein & Fiber-Packed Internet Salads",
-      "why_now": "High-protein, high-fiber internet salads and green pea salads are taking over social media feeds with massive protein counts.",
+      "trend": "High-Protein & High-Fiber Internet Salads",
+      "why_now": "Food & Wine highlighted that a specific high-protein, high-fiber salad is currently 'taking over the internet' for easy prep.",
       "dish_ideas": [
-        "Viral Green Pea & Chicken Crunch Salad",
-        "High-Fiber Quinoa, Chickpea & Edamame Power Salad",
-        "Massaged Kale and White Bean High-Protein Salad"
+        "Chickpea, edamame and quinoa protein crunch salad with lemon herb dressing",
+        "Shredded chicken and white bean high-fiber chopped salad",
+        "High-protein green pea and tuna crunch salad"
       ],
       "boards": [
         "High Protein Dinners",
         "High Protein Meal Prep",
-        "High Protein Vegetarian"
+        "30 Minute High Protein Meals"
       ],
-      "source": "https://www.foodandwine.com/high-protein-high-fiber-salad-internet-trend-8742811"
+      "source": "https://www.foodandwine.com/ (This High-Protein, High-Fiber Salad Is Taking Over the Internet — It’s Incredibly Easy to Make)"
     },
     {
-      "trend": "Protein-Packed Oatmeal Upgrades",
-      "why_now": "Influencers and morning food creators are driving viral oatmeal upgrades for extra protein at breakfast.",
+      "trend": "High-Protein Mashed Potatoes & Comfort Food Upgrades",
+      "why_now": "Verywell Health recently spotlighted high-protein mashed potatoes as a top trending cozy comfort food hack.",
       "dish_ideas": [
-        "Jennifer Aniston-Inspired Egg White & Chia Protein Oatmeal",
-        "Peanut Butter Cottage Cheese Blended Oats",
-        "Greek Yogurt and Berry Overnight Protein Oats"
-      ],
-      "boards": [
-        "High Protein Breakfast",
-        "High Protein Meal Prep"
-      ],
-      "source": "https://www.eatingwell.com/jennifer-anistons-oatmeal-upgrade-for-extra-protein-is-genius-8742999"
-    },
-    {
-      "trend": "High-Protein Mashed Potatoes",
-      "why_now": "Dietitian-backed comfort food swaps like high-protein mashed potatoes are trending for fitness-focused eaters.",
-      "dish_ideas": [
-        "Greek Yogurt & Garlic Mashed Potatoes",
-        "Cottage Cheese Blended Creamy Mashed Potatoes",
-        "White Bean & Potato High-Protein Mash"
+        "Greek yogurt and garlic loaded high-protein mashed potatoes",
+        "Cottage cheese blended creamy garlic mashed potatoes",
+        "Protein-boosted parmesan and chive mashed potatoes"
       ],
       "boards": [
         "High Protein Dinners",
         "Budget High Protein Meals"
       ],
-      "source": "https://www.verywellhealth.com/high-protein-mashed-potatoes-and-magnesium-milk-8743010"
+      "source": "https://www.verywellhealth.com/ (High-Protein Mashed Potatoes and Magnesium Milk? An RD’s Take on 3 Healthy Food Trends)"
     },
     {
-      "trend": "High-Protein Pancake Hacks (No Powder)",
-      "why_now": "Food media highlights methods to triple protein in pancakes naturally without relying on standard protein powders.",
+      "trend": "High-Protein Oatmeal & Breakfast Upgrades",
+      "why_now": "EatingWell featured Jennifer Aniston's oatmeal upgrade for extra protein, sparking mainstream breakfast interest.",
       "dish_ideas": [
-        "Cottage Cheese & Oat Blender Pancakes",
-        "Greek Yogurt Fluffy Protein Pancakes",
-        "High-Protein Cottage Cheese Waffles"
+        "Egg-white stirred high-protein cinnamon apple oatmeal",
+        "Cottage cheese blended vanilla berry protein oats",
+        "Dave's Killer Bread toast paired with high-protein peanut butter and hemp hearts"
       ],
       "boards": [
-        "High Protein Breakfast"
+        "High Protein Breakfast",
+        "30 Minute High Protein Meals"
       ],
-      "source": "https://www.taste.com.au/food-news/how-to-triple-the-protein-in-pancakes-without-any-protein-powder/news-story/12345"
+      "source": "https://www.eatingwell.com/ (Jennifer Aniston’s Oatmeal Upgrade for Extra Protein Is Genius)"
     },
     {
-      "trend": "High-Protein Snacking & Savory Platters",
-      "why_now": "High-protein snacks are replacing traditional junk food as consumers pivot toward protein-forward snacking and platters.",
+      "trend": "Gut-Healthy Green Pea Protein Salads",
+      "why_now": "Verywell Health reported on dietitians recommending a viral gut-healthy green pea salad packing 39 grams of protein.",
       "dish_ideas": [
-        "High-Protein Charcuterie Nachos with Cottage Cheese Dip",
-        "Edamame & Roasted Chickpea Snack Mix",
-        "Greek Yogurt Ranch Dip with Protein-Packed Veggies and Chicken Bites"
+        "Crunchy green pea, bacon, and Greek yogurt dressing salad",
+        "High-protein edamame and green pea mint crunch salad",
+        "Green pea, feta, and grilled chicken power bowl salad"
       ],
       "boards": [
-        "High Protein Snacks",
-        "High Protein Vegetarian"
+        "High Protein Dinners",
+        "High Protein Meal Prep",
+        "30 Minute High Protein Meals"
       ],
-      "source": "https://www.lexingtonherald.com/news/business/article287000000.html"
+      "source": "https://www.verywellhealth.com/ (Dietitians Recommend a Viral Gut-Healthy Green Pea Salad With 39 Grams of Protein)"
     }
   ]
 }
