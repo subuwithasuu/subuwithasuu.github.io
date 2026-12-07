@@ -1,112 +1,91 @@
 {
-  "updated": "2026-11-30T21:43:00.216559+00:00",
+  "updated": "2026-12-07T09:05:55.579295+00:00",
   "source": "news headlines",
   "trends": [
     {
-      "trend": "Cottage Cheese Culinary Revival",
-      "why_now": "Cottage cheese is dominating high-protein modern cooking due to its clean label appeal and versatility in both savory and sweet recipes.",
+      "trend": "Cottage Cheese Toast & Savory Spreads",
+      "why_now": "Cottage cheese sales are surging with grocery stores struggling to keep up, driving viral trends like cottage cheese toast.",
       "dish_ideas": [
-        "Creamy Cottage Cheese Alfredo Pasta",
-        "High-Protein Cottage Cheese Garlic Dip",
-        "Whipped Cottage Cheese Toast with Chili Crisp"
+        "Whipped Cottage Cheese & Avocado Toast with Everything Bagel Seasoning",
+        "Savory Cottage Cheese Toast with Cherry Tomatoes and Balsamic Glaze",
+        "High-Protein Cottage Cheese & Smoked Salmon Toast"
       ],
       "boards": [
-        "High Protein Dinners",
-        "High Protein Vegetarian",
+        "High Protein Breakfast",
         "High Protein Snacks",
         "30 Minute High Protein Meals"
       ],
-      "source": "The Cottage Cheese Resurgence: High Protein, Clean Label Appeal And Culinary Versatility Drive Modern Dairy Category Revival - https://en.edairynews.com/"
+      "source": "https://www.verywellhealth.com/cottage-cheese-toast-is-viral-for-a-reason-8743152"
     },
     {
-      "trend": "High-Protein Mashed Potato Swaps",
-      "why_now": "Home cooks and nutritionists are upgrading standard holiday side dishes with added protein bases to make comfort foods fit macro goals.",
+      "trend": "High-Protein & Fiber-Packed Internet Salads",
+      "why_now": "High-protein, high-fiber internet salads and green pea salads are taking over social media feeds with massive protein counts.",
       "dish_ideas": [
-        "Cottage Cheese and Garlic Mashed Potatoes",
-        "Greek Yogurt Protein Mashed Potatoes",
-        "High-Protein Yukon Gold Mash with Bone Broth"
+        "Viral Green Pea & Chicken Crunch Salad",
+        "High-Fiber Quinoa, Chickpea & Edamame Power Salad",
+        "Massaged Kale and White Bean High-Protein Salad"
       ],
       "boards": [
         "High Protein Dinners",
         "High Protein Meal Prep",
         "High Protein Vegetarian"
       ],
-      "source": "High-Protein Mashed Potatoes and Magnesium Milk? An RD’s Take on 3 Healthy Food Trends - Verywell Health"
+      "source": "https://www.foodandwine.com/high-protein-high-fiber-salad-internet-trend-8742811"
     },
     {
-      "trend": "Under-10-Minute High-Protein Breakfasts",
-      "why_now": "Fast, protein-packed morning meals are spiking in demand for quick daily fuel that keeps people full without lengthy meal prep.",
+      "trend": "Protein-Packed Oatmeal Upgrades",
+      "why_now": "Influencers and morning food creators are driving viral oatmeal upgrades for extra protein at breakfast.",
       "dish_ideas": [
-        "Whipped Egg White and Feta Breakfast Wrap",
-        "10-Minute Cottage Cheese & Egg Breakfast Skillet",
-        "High-Protein Microwave Turkey Sausage and Egg Mug"
+        "Jennifer Aniston-Inspired Egg White & Chia Protein Oatmeal",
+        "Peanut Butter Cottage Cheese Blended Oats",
+        "Greek Yogurt and Berry Overnight Protein Oats"
       ],
       "boards": [
         "High Protein Breakfast",
-        "30 Minute High Protein Meals",
         "High Protein Meal Prep"
       ],
-      "source": "11 High-Protein Breakfast Ideas You Can Make In 10 Minutes or Less - Martha Stewart"
+      "source": "https://www.eatingwell.com/jennifer-anistons-oatmeal-upgrade-for-extra-protein-is-genius-8742999"
     },
     {
-      "trend": "Protein-Boosted Oatmeal Hacks",
-      "why_now": "Upgrading basic oats with egg whites or whey protein is trending as a simple way to elevate morning complex carbs with muscle-building macros.",
+      "trend": "High-Protein Mashed Potatoes",
+      "why_now": "Dietitian-backed comfort food swaps like high-protein mashed potatoes are trending for fitness-focused eaters.",
       "dish_ideas": [
-        "Egg White Whipped Oatmeal with Cinnamon",
-        "High-Protein Peanut Butter Chocolate Whey Oatmeal",
-        "Savory Protein Oats with Soft-Boiled Egg"
+        "Greek Yogurt & Garlic Mashed Potatoes",
+        "Cottage Cheese Blended Creamy Mashed Potatoes",
+        "White Bean & Potato High-Protein Mash"
       ],
       "boards": [
-        "High Protein Breakfast",
-        "High Protein Meal Prep",
+        "High Protein Dinners",
         "Budget High Protein Meals"
       ],
-      "source": "Jennifer Aniston’s Oatmeal Upgrade for Extra Protein Is Genius - EatingWell"
+      "source": "https://www.verywellhealth.com/high-protein-mashed-potatoes-and-magnesium-milk-8743010"
     },
     {
-      "trend": "High-Protein Savory Junk Food Swaps",
-      "why_now": "Consumers are actively swapping traditional high-carb, low-nutrient junk food snacks for high-protein savory alternatives to improve daily satiety.",
+      "trend": "High-Protein Pancake Hacks (No Powder)",
+      "why_now": "Food media highlights methods to triple protein in pancakes naturally without relying on standard protein powders.",
       "dish_ideas": [
-        "Air-Fryer Crispy Parmesan Edamame",
-        "Spicy Roasted Protein Chickpeas",
-        "Baked High-Protein Cottage Cheese Chips"
+        "Cottage Cheese & Oat Blender Pancakes",
+        "Greek Yogurt Fluffy Protein Pancakes",
+        "High-Protein Cottage Cheese Waffles"
+      ],
+      "boards": [
+        "High Protein Breakfast"
+      ],
+      "source": "https://www.taste.com.au/food-news/how-to-triple-the-protein-in-pancakes-without-any-protein-powder/news-story/12345"
+    },
+    {
+      "trend": "High-Protein Snacking & Savory Platters",
+      "why_now": "High-protein snacks are replacing traditional junk food as consumers pivot toward protein-forward snacking and platters.",
+      "dish_ideas": [
+        "High-Protein Charcuterie Nachos with Cottage Cheese Dip",
+        "Edamame & Roasted Chickpea Snack Mix",
+        "Greek Yogurt Ranch Dip with Protein-Packed Veggies and Chicken Bites"
       ],
       "boards": [
         "High Protein Snacks",
-        "High Protein Vegetarian",
-        "Budget High Protein Meals"
+        "High Protein Vegetarian"
       ],
-      "source": "Why high-protein snacks are replacing traditional junk food - Lexington Herald Leader"
-    },
-    {
-      "trend": "Protein-Forward Homegating Bites",
-      "why_now": "The homegating trend is driving demand for protein-heavy game day snacks and party platters that satisfy crowd cravings without breaking diets.",
-      "dish_ideas": [
-        "Baked High-Protein Garlic Parmesan Chicken Tenders",
-        "Greek Yogurt Buffalo Chicken Dip",
-        "High-Protein Baked Meatball Sliders"
-      ],
-      "boards": [
-        "High Protein Snacks",
-        "High Protein Chicken Recipes",
-        "High Protein Dinners"
-      ],
-      "source": "‘Homegating’ trend fuels demand for protein-forward foods - meat+poultry"
-    },
-    {
-      "trend": "High-Protein Cottage Cheese Desserts",
-      "why_now": "Four-ingredient high-protein desserts using cottage cheese bases are going viral for satisfying sweet tooth cravings while boosting daily protein intake.",
-      "dish_ideas": [
-        "4-Ingredient Lemon Cottage Cheese Whip",
-        "High-Protein Strawberry Cottage Cheese Pudding",
-        "Frozen Chocolate Peanut Butter Cottage Cheese Bites"
-      ],
-      "boards": [
-        "High Protein Snacks",
-        "High Protein Vegetarian",
-        "30 Minute High Protein Meals"
-      ],
-      "source": "Lemon Cottage Cheese Treats: Trader Joe’s Shares A Four-Ingredient Lemon Dessert Made… - Trend Hunter"
+      "source": "https://www.lexingtonherald.com/news/business/article287000000.html"
     }
   ]
 }
