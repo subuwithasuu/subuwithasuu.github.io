@@ -2820,5 +2820,27 @@
     "category": "Snack",
     "protein_g": 19,
     "total_minutes": 10
+  },
+  {
+    "pin_id": "2026-12-07-00",
+    "via": "rss",
+    "slot": "2026-12-07#00",
+    "slug": "30-minute-high-protein-turkey-and-bean-chili",
+    "kind": "image",
+    "variant": 1,
+    "board": "Budget High Protein Meals",
+    "title": "High-Protein Turkey Chili (29g Protein Per Serving)",
+    "description": "Fuel your post-workout recovery with this high-protein turkey chili delivering 29g of protein per bowl. Simple pantry beans and lean ground turkey make this dish flavorful and filling. Save it for your next meal prep.",
+    "alt_text": "Close-up of a hearty high-protein turkey chili topped with fresh cilantro and green onions.",
+    "link": "https://easyproteinkitchen.online/recipes/30-minute-high-protein-turkey-and-bean-chili/?pin=2026-12-07-00",
+    "image": "pins/2026-12-07-00.jpg",
+    "posted_at": "2026-12-07T13:02:43.394493+00:00",
+    "hook_type": "number",
+    "overlay": "29g Protein Turkey Chili",
+    "layout": "single",
+    "palette": 2,
+    "category": "Dinner",
+    "protein_g": 29,
+    "total_minutes": 30
   }
 ]

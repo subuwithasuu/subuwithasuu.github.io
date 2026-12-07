@@ -2074,7 +2074,7 @@
     {
       "slot": "2026-12-07#00",
       "due": "2026-12-07T12:50:51+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "30-minute-high-protein-turkey-and-bean-chili",
         "board": "Budget High Protein Meals",
@@ -2084,7 +2084,10 @@
         "layout": "single",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-07-00",
+      "posted_at": "2026-12-07T13:02:43.394493+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-07#01",
