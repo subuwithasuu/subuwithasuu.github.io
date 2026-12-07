@@ -1,0 +1,329 @@
+{
+  "updated": "2026-12-07T00:01:30.914985+00:00",
+  "n_scored": 46,
+  "enough_data": true,
+  "weights": {
+    "hook_type": {
+      "number": 0.5,
+      "speed": 0.5,
+      "outcome": 0.5,
+      "teacher": 0.714,
+      "budget": 0.833,
+      "how_without": 0.833
+    },
+    "layout": {
+      "band": 0.5,
+      "split": 0.5,
+      "single": 0.5,
+      "video": 0.5
+    },
+    "palette": {
+      "3": 0.5,
+      "2": 0.556,
+      "4": 0.5,
+      "1": 0.5,
+      "0": 0.5
+    },
+    "board": {
+      "High Protein Snacks": 0.5,
+      "High Protein Dinners": 0.556,
+      "High Protein Chicken Recipes": 0.5,
+      "Budget High Protein Meals": 0.5,
+      "30 Minute High Protein Meals": 0.5,
+      "High Protein Meal Prep": 0.5,
+      "High Protein Vegetarian": 0.5,
+      "High Protein Breakfast": 0.5
+    },
+    "kind": {
+      "image": 0.5,
+      "video": 0.5
+    },
+    "protein_band": {
+      "30-39g": 0.5,
+      "20-29g": 0.5,
+      "<20g": 0.556
+    },
+    "time_band": {
+      "<=15 min": 0.5,
+      "16-30 min": 0.5
+    }
+  },
+  "patterns": [
+    {
+      "attr": "hook_type",
+      "value": "number",
+      "top": 10,
+      "bottom": 1,
+      "weight": 0.5,
+      "winner": true
+    },
+    {
+      "attr": "hook_type",
+      "value": "outcome",
+      "top": 0,
+      "bottom": 4,
+      "weight": 0.5,
+      "winner": false
+    },
+    {
+      "attr": "palette",
+      "value": "0",
+      "top": 0,
+      "bottom": 4,
+      "weight": 0.5,
+      "winner": false
+    },
+    {
+      "attr": "layout",
+      "value": "single",
+      "top": 5,
+      "bottom": 2,
+      "weight": 0.5,
+      "winner": true
+    }
+  ],
+  "top10": [
+    {
+      "pin_id": "2026-11-26-00",
+      "title": "30g Protein Chocolate Peanut Butter Mousse (10 Minutes)",
+      "board": "High Protein Snacks",
+      "kind": "image",
+      "hook_type": "number",
+      "layout": "band",
+      "palette": "3",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-26-01",
+      "title": "High Protein Korean Beef Bowls - 35g Protein",
+      "board": "High Protein Dinners",
+      "kind": "image",
+      "hook_type": "number",
+      "layout": "split",
+      "palette": "3",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-26-02",
+      "title": "Air Fryer Crispy Chicken Breast Nuggets | 35g Protein",
+      "board": "High Protein Chicken Recipes",
+      "kind": "image",
+      "hook_type": "number",
+      "layout": "single",
+      "palette": "2",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-26-03",
+      "title": "Crispy Ground Turkey Taco Bowl | 35g Protein Dinner",
+      "board": "Budget High Protein Meals",
+      "kind": "image",
+      "hook_type": "number",
+      "layout": "split",
+      "palette": "2",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-26-04",
+      "title": "High-Protein Chicken Teriyaki Stir-Fry (38g Protein)",
+      "board": "30 Minute High Protein Meals",
+      "kind": "image",
+      "hook_type": "number",
+      "layout": "single",
+      "palette": "4",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-26-05",
+      "title": "High-Protein Turkey and Black Bean Burrito Bowls | 35g Protein",
+      "board": "High Protein Meal Prep",
+      "kind": "image",
+      "hook_type": "number",
+      "layout": "single",
+      "palette": "4",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-26-06",
+      "title": "Mediterranean Chickpea and Greek Yogurt Power Bowl",
+      "board": "High Protein Vegetarian",
+      "kind": "image",
+      "hook_type": "number",
+      "layout": "band",
+      "palette": "1",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-26-07",
+      "title": "Savory Cottage Cheese and Avocado Toast for High Protein Breakfast",
+      "board": "High Protein Breakfast",
+      "kind": "image",
+      "hook_type": "number",
+      "layout": "split",
+      "palette": "3",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-26-08",
+      "title": "19g Protein Cottage Cheese Cookie Dough",
+      "board": "High Protein Snacks",
+      "kind": "image",
+      "hook_type": "number",
+      "layout": "single",
+      "palette": "3",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-26-09",
+      "title": "32g Protein Honey Garlic Chicken Thighs",
+      "board": "High Protein Chicken Recipes",
+      "kind": "image",
+      "hook_type": "number",
+      "layout": "single",
+      "palette": "4",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    }
+  ],
+  "bottom10": [
+    {
+      "pin_id": "2026-11-28-08",
+      "title": "The Trick to Quick High Protein Korean Beef Bowls",
+      "board": "High Protein Dinners",
+      "kind": "image",
+      "hook_type": "teacher",
+      "layout": "single",
+      "palette": "3",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-28-09",
+      "title": "Ground Turkey Taco Bowl Recipe with Black Beans",
+      "board": "Budget High Protein Meals",
+      "kind": "image",
+      "hook_type": "budget",
+      "layout": "band",
+      "palette": "3",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-28-10",
+      "title": "How to Make Mediterranean Chickpea Bowls",
+      "board": "High Protein Vegetarian",
+      "kind": "image",
+      "hook_type": "teacher",
+      "layout": "split",
+      "palette": "0",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-29-00",
+      "title": "High-Protein Chicken Teriyaki Stir-Fry for Meal Prep",
+      "board": "30 Minute High Protein Meals",
+      "kind": "image",
+      "hook_type": "outcome",
+      "layout": "band",
+      "palette": "0",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-29-01",
+      "title": "High-Protein Meal Prep: Turkey and Black Bean Burrito Bowls",
+      "board": "High Protein Meal Prep",
+      "kind": "image",
+      "hook_type": "outcome",
+      "layout": "split",
+      "palette": "3",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-29-02",
+      "title": "High Protein Avocado Toast Without Protein Powder",
+      "board": "High Protein Breakfast",
+      "kind": "image",
+      "hook_type": "how_without",
+      "layout": "single",
+      "palette": "3",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-29-03",
+      "title": "15-Minute Peanut Butter Oatmeal Protein Balls",
+      "board": "High Protein Snacks",
+      "kind": "image",
+      "hook_type": "speed",
+      "layout": "band",
+      "palette": "4",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-29-04",
+      "title": "37g Protein Sheet Pan Lemon Herb Chicken Breast and Asparagus",
+      "board": "High Protein Chicken Recipes",
+      "kind": "image",
+      "hook_type": "number",
+      "layout": "split",
+      "palette": "3",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-29-05",
+      "title": "Easy Sheet Pan Salmon and Asparagus High Protein Dinner",
+      "board": "30 Minute High Protein Meals",
+      "kind": "image",
+      "hook_type": "outcome",
+      "layout": "split",
+      "palette": "0",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-11-29-06",
+      "title": "Prep Once, Eat High-Protein All Week",
+      "board": "High Protein Meal Prep",
+      "kind": "image",
+      "hook_type": "outcome",
+      "layout": "band",
+      "palette": "0",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    }
+  ]
+}
