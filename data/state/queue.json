@@ -2370,6 +2370,96 @@
         "palette": 1
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-10#00",
+      "due": "2026-12-10T12:41:08+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "air-fryer-crispy-garlic-parmesan-edamame",
+        "board": "High Protein Vegetarian",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-10#01",
+      "due": "2026-12-10T14:10:01+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-cottage-cheese-mac-and-cheese-with-grilled-chicken",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "contrarian",
+        "layout": "split",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-10#02",
+      "due": "2026-12-10T17:14:27+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "blended-cottage-cheese-alfredo-pasta-with-shrimp",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "teacher",
+        "layout": "single",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-10#03",
+      "due": "2026-12-10T22:46:57+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "savory-cottage-cheese-and-herb-dip-with-crudites",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "split",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-10#04",
+      "due": "2026-12-11T00:01:39+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "sheet-pan-chicken-thighs-with-roasted-sweet-potatoes",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "budget",
+        "layout": "split",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-10#05",
+      "due": "2026-12-11T01:20:34+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-peanut-butter-banana-overnight-oats-30g-protein",
+        "board": "High Protein Breakfast",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "contrarian",
+        "layout": "split",
+        "palette": 2
+      },
+      "attempts": 0
     }
   ]
 }
