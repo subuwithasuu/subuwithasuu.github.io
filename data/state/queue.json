@@ -2110,7 +2110,7 @@
     {
       "slot": "2026-12-07#02",
       "due": "2026-12-07T16:59:56+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "high-protein-cajun-chicken-and-quinoa-meal-prep-containers",
         "board": "High Protein Meal Prep",
@@ -2120,7 +2120,8 @@
         "layout": "split",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-07#03",
