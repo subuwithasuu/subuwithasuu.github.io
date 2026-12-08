@@ -2162,7 +2162,7 @@
     {
       "slot": "2026-12-07#05",
       "due": "2026-12-08T00:01:20+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-turkey-meatball-marinara-with-chickpea-pasta",
         "board": "High Protein Dinners",
@@ -2172,7 +2172,10 @@
         "layout": "split",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-07-05",
+      "posted_at": "2026-12-08T00:21:53.774123+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-07#06",

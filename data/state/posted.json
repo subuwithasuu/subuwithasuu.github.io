@@ -2948,5 +2948,27 @@
     "category": "Lunch",
     "protein_g": 24,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-07-05",
+    "via": "rss",
+    "slot": "2026-12-07#05",
+    "slug": "high-protein-turkey-meatball-marinara-with-chickpea-pasta",
+    "kind": "image",
+    "variant": 1,
+    "board": "High Protein Dinners",
+    "title": "25-Minute High-Protein Turkey Meatball Marinara",
+    "description": "Make a quick 25-minute high protein turkey meatball marinara paired with chickpea pasta for 35g of protein per serving. Perfect for busy gym-goers and macro tracking. Save it for your next meal prep.",
+    "alt_text": "Close-up of turkey meatballs in marinara sauce over chickpea pasta.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-turkey-meatball-marinara-with-chickpea-pasta/?pin=2026-12-07-05",
+    "image": "pins/2026-12-07-05.jpg",
+    "posted_at": "2026-12-08T00:21:53.774123+00:00",
+    "hook_type": "speed",
+    "overlay": "25-Minute Turkey Meatball Dinner",
+    "layout": "split",
+    "palette": 4,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 25
   }
 ]
