@@ -2198,7 +2198,7 @@
     {
       "slot": "2026-12-07#07",
       "due": "2026-12-08T02:05:27+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-honey-roasted-peanut-butter-protein-balls",
         "board": "High Protein Snacks",
@@ -2208,7 +2208,10 @@
         "layout": "single",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-07-07",
+      "posted_at": "2026-12-08T02:22:28.846427+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-08#00",

@@ -2992,5 +2992,27 @@
     "category": "Dinner",
     "protein_g": 35,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-07-07",
+    "via": "rss",
+    "slot": "2026-12-07#07",
+    "slug": "high-protein-honey-roasted-peanut-butter-protein-balls",
+    "kind": "image",
+    "variant": 1,
+    "board": "High Protein Snacks",
+    "title": "15-Minute Honey Roasted Peanut Butter Protein Balls - High Protein Snack",
+    "description": "Whip up 15-minute honey roasted peanut butter protein balls loaded with 12g protein per serving. This simple no-bake recipe requires zero cooking time. Save it for your next meal prep.",
+    "alt_text": "Close up of textured protein balls made with oats and peanut butter.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-honey-roasted-peanut-butter-protein-balls/?pin=2026-12-07-07",
+    "image": "pins/2026-12-07-07.jpg",
+    "posted_at": "2026-12-08T02:22:28.846427+00:00",
+    "hook_type": "speed",
+    "overlay": "15-Minute Protein Balls",
+    "layout": "single",
+    "palette": 0,
+    "category": "Snack",
+    "protein_g": 12,
+    "total_minutes": 15
   }
 ]
