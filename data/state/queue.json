@@ -2216,7 +2216,7 @@
     {
       "slot": "2026-12-08#00",
       "due": "2026-12-08T12:55:37+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "ground-turkey-egg-roll-in-a-bowl",
         "board": "Budget High Protein Meals",
@@ -2226,7 +2226,8 @@
         "layout": "band",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-08#01",
