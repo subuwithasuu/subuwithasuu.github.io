@@ -2970,5 +2970,27 @@
     "category": "Dinner",
     "protein_g": 35,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-07-06",
+    "via": "rss",
+    "slot": "2026-12-07#06",
+    "slug": "quick-lemon-garlic-shrimp-and-white-bean-skillet",
+    "kind": "image",
+    "variant": 1,
+    "board": "30 Minute High Protein Meals",
+    "title": "25-Minute High Protein Lemon Garlic Shrimp and White Bean Skillet",
+    "description": "Get dinner on the table fast with this 25-minute high protein lemon garlic shrimp and white bean skillet. Delivering 35g protein per serving using simple pantry ingredients. Save it for your next meal prep.",
+    "alt_text": "Close-up of cooked shrimp and cannellini beans in a garlic lemon sauce garnished with fresh parsley.",
+    "link": "https://easyproteinkitchen.online/recipes/quick-lemon-garlic-shrimp-and-white-bean-skillet/?pin=2026-12-07-06",
+    "image": "pins/2026-12-07-06.jpg",
+    "posted_at": "2026-12-08T01:20:41.679151+00:00",
+    "hook_type": "speed",
+    "overlay": "25-Minute Shrimp & Bean Skillet",
+    "layout": "band",
+    "palette": 1,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 25
   }
 ]

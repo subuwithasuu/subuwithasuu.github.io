@@ -2180,7 +2180,7 @@
     {
       "slot": "2026-12-07#06",
       "due": "2026-12-08T01:10:15+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "quick-lemon-garlic-shrimp-and-white-bean-skillet",
         "board": "30 Minute High Protein Meals",
@@ -2190,7 +2190,10 @@
         "layout": "band",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-07-06",
+      "posted_at": "2026-12-08T01:20:41.679151+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-07#07",
