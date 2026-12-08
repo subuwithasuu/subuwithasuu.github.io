@@ -3076,5 +3076,27 @@
     "layout": "roundup",
     "palette": 11,
     "protein_g": 30
+  },
+  {
+    "pin_id": "2026-12-08-03",
+    "via": "rss",
+    "slot": "2026-12-08#03",
+    "slug": "air-fryer-buffalo-chicken-breast-tenders-with-greek-yogurt-ranch",
+    "kind": "image",
+    "variant": 1,
+    "board": "High Protein Chicken Recipes",
+    "title": "25-Minute Air Fryer Buffalo Chicken Tenders",
+    "description": "Make crispy air fryer buffalo chicken breast tenders with Greek yogurt ranch in just 25 minutes. Delivering 35g of protein per serving, this quick dinner satisfies cravings without excess effort. Save it for your next meal prep.",
+    "alt_text": "Golden brown buffalo chicken tenders coated in spicy sauce next to a dip.",
+    "link": "https://easyproteinkitchen.online/recipes/air-fryer-buffalo-chicken-breast-tenders-with-greek-yogurt-ranch/?pin=2026-12-08-03",
+    "image": "pins/2026-12-08-03.jpg",
+    "posted_at": "2026-12-08T23:01:36.760250+00:00",
+    "hook_type": "speed",
+    "overlay": "25-Minute Buffalo Chicken Tenders",
+    "layout": "band",
+    "palette": 0,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 25
   }
 ]
