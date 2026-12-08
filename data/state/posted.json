@@ -3034,5 +3034,27 @@
     "layout": "roundup",
     "palette": 10,
     "protein_g": 30
+  },
+  {
+    "pin_id": "2026-12-08-01",
+    "via": "rss",
+    "slot": "2026-12-08#01",
+    "slug": "10-minute-cottage-cheese-scrambled-eggs",
+    "kind": "image",
+    "variant": 1,
+    "board": "High Protein Breakfast",
+    "title": "10-Minute Cottage Cheese Scrambled Eggs High Protein",
+    "description": "Learn how to make 10-minute cottage cheese scrambled eggs for a quick high-protein breakfast with 24g protein per serving. Soft, pillowy, and never dry. Save this idea for quick weekday mornings.",
+    "alt_text": "Close-up of creamy scrambled eggs folded with cottage cheese in a nonstick skillet.",
+    "link": "https://easyproteinkitchen.online/recipes/10-minute-cottage-cheese-scrambled-eggs/?pin=2026-12-08-01",
+    "image": "pins/2026-12-08-01.jpg",
+    "posted_at": "2026-12-08T14:27:19.921936+00:00",
+    "hook_type": "speed",
+    "overlay": "10-Minute Creamy High-Protein Eggs",
+    "layout": "split",
+    "palette": 2,
+    "category": "Breakfast",
+    "protein_g": 24,
+    "total_minutes": 10
   }
 ]

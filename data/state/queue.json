@@ -2232,7 +2232,7 @@
     {
       "slot": "2026-12-08#01",
       "due": "2026-12-08T14:01:02+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "10-minute-cottage-cheese-scrambled-eggs",
         "board": "High Protein Breakfast",
@@ -2242,7 +2242,10 @@
         "layout": "split",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-08-01",
+      "posted_at": "2026-12-08T14:27:19.921936+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-08#02",
