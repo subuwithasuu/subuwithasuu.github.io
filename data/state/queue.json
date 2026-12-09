@@ -2584,6 +2584,126 @@
         "palette": 1
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-12#00",
+      "due": "2026-12-12T12:40:20+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-ground-turkey-shepherd-s-pie",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "budget",
+        "layout": "single",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-12#01",
+      "due": "2026-12-12T13:35:53+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-egg-white-and-turkey-bacon-breakfast-burrito",
+        "board": "High Protein Breakfast",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "teacher",
+        "layout": "split",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-12#02",
+      "due": "2026-12-12T16:53:38+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "meal-prep-turkey-sausage-and-spinach-egg-muffins",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "teacher",
+        "layout": "split",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-12#03",
+      "due": "2026-12-12T18:01:21+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-chicken-and-broccoli-stir-fry-with-brown-rice",
+        "board": "High Protein Chicken Recipes",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "teacher",
+        "layout": "single",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-12#04",
+      "due": "2026-12-12T22:19:02+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-crispy-air-fryer-tofu-bowls-with-peanut-sauce",
+        "board": "High Protein Vegetarian",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "teacher",
+        "layout": "single",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-12#05",
+      "due": "2026-12-12T23:30:44+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-mongolian-ground-beef-rice-bowls",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "teacher",
+        "layout": "band",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-12#06",
+      "due": "2026-12-13T00:38:13+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-creamy-tuscan-chicken-skillet",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "teacher",
+        "layout": "band",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-12#07",
+      "due": "2026-12-13T02:16:17+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-savory-cottage-cheese-and-herb-dip-with-vegetable-crudite",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "band",
+        "palette": 2
+      },
+      "attempts": 0
     }
   ]
 }
