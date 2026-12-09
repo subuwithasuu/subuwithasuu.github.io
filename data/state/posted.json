@@ -3162,5 +3162,27 @@
     "layout": "roundup",
     "palette": 12,
     "protein_g": 20
+  },
+  {
+    "pin_id": "2026-12-09-02",
+    "via": "rss",
+    "slot": "2026-12-09#02",
+    "slug": "high-protein-shakshuka-with-eggs-and-white-beans",
+    "kind": "image",
+    "variant": 1,
+    "board": "Budget High Protein Meals",
+    "title": "30-Minute High-Protein Shakshuka Breakfast Skillet",
+    "description": "Whip up this savory high-protein white bean shakshuka in just 30 minutes. Loaded with eggs, beans, and feta for a fast, macro-friendly meal. Save it for your next easy dinner.",
+    "alt_text": "Overhead view of a 30-minute white bean shakshuka garnished with fresh herbs and crumbled feta cheese.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-shakshuka-with-eggs-and-white-beans/?pin=2026-12-09-02",
+    "image": "pins/2026-12-09-02.jpg",
+    "posted_at": "2026-12-09T18:43:07.605844+00:00",
+    "hook_type": "speed",
+    "overlay": "30-Minute High Protein Shakshuka",
+    "layout": "split",
+    "palette": 2,
+    "category": "Breakfast",
+    "protein_g": 30,
+    "total_minutes": 30
   }
 ]

@@ -2352,7 +2352,7 @@
     {
       "slot": "2026-12-09#02",
       "due": "2026-12-09T18:08:08+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-shakshuka-with-eggs-and-white-beans",
         "board": "Budget High Protein Meals",
@@ -2362,7 +2362,10 @@
         "layout": "split",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-09-02",
+      "posted_at": "2026-12-09T18:43:07.605844+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-09#03",
