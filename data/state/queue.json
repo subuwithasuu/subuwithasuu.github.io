@@ -2300,7 +2300,7 @@
     {
       "slot": "2026-12-08#05",
       "due": "2026-12-09T01:33:54+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "garlic-and-cottage-cheese-mashed-potatoes-with-lean-steak",
         "board": "High Protein Dinners",
@@ -2310,7 +2310,10 @@
         "layout": "single",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-08-05",
+      "posted_at": "2026-12-09T02:01:53.243386+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-09#00",

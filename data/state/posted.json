@@ -3098,5 +3098,27 @@
     "category": "Dinner",
     "protein_g": 35,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-08-05",
+    "via": "rss",
+    "slot": "2026-12-08#05",
+    "slug": "garlic-and-cottage-cheese-mashed-potatoes-with-lean-steak",
+    "kind": "image",
+    "variant": 1,
+    "board": "High Protein Dinners",
+    "title": "30-Minute High Protein Steak and Garlic Mashed Potatoes",
+    "description": "Make a 30-minute high protein steak and garlic mashed potatoes dinner packed with 35g of protein per serving using simple real food ingredients. A fast and satisfying meal for busy weeknights. Save it for your next meal prep.",
+    "alt_text": "Close-up of seared steak slices and smooth mashed potatoes",
+    "link": "https://easyproteinkitchen.online/recipes/garlic-and-cottage-cheese-mashed-potatoes-with-lean-steak/?pin=2026-12-08-05",
+    "image": "pins/2026-12-08-05.jpg",
+    "posted_at": "2026-12-09T02:01:53.243386+00:00",
+    "hook_type": "speed",
+    "overlay": "30-Minute High Protein Dinner",
+    "layout": "single",
+    "palette": 3,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 30
   }
 ]
