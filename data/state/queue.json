@@ -2318,7 +2318,7 @@
     {
       "slot": "2026-12-09#00",
       "due": "2026-12-09T12:14:29+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "blended-cottage-cheese-alfredo-pasta-with-grilled-chicken",
         "board": "30 Minute High Protein Meals",
@@ -2328,7 +2328,10 @@
         "layout": "band",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-09-00",
+      "posted_at": "2026-12-09T12:50:07.583367+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-09#01",
