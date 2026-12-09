@@ -3184,5 +3184,25 @@
     "category": "Breakfast",
     "protein_g": 30,
     "total_minutes": 30
+  },
+  {
+    "pin_id": "roundup-20261209-21",
+    "via": "rss",
+    "slot": "roundup-20261209-21",
+    "slug": "c/high-protein-chicken-recipes",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Chicken Recipes",
+    "title": "6 High Protein Chicken Recipes (30g+ Protein Each)",
+    "description": "6 easy high protein chicken recipes with 30g+ protein per serving: Air Fryer Crispy Chicken Breast Nuggets, Honey Garlic Glazed Chicken Thighs, Air Fryer Buffalo Chicken Breast Tenders with Greek Yogurt Ranch, Chicken and Broccoli Stir-Fry with Brown Rice, Chicken Burrito Bowl with Greek Yogurt Crema, Air Fryer Parmesan Crusted Chicken Breasts. Real recipes with exact amounts and protein per serving. Save this pin for your next meal plan.",
+    "alt_text": "Collage of 6 high-protein dishes: Air Fryer Crispy Chicken Breast Nuggets, Honey Garlic Glazed Chicken Thighs, Air Fryer Buffalo Chicken Breast Tenders with Greek Yogurt Ranch, Chicken and Broccoli Stir-Fry with Brown Rice, Chicken Burrito Bowl with Greek Yogurt Crema, Air Fryer Parmesan Crusted Chicken Breasts",
+    "link": "https://easyproteinkitchen.online/c/high-protein-chicken-recipes/?pin=roundup-20261209-21",
+    "image": "pins/roundup-20261209-21.jpg",
+    "posted_at": "2026-12-09T21:40:35.649607+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "High Protein Chicken Recipes",
+    "layout": "roundup",
+    "palette": 13,
+    "protein_g": 30
   }
 ]
