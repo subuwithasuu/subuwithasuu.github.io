@@ -1,8 +1,9 @@
 """Weekly feedback loop: what do our best pins have in common?
 
 Method (adapted from the post-scorer skill, charlie947 MIT, using only OUR data):
-  1. score every matured pin (posted >= 7 days ago) = saves + 2 x outbound clicks
-     (outbound clicks count double: they are the visits to the site)
+  1. score every matured pin (posted >= 7 days ago) = impressions + 10 x saves
+     + 20 x outbound clicks (impressions from the Mac helper's daily analytics export,
+     so there is a signal before the first saves/clicks; clicks still dominate)
   2. compare the top 10 vs the bottom 10 by: hook type, layout, colour palette,
      board (recipe type), pin kind (image/video), protein band, time band
   3. turn the average score of every attribute value into a smoothed weight
@@ -31,7 +32,8 @@ LABEL = {"hook_type": "Hook type", "layout": "Layout", "palette": "Colour palett
 
 
 def score(m: dict) -> int:
-    return int(m.get("SAVE", 0) or 0) + 2 * int(m.get("OUTBOUND_CLICK", 0) or 0)
+    return (int(m.get("IMPRESSION", 0) or 0) + 10 * int(m.get("SAVE", 0) or 0)
+            + 20 * int(m.get("OUTBOUND_CLICK", 0) or 0))
 
 
 def bands(p: dict) -> dict:
@@ -88,7 +90,7 @@ def analyze(posted: list[dict], metrics: dict, now: datetime) -> dict:
 
 
 def report_lines(L: dict, cfg: dict | None = None) -> list[str]:
-    out = ["## What's working (top 10 vs bottom 10, by saves + 2 x site clicks)"]
+    out = ["## What's working (top 10 vs bottom 10, by impressions + 10 x saves + 20 x site clicks)"]
     if not L.get("enough_data"):
         return out + [f"_Only {L.get('n_scored', 0)} pins are old enough (7+ days) with analytics. "
                       f"Patterns start at {MIN_PINS}; until then posting stays evenly mixed._", ""]

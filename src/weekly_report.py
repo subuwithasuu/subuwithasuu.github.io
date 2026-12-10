@@ -8,7 +8,7 @@ import sys
 from datetime import datetime, timedelta
 from email.message import EmailMessage
 
-from common import (POSTED_FILE, REJECTED_FILE, ROOT, load_config, load_recipes, log, now_utc, read_json,
+from common import (POSTED_FILE, REJECTED_FILE, ROOT, STATE_DIR, load_config, load_recipes, log, now_utc, read_json,
                     write_json)
 from queue_plan import content_runway_days, load_queue
 import learn
@@ -52,10 +52,14 @@ def main() -> int:
         import clicks as clicks_mod
         since = now - timedelta(days=85)
         clicks = clicks_mod.pin_clicks(cfg, since, now)
+        imp = read_json(STATE_DIR / "impressions.json", {})    # Mac helper, Pinterest's own export
+        impressions = {imp.get("pin_map", {}).get(u): m.get("Impressions", 0)
+                       for u, m in imp.get("pins_30d", {}).items()}
         for p in posted:
             if p.get("via") in ("rss", "csv") and datetime.fromisoformat(p["posted_at"]) >= since:
                 metrics[p["pin_id"]] = {"SAVE": 0, "OUTBOUND_CLICK": clicks.get(p["pin_id"], 0),
-                                        "source": "goatcounter", "fetched": now.date().isoformat()}
+                                        "IMPRESSION": impressions.get(p["pin_id"], 0),
+                                        "source": "goatcounter+export", "fetched": now.date().isoformat()}
         write_json(METRICS_FILE, metrics)
     except Exception as e:
         log(f"no click data: {e}")

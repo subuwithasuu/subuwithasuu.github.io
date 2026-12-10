@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 import csv
 import fcntl
+import re
 import subprocess
 import sys
 import time
@@ -152,15 +153,24 @@ def read_analytics() -> str:
                 page.get_by_role("button", name="Export").first.click()
             path = HOME / "analytics-latest.csv"
             d.value.save_as(str(path))
+            data = parse_export(path.read_text(encoding="utf-8-sig"))
+            old = read_json(IMPRESSIONS_FILE, {})
+            # Pinterest pin id -> our pin_id (the ?pin= in the pin's link); each pin looked up once
+            pin_map = old.get("pin_map", {})
+            for url in [u for u in data["pins"] if u not in pin_map][:25]:
+                page.goto(url, wait_until="domcontentloaded", timeout=60_000)
+                page.wait_for_timeout(3000)
+                ids = set(re.findall(r'easyproteinkitchen\.online[^"\s<>]*?[?&](?:amp;)?pin=([A-Za-z0-9_-]+)',
+                                     page.content()))
+                if len(ids) == 1:
+                    pin_map[url] = ids.pop()
         finally:
             ctx.close()
-    data = parse_export(path.read_text(encoding="utf-8-sig"))
     if not data["daily"]:
         return "export had no daily rows"
-    old = read_json(IMPRESSIONS_FILE, {})
     daily = {**old.get("daily", {}), **data["daily"]}       # keep history past Pinterest's 30 days
     write_json(IMPRESSIONS_FILE, {"updated": datetime.now(timezone.utc).isoformat(), "daily": daily,
-                                  "boards_30d": data["boards"], "pins_30d": data["pins"]})
+                                  "boards_30d": data["boards"], "pins_30d": data["pins"], "pin_map": pin_map})
     git("add", str(IMPRESSIONS_FILE))
     if git("diff", "--cached", "--name-only").strip():
         git("-c", "user.name=subuwithasuu", "-c", "user.email=subuwithasuu@users.noreply.github.com",
