@@ -165,9 +165,11 @@ def read_analytics() -> str:
                 except Exception as e:                 # slow pin page: try again tomorrow
                     log(f"pin lookup {url}: {str(e)[:80]}")
                     continue
-                ids = set(re.findall(r'easyproteinkitchen\.online[^"\s<>]*?[?&](?:amp;)?pin=([A-Za-z0-9_-]+)', html))
+                ids = set(re.findall(r'(?:easyproteinkitchen\.online|subuwithasuu\.github\.io)[^"\s<>]*?[?&](?:amp;)?pin=([A-Za-z0-9_-]+)', html))
                 if len(ids) == 1:
                     pin_map[url] = ids.pop()
+                else:
+                    log(f"pin lookup {url}: {len(ids)} ids found")
         finally:
             ctx.close()
     if not data["daily"]:
