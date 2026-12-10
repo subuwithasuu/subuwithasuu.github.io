@@ -174,6 +174,27 @@ def run_checks(cfg: dict, local: bool) -> list[dict]:
                 f"last upload {last:%Y-%m-%d}" if last else "never uploaded",
                 "Log in to your Mac (with internet). The helper uploads them by itself within the hour.")
 
+    def views():
+        imp = read_json(STATE_DIR / "impressions.json", {})
+        if not imp.get("updated"):
+            return
+        age = now - datetime.fromisoformat(imp["updated"])
+        if age > timedelta(days=4):
+            add("views-stale", "you", "Pinterest view numbers haven't been read for 4+ days",
+                f"last read {imp['updated'][:10]}",
+                "Turn on your Mac (with internet) for a few minutes; the helper reads them by itself.")
+            return
+        d = imp.get("daily", {})
+        days = sorted(d)[-15:-1]                     # skip today (partial)
+        if len(days) < 14:
+            return
+        prev, last = sum(d[x] for x in days[:7]), sum(d[x] for x in days[7:])
+        if prev >= 30 and last < prev * 0.5:
+            add("views-drop", "auto", f"Pinterest views fell by half: {last} this week vs {prev} the week before",
+                f"daily: {', '.join(f'{x[5:]}={d[x]}' for x in days)}",
+                "Claude: find out why (pins still importing? a format or board that stopped? "
+                "a policy/spam flag?) and fix")
+
     def schedule_end():
         if not q.get("start_date"):
             return
@@ -199,7 +220,7 @@ def run_checks(cfg: dict, local: bool) -> list[dict]:
 
     for name, fn in [("site", site), ("feeds", feeds), ("posting", posting), ("pinterest", pinterest_import),
                      ("workflows", workflows), ("runway", runway), ("gemini", gemini_key),
-                     ("goatcounter", goatcounter), ("videos", videos), ("schedule", schedule_end)]:
+                     ("goatcounter", goatcounter), ("videos", videos), ("views", views), ("schedule", schedule_end)]:
         guard(name, fn)
     if local:
         guard("mac", mac_helper)

@@ -15,7 +15,7 @@ Mac is on. It does nothing unless a week has passed since the last upload.
   .venv/bin/python scripts/mac_video_upload.py --force    # upload now
   .venv/bin/python scripts/mac_video_upload.py --dry-run  # write the .csv only
   .venv/bin/python scripts/mac_video_upload.py --login    # open the login window by hand (normally automatic)
-  .venv/bin/python scripts/mac_video_upload.py --analytics  # read Pinterest impressions now (else once a day)
+  .venv/bin/python scripts/mac_video_upload.py --analytics  # impressions (daily) + search trends (weekly) now
 """
 from __future__ import annotations
 
@@ -43,6 +43,9 @@ UPLOAD_PAGE = "https://www.pinterest.com/settings/bulk-create-pins/"
 ANALYTICS_PAGE = ("https://analytics.pinterest.com/overview/?aggregation=last30d&include_curated=created"
                   "&pin_metric=IMPRESSION&primary_metric=IMPRESSION")
 IMPRESSIONS_FILE = ROOT / "data" / "state" / "impressions.json"
+SEARCH_TRENDS_FILE = ROOT / "data" / "state" / "search_trends.json"
+PIN_TRENDS_PAGE = "https://trends.pinterest.com/search/?country=US&keywordsToInclude=protein&trendsPreset=1"
+GOOGLE_TRENDS_PAGE = "https://trends.google.com/trends/explore?date=today%201-m&geo=US&q=high%20protein"
 
 
 def log(msg: str) -> None:
@@ -137,6 +140,74 @@ def parse_export(text: str) -> dict:
     return out
 
 
+def commit_push(f: Path, msg: str) -> None:
+    git("add", str(f))
+    if git("diff", "--cached", "--name-only").strip():
+        git("-c", "user.name=subuwithasuu", "-c", "user.email=subuwithasuu@users.noreply.github.com",
+            "commit", "-q", "-m", msg)
+        git("pull", "-q", "--rebase", "--autostash")
+        git("push", "-q")
+
+
+def pct(v: str) -> int | None:
+    v = v.strip().strip('"').replace(",", "").replace("%", "").replace("+", "")
+    return int(v) if v.lstrip("-").isdigit() else None
+
+
+def parse_pin_trends(text: str) -> list[dict]:
+    """Pinterest Trends 'Export' CSV -> [{kw, volume, weekly, monthly, yearly}] (top monthly, 'protein')."""
+    rows = list(csv.reader(text.splitlines()))
+    i = next((n for n, r in enumerate(rows) if r[:2] == ["Rank", "Trend"]), None)
+    if i is None:
+        return []
+    return [{"kw": r[1], "volume": pct(r[2]), "weekly": pct(r[3]), "monthly": pct(r[4]), "yearly": pct(r[5])}
+            for r in rows[i + 1:] if len(r) > 5 and r[0].isdigit()]
+
+
+def parse_google_queries(text: str) -> dict:
+    """Google Trends related-queries CSV -> {"top": [[q, n]], "rising": [[q, "+130%"]]}."""
+    out, cur = {"top": [], "rising": []}, None
+    for r in csv.reader(text.splitlines()):
+        if r in (["TOP"], ["RISING"]):
+            cur = r[0].lower()
+        elif cur and len(r) == 2 and r[0]:
+            out[cur].append([r[0], r[1]])
+    return out
+
+
+def read_trends() -> str:
+    """Once a week: Pinterest Trends (top 'protein' searches, with weekly/monthly/yearly change)
+    and Google Trends (top + rising 'high protein' searches, last month, US) -> search_trends.json.
+    trends.py, gen_recipes.py and roundups.py read it on GitHub."""
+    from playwright.sync_api import sync_playwright
+    res: dict = {"updated": datetime.now(timezone.utc).isoformat()}
+    with sync_playwright() as p:
+        ctx = open_browser(p, visible=False)
+        try:
+            page = ctx.pages[0] if ctx.pages else ctx.new_page()
+            page.goto(PIN_TRENDS_PAGE, wait_until="domcontentloaded", timeout=90_000)
+            page.wait_for_timeout(8000)
+            with page.expect_download(timeout=60_000) as d:
+                page.get_by_role("button", name="Export").first.click()
+            res["pinterest"] = parse_pin_trends(Path(d.value.path()).read_text(encoding="utf-8-sig"))
+            try:                                       # Google sometimes rate-limits: keep Pinterest anyway
+                page.goto(GOOGLE_TRENDS_PAGE, wait_until="domcontentloaded", timeout=90_000)
+                page.wait_for_timeout(9000)
+                with page.expect_download(timeout=60_000) as d:
+                    page.locator("button.widget-actions-item.export").last.click()
+                res["google"] = parse_google_queries(Path(d.value.path()).read_text(encoding="utf-8-sig"))
+            except Exception as e:
+                log(f"google trends: {str(e)[:120]}")
+        finally:
+            ctx.close()
+    if not res.get("pinterest"):
+        return "pinterest trends export was empty"
+    write_json(SEARCH_TRENDS_FILE, res)
+    commit_push(SEARCH_TRENDS_FILE, "search trends")
+    return (f"{len(res['pinterest'])} pinterest keywords, "
+            f"{len(res.get('google', {}).get('rising', []))} google rising")
+
+
 def read_analytics() -> str:
     """Once a day: download Pinterest's own analytics export (last 30 days) and commit
     data/state/impressions.json. Read-only: opens one page, clicks Export."""
@@ -179,12 +250,7 @@ def read_analytics() -> str:
     write_json(IMPRESSIONS_FILE, {"updated": datetime.now(timezone.utc).isoformat(), "daily": daily,
                                   "boards_30d": data["boards"], "pins_30d": data["pins"], "pin_map": pin_map,
                                   **({"self_views": sv} if sv else {})})
-    git("add", str(IMPRESSIONS_FILE))
-    if git("diff", "--cached", "--name-only").strip():
-        git("-c", "user.name=subuwithasuu", "-c", "user.email=subuwithasuu@users.noreply.github.com",
-            "commit", "-q", "-m", "pinterest impressions")
-        git("pull", "-q", "--rebase", "--autostash")
-        git("push", "-q")
+    commit_push(IMPRESSIONS_FILE, "pinterest impressions")
     last7 = sorted(daily.items())[-7:]
     return "impressions last 7 days: " + ", ".join(f"{d[5:]}={n}" for d, n in last7)
 
@@ -287,6 +353,14 @@ def main() -> int:
                 write_json(STATE, state)
         except Exception as e:                         # never block the video upload
             log(f"analytics failed: {e}")
+        last_t = state.get("last_trends")
+        if a.analytics or not last_t or now - datetime.fromisoformat(last_t) > timedelta(days=7):
+            try:
+                log(f"trends: {read_trends()}")
+                state["last_trends"] = now.isoformat()
+                write_json(STATE, state)
+            except Exception as e:
+                log(f"trends failed: {e}")
         if a.analytics:
             return 0
     last = state.get("last_upload")
@@ -384,6 +458,11 @@ if __name__ == "__main__" and sys.argv[1:] == ["--selftest"]:
     t = parse_export("Date,Impressions\n2026-12-01,\n2026-12-02,5\n\nTop Pins x\n"
                      "Pinterest Link,Content Type,Impressions\nhttps://p/1,Organic,7\n")
     assert t["daily"] == {"2026-12-02": 5} and t["pins"]["https://p/1"] == {"Impressions": 7}, t
+    pt = parse_pin_trends('x\nRank,Trend,Normalised volume,Weekly change,Monthly change,Yearly change,2026-09-13\n'
+                          '1,high protein meals,100,"60%","-20%","1,000%+",100\n')
+    assert pt == [{"kw": "high protein meals", "volume": 100, "weekly": 60, "monthly": -20, "yearly": 1000}], pt
+    gq = parse_google_queries("Category\n\nTOP\nhigh protein foods,100\n\nRISING\nprotein soup,+50%\n")
+    assert gq == {"top": [["high protein foods", "100"]], "rising": [["protein soup", "+50%"]]}, gq
     print("selftest ok")
     sys.exit(0)
 

@@ -16,6 +16,41 @@ from datetime import datetime, timedelta
 from common import STATE_DIR, log, now_utc, read_json, write_json
 
 TRENDS_FILE = STATE_DIR / "trends.json"
+SEARCH_FILE = STATE_DIR / "search_trends.json"     # Mac helper: Pinterest + Google Trends exports, weekly
+
+# US food moments. Pinterest users plan ~45 days ahead, so a moment is "on" from 45 days
+# before until its date. shortcut: dates are fixed through Apr 2027 (end of the plan); add more to extend.
+MOMENTS = [
+    ("2026-12-25", "Christmas", "high-protein Christmas breakfast/brunch, holiday party snacks, lighter holiday mains"),
+    ("2026-12-31", "New Year's Eve", "high-protein party appetizers and snacks"),
+    ("2027-01-20", "New Year resolutions / January reset", "healthy high-protein meal prep, low calorie high protein, weight loss friendly dinners"),
+    ("2027-02-07", "Super Bowl", "high-protein game day snacks, wings, dips, chili"),
+    ("2027-02-14", "Valentine's Day", "high-protein desserts, date night dinners, chocolate protein treats"),
+    ("2027-03-12", "Lent (meatless Fridays)", "high-protein fish and vegetarian dinners"),
+    ("2027-03-17", "St Patrick's Day", "high-protein green smoothies, Irish-inspired dishes"),
+    ("2027-03-28", "Easter", "high-protein Easter brunch, egg dishes, spring salads"),
+    ("2027-05-09", "Mother's Day", "high-protein brunch"),
+    ("2027-05-31", "Memorial Day", "high-protein grilling, BBQ chicken, summer salads"),
+]
+
+
+def upcoming_moments(today=None, ahead_days: int = 45) -> list[tuple[str, str, str]]:
+    today = today or now_utc().date()
+    return [m for m in MOMENTS if 0 <= (datetime.fromisoformat(m[0]).date() - today).days <= ahead_days]
+
+
+def search_lines() -> str:
+    """Real search data (Pinterest Trends + Google Trends, via the Mac helper) for prompts."""
+    st = read_json(SEARCH_FILE, {})
+    pins = sorted(st.get("pinterest", []), key=lambda t: -(t.get("weekly") or 0))[:15]
+    rising = (st.get("google") or {}).get("rising", [])[:12]
+    out = []
+    if pins:
+        out.append("Pinterest searches (US, 'protein', top monthly; weekly change): " +
+                   "; ".join(f"{t['kw']} ({t['weekly']:+d}%)" for t in pins if t.get("weekly") is not None))
+    if rising:
+        out.append("Google searches rising this month (US): " + "; ".join(f"{q} ({c})" for q, c in rising))
+    return "\n".join(out)
 NEWS_QUERIES = ["high protein recipe trend", "high protein food trend", "viral recipe tiktok",
                 "pinterest food trends", "protein snack trend", "cottage cheese recipe viral"]
 MAX_AGE = timedelta(days=7)
@@ -60,6 +95,11 @@ Instagram food creators, Google search interest, food media and grocery news. Th
 ingredients (e.g. a protein ingredient getting popular), formats (e.g. bowls, bakes, sheet pans) and
 seasonal/holiday moments coming up in the next 4 weeks.
 
+REAL SEARCH DATA (use it: these are what people are searching right now):
+{search_lines() or "(none this week)"}
+FOOD MOMENTS COMING UP (Pinterest users plan ~45 days ahead; include one trend for each):
+{chr(10).join(f"- {d}: {name}: {idea}" for d, name, idea in upcoming_moments()) or "(none)"}
+
 Keep only trends that fit this niche: {cfg['niche']['description']}.
 Skip supplements brands, diets with medical claims, and anything unsafe.
 
@@ -101,13 +141,16 @@ def prompt_block(board: dict) -> str:
     """Lines for the idea prompt: trends that fit this board (or all, if none match)."""
     trends = current()
     fit = [t for t in trends if board["name"] in t.get("boards", [])] or trends
-    if not fit:
+    moments = upcoming_moments()
+    if not fit and not moments:
         return ""
     lines = "\n".join(f"- {t['trend']}: {', '.join(t['dish_ideas'][:3])}" for t in fit[:5])
+    mlines = "\n".join(f"- {name} ({d}): {idea}" for d, name, idea in moments)
     return f"""
 RISING RIGHT NOW (from this week's trend scan). Make about one third of your ideas ride one of these
 trends when it genuinely fits this board, still as a real, proven dish:
 {lines}
+{"SEASONAL MOMENTS (people search for these now): make one idea fit one of them when it suits this board:" + chr(10) + mlines if mlines else ""}
 """
 
 

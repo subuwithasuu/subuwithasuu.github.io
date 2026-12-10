@@ -105,7 +105,10 @@ def make(cfg: dict, recipes: list[dict], posted: list[dict], now: datetime,
     gem = get_gem(cfg)
     cache = read_json(CHECKS_FILE, {}) if cache is None else cache   # share the caller's dict
     used_kw = [p.get("hook_type_kw") for p in posted if p.get("layout") == "roundup"]
+    # Pinterest Trends weekly change per keyword (Mac helper); rising searches go first among equals
+    hot = {t["kw"]: t.get("weekly") or 0 for t in read_json(STATE_DIR / "search_trends.json", {}).get("pinterest", [])}
     order = sorted(range(len(KEYWORDS)), key=lambda i: (used_kw.count(KEYWORDS[i][0]),
+                                                       -hot.get(KEYWORDS[i][0].lower(), 0),
                                                        -max([j for j, k in enumerate(used_kw) if k == KEYWORDS[i][0]] or [-1])))
     rng = random.Random(now.strftime("%Y%m%d%H"))
     for i in order:
