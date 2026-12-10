@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-10T08:30:01.172773+00:00",
+  "updated": "2026-12-10T08:38:40.754459+00:00",
   "n_scored": 89,
   "enough_data": true,
   "weights": {
     "hook_type": {
-      "number": 1.595,
-      "speed": 0.655,
-      "budget": 0.903,
-      "how_without": 0.744,
+      "number": 1.281,
+      "speed": 0.919,
+      "budget": 1.127,
+      "how_without": 0.792,
       "outcome": 0.5,
       "teacher": 0.625,
       "contrarian": 0.833
     },
     "layout": {
-      "split": 1.663,
-      "single": 0.76,
-      "video": 0.967,
-      "band": 0.633
+      "split": 0.98,
+      "single": 1.003,
+      "video": 1.16,
+      "band": 0.919
     },
     "palette": {
-      "3": 2.0,
-      "4": 0.964,
-      "2": 0.727,
-      "1": 0.666,
-      "0": 0.5
+      "3": 1.323,
+      "4": 1.261,
+      "2": 0.899,
+      "1": 0.835,
+      "0": 0.553
     },
     "board": {
-      "High Protein Dinners": 2.0,
-      "High Protein Meal Prep": 0.928,
-      "High Protein Snacks": 0.892,
-      "30 Minute High Protein Meals": 0.913,
-      "Budget High Protein Meals": 0.879,
-      "High Protein Vegetarian": 0.607,
-      "High Protein Chicken Recipes": 0.578,
-      "High Protein Breakfast": 0.67
+      "High Protein Dinners": 1.107,
+      "High Protein Snacks": 1.199,
+      "High Protein Meal Prep": 1.107,
+      "30 Minute High Protein Meals": 1.17,
+      "Budget High Protein Meals": 1.074,
+      "High Protein Breakfast": 0.773,
+      "High Protein Chicken Recipes": 0.761,
+      "High Protein Vegetarian": 0.787
     },
     "kind": {
-      "image": 1.007,
-      "video": 0.967
+      "image": 0.967,
+      "video": 1.16
     },
     "protein_band": {
-      "30-39g": 1.213,
-      "<20g": 0.923,
-      "20-29g": 0.584,
-      "40g+": 0.744
+      "30-39g": 0.997,
+      "<20g": 1.26,
+      "20-29g": 0.819,
+      "40g+": 0.709
     },
     "time_band": {
-      "16-30 min": 1.129,
-      "<=15 min": 0.778,
+      "16-30 min": 0.971,
+      "<=15 min": 1.045,
       ">30 min": 0.714
     }
   },
@@ -57,7 +57,7 @@
       "value": "0",
       "top": 0,
       "bottom": 4,
-      "weight": 0.5,
+      "weight": 0.553,
       "winner": false
     },
     {
@@ -65,7 +65,7 @@
       "value": "video",
       "top": 3,
       "bottom": 0,
-      "weight": 0.967,
+      "weight": 1.16,
       "winner": true
     },
     {
@@ -73,7 +73,7 @@
       "value": "3",
       "top": 4,
       "bottom": 1,
-      "weight": 2.0,
+      "weight": 1.323,
       "winner": true
     },
     {
@@ -81,7 +81,7 @@
       "value": "video",
       "top": 3,
       "bottom": 0,
-      "weight": 0.967,
+      "weight": 1.16,
       "winner": true
     },
     {
@@ -89,7 +89,7 @@
       "value": "image",
       "top": 7,
       "bottom": 10,
-      "weight": 1.007,
+      "weight": 0.967,
       "winner": false
     }
   ],
@@ -104,67 +104,7 @@
       "palette": "3",
       "saves": 0,
       "clicks": 0,
-      "score": 102
-    },
-    {
-      "pin_id": "2026-11-26-05",
-      "title": "High-Protein Turkey and Black Bean Burrito Bowls | 35g Protein",
-      "board": "High Protein Meal Prep",
-      "kind": "image",
-      "hook_type": "number",
-      "layout": "single",
-      "palette": "4",
-      "saves": 0,
-      "clicks": 0,
       "score": 11
-    },
-    {
-      "pin_id": "2026-11-26-08",
-      "title": "19g Protein Cottage Cheese Cookie Dough",
-      "board": "High Protein Snacks",
-      "kind": "image",
-      "hook_type": "number",
-      "layout": "single",
-      "palette": "3",
-      "saves": 0,
-      "clicks": 0,
-      "score": 9
-    },
-    {
-      "pin_id": "v-high-protein-chicken-teriyaki-stir-fry",
-      "title": "High-Protein Chicken Teriyaki Stir-Fry (38g Protein)",
-      "board": "30 Minute High Protein Meals",
-      "kind": "video",
-      "hook_type": null,
-      "layout": "video",
-      "palette": null,
-      "saves": 0,
-      "clicks": 0,
-      "score": 9
-    },
-    {
-      "pin_id": "2026-11-26-04",
-      "title": "High-Protein Chicken Teriyaki Stir-Fry (38g Protein)",
-      "board": "30 Minute High Protein Meals",
-      "kind": "image",
-      "hook_type": "number",
-      "layout": "single",
-      "palette": "4",
-      "saves": 0,
-      "clicks": 0,
-      "score": 8
-    },
-    {
-      "pin_id": "v-high-protein-turkey-and-black-bean-burrito-bowls",
-      "title": "High-Protein Turkey and Black Bean Burrito Bowls | 35g Protein",
-      "board": "High Protein Meal Prep",
-      "kind": "video",
-      "hook_type": null,
-      "layout": "video",
-      "palette": null,
-      "saves": 0,
-      "clicks": 0,
-      "score": 8
     },
     {
       "pin_id": "2026-11-28-06",
@@ -179,16 +119,40 @@
       "score": 8
     },
     {
-      "pin_id": "v-crispy-ground-turkey-taco-bowl-with-black-beans",
-      "title": "Crispy Ground Turkey Taco Bowl | 35g Protein Dinner",
-      "board": "Budget High Protein Meals",
+      "pin_id": "2026-11-26-05",
+      "title": "High-Protein Turkey and Black Bean Burrito Bowls | 35g Protein",
+      "board": "High Protein Meal Prep",
+      "kind": "image",
+      "hook_type": "number",
+      "layout": "single",
+      "palette": "4",
+      "saves": 0,
+      "clicks": 0,
+      "score": 7
+    },
+    {
+      "pin_id": "2026-11-26-08",
+      "title": "19g Protein Cottage Cheese Cookie Dough",
+      "board": "High Protein Snacks",
+      "kind": "image",
+      "hook_type": "number",
+      "layout": "single",
+      "palette": "3",
+      "saves": 0,
+      "clicks": 0,
+      "score": 6
+    },
+    {
+      "pin_id": "v-high-protein-chicken-teriyaki-stir-fry",
+      "title": "High-Protein Chicken Teriyaki Stir-Fry (38g Protein)",
+      "board": "30 Minute High Protein Meals",
       "kind": "video",
       "hook_type": null,
       "layout": "video",
       "palette": null,
       "saves": 0,
       "clicks": 0,
-      "score": 7
+      "score": 6
     },
     {
       "pin_id": "2026-11-28-09",
@@ -200,19 +164,55 @@
       "palette": "3",
       "saves": 0,
       "clicks": 0,
-      "score": 7
+      "score": 6
     },
     {
-      "pin_id": "2026-11-26-00",
-      "title": "30g Protein Chocolate Peanut Butter Mousse (10 Minutes)",
-      "board": "High Protein Snacks",
+      "pin_id": "2026-11-26-04",
+      "title": "High-Protein Chicken Teriyaki Stir-Fry (38g Protein)",
+      "board": "30 Minute High Protein Meals",
       "kind": "image",
       "hook_type": "number",
-      "layout": "band",
+      "layout": "single",
+      "palette": "4",
+      "saves": 0,
+      "clicks": 0,
+      "score": 5
+    },
+    {
+      "pin_id": "v-high-protein-turkey-and-black-bean-burrito-bowls",
+      "title": "High-Protein Turkey and Black Bean Burrito Bowls | 35g Protein",
+      "board": "High Protein Meal Prep",
+      "kind": "video",
+      "hook_type": null,
+      "layout": "video",
+      "palette": null,
+      "saves": 0,
+      "clicks": 0,
+      "score": 5
+    },
+    {
+      "pin_id": "2026-11-26-07",
+      "title": "Savory Cottage Cheese and Avocado Toast for High Protein Breakfast",
+      "board": "High Protein Breakfast",
+      "kind": "image",
+      "hook_type": "number",
+      "layout": "split",
       "palette": "3",
       "saves": 0,
       "clicks": 0,
-      "score": 6
+      "score": 4
+    },
+    {
+      "pin_id": "v-crispy-ground-turkey-taco-bowl-with-black-beans",
+      "title": "Crispy Ground Turkey Taco Bowl | 35g Protein Dinner",
+      "board": "Budget High Protein Meals",
+      "kind": "video",
+      "hook_type": null,
+      "layout": "video",
+      "palette": null,
+      "saves": 0,
+      "clicks": 0,
+      "score": 4
     }
   ],
   "bottom10": [
