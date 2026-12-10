@@ -3270,5 +3270,159 @@
     "category": "Dinner",
     "protein_g": 42,
     "total_minutes": 22
+  },
+  {
+    "pin_id": "v-high-protein-cottage-cheese-mac-and-cheese-with-grilled-chic",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-cottage-cheese-mac-and-cheese-with-grilled-chicken",
+    "board": "High Protein Dinners",
+    "title": "Blended Cottage Cheese Mac and Cheese with Chicken",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-cottage-cheese-mac-and-cheese-with-grilled-chicken/?pin=v-high-protein-cottage-cheese-mac-and-cheese-with-grilled-chic",
+    "variant": 3,
+    "posted_at": "2026-12-10T19:00:00+00:00"
+  },
+  {
+    "pin_id": "v-high-protein-ground-turkey-shepherd-s-pie",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-ground-turkey-shepherd-s-pie",
+    "board": "Budget High Protein Meals",
+    "title": "High-Protein Ground Turkey Shepherd's Pie Trick",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-ground-turkey-shepherd-s-pie/?pin=v-high-protein-ground-turkey-shepherd-s-pie",
+    "variant": 3,
+    "posted_at": "2026-12-11T01:00:00+00:00"
+  },
+  {
+    "pin_id": "v-blended-cottage-cheese-alfredo-pasta-with-shrimp",
+    "via": "csv",
+    "kind": "video",
+    "slug": "blended-cottage-cheese-alfredo-pasta-with-shrimp",
+    "board": "30 Minute High Protein Meals",
+    "title": "High Protein Cottage Cheese Alfredo Pasta with Shrimp Trick",
+    "link": "https://easyproteinkitchen.online/recipes/blended-cottage-cheese-alfredo-pasta-with-shrimp/?pin=v-blended-cottage-cheese-alfredo-pasta-with-shrimp",
+    "variant": 3,
+    "posted_at": "2026-12-11T19:00:00+00:00"
+  },
+  {
+    "pin_id": "v-smashed-edamame-and-white-bean-toast-with-feta",
+    "via": "csv",
+    "kind": "video",
+    "slug": "smashed-edamame-and-white-bean-toast-with-feta",
+    "board": "High Protein Vegetarian",
+    "title": "High Protein Vegetarian Breakfast Smashed Bean Toast",
+    "link": "https://easyproteinkitchen.online/recipes/smashed-edamame-and-white-bean-toast-with-feta/?pin=v-smashed-edamame-and-white-bean-toast-with-feta",
+    "variant": 3,
+    "posted_at": "2026-12-12T01:00:00+00:00"
+  },
+  {
+    "pin_id": "v-air-fryer-parmesan-crusted-chicken-breasts",
+    "via": "csv",
+    "kind": "video",
+    "slug": "air-fryer-parmesan-crusted-chicken-breasts",
+    "board": "High Protein Chicken Recipes",
+    "title": "Air Fryer Parmesan Crusted Chicken Breasts - High Protein Dinner",
+    "link": "https://easyproteinkitchen.online/recipes/air-fryer-parmesan-crusted-chicken-breasts/?pin=v-air-fryer-parmesan-crusted-chicken-breasts",
+    "variant": 0,
+    "posted_at": "2026-12-12T19:00:00+00:00"
+  },
+  {
+    "pin_id": "v-high-protein-mongolian-ground-beef-rice-bowls",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-mongolian-ground-beef-rice-bowls",
+    "board": "High Protein Dinners",
+    "title": "High-Protein Mongolian Ground Beef Rice Bowls (32g Protein)",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-mongolian-ground-beef-rice-bowls/?pin=v-high-protein-mongolian-ground-beef-rice-bowls",
+    "variant": 0,
+    "posted_at": "2026-12-13T01:00:00+00:00"
+  },
+  {
+    "pin_id": "v-high-protein-peanut-butter-chocolate-whey-oatmeal",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-peanut-butter-chocolate-whey-oatmeal",
+    "board": "High Protein Meal Prep",
+    "title": "High-Protein Peanut Butter Chocolate Whey Oatmeal | 32g Protein",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-peanut-butter-chocolate-whey-oatmeal/?pin=v-high-protein-peanut-butter-chocolate-whey-oatmeal",
+    "variant": 0,
+    "posted_at": "2026-12-13T19:00:00+00:00"
+  },
+  {
+    "pin_id": "v-high-protein-savory-cottage-cheese-and-herb-dip-with-vegetab",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-savory-cottage-cheese-and-herb-dip-with-vegetable-crudite",
+    "board": "High Protein Snacks",
+    "title": "High-Protein Savory Cottage Cheese and Herb Dip (12g Protein)",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-savory-cottage-cheese-and-herb-dip-with-vegetable-crudite/?pin=v-high-protein-savory-cottage-cheese-and-herb-dip-with-vegetab",
+    "variant": 0,
+    "posted_at": "2026-12-14T01:00:00+00:00"
+  },
+  {
+    "pin_id": "v-high-protein-egg-and-black-bean-breakfast-burrito",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-egg-and-black-bean-breakfast-burrito",
+    "board": "High Protein Breakfast",
+    "title": "High Protein Egg and Black Bean Breakfast Burrito - 27g Protein",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-egg-and-black-bean-breakfast-burrito/?pin=v-high-protein-egg-and-black-bean-breakfast-burrito",
+    "variant": 0,
+    "posted_at": "2026-12-14T19:00:00+00:00"
+  },
+  {
+    "pin_id": "v-one-skillet-honey-soy-chicken-thighs-with-steamed-edamame",
+    "via": "csv",
+    "kind": "video",
+    "slug": "one-skillet-honey-soy-chicken-thighs-with-steamed-edamame",
+    "board": "Budget High Protein Meals",
+    "title": "38g Protein Honey Soy Chicken Thighs with Edamame",
+    "link": "https://easyproteinkitchen.online/recipes/one-skillet-honey-soy-chicken-thighs-with-steamed-edamame/?pin=v-one-skillet-honey-soy-chicken-thighs-with-steamed-edamame",
+    "variant": 0,
+    "posted_at": "2026-12-15T01:00:00+00:00"
+  },
+  {
+    "pin_id": "v-garlic-butter-shrimp-and-zucchini-noodles",
+    "via": "csv",
+    "kind": "video",
+    "slug": "garlic-butter-shrimp-and-zucchini-noodles",
+    "board": "30 Minute High Protein Meals",
+    "title": "25-Minute Garlic Butter Shrimp and Zucchini Noodles | High Protein",
+    "link": "https://easyproteinkitchen.online/recipes/garlic-butter-shrimp-and-zucchini-noodles/?pin=v-garlic-butter-shrimp-and-zucchini-noodles",
+    "variant": 0,
+    "posted_at": "2026-12-15T19:00:00+00:00"
+  },
+  {
+    "pin_id": "v-high-protein-crispy-peanut-tofu-and-edamame-stir-fry",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-crispy-peanut-tofu-and-edamame-stir-fry",
+    "board": "High Protein Vegetarian",
+    "title": "Crispy Peanut Tofu and Edamame Stir-Fry (26g Protein)",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-crispy-peanut-tofu-and-edamame-stir-fry/?pin=v-high-protein-crispy-peanut-tofu-and-edamame-stir-fry",
+    "variant": 0,
+    "posted_at": "2026-12-16T01:00:00+00:00"
+  },
+  {
+    "pin_id": "v-sheet-pan-chicken-fajitas-with-bell-peppers-and-onions",
+    "via": "csv",
+    "kind": "video",
+    "slug": "sheet-pan-chicken-fajitas-with-bell-peppers-and-onions",
+    "board": "High Protein Chicken Recipes",
+    "title": "35-Minute Sheet Pan Chicken Fajitas for High Protein Meals",
+    "link": "https://easyproteinkitchen.online/recipes/sheet-pan-chicken-fajitas-with-bell-peppers-and-onions/?pin=v-sheet-pan-chicken-fajitas-with-bell-peppers-and-onions",
+    "variant": 1,
+    "posted_at": "2026-12-16T19:00:00+00:00"
+  },
+  {
+    "pin_id": "v-high-protein-blended-cottage-cheese-and-herb-dip-with-grille",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-blended-cottage-cheese-and-herb-dip-with-grilled-chicken",
+    "board": "High Protein Meal Prep",
+    "title": "25-Minute High-Protein Chicken Skewers and Herb Dip",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-blended-cottage-cheese-and-herb-dip-with-grilled-chicken/?pin=v-high-protein-blended-cottage-cheese-and-herb-dip-with-grille",
+    "variant": 1,
+    "posted_at": "2026-12-17T01:00:00+00:00"
   }
 ]
