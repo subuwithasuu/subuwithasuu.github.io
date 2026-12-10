@@ -155,28 +155,30 @@ def read_analytics() -> str:
             d.value.save_as(str(path))
             data = parse_export(path.read_text(encoding="utf-8-sig"))
             old = read_json(IMPRESSIONS_FILE, {})
-            # Pinterest pin id -> our pin_id (the ?pin= in the pin's link); each pin looked up once
-            pin_map = old.get("pin_map", {})
-            for url in [u for u in data["pins"] if u not in pin_map][:25]:
-                try:
-                    page.goto(url, wait_until="domcontentloaded", timeout=60_000)
-                    page.wait_for_timeout(3000)
-                    html = page.content()
-                except Exception as e:                 # slow pin page: try again tomorrow
-                    log(f"pin lookup {url}: {str(e)[:80]}")
-                    continue
-                ids = set(re.findall(r'(?:easyproteinkitchen\.online|subuwithasuu\.github\.io)[^"\s<>]*?[?&](?:amp;)?pin=([A-Za-z0-9_-]+)', html))
-                if len(ids) == 1:
-                    pin_map[url] = ids.pop()
-                else:
-                    log(f"pin lookup {url}: {len(ids)} ids found")
         finally:
             ctx.close()
     if not data["daily"]:
         return "export had no daily rows"
-    daily = {**old.get("daily", {}), **data["daily"]}       # keep history past Pinterest's 30 days
+    # Pinterest pin id -> our pin_id (the ?pin= in the pin's link), each pin looked up once.
+    # Plain logged-out HTTP, no browser: Pinterest counts impressions in its page JS, so a
+    # browser visit would add fake views (it did on 2026-12-10, see self_views).
+    pin_map = old.get("pin_map", {})
+    for url in [u for u in data["pins"] if u not in pin_map][:25]:
+        try:
+            html = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=30).text
+        except requests.RequestException as e:
+            log(f"pin lookup {url}: {str(e)[:80]}")
+            continue
+        ids = set(re.findall(r'(?:easyproteinkitchen\.online|subuwithasuu\.github\.io)[^"\s<>]*?[?&](?:amp;)?pin=([A-Za-z0-9_-]+)', html))
+        if len(ids) == 1:
+            pin_map[url] = ids.pop()
+        else:
+            log(f"pin lookup {url}: {len(ids)} ids found")
+    sv = old.get("self_views", {})
+    daily = {**old.get("daily", {}), **{d: max(0, n - sv.get("daily", {}).get(d, 0)) for d, n in data["daily"].items()}}
     write_json(IMPRESSIONS_FILE, {"updated": datetime.now(timezone.utc).isoformat(), "daily": daily,
-                                  "boards_30d": data["boards"], "pins_30d": data["pins"], "pin_map": pin_map})
+                                  "boards_30d": data["boards"], "pins_30d": data["pins"], "pin_map": pin_map,
+                                  **({"self_views": sv} if sv else {})})
     git("add", str(IMPRESSIONS_FILE))
     if git("diff", "--cached", "--name-only").strip():
         git("-c", "user.name=subuwithasuu", "-c", "user.email=subuwithasuu@users.noreply.github.com",

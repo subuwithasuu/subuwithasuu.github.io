@@ -53,7 +53,8 @@ def main() -> int:
         since = now - timedelta(days=85)
         clicks = clicks_mod.pin_clicks(cfg, since, now)
         imp = read_json(STATE_DIR / "impressions.json", {})    # Mac helper, Pinterest's own export
-        impressions = {imp.get("pin_map", {}).get(u): m.get("Impressions", 0)
+        own = imp.get("self_views", {}).get("pins", {})          # our own helper's views, not real
+        impressions = {imp.get("pin_map", {}).get(u): max(0, m.get("Impressions", 0) - own.get(u, 0))
                        for u, m in imp.get("pins_30d", {}).items()}
         for p in posted:
             if p.get("via") in ("rss", "csv") and datetime.fromisoformat(p["posted_at"]) >= since:
