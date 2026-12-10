@@ -158,10 +158,14 @@ def read_analytics() -> str:
             # Pinterest pin id -> our pin_id (the ?pin= in the pin's link); each pin looked up once
             pin_map = old.get("pin_map", {})
             for url in [u for u in data["pins"] if u not in pin_map][:25]:
-                page.goto(url, wait_until="domcontentloaded", timeout=60_000)
-                page.wait_for_timeout(3000)
-                ids = set(re.findall(r'easyproteinkitchen\.online[^"\s<>]*?[?&](?:amp;)?pin=([A-Za-z0-9_-]+)',
-                                     page.content()))
+                try:
+                    page.goto(url, wait_until="domcontentloaded", timeout=60_000)
+                    page.wait_for_timeout(3000)
+                    html = page.content()
+                except Exception as e:                 # slow pin page: try again tomorrow
+                    log(f"pin lookup {url}: {str(e)[:80]}")
+                    continue
+                ids = set(re.findall(r'easyproteinkitchen\.online[^"\s<>]*?[?&](?:amp;)?pin=([A-Za-z0-9_-]+)', html))
                 if len(ids) == 1:
                     pin_map[url] = ids.pop()
         finally:
