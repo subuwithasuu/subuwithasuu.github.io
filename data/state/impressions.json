@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T08:17:35.918755+00:00",
+  "updated": "2026-12-10T08:20:18.032056+00:00",
   "daily": {
     "2026-11-25": 0,
     "2026-11-26": 0,
@@ -16,32 +16,39 @@
     "2026-12-07": 6,
     "2026-12-08": 4,
     "2026-12-09": 7,
-    "2026-12-10": 14
+    "2026-12-10": 28
   },
   "boards_30d": {
     "https://www.pinterest.com/theeasyproteinkitchen/30-minute-high-protein-meals/": {
-      "Impressions": 29,
+      "Impressions": 33,
       "Engagement": 0,
       "Pin clicks": 0,
       "Outbound clicks": 0,
       "Saves": 0
     },
     "https://www.pinterest.com/theeasyproteinkitchen/high-protein-snacks/": {
-      "Impressions": 26,
+      "Impressions": 29,
       "Engagement": 0,
       "Pin clicks": 0,
       "Outbound clicks": 0,
       "Saves": 0
     },
     "https://www.pinterest.com/theeasyproteinkitchen/high-protein-meal-prep/": {
-      "Impressions": 23,
+      "Impressions": 25,
       "Engagement": 1,
       "Pin clicks": 1,
       "Outbound clicks": 0,
       "Saves": 0
     },
     "https://www.pinterest.com/theeasyproteinkitchen/high-protein-chicken-recipes/": {
-      "Impressions": 20,
+      "Impressions": 21,
+      "Engagement": 0,
+      "Pin clicks": 0,
+      "Outbound clicks": 0,
+      "Saves": 0
+    },
+    "https://www.pinterest.com/theeasyproteinkitchen/budget-high-protein-meals/": {
+      "Impressions": 19,
       "Engagement": 0,
       "Pin clicks": 0,
       "Outbound clicks": 0,
@@ -61,15 +68,8 @@
       "Outbound clicks": 0,
       "Saves": 0
     },
-    "https://www.pinterest.com/theeasyproteinkitchen/budget-high-protein-meals/": {
-      "Impressions": 16,
-      "Engagement": 0,
-      "Pin clicks": 0,
-      "Outbound clicks": 0,
-      "Saves": 0
-    },
     "https://www.pinterest.com/theeasyproteinkitchen/high-protein-vegetarian/": {
-      "Impressions": 12,
+      "Impressions": 13,
       "Engagement": 0,
       "Pin clicks": 0,
       "Outbound clicks": 0,
@@ -77,59 +77,59 @@
     }
   },
   "pins_30d": {
+    "https://www.pinterest.com/pin/275915914668865824/": {
+      "Impressions": 47
+    },
     "https://www.pinterest.com/pin/275915914668865991/": {
-      "Impressions": 33
+      "Impressions": 9
     },
     "https://www.pinterest.com/pin/275915914669025789/": {
-      "Impressions": 7
+      "Impressions": 8
     },
     "https://www.pinterest.com/pin/275915914668865967/": {
-      "Impressions": 6
+      "Impressions": 7
     },
     "https://www.pinterest.com/pin/275915914669025929/": {
-      "Impressions": 6
+      "Impressions": 7
     },
     "https://www.pinterest.com/pin/275915914668953216/": {
-      "Impressions": 6
+      "Impressions": 7
     },
     "https://www.pinterest.com/pin/275915914668969566/": {
-      "Impressions": 5
+      "Impressions": 6
     },
     "https://www.pinterest.com/pin/275915914668866014/": {
-      "Impressions": 5
+      "Impressions": 6
     },
     "https://www.pinterest.com/pin/275915914668912612/": {
-      "Impressions": 4
+      "Impressions": 5
     },
     "https://www.pinterest.com/pin/275915914669025791/": {
-      "Impressions": 3
+      "Impressions": 4
     },
     "https://www.pinterest.com/pin/275915914669127931/": {
-      "Impressions": 3
+      "Impressions": 4
     },
     "https://www.pinterest.com/pin/275915914668866003/": {
-      "Impressions": 3
+      "Impressions": 4
     },
     "https://www.pinterest.com/pin/275915914668865873/": {
-      "Impressions": 3
+      "Impressions": 4
     },
     "https://www.pinterest.com/pin/275915914668866011/": {
-      "Impressions": 3
+      "Impressions": 4
     },
     "https://www.pinterest.com/pin/275915914668865984/": {
-      "Impressions": 3
+      "Impressions": 4
     },
     "https://www.pinterest.com/pin/275915914668865974/": {
-      "Impressions": 3
+      "Impressions": 4
     },
     "https://www.pinterest.com/pin/275915914668899382/": {
-      "Impressions": 3
-    },
-    "https://www.pinterest.com/pin/275915914668865824/": {
-      "Impressions": 3
+      "Impressions": 4
     },
     "https://www.pinterest.com/pin/275915914668865834/": {
-      "Impressions": 3
+      "Impressions": 4
     },
     "https://www.pinterest.com/pin/275915914668865819/": {
       "Impressions": 3
@@ -237,6 +237,15 @@
     "https://www.pinterest.com/pin/275915914669182072/": "2026-12-01-08",
     "https://www.pinterest.com/pin/275915914669182068/": "2026-12-02-03",
     "https://www.pinterest.com/pin/275915914669182177/": "2026-12-02-01",
-    "https://www.pinterest.com/pin/275915914669182154/": "2026-12-02-02"
+    "https://www.pinterest.com/pin/275915914669182154/": "2026-12-02-02",
+    "https://www.pinterest.com/pin/275915914669182142/": "2026-12-02-00",
+    "https://www.pinterest.com/pin/275915914669025978/": "2026-11-27-01",
+    "https://www.pinterest.com/pin/275915914669182262/": "2026-12-01-09",
+    "https://www.pinterest.com/pin/275915914669182261/": "2026-12-02-04",
+    "https://www.pinterest.com/pin/275915914669025974/": "2026-11-28-05",
+    "https://www.pinterest.com/pin/275915914669025842/": "2026-11-27-04",
+    "https://www.pinterest.com/pin/275915914669181969/": "2026-12-01-10",
+    "https://www.pinterest.com/pin/275915914669182210/": "2026-12-01-07",
+    "https://www.pinterest.com/pin/275915914669127934/": "2026-12-01-00"
   }
 }
