@@ -1,79 +1,94 @@
 {
-  "updated": "2026-12-07T22:10:23.583799+00:00",
+  "updated": "2026-12-10T08:52:44.156614+00:00",
   "source": "news headlines",
   "trends": [
     {
-      "trend": "Cottage Cheese Toast & Savory Spreads",
-      "why_now": "Cottage cheese is surging in grocery sales and going viral across platforms like Verywell Health reporting 'Cottage Cheese Toast Is Viral for a Reason'.",
+      "trend": "High-Protein Creamy Winter Soups",
+      "why_now": "Google searches for 'high protein broccoli cheddar soup' jumped +50% alongside Pinterest searches for 'high protein soup recipes' (+80%).",
       "dish_ideas": [
-        "Whipped cottage cheese avocado toast with everything bagel seasoning",
-        "Savory tomato and basil whipped cottage cheese toast on sourdough",
-        "Cottage cheese and smoked salmon high-protein breakfast toast"
+        "High-Protein Cottage Cheese Broccoli Cheddar Soup",
+        "Blended Cottage Cheese Tomato Basil Soup",
+        "Greek Yogurt Chicken Noodle Soup"
+      ],
+      "boards": [
+        "High Protein Dinners",
+        "High Protein Meal Prep",
+        "30 Minute High Protein Meals"
+      ],
+      "source": "Cottage Cheese Toast Is Viral for a Reason—Plus 2 Other Dietitian-Approved Food Trends - Verywell Health"
+    },
+    {
+      "trend": "Protein-Packed Holiday Breakfasts",
+      "why_now": "Ahead of Christmas, Pinterest searches for 'high protein breakfast ideas' surged +80% and Google searches for 'quick high protein breakfast ideas' rose +140%.",
+      "dish_ideas": [
+        "Jennifer Aniston-Style Protein Egg White Oatmeal",
+        "Holiday High-Protein French Toast Casserole",
+        "Greek Yogurt & Cottage Cheese Pancake Bake"
+      ],
+      "boards": [
+        "High Protein Breakfast",
+        "30 Minute High Protein Meals"
+      ],
+      "source": "Jennifer Aniston’s Oatmeal Upgrade for Extra Protein Is Genius - EatingWell"
+    },
+    {
+      "trend": "Plant-Based & Lentil Prep for January Reset",
+      "why_now": "Google searches for 'high protein vegetarian meal prep' spiked +750% and 'are lentils high in protein' rose +40% ahead of New Year resolutions.",
+      "dish_ideas": [
+        "High-Protein Mediterranean Lentil Power Bowls",
+        "Spiced Lentil & Tofu Meal Prep Boxes",
+        "High-Protein Veggie & Chickpea Curry"
+      ],
+      "boards": [
+        "High Protein Meal Prep",
+        "High Protein Vegetarian",
+        "Budget High Protein Meals"
+      ],
+      "source": "From Oatzempic to Beanmania, What Do Waitrose’s 2027 Food Trends Mean for Plant-Based Brands? - Green Queen Media"
+    },
+    {
+      "trend": "Savory High-Protein NYE Party Snacks",
+      "why_now": "Ahead of NYE, interest in easy high-protein snacks (+60% Google) and protein balls (+70% Pinterest) is surging as savory protein bites replace traditional party food.",
+      "dish_ideas": [
+        "High-Protein Cottage Cheese Buffalo Chicken Dip",
+        "Mini High-Protein Chicken Meatball Skewers",
+        "Savory Crispy Protein Balls"
+      ],
+      "boards": [
+        "High Protein Snacks",
+        "30 Minute High Protein Meals"
+      ],
+      "source": "Why high-protein snacks are replacing traditional junk food - Lexington Herald Leader"
+    },
+    {
+      "trend": "High-Protein Cream of Rice Workout Bowls",
+      "why_now": "Pinterest searches for 'protein bowls' are up +70% as fitness enthusiasts revitalize Cream of Rice as a quick post-workout carb-and-protein format.",
+      "dish_ideas": [
+        "Post-Workout Chocolate Protein Cream of Rice Bowl",
+        "Cream of Rice Egg White Breakfast Bowl",
+        "Vanilla Whey & Cream of Rice Berry Bowl"
       ],
       "boards": [
         "High Protein Breakfast",
         "High Protein Snacks",
         "30 Minute High Protein Meals"
       ],
-      "source": "https://www.verywell health.com/ (Cottage Cheese Toast Is Viral for a Reason—Plus 2 Other Dietitian-Approved Food Trends)"
+      "source": "Wait, Is Cream of Rice Suddenly Cool Again? R.D.s Weigh In on the Latest Viral Food Trend - Prevention"
     },
     {
-      "trend": "High-Protein & High-Fiber Internet Salads",
-      "why_now": "Food & Wine highlighted that a specific high-protein, high-fiber salad is currently 'taking over the internet' for easy prep.",
+      "trend": "High-Protein Crockpot Comfort Dinners",
+      "why_now": "Pinterest searches for 'high protein crockpot meals' skyrocketed +100% and 'high protein dinner ideas' grew +100% for cozy winter fitness fuel.",
       "dish_ideas": [
-        "Chickpea, edamame and quinoa protein crunch salad with lemon herb dressing",
-        "Shredded chicken and white bean high-fiber chopped salad",
-        "High-protein green pea and tuna crunch salad"
+        "Slow Cooker High-Protein Chicken & Creamy Mashed Potatoes",
+        "Crockpot Cottage Cheese Chili",
+        "High-Protein Shredded Chicken Taco Bowls"
       ],
       "boards": [
         "High Protein Dinners",
-        "High Protein Meal Prep",
-        "30 Minute High Protein Meals"
+        "High Protein Chicken Recipes",
+        "High Protein Meal Prep"
       ],
-      "source": "https://www.foodandwine.com/ (This High-Protein, High-Fiber Salad Is Taking Over the Internet — It’s Incredibly Easy to Make)"
-    },
-    {
-      "trend": "High-Protein Mashed Potatoes & Comfort Food Upgrades",
-      "why_now": "Verywell Health recently spotlighted high-protein mashed potatoes as a top trending cozy comfort food hack.",
-      "dish_ideas": [
-        "Greek yogurt and garlic loaded high-protein mashed potatoes",
-        "Cottage cheese blended creamy garlic mashed potatoes",
-        "Protein-boosted parmesan and chive mashed potatoes"
-      ],
-      "boards": [
-        "High Protein Dinners",
-        "Budget High Protein Meals"
-      ],
-      "source": "https://www.verywellhealth.com/ (High-Protein Mashed Potatoes and Magnesium Milk? An RD’s Take on 3 Healthy Food Trends)"
-    },
-    {
-      "trend": "High-Protein Oatmeal & Breakfast Upgrades",
-      "why_now": "EatingWell featured Jennifer Aniston's oatmeal upgrade for extra protein, sparking mainstream breakfast interest.",
-      "dish_ideas": [
-        "Egg-white stirred high-protein cinnamon apple oatmeal",
-        "Cottage cheese blended vanilla berry protein oats",
-        "Dave's Killer Bread toast paired with high-protein peanut butter and hemp hearts"
-      ],
-      "boards": [
-        "High Protein Breakfast",
-        "30 Minute High Protein Meals"
-      ],
-      "source": "https://www.eatingwell.com/ (Jennifer Aniston’s Oatmeal Upgrade for Extra Protein Is Genius)"
-    },
-    {
-      "trend": "Gut-Healthy Green Pea Protein Salads",
-      "why_now": "Verywell Health reported on dietitians recommending a viral gut-healthy green pea salad packing 39 grams of protein.",
-      "dish_ideas": [
-        "Crunchy green pea, bacon, and Greek yogurt dressing salad",
-        "High-protein edamame and green pea mint crunch salad",
-        "Green pea, feta, and grilled chicken power bowl salad"
-      ],
-      "boards": [
-        "High Protein Dinners",
-        "High Protein Meal Prep",
-        "30 Minute High Protein Meals"
-      ],
-      "source": "https://www.verywellhealth.com/ (Dietitians Recommend a Viral Gut-Healthy Green Pea Salad With 39 Grams of Protein)"
+      "source": "High-Protein Mashed Potatoes and Magnesium Milk? An RD’s Take on 3 Healthy Food Trends - Verywell Health"
     }
   ]
 }
