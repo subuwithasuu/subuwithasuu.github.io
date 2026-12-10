@@ -3226,5 +3226,27 @@
     "category": "Breakfast",
     "protein_g": 27,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-09-04",
+    "via": "rss",
+    "slot": "2026-12-09#04",
+    "slug": "high-protein-greek-yogurt-chicken-salad-meal-prep-containers",
+    "kind": "image",
+    "variant": 1,
+    "board": "High Protein Meal Prep",
+    "title": "30 Minute Greek Yogurt Chicken Salad Meal Prep",
+    "description": "Prepare 4 days of high protein lunches in just 30 minutes with this easy Greek yogurt chicken salad. Creamy, crunchy, and packed with 42g of protein. Save it for your next meal prep.",
+    "alt_text": "Four glass lunch containers holding diced chicken salad mixed with Greek yogurt, red grapes, and nuts.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-greek-yogurt-chicken-salad-meal-prep-containers/?pin=2026-12-09-04",
+    "image": "pins/2026-12-09-04.jpg",
+    "posted_at": "2026-12-10T00:41:49.901747+00:00",
+    "hook_type": "speed",
+    "overlay": "30 Minute High Protein Prep",
+    "layout": "split",
+    "palette": 1,
+    "category": "Lunch",
+    "protein_g": 42,
+    "total_minutes": 30
   }
 ]

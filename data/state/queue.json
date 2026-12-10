@@ -2388,7 +2388,7 @@
     {
       "slot": "2026-12-09#04",
       "due": "2026-12-10T00:00:56+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-greek-yogurt-chicken-salad-meal-prep-containers",
         "board": "High Protein Meal Prep",
@@ -2398,7 +2398,10 @@
         "layout": "split",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-09-04",
+      "posted_at": "2026-12-10T00:41:49.901747+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-09#05",
