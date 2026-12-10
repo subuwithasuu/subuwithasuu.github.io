@@ -15,6 +15,7 @@ Mac is on. It does nothing unless a week has passed since the last upload.
   .venv/bin/python scripts/mac_video_upload.py --force    # upload now
   .venv/bin/python scripts/mac_video_upload.py --dry-run  # write the .csv only
   .venv/bin/python scripts/mac_video_upload.py --login    # open the login window by hand (normally automatic)
+  .venv/bin/python scripts/mac_video_upload.py --analytics  # read Pinterest impressions now (else once a day)
 """
 from __future__ import annotations
 
@@ -38,6 +39,9 @@ PROFILE = HOME / "chrome-profile"
 STATE = HOME / "state.json"
 VIDEOS_FILE = ROOT / "data" / "state" / "videos.json"
 UPLOAD_PAGE = "https://www.pinterest.com/settings/bulk-create-pins/"
+ANALYTICS_PAGE = ("https://analytics.pinterest.com/overview/?aggregation=last30d&include_curated=created"
+                  "&pin_metric=IMPRESSION&primary_metric=IMPRESSION")
+IMPRESSIONS_FILE = ROOT / "data" / "state" / "impressions.json"
 
 
 def log(msg: str) -> None:
@@ -111,6 +115,62 @@ def upload(csv_path: Path) -> tuple[bool, str]:
     return False, f"no success message, see {shot}"
 
 
+def parse_export(text: str) -> dict:
+    """Pinterest analytics 'Export' CSV -> {"daily": {date: n}, "boards": {...}, "pins": {...}}.
+    Sections are separated by blank lines; we keep the three we need."""
+    out: dict = {"daily": {}, "boards": {}, "pins": {}}
+    for block in text.replace("\r", "").split("\n\n"):
+        rows = list(csv.reader(block.strip().splitlines()))
+        if not rows:
+            continue
+        head = rows[0]
+        if head[:2] == ["Date", "Impressions"]:
+            out["daily"] = {r[0]: int(r[1]) for r in rows[1:] if len(r) == 2 and r[1].isdigit()}
+        elif head[0].startswith(("Top Boards", "Top Pins")) and len(rows) > 2:
+            cols = rows[1]
+            key = "boards" if head[0].startswith("Top Boards") else "pins"
+            for r in rows[2:]:
+                if len(r) == len(cols) and r[0].startswith("http"):
+                    rec = dict(zip(cols, r))
+                    out[key][r[0]] = {k: int(v) for k, v in rec.items() if v.isdigit()}
+    return out
+
+
+def read_analytics() -> str:
+    """Once a day: download Pinterest's own analytics export (last 30 days) and commit
+    data/state/impressions.json. Read-only: opens one page, clicks Export."""
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        ctx = open_browser(p, visible=False)
+        try:
+            page = ctx.pages[0] if ctx.pages else ctx.new_page()
+            page.goto(ANALYTICS_PAGE, wait_until="domcontentloaded", timeout=90_000)
+            page.wait_for_timeout(8000)
+            if "login" in page.url:
+                return "LOGIN"
+            with page.expect_download(timeout=60_000) as d:
+                page.get_by_role("button", name="Export").first.click()
+            path = HOME / "analytics-latest.csv"
+            d.value.save_as(str(path))
+        finally:
+            ctx.close()
+    data = parse_export(path.read_text(encoding="utf-8-sig"))
+    if not data["daily"]:
+        return "export had no daily rows"
+    old = read_json(IMPRESSIONS_FILE, {})
+    daily = {**old.get("daily", {}), **data["daily"]}       # keep history past Pinterest's 30 days
+    write_json(IMPRESSIONS_FILE, {"updated": datetime.now(timezone.utc).isoformat(), "daily": daily,
+                                  "boards_30d": data["boards"], "pins_30d": data["pins"]})
+    git("add", str(IMPRESSIONS_FILE))
+    if git("diff", "--cached", "--name-only").strip():
+        git("-c", "user.name=subuwithasuu", "-c", "user.email=subuwithasuu@users.noreply.github.com",
+            "commit", "-q", "-m", "pinterest impressions")
+        git("pull", "-q", "--rebase", "--autostash")
+        git("push", "-q")
+    last7 = sorted(daily.items())[-7:]
+    return "impressions last 7 days: " + ", ".join(f"{d[5:]}={n}" for d, n in last7)
+
+
 def kick_workflows() -> None:
     """Backup timer: GitHub sometimes skips scheduled runs for hours. While the Mac is on,
     start the posting job if it hasn't run for 90 min, and the recipe job after 14 h."""
@@ -181,6 +241,7 @@ def main() -> int:
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--login", action="store_true")
+    ap.add_argument("--analytics", action="store_true")
     a = ap.parse_args()
     HOME.mkdir(parents=True, exist_ok=True)
     lock = open(HOME / "lock", "w")
@@ -198,6 +259,18 @@ def main() -> int:
     vb = cfg["video_batch"]
     state = read_json(STATE, {})
     now = datetime.now(timezone.utc)
+    if not a.dry_run and (a.analytics or state.get("last_analytics") != f"{now:%F}"):
+        try:
+            git("pull", "-q", "--rebase", "--autostash")
+            info = read_analytics()
+            log(f"analytics: {info}")
+            if info != "LOGIN":
+                state["last_analytics"] = f"{now:%F}"
+                write_json(STATE, state)
+        except Exception as e:                         # never block the video upload
+            log(f"analytics failed: {e}")
+        if a.analytics:
+            return 0
     last = state.get("last_upload")
     if last and not (a.force or a.dry_run) and now - datetime.fromisoformat(last) < timedelta(days=vb["upload_every_days"]):
         return 0                                        # uploaded this week already
@@ -288,6 +361,13 @@ def main() -> int:
     notify(f"{len(ready)} video pins scheduled on Pinterest for the coming week.")
     return 0
 
+
+if __name__ == "__main__" and sys.argv[1:] == ["--selftest"]:
+    t = parse_export("Date,Impressions\n2026-12-01,\n2026-12-02,5\n\nTop Pins x\n"
+                     "Pinterest Link,Content Type,Impressions\nhttps://p/1,Organic,7\n")
+    assert t["daily"] == {"2026-12-02": 5} and t["pins"]["https://p/1"] == {"Impressions": 7}, t
+    print("selftest ok")
+    sys.exit(0)
 
 if __name__ == "__main__":
     sys.exit(main())
