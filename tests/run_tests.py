@@ -11,6 +11,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 from common import QUEUE_FILE, RECIPES_DIR, ROOT, load_config, read_json, write_json  # noqa: E402
+
+if (ROOT / ".git").exists():     # it deletes data/recipes: copy first (rsync -a --exclude .git . /tmp/x)
+    sys.exit("refusing: run tests in a scratch copy without .git, not the real repo")
 from validate import validate  # noqa: E402
 
 cfg = load_config()
