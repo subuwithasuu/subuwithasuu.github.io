@@ -3424,5 +3424,25 @@
     "link": "https://easyproteinkitchen.online/recipes/high-protein-blended-cottage-cheese-and-herb-dip-with-grilled-chicken/?pin=v-high-protein-blended-cottage-cheese-and-herb-dip-with-grille",
     "variant": 1,
     "posted_at": "2026-12-17T01:00:00+00:00"
+  },
+  {
+    "pin_id": "roundup-20261210-14",
+    "via": "rss",
+    "slot": "roundup-20261210-14",
+    "slug": "c/high-protein-dinners",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Dinners",
+    "title": "6 High Protein Dinner Ideas (30g+ Protein Each)",
+    "description": "6 easy high protein dinner ideas with 30g+ protein per serving: Pan-Seared Salmon with Lemon Herb Quinoa, One-Pan Honey Mustard Salmon and Asparagus, Turkey Meatball Marinara with Chickpea Pasta, Garlic and Cottage Cheese Mashed Potatoes with Lean Steak, Air Fryer Crispy Chicken Breast Nuggets, Chicken Burrito Bowl with Greek Yogurt Crema. Real recipes with exact amounts and protein per serving. Save this pin for your next meal plan.",
+    "alt_text": "Collage of 6 high-protein dishes: Pan-Seared Salmon with Lemon Herb Quinoa, One-Pan Honey Mustard Salmon and Asparagus, Turkey Meatball Marinara with Chickpea Pasta, Garlic and Cottage Cheese Mashed Potatoes with Lean Steak, Air Fryer Crispy Chicken Breast Nuggets, Chicken Burrito Bowl with Greek Yogurt Crema",
+    "link": "https://easyproteinkitchen.online/c/high-protein-dinners/?pin=roundup-20261210-14",
+    "image": "pins/roundup-20261210-14.jpg",
+    "posted_at": "2026-12-10T14:00:26.702386+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "High Protein Dinner Ideas",
+    "layout": "roundup",
+    "palette": 14,
+    "protein_g": 30
   }
 ]
