@@ -3444,5 +3444,27 @@
     "layout": "roundup",
     "palette": 14,
     "protein_g": 30
+  },
+  {
+    "pin_id": "2026-12-10-02",
+    "via": "rss",
+    "slot": "2026-12-10#02",
+    "slug": "blended-cottage-cheese-alfredo-pasta-with-shrimp",
+    "kind": "image",
+    "variant": 3,
+    "board": "30 Minute High Protein Meals",
+    "title": "High Protein Cottage Cheese Alfredo Pasta with Shrimp Trick",
+    "description": "Learn how to make high protein cottage cheese alfredo pasta with shrimp by blending cottage cheese into a creamy sauce. This 25-minute meal delivers 38g protein per serving with zero heavy cream needed. Save it for your next meal prep.",
+    "alt_text": "A blender filled with smooth white cottage cheese Alfredo sauce.",
+    "link": "https://easyproteinkitchen.online/recipes/blended-cottage-cheese-alfredo-pasta-with-shrimp/?pin=2026-12-10-02",
+    "image": "pins/2026-12-10-02.jpg",
+    "posted_at": "2026-12-10T17:28:17.189021+00:00",
+    "hook_type": "teacher",
+    "overlay": "Blend Cottage Cheese for Alfredo",
+    "layout": "single",
+    "palette": 2,
+    "category": "Dinner",
+    "protein_g": 38,
+    "total_minutes": 25
   }
 ]
