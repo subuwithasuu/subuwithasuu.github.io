@@ -1,0 +1,283 @@
+{
+  "title": "Savory Cottage Cheese Bowl with Soft Boiled Eggs",
+  "description": "This savory herbed cottage cheese power bowl features creamy herbs, fresh crisp vegetables, and soft-boiled eggs. Packed with 31g of protein for a fast high-protein snack.",
+  "cuisine": "American",
+  "category": "Snack",
+  "servings": 2,
+  "protein_g_per_serving": 32,
+  "prep_minutes": 10,
+  "cook_minutes": 7,
+  "total_minutes": 17,
+  "ingredients": [
+    {
+      "qty": "1 1/2",
+      "unit": "cups",
+      "item": "low-fat cottage cheese",
+      "metric": "340 g",
+      "note": "4% or 2% milk fat"
+    },
+    {
+      "qty": "4",
+      "unit": "large",
+      "item": "eggs",
+      "metric": "200 g",
+      "note": "cold from fridge"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "English cucumber",
+      "metric": "75 g",
+      "note": "diced"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "cherry tomatoes",
+      "metric": "75 g",
+      "note": "halved"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "fresh dill",
+      "metric": "4 g",
+      "note": "finely chopped"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "fresh chives",
+      "metric": "4 g",
+      "note": "finely chopped"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "extra virgin olive oil",
+      "metric": "15 ml",
+      "note": "for drizzling"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "everything bagel seasoning",
+      "metric": "5 g",
+      "note": "for garnish"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "flaky sea salt",
+      "metric": "1 g",
+      "note": "to taste"
+    },
+    {
+      "qty": "1/8",
+      "unit": "tsp",
+      "item": "ground black pepper",
+      "metric": "0.5 g",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    "Bring 4 cups of water to a rolling boil in a small saucepan over high heat. Carefully lower the cold eggs into the boiling water using a slotted spoon, reduce heat to medium-high to maintain a gentle boil, and cook for exactly 6 minutes and 30 seconds for jammy yolks.",
+    "Transfer the boiled eggs immediately into a bowl filled with ice water using the slotted spoon. Allow them to cool completely for 3 minutes until cool to the touch, then gently tap and peel off the shells.",
+    "In a medium bowl, stir together the low-fat cottage cheese, chopped fresh dill, chopped fresh chives, salt, and black pepper until evenly mixed.",
+    "Divide the herbed cottage cheese evenly between 2 serving bowls. Slice each soft-boiled egg in half lengthwise.",
+    "Top each bowl with diced cucumber, halved cherry tomatoes, and two soft-boiled egg halves. Drizzle each bowl with extra virgin olive oil and sprinkle with everything bagel seasoning before serving."
+  ],
+  "tips": [
+    "Use fresh dill and chives rather than dried herbs for the brightest flavor and color profile.",
+    "Chill the cooked eggs in ice water immediately to ensure clean peeling and stop the cooking process."
+  ],
+  "storage": "Store the cottage cheese herb base and chopped vegetables separately in sealed containers in the fridge for up to 3 days. Boil fresh eggs just before serving.",
+  "tools": [
+    "2-quart saucepan",
+    "slotted spoon",
+    "medium mixing bowl",
+    "chef's knife",
+    "cutting board"
+  ],
+  "keywords": [
+    "savory cottage cheese bowl",
+    "high protein snack recipe",
+    "cottage cheese egg bowl",
+    "soft boiled egg snack",
+    "savory breakfast bowl",
+    "high protein meal prep",
+    "cottage cheese recipes"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "31g Protein Savory Cottage Cheese Power Bowl",
+      "description": "Savory Cottage Cheese Bowl with Soft Boiled Eggs packs 31g of protein into a fast 17-minute snack. Loaded with fresh herbs and crunchy veggies. Save it for your next meal prep.",
+      "overlay": "31g Protein Savory Bowl",
+      "subline": "Ready in 17 Minutes",
+      "alt_text": "A shallow white bowl filled with herbed cottage cheese, halved soft-boiled eggs with runny yolks, diced cucumbers, and halved cherry tomatoes."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Easy Savory Cottage Cheese Bowl with Soft Boiled Eggs",
+      "description": "Savory Cottage Cheese Bowl with Soft Boiled Eggs is a simple pantry-friendly high-protein snack. Delivers 31g protein per bowl in just 17 minutes. Save it for your next meal prep.",
+      "overlay": "Easy High-Protein Snack Bowl",
+      "subline": "Simple Pantry Ingredients",
+      "alt_text": "Close-up of a high-protein power bowl with soft boiled eggs, fresh dill, chives, and cottage cheese."
+    },
+    {
+      "hook_type": "speed",
+      "title": "17-Minute High Protein Savory Cottage Cheese Bowl",
+      "description": "Savory Cottage Cheese Bowl with Soft Boiled Eggs comes together in under 20 minutes with 31g of protein per serving. Perfect for post-workout fueling. Save it for your next meal prep.",
+      "overlay": "17-Minute Power Bowl",
+      "subline": "31g Protein Snack",
+      "alt_text": "Top-down view of two protein bowls filled with cottage cheese, soft jammy eggs, tomatoes, and cucumber."
+    },
+    {
+      "hook_type": "contrarian",
+      "title": "Savory Cottage Cheese Bowl High Protein Meal Prep",
+      "description": "Skip the sweet oats and enjoy this Savory Cottage Cheese Bowl with Soft Boiled Eggs instead. Features 32g of natural protein in 17 minutes. Save it for your next meal prep.",
+      "overlay": "Skip the Sweet Protein Bowls",
+      "subline": "32g Savory Protein",
+      "alt_text": "Herbed cottage cheese topped with jammy soft boiled eggs, fresh herbs, and everything bagel seasoning."
+    }
+  ],
+  "video_script": {
+    "hook": "This savory cottage cheese bowl has 32 grams of pure protein.",
+    "steps_short": [
+      "Boil four large eggs for six and a half minutes.",
+      "Plunge them into ice water and peel immediately.",
+      "Mix cottage cheese with fresh dill, chives, salt, and pepper.",
+      "Divide into bowls and top with cucumbers and tomatoes.",
+      "Add jammy soft-boiled eggs, olive oil, and everything seasoning."
+    ],
+    "outro": "Find the full savory power bowl recipe on our website!"
+  },
+  "photo_queries": [
+    "savory cottage cheese bowl with soft boiled egg and herbs",
+    "cottage cheese bowl topped with jammy egg cucumber tomato",
+    "high protein savory breakfast bowl cottage cheese egg"
+  ],
+  "must_match": [
+    "cottage",
+    "cheese",
+    "egg"
+  ],
+  "board": "High Protein Snacks",
+  "slug": "savory-cottage-cheese-bowl-with-soft-boiled-eggs",
+  "protein_g": 31,
+  "photos": [
+    {
+      "id": "u-TVZahWIpvZY",
+      "width": 2432,
+      "height": 3648,
+      "alt": "a bowl filled with eggs and flowers on top of a table",
+      "photographer": "Jessica Fadel",
+      "photographer_url": "https://unsplash.com/@jessicalfadel?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-filled-with-eggs-and-flowers-on-top-of-a-table-TVZahWIpvZY?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1649047085602-36bffc335827?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fHNhdm9yeSUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMHNvZnQlMjBib2lsZWQlMjBlZ2clMjBhbmQlMjBoZXJic3xlbnwxfDF8fHwxNzk2OTIwOTczfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1649047085602-36bffc335827?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fHNhdm9yeSUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMHNvZnQlMjBib2lsZWQlMjBlZ2clMjBhbmQlMjBoZXJic3xlbnwxfDF8fHwxNzk2OTIwOTczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/TVZahWIpvZY/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fHNhdm9yeSUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMHNvZnQlMjBib2lsZWQlMjBlZ2clMjBhbmQlMjBoZXJic3xlbnwxfDF8fHwxNzk2OTIwOTczfDA",
+      "score": 8
+    },
+    {
+      "id": "u-vtAVOVq1rOQ",
+      "width": 3028,
+      "height": 4542,
+      "alt": "a bowl of rice, eggs, and greens on a table",
+      "photographer": "Amelia Vu",
+      "photographer_url": "https://unsplash.com/@axlema?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-rice-eggs-and-greens-on-a-table-vtAVOVq1rOQ?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1641962529634-153ea10a0d5d?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fHNhdm9yeSUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMHNvZnQlMjBib2lsZWQlMjBlZ2clMjBhbmQlMjBoZXJic3xlbnwxfDF8fHwxNzk2OTIwOTczfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1641962529634-153ea10a0d5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fHNhdm9yeSUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMHNvZnQlMjBib2lsZWQlMjBlZ2clMjBhbmQlMjBoZXJic3xlbnwxfDF8fHwxNzk2OTIwOTczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/vtAVOVq1rOQ/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fHNhdm9yeSUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMHNvZnQlMjBib2lsZWQlMjBlZ2clMjBhbmQlMjBoZXJic3xlbnwxfDF8fHwxNzk2OTIwOTczfDA",
+      "score": 8
+    },
+    {
+      "id": "u-OuPWHKkN2aU",
+      "width": 3648,
+      "height": 5472,
+      "alt": "Breakfast bowl with eggs, avocado, potatoes, and tomatoes",
+      "photographer": "Anastase Maragos",
+      "photographer_url": "https://unsplash.com/@visualsbyroyalz?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/breakfast-bowl-with-eggs-avocado-potatoes-and-tomatoes-OuPWHKkN2aU?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1782849206435-1d9d7a976e0f?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwdG9wcGVkJTIwd2l0aCUyMGphbW15JTIwZWdnJTIwY3VjdW1iZXIlMjB0b21hdG98ZW58MXwxfHx8MTc5NjkyMDk3M3ww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1782849206435-1d9d7a976e0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwdG9wcGVkJTIwd2l0aCUyMGphbW15JTIwZWdnJTIwY3VjdW1iZXIlMjB0b21hdG98ZW58MXwxfHx8MTc5NjkyMDk3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/OuPWHKkN2aU/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwdG9wcGVkJTIwd2l0aCUyMGphbW15JTIwZWdnJTIwY3VjdW1iZXIlMjB0b21hdG98ZW58MXwxfHx8MTc5NjkyMDk3M3ww",
+      "score": 8
+    },
+    {
+      "id": "u-gdyi2kZrEHU",
+      "width": 3971,
+      "height": 4547,
+      "alt": "a bowl of food with two eggs in it",
+      "photographer": "Dean David",
+      "photographer_url": "https://unsplash.com/@deandavid?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-food-with-two-eggs-in-it-gdyi2kZrEHU?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1694853252738-fd7872e9eacd?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8aGlnaCUyMHByb3RlaW4lMjBzYXZvcnklMjBicmVha2Zhc3QlMjBib3dsJTIwY290dGFnZSUyMGNoZWVzZSUyMGVnZ3xlbnwxfDF8fHwxNzk2OTIwOTc0fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1694853252738-fd7872e9eacd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8aGlnaCUyMHByb3RlaW4lMjBzYXZvcnklMjBicmVha2Zhc3QlMjBib3dsJTIwY290dGFnZSUyMGNoZWVzZSUyMGVnZ3xlbnwxfDF8fHwxNzk2OTIwOTc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/gdyi2kZrEHU/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8aGlnaCUyMHByb3RlaW4lMjBzYXZvcnklMjBicmVha2Zhc3QlMjBib3dsJTIwY290dGFnZSUyMGNoZWVzZSUyMGVnZ3xlbnwxfDF8fHwxNzk2OTIwOTc0fDA",
+      "score": 8
+    },
+    {
+      "id": "u-2pzOswiQoDM",
+      "width": 3916,
+      "height": 5874,
+      "alt": "A red bowl filled with fried eggs on top of a wooden cutting board",
+      "photographer": "Lumeval Studio",
+      "photographer_url": "https://unsplash.com/@lumeval_studio?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-red-bowl-filled-with-fried-eggs-on-top-of-a-wooden-cutting-board-2pzOswiQoDM?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1736742282789-c000da275140?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fGhpZ2glMjBwcm90ZWluJTIwc2F2b3J5JTIwYnJlYWtmYXN0JTIwYm93bCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBlZ2d8ZW58MXwxfHx8MTc5NjkyMDk3NHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1736742282789-c000da275140?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fGhpZ2glMjBwcm90ZWluJTIwc2F2b3J5JTIwYnJlYWtmYXN0JTIwYm93bCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBlZ2d8ZW58MXwxfHx8MTc5NjkyMDk3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/2pzOswiQoDM/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fGhpZ2glMjBwcm90ZWluJTIwc2F2b3J5JTIwYnJlYWtmYXN0JTIwYm93bCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBlZ2d8ZW58MXwxfHx8MTc5NjkyMDk3NHww",
+      "score": 8
+    },
+    {
+      "id": "u-_efCc8CPwhM",
+      "width": 3853,
+      "height": 5779,
+      "alt": "flat-lay photography of lettuce with fried egg and flatbread Healthy breakfast is cool",
+      "photographer": "Monika Grabkowska",
+      "photographer_url": "https://unsplash.com/@moniqa?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/flat-lay-photography-of-lettuce-with-fried-egg-and-flatbread-_efCc8CPwhM?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1524903703642-0a6a52e5d24d?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGhpZ2glMjBwcm90ZWluJTIwc2F2b3J5JTIwYnJlYWtmYXN0JTIwYm93bCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBlZ2d8ZW58MXwxfHx8MTc5NjkyMDk3NHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1524903703642-0a6a52e5d24d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGhpZ2glMjBwcm90ZWluJTIwc2F2b3J5JTIwYnJlYWtmYXN0JTIwYm93bCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBlZ2d8ZW58MXwxfHx8MTc5NjkyMDk3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/_efCc8CPwhM/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGhpZ2glMjBwcm90ZWluJTIwc2F2b3J5JTIwYnJlYWtmYXN0JTIwYm93bCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBlZ2d8ZW58MXwxfHx8MTc5NjkyMDk3NHww",
+      "score": 8
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "EatingWell - Savory Cottage Cheese Bowl",
+            "url": "https://www.eatingwell.com/recipe/7962450/savory-cottage-cheese-bowl/"
+          },
+          {
+            "name": "Serious Eats - Perfect Soft-Boiled Eggs",
+            "url": "https://www.seriouseats.com/steamed-soft-boiled-eggs-recipe"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-12-10"
+}

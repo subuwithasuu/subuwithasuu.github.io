@@ -1,0 +1,262 @@
+{
+  "title": "Post-Workout Chocolate Protein Cream of Rice Bowl",
+  "description": "This chocolate protein cream of rice delivers 41g of protein in just 15 minutes. It combines smooth rice cereal with egg whites and whey for a high-protein, easily digestible post-gym meal. Save it for your next meal prep.",
+  "cuisine": "American",
+  "category": "Breakfast | Snack",
+  "servings": 1,
+  "protein_g_per_serving": 44,
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "total_minutes": 15,
+  "ingredients": [
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "cream of rice cereal",
+      "metric": "45 g",
+      "note": "dry"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "water",
+      "metric": "240 ml",
+      "note": "or unsweetened almond milk"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "liquid egg whites",
+      "metric": "122 g",
+      "note": "pasteurized carton egg whites"
+    },
+    {
+      "qty": "1",
+      "unit": "scoop",
+      "item": "chocolate whey protein powder",
+      "metric": "30 g",
+      "note": "standard scoop size"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "unsweetened cocoa powder",
+      "metric": "5 g",
+      "note": "optional for deeper flavor"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "natural peanut butter",
+      "metric": "16 g",
+      "note": "drippy style"
+    }
+  ],
+  "steps": [
+    "In a small saucepan, whisk together the cream of rice cereal and water over medium heat.",
+    "Whisk constantly for 3 to 5 minutes until the mixture begins to thicken and bubble.",
+    "Reduce the heat to low and slowly pour in the liquid egg whites while whisking vigorously to prevent scrambling.",
+    "Continue whisking over low heat for 2 to 3 minutes until the volume increases and the mixture becomes fluffy and opaque.",
+    "Remove the pan from the heat and stir in the chocolate protein powder and cocoa powder until the texture is completely smooth.",
+    "Transfer to a bowl and top with peanut butter before serving warm."
+  ],
+  "tips": [
+    "Always add the protein powder off the heat to prevent it from clumping or becoming grainy.",
+    "Whisk the egg whites quickly to create a voluminous, pudding-like texture rather than solid bits.",
+    "Adjust the liquid by adding a splash of milk at the end if you prefer a thinner consistency."
+  ],
+  "storage": "Best enjoyed immediately; can be stored in the fridge for up to 24 hours and reheated with extra liquid.",
+  "tools": [
+    "Small saucepan",
+    "Whisk",
+    "Measuring cups",
+    "Serving bowl"
+  ],
+  "keywords": [
+    "High protein cream of rice",
+    "Post workout meal ideas",
+    "Chocolate protein breakfast",
+    "Macro friendly recipes",
+    "Easy high protein snacks",
+    "Bodybuilding breakfast recipes",
+    "Egg white cream of rice",
+    "15 minute high protein meals"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "41g Protein Chocolate Cream of Rice Bowl",
+      "description": "Fuel your muscles with this 41g protein chocolate cream of rice bowl. It takes only 15 minutes to make and uses simple pantry staples for a perfect post-workout meal. Save it for your next gym day.",
+      "overlay": "41g Protein Chocolate Rice Bowl",
+      "subline": "Ready in 15 Minutes",
+      "alt_text": "A close up of a chocolate cream of rice bowl topped with a swirl of peanut butter and a spoon."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Pantry-Staple High Protein Rice Bowl",
+      "description": "Make this high protein cream of rice using simple ingredients like rice cereal, egg whites, and protein powder. A fast and affordable way to hit your protein goals after the gym. Save it for your meal plan.",
+      "overlay": "Pantry Staple High Protein Bowl",
+      "subline": "Simple 6 Ingredient Recipe",
+      "alt_text": "A smooth chocolate rice pudding bowl with peanut butter drizzle on a wooden table."
+    },
+    {
+      "hook_type": "speed",
+      "title": "15-Minute Post-Workout Rice Bowl",
+      "description": "Get 41g of protein on the table in just 15 minutes with this chocolate cream of rice. This fast-cooking meal is designed for quick digestion and muscle recovery. Save it for your busy mornings.",
+      "overlay": "15-Minute Post-Workout Fuel",
+      "subline": "41 Grams of Protein",
+      "alt_text": "A person holding a spoon over a bowl of chocolate cream of rice with peanut butter toppings."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Chocolate Bowl for Recovery",
+      "description": "Optimize your post-gym nutrition with this chocolate cream of rice bowl featuring 41g of protein. A delicious, high-volume meal that keeps you full and satisfied. Save it for your post-workout routine.",
+      "overlay": "The Ultimate Post-Workout Bowl",
+      "subline": "High Volume & High Protein",
+      "alt_text": "A top-down view of a chocolate protein bowl with a swirl of peanut butter and cocoa powder."
+    }
+  ],
+  "video_script": {
+    "hook": "This chocolate cream of rice has 41 grams of protein.",
+    "steps_short": [
+      "Whisk cream of rice and water over medium heat.",
+      "Stir for 5 minutes until it starts to thicken.",
+      "Slowly whisk in egg whites on low heat.",
+      "Keep whisking until the mixture gets light and fluffy.",
+      "Remove from heat and stir in chocolate protein powder.",
+      "Top with peanut butter and enjoy your recovery meal."
+    ],
+    "outro": "Find the full 15-minute recipe on our website."
+  },
+  "photo_queries": [
+    "chocolate protein cream of rice bowl with peanut butter",
+    "high protein chocolate rice pudding in a bowl",
+    "cooked cream of rice cereal with chocolate protein powder"
+  ],
+  "must_match": [
+    "chocolate",
+    "rice",
+    "bowl"
+  ],
+  "board": "30 Minute High Protein Meals",
+  "slug": "post-workout-chocolate-protein-cream-of-rice-bowl",
+  "protein_g": 41,
+  "photos": [
+    {
+      "id": "u-_iQTlvnbYug",
+      "width": 3168,
+      "height": 4752,
+      "alt": "white bowl filled with white and brown liquid I’ve been craving for this chocolate rice porridge for quite some time and I found a place near my place who sells them. Ordered one for take out and asked to have the cream separated in another container so I can pour it over myself. I getting hungrier by the minute, but was so fulfilled how this turned out.",
+      "photographer": "Eiliv Aceron",
+      "photographer_url": "https://unsplash.com/@shootdelicious?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/white-bowl-filled-with-white-and-brown-liquid-_iQTlvnbYug?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1520319888085-12744c760434?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGNob2NvbGF0ZSUyMHByb3RlaW4lMjBjcmVhbSUyMG9mJTIwcmljZSUyMGJvd2wlMjB3aXRoJTIwcGVhbnV0JTIwYnV0dGVyfGVufDF8MXx8fDE3OTY5MTkzMTR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1520319888085-12744c760434?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGNob2NvbGF0ZSUyMHByb3RlaW4lMjBjcmVhbSUyMG9mJTIwcmljZSUyMGJvd2wlMjB3aXRoJTIwcGVhbnV0JTIwYnV0dGVyfGVufDF8MXx8fDE3OTY5MTkzMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/_iQTlvnbYug/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGNob2NvbGF0ZSUyMHByb3RlaW4lMjBjcmVhbSUyMG9mJTIwcmljZSUyMGJvd2wlMjB3aXRoJTIwcGVhbnV0JTIwYnV0dGVyfGVufDF8MXx8fDE3OTY5MTkzMTR8MA",
+      "score": 18
+    },
+    {
+      "id": "u-8flTQFflKeo",
+      "width": 4160,
+      "height": 6240,
+      "alt": "a bowl filled with a mixture of chocolate and nuts",
+      "photographer": "micheile henderson",
+      "photographer_url": "https://unsplash.com/@micheile?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-filled-with-a-mixture-of-chocolate-and-nuts-8flTQFflKeo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1644081144964-cbe12c489554?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGNob2NvbGF0ZSUyMHByb3RlaW4lMjBjcmVhbSUyMG9mJTIwcmljZSUyMGJvd2wlMjB3aXRoJTIwcGVhbnV0JTIwYnV0dGVyfGVufDF8MXx8fDE3OTY5MTkzMTR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1644081144964-cbe12c489554?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGNob2NvbGF0ZSUyMHByb3RlaW4lMjBjcmVhbSUyMG9mJTIwcmljZSUyMGJvd2wlMjB3aXRoJTIwcGVhbnV0JTIwYnV0dGVyfGVufDF8MXx8fDE3OTY5MTkzMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/8flTQFflKeo/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGNob2NvbGF0ZSUyMHByb3RlaW4lMjBjcmVhbSUyMG9mJTIwcmljZSUyMGJvd2wlMjB3aXRoJTIwcGVhbnV0JTIwYnV0dGVyfGVufDF8MXx8fDE3OTY5MTkzMTR8MA",
+      "score": 11
+    },
+    {
+      "id": "u-8HdBJIgV_0k",
+      "width": 4685,
+      "height": 7020,
+      "alt": "a bowl of blueberries and chocolate on a cloth",
+      "photographer": "Anita Austvika",
+      "photographer_url": "https://unsplash.com/@anitaaustvika?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-blueberries-and-chocolate-on-a-cloth-8HdBJIgV_0k?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1672990709041-ca37ae5fa569?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjF8fGNob2NvbGF0ZSUyMHByb3RlaW4lMjBjcmVhbSUyMG9mJTIwcmljZSUyMGJvd2wlMjB3aXRoJTIwcGVhbnV0JTIwYnV0dGVyfGVufDF8MXx8fDE3OTY5MTkzMTR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1672990709041-ca37ae5fa569?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjF8fGNob2NvbGF0ZSUyMHByb3RlaW4lMjBjcmVhbSUyMG9mJTIwcmljZSUyMGJvd2wlMjB3aXRoJTIwcGVhbnV0JTIwYnV0dGVyfGVufDF8MXx8fDE3OTY5MTkzMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/8HdBJIgV_0k/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjF8fGNob2NvbGF0ZSUyMHByb3RlaW4lMjBjcmVhbSUyMG9mJTIwcmljZSUyMGJvd2wlMjB3aXRoJTIwcGVhbnV0JTIwYnV0dGVyfGVufDF8MXx8fDE3OTY5MTkzMTR8MA",
+      "score": 11
+    },
+    {
+      "id": "u-tebLuyCcH_E",
+      "width": 4085,
+      "height": 6128,
+      "alt": "person holding black ceramic bowl with cooked rice",
+      "photographer": "Raman",
+      "photographer_url": "https://unsplash.com/@potofgold07?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/person-holding-black-ceramic-bowl-with-cooked-rice-tebLuyCcH_E?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1612496434119-1b74c0512a06?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fGNob2NvbGF0ZSUyMHByb3RlaW4lMjBjcmVhbSUyMG9mJTIwcmljZSUyMGJvd2wlMjB3aXRoJTIwcGVhbnV0JTIwYnV0dGVyfGVufDF8MXx8fDE3OTY5MTkzMTR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1612496434119-1b74c0512a06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fGNob2NvbGF0ZSUyMHByb3RlaW4lMjBjcmVhbSUyMG9mJTIwcmljZSUyMGJvd2wlMjB3aXRoJTIwcGVhbnV0JTIwYnV0dGVyfGVufDF8MXx8fDE3OTY5MTkzMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/tebLuyCcH_E/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fGNob2NvbGF0ZSUyMHByb3RlaW4lMjBjcmVhbSUyMG9mJTIwcmljZSUyMGJvd2wlMjB3aXRoJTIwcGVhbnV0JTIwYnV0dGVyfGVufDF8MXx8fDE3OTY5MTkzMTR8MA",
+      "score": 11
+    },
+    {
+      "id": "u-zBctTvOkPw8",
+      "width": 3264,
+      "height": 4583,
+      "alt": "ice cream on white ceramic bowl",
+      "photographer": "Saher Suthriwala",
+      "photographer_url": "https://unsplash.com/@sahersuthriwala?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/ice-cream-on-white-ceramic-bowl-zBctTvOkPw8?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1625235048091-a974561f181c?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8Y2hvY29sYXRlJTIwcHJvdGVpbiUyMGNyZWFtJTIwb2YlMjByaWNlJTIwYm93bCUyMHdpdGglMjBwZWFudXQlMjBidXR0ZXJ8ZW58MXwxfHx8MTc5NjkxOTMxNHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1625235048091-a974561f181c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8Y2hvY29sYXRlJTIwcHJvdGVpbiUyMGNyZWFtJTIwb2YlMjByaWNlJTIwYm93bCUyMHdpdGglMjBwZWFudXQlMjBidXR0ZXJ8ZW58MXwxfHx8MTc5NjkxOTMxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/zBctTvOkPw8/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8Y2hvY29sYXRlJTIwcHJvdGVpbiUyMGNyZWFtJTIwb2YlMjByaWNlJTIwYm93bCUyMHdpdGglMjBwZWFudXQlMjBidXR0ZXJ8ZW58MXwxfHx8MTc5NjkxOTMxNHww",
+      "score": 8
+    },
+    {
+      "id": "u-NNKCGIx1jrc",
+      "width": 4000,
+      "height": 6000,
+      "alt": "brown powder in white ceramic bowl Ice cream\n",
+      "photographer": "Arpit Rastogi",
+      "photographer_url": "https://unsplash.com/@arptrastogi?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/brown-powder-in-white-ceramic-bowl-NNKCGIx1jrc?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1630637795086-146b9322e4e7?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGNob2NvbGF0ZSUyMHByb3RlaW4lMjBjcmVhbSUyMG9mJTIwcmljZSUyMGJvd2wlMjB3aXRoJTIwcGVhbnV0JTIwYnV0dGVyfGVufDF8MXx8fDE3OTY5MTkzMTR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1630637795086-146b9322e4e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGNob2NvbGF0ZSUyMHByb3RlaW4lMjBjcmVhbSUyMG9mJTIwcmljZSUyMGJvd2wlMjB3aXRoJTIwcGVhbnV0JTIwYnV0dGVyfGVufDF8MXx8fDE3OTY5MTkzMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/NNKCGIx1jrc/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGNob2NvbGF0ZSUyMHByb3RlaW4lMjBjcmVhbSUyMG9mJTIwcmljZSUyMGJvd2wlMjB3aXRoJTIwcGVhbnV0JTIwYnV0dGVyfGVufDF8MXx8fDE3OTY5MTkzMTR8MA",
+      "score": 8
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "B&G Foods - Cream of Rice Original Instructions",
+            "url": "https://creamofrice.com/product/original/"
+          },
+          {
+            "name": "Muscle & Strength - High Protein Cream of Rice",
+            "url": "https://www.muscleandstrength.com/recipes/protein-cream-of-rice"
+          },
+          {
+            "name": "The Protein Chef - The Best Protein Cream of Rice Recipe",
+            "url": "https://theproteinchef.co/the-best-protein-cream-of-rice-recipe/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-12-10"
+}

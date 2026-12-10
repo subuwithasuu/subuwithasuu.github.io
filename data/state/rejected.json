@@ -5411,5 +5411,284 @@
       ]
     },
     "date": "2026-11-30"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Broccoli Cheddar Soup",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 32g, ingredients give ~25g"
+      ]
+    },
+    "date": "2026-12-10"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Buffalo Chicken Dip",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "rules": [
+        "board needs <= 30 min, recipe takes 35",
+        "variant 0: claims 25 Minutes but recipe takes 35 min",
+        "variant 2: claims 25-Minute but recipe takes 35 min",
+        "variant 2: claims 25-Minute but recipe takes 35 min"
+      ]
+    },
+    "date": "2026-12-10"
+  },
+  {
+    "title": "20-Minute Creamy Garlic Chicken and Spinach Skillet",
+    "board": "30 Minute High Protein Meals",
+    "reason": "only 2 matching real photos",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Quick Shrimp and Edamame Stir-Fry with Rice",
+    "board": "30 Minute High Protein Meals",
+    "reason": "verify failed: gemini-3.8-flash: busy after retries",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Buffalo Chicken Dip",
+    "board": "High Protein Snacks",
+    "reason": "only 2 matching real photos",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Cream of Rice Egg White Breakfast Bowl",
+    "board": "High Protein Snacks",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 36g, ingredients give ~29g"
+      ]
+    },
+    "date": "2026-12-10"
+  },
+  {
+    "title": "High-Protein Almond Butter and Chia Protein Balls",
+    "board": "High Protein Snacks",
+    "reason": "write failed: gemini-flash-lite-latest: busy after retries",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Greek Yogurt Berry Protein Bowl with Granola",
+    "board": "High Protein Snacks",
+    "reason": "write failed: gemini-3-flash-preview: busy after retries",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Broccoli Cheddar Soup",
+    "board": "High Protein Dinners",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cottage cheese can curdle or separate if added to a boiling or high-heat soup base. Removing the pot from the heat is a good safety step, but adding a splash of liquid or tempering the blended cottage cheese prevents textural separation, and simmering the broccoli fully in broth before adding dairy ensures the broccoli is properly softened without scorching the thick dairy base."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Broccoli Cheddar Soup",
+              "url": "https://recipetineats.com/broccoli-cheddar-soup/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cottage cheese can curdle or separate if mixed directly into a hot pot of soup without proper tempering or if heated too aggressively. While the recipe instructs removing from heat, blending cottage cheese directly into hot broth needs a cautious approach or lower heat to prevent graininess.",
+            "Adding 2 cups of cottage cheese and 2 cups of cheddar to only 4 cups of total liquid (broth plus cottage cheese) with just 2 tablespoons of flour will yield an extremely thick, pasty, mac-and-cheese-like consistency rather than a smooth soup. The liquid ratio should be increased (e.g., 3 cups of broth) to achieve a proper soup consistency."
+          ],
+          "sources": [
+            {
+              "name": "NYT Cooking - Broccoli Cheddar Soup",
+              "url": "https://cooking.nytimes.com/recipes/1020815-broccoli-cheddar-soup"
+            },
+            {
+              "name": "Serious Eats - Creamy Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/creamy-broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "EatingWell - Healthy Broccoli-Cheddar Soup",
+              "url": "https://www.eatingwell.com/recipe/269784/scd20|healthy-broccoli-cheddar-soup"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-10"
+  },
+  {
+    "title": "High-Protein Lean Ground Beef and Sweet Potato Meal Prep Skillet",
+    "board": "High Protein Dinners",
+    "reason": "verify failed: gemini-3.8-flash: busy after retries",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "High-Protein Teriyaki Salmon and Edamame Grain Bowls",
+    "board": "High Protein Dinners",
+    "reason": "verify failed: gemini-3.6-flash: HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "High-Protein Creamy Cajun Chicken Chickpea Pasta",
+    "board": "High Protein Dinners",
+    "reason": "write failed: gemini-3.5-flash-lite: busy after retries",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Broccoli Cheddar Soup",
+    "board": "High Protein Meal Prep",
+    "reason": "verify failed: gemini-3.8-flash: busy after retries",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "High-Protein Mediterranean Lentil Power Bowls",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Salt content is very low for 4 servings (only 1/2 tsp for lentils/chickpeas/sauce combined), leading to a bland flavor profile compared to standard recipes.",
+            "The step instructions contain awkward temporal phrasing (e.g., 'for 1 minute', 'for 5 minutes', 'for 2 minutes') that do not describe valid chronological instructions for mixing, cutting, or assembling."
+          ],
+          "sources": [
+            {
+              "name": "Minimalist Baker - Mediterranean Lentil Bowls with Garlic Tahini Sauce",
+              "url": "https://minimalistbaker.com/mediterranean-lentil-bowls-with-garlic-tahini-sauce/"
+            },
+            {
+              "name": "Cookie and Kate - Loaded Mediterranean Lentil Salad",
+              "url": "https://cookieandkate.com/loaded-mediterranean-lentil-salad/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "1 cup of dry brown lentils (190g) cooked in 3 cups of water yields significantly more than needed for 4 bowls without salt in the cooking water, and 1 tsp total kosher salt across the entire recipe (lentils, chickpeas, and sauce) leaves the components under-seasoned."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Mediterranean Chickpea Quinoa Bowl",
+              "url": "https://www.seriouseats.com"
+            },
+            {
+              "name": "BBC Good Food - Greek Lentil Salad",
+              "url": "https://www.bbcgoodfood.com"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Slow Cooker High-Protein Chicken and Creamy Mashed Potatoes",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe metadata specifies cook_minutes as 240 (4 hours), but step 3 states to cook on LOW for 6 hours (or HIGH for 3 to 4 hours). This must be aligned so total_minutes and cook_minutes accurately reflect the instructions.",
+            "Cooking whole russet potatoes and chicken breasts together for 6 hours on LOW can result in severely overcooked, dry chicken, as chicken breasts cook much faster than dense quartered russet potatoes in a slow cooker."
+          ],
+          "sources": [
+            {
+              "name": "Allrecipes - Slow Cooker Chicken and Potatoes",
+              "url": "https://www.allrecipes.com/"
+            },
+            {
+              "name": "Delish - Slow Cooker Chicken and Mashed Potatoes",
+              "url": "https://www.delish.com/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cooking chicken breasts for 5 to 6 hours on LOW in a slow cooker will severely dry out and overcook the lean meat, resulting in a stringy and tough texture. Chicken breasts require no more than 3 to 4 hours on LOW.",
+            "Adding cold or room-temperature Greek yogurt directly to hot potatoes inside a slow cooker and mashing can cause the yogurt to curdle and separate due to the high acidity and heat. Yogurt should be tempered or folded in gently at the very end off direct high heat."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Slow Cooker Chicken and Potatoes",
+              "url": "https://www.seriouseats.com"
+            },
+            {
+              "name": "Allrecipes - Slow Cooker Creamy Ranch Chicken and Potatoes",
+              "url": "https://www.allrecipes.com"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-10"
+  },
+  {
+    "title": "High-Protein Turkey Sausage and Bell Pepper Egg Muffins",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Missing salt and black pepper: standard egg muffin recipes require at least 1/2 tsp salt and 1/4 tsp pepper for flavor, as 16 ounces of eggs and meat without seasoning tastes extremely bland.",
+            "Muffin yield mismatch: The recipe uses 8 whole eggs + 8 egg whites + 8 oz meat + 1 cup peppers, which yields 12 standard muffins (as noted in the steps), but the recipe servings is incorrectly set to 4. Standard serving size for egg muffins is 3 muffins per person, or servings should be changed to 4 with 3 muffins each, but the ingredient volume actually overflows a standard 12-cup muffin tin when combined with fillings."
+          ],
+          "sources": [
+            {
+              "name": "Allrecipes - Healthy Turkey Sausage and Egg Muffins",
+              "url": "https://www.allrecipes.com/"
+            },
+            {
+              "name": "Slender Kitchen - Healthy Baked Egg Muffins with Turkey Sausage",
+              "url": "https://www.slenderkitchen.com/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Oven temperature of 375°F is too high for egg-based muffins, often resulting in a rubbery texture and excessive puffing followed by collapse; 350°F is the industry standard for even cooking.",
+            "Food safety: Ground turkey must reach an internal temperature of 165°F (74°C) to be considered safe, whereas the recipe specifies 160°F.",
+            "The salt ratio is insufficient; 1/2 tsp for 16 eggs plus vegetables and meat will result in a bland dish. 3/4 tsp is the standard minimum for this volume.",
+            "The cook_minutes (15) is mathematically incorrect as it does not account for both the sausage browning (6-8 mins) and the baking time (20-25 mins)."
+          ],
+          "sources": [
+            {
+              "name": "Skinnytaste - Loaded Baked Omelet Muffins",
+              "url": "https://www.skinnytaste.com/loaded-baked-omelet-muffins/"
+            },
+            {
+              "name": "WellPlated - Healthy Egg Muffins",
+              "url": "https://www.wellplated.com/healthy-breakfast-egg-muffins/"
+            },
+            {
+              "name": "USDA - Safe Minimum Internal Temperature Chart",
+              "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-10"
   }
 ]
