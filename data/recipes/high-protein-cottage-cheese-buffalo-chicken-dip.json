@@ -1,0 +1,215 @@
+{
+  "title": "High Protein Cottage Cheese Buffalo Chicken Dip",
+  "description": "Creamy buffalo chicken dip made with blended cottage cheese and shredded chicken, packed with protein and ready in 25 minutes. Serve this cheesy, spicy appetizer warm with celery and tortilla chips at your next gathering. Save it for your next game day or meal prep.",
+  "cuisine": "American",
+  "category": "Snack",
+  "servings": 4,
+  "protein_g_per_serving": 38,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "1 1/2",
+      "unit": "cups",
+      "item": "low-fat cottage cheese",
+      "metric": "340 g",
+      "note": "smooth-curd"
+    },
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "cooked shredded chicken breast",
+      "metric": "280 g",
+      "note": "ensuring 165°F (74°C) internal temperature"
+    },
+    {
+      "qty": "1/3",
+      "unit": "cup",
+      "item": "buffalo wing sauce",
+      "metric": "80 ml",
+      "note": "store-bought or homemade"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "sharp cheddar cheese",
+      "metric": "55 g",
+      "note": "shredded"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "crumbled blue cheese",
+      "metric": "35 g",
+      "note": "optional"
+    },
+    {
+      "qty": "1",
+      "unit": "teaspoon",
+      "item": "garlic powder",
+      "metric": "3 g",
+      "note": "ground"
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 375°F (190°C).",
+    "Place the cottage cheese in a food processor and pulse on high for 60 seconds until completely smooth and creamy with no remaining curds.",
+    "Transfer the blended cottage cheese to a medium mixing bowl, add the buffalo wing sauce, garlic powder, and half of the shredded cheddar cheese, then stir until fully combined.",
+    "Fold in the shredded chicken breast until evenly coated in the buffalo mixture.",
+    "Transfer the mixture into an 8x8-inch baking dish and smooth the top with a spatula.",
+    "Sprinkle the remaining shredded cheddar cheese and the crumbled blue cheese evenly over the top of the dip.",
+    "Bake in the preheated oven at 375°F (190°C) for 15 minutes until the cheese is melted, bubbling at the edges, and hot throughout.",
+    "Remove from the oven and let cool for 3 minutes before serving warm."
+  ],
+  "tips": [
+    "Blend the cottage cheese thoroughly until completely smooth so the texture mimics traditional cream cheese.",
+    "Store leftover dip in an airtight container in the refrigerator for up to 3 days and reheat in the microwave until warm."
+  ],
+  "storage": "Refrigerate in an airtight container for up to 3 days.",
+  "tools": [
+    "food processor",
+    "medium mixing bowl",
+    "8x8-inch baking dish",
+    "measuring cups and spoons",
+    "rubber spatula"
+  ],
+  "keywords": [
+    "high protein buffalo chicken dip",
+    "cottage cheese buffalo chicken dip",
+    "healthy buffalo chicken dip recipe",
+    "high protein snack ideas",
+    "gym snack recipes",
+    "easy buffalo chicken dip",
+    "high protein meal prep snacks"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Cottage Cheese Buffalo Chicken Dip (31g Protein)",
+      "description": "Make high protein cottage cheese buffalo chicken dip with 31g of protein per serving in just 25 minutes. This creamy, spicy baked dip uses blended cottage cheese for a lighter take on the game day favorite. Save it for your next gathering.",
+      "overlay": "31g Protein Buffalo Chicken Dip",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "A baking dish filled with warm, bubbly buffalo chicken dip topped with melted cheese and blue cheese crumbles."
+    },
+    {
+      "hook_type": "speed",
+      "title": "25-Minute High Protein Buffalo Chicken Dip with Cottage Cheese",
+      "description": "Whip up a 25-minute high protein cottage cheese buffalo chicken dip that delivers 31g of protein per serving. Combine blended cottage cheese, spicy buffalo sauce, and shredded chicken for a quick and savory snack. Save it for your next meal prep.",
+      "overlay": "25-Minute Buffalo Chicken Dip",
+      "subline": "31g Protein Per Serving",
+      "alt_text": "Close-up of a spoon scooping up cheesy, spicy buffalo chicken dip from a baking dish."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Easy High Protein Buffalo Chicken Dip with 6 Simple Ingredients",
+      "description": "Create an easy high protein cottage cheese buffalo chicken dip using just 6 simple ingredients. Packed with 31g of protein and ready in 25 minutes, it is the ultimate snack for game day or weekend gatherings. Save it for your next party menu.",
+      "overlay": "6-Ingredient High Protein Dip",
+      "subline": "Budget Friendly Snack",
+      "alt_text": "Baked buffalo chicken dip in a ceramic dish surrounded by celery sticks and tortilla chips."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "Creamy High Protein Buffalo Chicken Dip for Game Day",
+      "description": "Enjoy a creamy high protein cottage cheese buffalo chicken dip that satisfies your cravings with 31g of protein per serving. Ready in 25 minutes, this simple recipe makes entertaining easy and delicious. Save it for your next meal prep.",
+      "overlay": "Creamy High Protein Dip",
+      "subline": "Game Day Favorite",
+      "alt_text": "Freshly baked buffalo chicken dip with melted cheddar cheese on top ready to be served."
+    }
+  ],
+  "video_script": {
+    "hook": "Make this creamy buffalo chicken dip with 31 grams of protein.",
+    "steps_short": [
+      "Blend the cottage cheese until smooth in a food processor.",
+      "Mix the blended cottage cheese with buffalo sauce and garlic powder.",
+      "Fold in the shredded chicken breast and half the cheddar.",
+      "Transfer to a baking dish and top with the remaining cheese.",
+      "Bake at 375 degrees Fahrenheit for 15 minutes until bubbly."
+    ],
+    "outro": "Find the full recipe details on the website."
+  },
+  "photo_queries": [
+    "baked buffalo chicken dip in a dish",
+    "cheesy buffalo chicken dip with celery",
+    "high protein snack dip"
+  ],
+  "must_match": [
+    "dip",
+    "chicken",
+    "cheese"
+  ],
+  "board": "30 Minute High Protein Meals",
+  "slug": "high-protein-cottage-cheese-buffalo-chicken-dip",
+  "protein_g": 31,
+  "photos": [
+    {
+      "id": "u-ZzJ8_6gArsk",
+      "width": 3024,
+      "height": 4032,
+      "alt": "bowl of gravy beside crackers Overhead flat lay of a creamy cheese dip surrounded by an assortment of colorful tortilla chips and crisps — red, orange, and yellow varieties arranged around a small bowl. Perfect for snack brands, party food content, game day spreads, and bold food photography projects. Español: Flat lay cenital de dip de queso cremoso rodeado de una variedad colorida de totopos y chips en tonos rojos, naranja y amarillo. Ideal para marcas de botanas, contenido de entretenimiento y fotografía gastronómica.",
+      "photographer": "Luis Cortes",
+      "photographer_url": "https://unsplash.com/@luiscortestamez?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/bowl-of-gravy-beside-crackers-ZzJ8_6gArsk?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1571865402713-98ba5a56f12b?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGhpZ2glMjBwcm90ZWluJTIwc25hY2slMjBkaXB8ZW58MXwxfHx8MTc5NzAxMjI1Mnww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1571865402713-98ba5a56f12b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGhpZ2glMjBwcm90ZWluJTIwc25hY2slMjBkaXB8ZW58MXwxfHx8MTc5NzAxMjI1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/ZzJ8_6gArsk/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGhpZ2glMjBwcm90ZWluJTIwc25hY2slMjBkaXB8ZW58MXwxfHx8MTc5NzAxMjI1Mnww",
+      "score": 11
+    },
+    {
+      "id": "u-a-ZPQ8UZxoU",
+      "width": 3120,
+      "height": 4680,
+      "alt": "A bowl of potato chips surrounding a small container of orange dip A bowl of tortilla chips and dip ready to share.",
+      "photographer": "Ashwini Chaudhary(Monty)",
+      "photographer_url": "https://unsplash.com/@suicide_chewbacca?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/potato-chips-with-orange-dip-a-ZPQ8UZxoU?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1788843303734-f0543a2e9839?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGJha2VkJTIwYnVmZmFsbyUyMGNoaWNrZW4lMjBkaXAlMjBpbiUyMGElMjBkaXNofGVufDF8MXx8fDE3OTcwMTIyNTF8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1788843303734-f0543a2e9839?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGJha2VkJTIwYnVmZmFsbyUyMGNoaWNrZW4lMjBkaXAlMjBpbiUyMGElMjBkaXNofGVufDF8MXx8fDE3OTcwMTIyNTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/a-ZPQ8UZxoU/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGJha2VkJTIwYnVmZmFsbyUyMGNoaWNrZW4lMjBkaXAlMjBpbiUyMGElMjBkaXNofGVufDF8MXx8fDE3OTcwMTIyNTF8MA",
+      "score": 6
+    },
+    {
+      "id": "u-uky5bVGoxMo",
+      "width": 4752,
+      "height": 6336,
+      "alt": "Crackers and dip with charcuterie board",
+      "photographer": "Valentin",
+      "photographer_url": "https://unsplash.com/@omikron?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/crackers-and-dip-with-charcuterie-board-uky5bVGoxMo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1767463467335-fcc90de0cfed?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjZ8fGhpZ2glMjBwcm90ZWluJTIwc25hY2slMjBkaXB8ZW58MXwxfHx8MTc5NzAxMjI1Mnww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1767463467335-fcc90de0cfed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjZ8fGhpZ2glMjBwcm90ZWluJTIwc25hY2slMjBkaXB8ZW58MXwxfHx8MTc5NzAxMjI1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/uky5bVGoxMo/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjZ8fGhpZ2glMjBwcm90ZWluJTIwc25hY2slMjBkaXB8ZW58MXwxfHx8MTc5NzAxMjI1Mnww",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "EatingWell - Healthy Buffalo Chicken Dip",
+            "url": "https://www.eatingwell.com/healthy-buffalo-chicken-dip-recipe-8656641"
+          },
+          {
+            "name": "Allrecipes - Cottage Cheese Buffalo Chicken Dip",
+            "url": "https://www.allrecipes.com/cottage-cheese-buffalo-chicken-dip-recipe-8552199"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [
+      "unusual unit 'teaspoon' for 'garlic powder'"
+    ],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-12-11"
+}

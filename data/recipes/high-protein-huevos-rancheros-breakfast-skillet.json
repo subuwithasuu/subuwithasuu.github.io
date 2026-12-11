@@ -1,0 +1,341 @@
+{
+  "title": "High-Protein Huevos Rancheros Breakfast Skillet",
+  "description": "A fast, budget-friendly Mexican breakfast skillet packed with spiced lean turkey, black beans, poached eggs, and melted cheese. Delivers 38g of protein per serving in just 25 minutes.",
+  "cuisine": "Mexican",
+  "category": "Breakfast",
+  "servings": 4,
+  "protein_g_per_serving": 38,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "olive oil",
+      "metric": "15 ml",
+      "note": "for frying"
+    },
+    {
+      "qty": "1",
+      "unit": "lb",
+      "item": "93% lean ground turkey",
+      "metric": "454 g",
+      "note": "unseasoned"
+    },
+    {
+      "qty": "1",
+      "unit": "small",
+      "item": "yellow onion",
+      "metric": "100 g",
+      "note": "finely diced"
+    },
+    {
+      "qty": "1",
+      "unit": "small",
+      "item": "jalapeño pepper",
+      "metric": "15 g",
+      "note": "seeded and finely diced"
+    },
+    {
+      "qty": "2",
+      "unit": "cloves",
+      "item": "garlic",
+      "metric": "6 g",
+      "note": "minced"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "ground cumin",
+      "metric": "2 g",
+      "note": "ground"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "smoked paprika",
+      "metric": "2 g",
+      "note": "ground"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "fine sea salt",
+      "metric": "3 g",
+      "note": "or to taste"
+    },
+    {
+      "qty": "1",
+      "unit": "can (15 oz)",
+      "item": "black beans",
+      "metric": "240 g",
+      "note": "rinsed and drained"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "crushed fire-roasted tomatoes",
+      "metric": "240 g",
+      "note": "canned"
+    },
+    {
+      "qty": "4",
+      "unit": "large",
+      "item": "eggs",
+      "metric": "200 g",
+      "note": "whole"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "shredded Monterey Jack cheese",
+      "metric": "56 g",
+      "note": "reduced-fat or regular"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "plain nonfat Greek yogurt",
+      "metric": "120 g",
+      "note": "sour cream substitute"
+    },
+    {
+      "qty": "4",
+      "unit": "small",
+      "item": "corn tortillas",
+      "metric": "120 g",
+      "note": "warmed"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "fresh cilantro",
+      "metric": "5 g",
+      "note": "chopped"
+    }
+  ],
+  "steps": [
+    "Heat olive oil in a 12-inch cast-iron skillet over medium-high heat for 2 minutes until shimmering. Add the ground turkey, diced onion, and jalapeño; cook for 6 to 8 minutes, breaking up the meat with a spoon, until cooked through to an internal temperature of 165°F (74°C) and onions are soft.",
+    "Stir in the minced garlic, ground cumin, smoked paprika, and sea salt; cook over medium heat for 1 minute until fragrant.",
+    "Add the drained black beans and crushed fire-roasted tomatoes to the skillet. Bring to a simmer over medium heat for 3 minutes until sauce is slightly reduced and bubbling.",
+    "Use a spoon to create 4 shallow wells in the turkey and bean mixture. Crack 1 egg into each well. Cover the skillet with a lid, turn heat to medium-low, and cook for 4 to 5 minutes until egg whites are opaque and set, but yolks are still runny.",
+    "Remove skillet from heat, scatter shredded Monterey Jack cheese over top, and cover for 1 minute until melted. Top each portion with plain nonfat Greek yogurt and chopped cilantro, then serve warm with warmed corn tortillas."
+  ],
+  "tips": [
+    "Swap ground turkey for 93% lean ground beef or turkey chorizo for extra flavor.",
+    "Store leftovers without the eggs for up to 4 days in the fridge; cook fresh eggs when reheating.",
+    "Warm corn tortillas directly over an open gas burner flame for 10 seconds per side for charred flavor."
+  ],
+  "storage": "Refrigerate meat and bean base in an airtight container for up to 4 days. Freeze base for up to 2 months.",
+  "tools": [
+    "12-inch skillet",
+    "wooden spoon",
+    "meat thermometer"
+  ],
+  "keywords": [
+    "high protein huevos rancheros",
+    "breakfast skillet recipe",
+    "high protein breakfast skillet",
+    "turkey huevos rancheros",
+    "healthy huevos rancheros",
+    "macro friendly breakfast",
+    "high protein meal prep breakfast"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Huevos Rancheros Skillet (38g Protein)",
+      "description": "This High Protein Huevos Rancheros Skillet delivers 38g of protein per serving in just 25 minutes. Packed with spiced turkey, black beans, and poached eggs for a fast home-cooked breakfast. Save it for your next meal prep.",
+      "overlay": "38g Protein Huevos Rancheros Skillet",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "Cast iron skillet filled with Mexican turkey hash, black beans, fire-roasted tomato sauce, poached eggs, and melted cheese."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Budget High Protein Huevos Rancheros Breakfast Skillet",
+      "description": "Make a budget high protein Huevos Rancheros skillet using simple ingredients like black beans, eggs, and ground turkey. Easy to make and delivers 38g of protein per serving. Save it for your next meal prep.",
+      "overlay": "Budget High Protein Breakfast Skillet",
+      "subline": "Easy 25 Minute Meal",
+      "alt_text": "High protein Huevos Rancheros breakfast skillet topped with Greek yogurt, cilantro, and served with corn tortillas."
+    },
+    {
+      "hook_type": "speed",
+      "title": "25-Minute High Protein Huevos Rancheros Skillet",
+      "description": "In just 25 minutes, whip up this high protein Huevos Rancheros breakfast skillet loaded with turkey, black beans, and eggs. Perfect for gym goers tracking macros. Save it for your next meal prep.",
+      "overlay": "25-Minute High Protein Skillet",
+      "subline": "38g Protein Per Serving",
+      "alt_text": "Overhead view of a 25-minute Huevos Rancheros breakfast skillet garnished with fresh lime and cilantro."
+    },
+    {
+      "hook_type": "contrarian",
+      "title": "High Protein Breakfast Skillet Without Protein Powder",
+      "description": "Skip the sweet shakes and cook this savoury Huevos Rancheros breakfast skillet instead. Packs 38g of real-food protein from lean turkey, eggs, and black beans in 25 minutes. Save it for your next meal prep.",
+      "overlay": "38g Protein Without Protein Powder",
+      "subline": "Real Food Breakfast Skillet",
+      "alt_text": "Close up of poached egg yolk running over spiced ground turkey and black beans in a skillet."
+    }
+  ],
+  "video_script": {
+    "hook": "This high protein Huevos Rancheros skillet packs 38 grams of protein.",
+    "steps_short": [
+      "Brown lean ground turkey with onions and jalapeño in a skillet.",
+      "Stir in garlic, Mexican spices, black beans, and fire-roasted tomatoes.",
+      "Make four small wells and crack an egg into each spot.",
+      "Cover and simmer until whites are set and yolks stay runny.",
+      "Top with melted cheese, nonfat Greek yogurt, and fresh cilantro."
+    ],
+    "outro": "Find the full high-protein recipe on our website today."
+  },
+  "photo_queries": [
+    "huevos rancheros skillet black beans eggs",
+    "mexican breakfast skillet turkey beans poached eggs",
+    "high protein breakfast skillet cast iron"
+  ],
+  "must_match": [
+    "huevos",
+    "rancheros",
+    "skillet",
+    "eggs"
+  ],
+  "board": "Budget High Protein Meals",
+  "slug": "high-protein-huevos-rancheros-breakfast-skillet",
+  "protein_g": 38,
+  "photos": [
+    {
+      "id": "u-CxSIQqRnrns",
+      "width": 4379,
+      "height": 6561,
+      "alt": "two fried eggs on skillet Brunch, Sunny Side up Eggs, breakfast in America",
+      "photographer": "Gabriel Gurrola",
+      "photographer_url": "https://unsplash.com/@gabrielgurrola?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/two-fried-eggs-on-skillet-CxSIQqRnrns?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1518476381266-33596bddffc0?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8aHVldm9zJTIwcmFuY2hlcm9zJTIwc2tpbGxldCUyMGJsYWNrJTIwYmVhbnMlMjBlZ2dzfGVufDF8MXx8fDE3OTcwMTIxNDN8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1518476381266-33596bddffc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8aHVldm9zJTIwcmFuY2hlcm9zJTIwc2tpbGxldCUyMGJsYWNrJTIwYmVhbnMlMjBlZ2dzfGVufDF8MXx8fDE3OTcwMTIxNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/CxSIQqRnrns/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8aHVldm9zJTIwcmFuY2hlcm9zJTIwc2tpbGxldCUyMGJsYWNrJTIwYmVhbnMlMjBlZ2dzfGVufDF8MXx8fDE3OTcwMTIxNDN8MA",
+      "score": 11
+    },
+    {
+      "id": "u-aDccXHMCH2c",
+      "width": 3911,
+      "height": 5867,
+      "alt": "a skillet with eggs and tomatoes on a table",
+      "photographer": "Alex Bayev",
+      "photographer_url": "https://unsplash.com/@alexbayev?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-skillet-with-eggs-and-tomatoes-on-a-table-aDccXHMCH2c?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1682622110419-b671026a4536?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fGh1ZXZvcyUyMHJhbmNoZXJvcyUyMHNraWxsZXQlMjBibGFjayUyMGJlYW5zJTIwZWdnc3xlbnwxfDF8fHwxNzk3MDEyMTQzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1682622110419-b671026a4536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fGh1ZXZvcyUyMHJhbmNoZXJvcyUyMHNraWxsZXQlMjBibGFjayUyMGJlYW5zJTIwZWdnc3xlbnwxfDF8fHwxNzk3MDEyMTQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/aDccXHMCH2c/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fGh1ZXZvcyUyMHJhbmNoZXJvcyUyMHNraWxsZXQlMjBibGFjayUyMGJlYW5zJTIwZWdnc3xlbnwxfDF8fHwxNzk3MDEyMTQzfDA",
+      "score": 11
+    },
+    {
+      "id": "u-k8-nS_QQbC4",
+      "width": 3422,
+      "height": 5133,
+      "alt": "a cast iron skillet filled with sausages on a wooden table From above, a Lodge cast iron pan showcases perfectly cooked bratwurst, their golden-brown exterior hinting at the savory experience beneath. The arrangement provides a direct glimpse into culinary craftsmanship, capturing the essence of traditional grilling in quality cookware.",
+      "photographer": "Kelsey Todd",
+      "photographer_url": "https://unsplash.com/@sparkledump?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-cast-iron-skillet-filled-with-sausages-on-a-wooden-table-k8-nS_QQbC4?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1695089026973-c1067361d0e1?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8aGlnaCUyMHByb3RlaW4lMjBicmVha2Zhc3QlMjBza2lsbGV0JTIwY2FzdCUyMGlyb258ZW58MXwxfHx8MTc5NzAxMjE0NHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1695089026973-c1067361d0e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8aGlnaCUyMHByb3RlaW4lMjBicmVha2Zhc3QlMjBza2lsbGV0JTIwY2FzdCUyMGlyb258ZW58MXwxfHx8MTc5NzAxMjE0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/k8-nS_QQbC4/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8aGlnaCUyMHByb3RlaW4lMjBicmVha2Zhc3QlMjBza2lsbGV0JTIwY2FzdCUyMGlyb258ZW58MXwxfHx8MTc5NzAxMjE0NHww",
+      "score": 10
+    },
+    {
+      "id": "u-tWasrSmUsBU",
+      "width": 4000,
+      "height": 6000,
+      "alt": "a group of sausages cooking in a frying pan Pan-fried bratwursts, beautifully seared, rest in a Lodge cast iron skillet. Beneath them, a thin bed of glossy caramelized onions adds depth and a hint of sweetness, enhancing the meaty flavors of the sausages. The combination evokes the mastery of traditional cooking, where simple ingredients transform into gourmet delicacies in quality cookware.",
+      "photographer": "Kelsey Todd",
+      "photographer_url": "https://unsplash.com/@sparkledump?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-group-of-sausages-cooking-in-a-frying-pan-tWasrSmUsBU?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1695089028626-454c6abf5aa6?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGhpZ2glMjBwcm90ZWluJTIwYnJlYWtmYXN0JTIwc2tpbGxldCUyMGNhc3QlMjBpcm9ufGVufDF8MXx8fDE3OTcwMTIxNDR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1695089028626-454c6abf5aa6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGhpZ2glMjBwcm90ZWluJTIwYnJlYWtmYXN0JTIwc2tpbGxldCUyMGNhc3QlMjBpcm9ufGVufDF8MXx8fDE3OTcwMTIxNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/tWasrSmUsBU/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGhpZ2glMjBwcm90ZWluJTIwYnJlYWtmYXN0JTIwc2tpbGxldCUyMGNhc3QlMjBpcm9ufGVufDF8MXx8fDE3OTcwMTIxNDR8MA",
+      "score": 10
+    },
+    {
+      "id": "u-ycjuiOOFsM4",
+      "width": 3744,
+      "height": 5616,
+      "alt": "sunny side up egg on black cooking pan Two fried eggs double yolk",
+      "photographer": "Scott Eckersley",
+      "photographer_url": "https://unsplash.com/@scotteckersley?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sunny-side-up-egg-on-black-cooking-pan-ycjuiOOFsM4?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1608039762150-b682eb589303?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGh1ZXZvcyUyMHJhbmNoZXJvcyUyMHNraWxsZXQlMjBibGFjayUyMGJlYW5zJTIwZWdnc3xlbnwxfDF8fHwxNzk3MDEyMTQzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1608039762150-b682eb589303?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGh1ZXZvcyUyMHJhbmNoZXJvcyUyMHNraWxsZXQlMjBibGFjayUyMGJlYW5zJTIwZWdnc3xlbnwxfDF8fHwxNzk3MDEyMTQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/ycjuiOOFsM4/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGh1ZXZvcyUyMHJhbmNoZXJvcyUyMHNraWxsZXQlMjBibGFjayUyMGJlYW5zJTIwZWdnc3xlbnwxfDF8fHwxNzk3MDEyMTQzfDA",
+      "score": 8
+    },
+    {
+      "id": "u-jeN5CQKKHyk",
+      "width": 3024,
+      "height": 4032,
+      "alt": "egg and meat dish on white ceramic plate Desayuno Norestense. ",
+      "photographer": "Carlos Davila Cepeda",
+      "photographer_url": "https://unsplash.com/@tomatetv?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/egg-and-meat-dish-on-white-ceramic-plate-jeN5CQKKHyk?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1603819813160-b561a5e39c95?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8aHVldm9zJTIwcmFuY2hlcm9zJTIwc2tpbGxldCUyMGJsYWNrJTIwYmVhbnMlMjBlZ2dzfGVufDF8MXx8fDE3OTcwMTIxNDN8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1603819813160-b561a5e39c95?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8aHVldm9zJTIwcmFuY2hlcm9zJTIwc2tpbGxldCUyMGJsYWNrJTIwYmVhbnMlMjBlZ2dzfGVufDF8MXx8fDE3OTcwMTIxNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/jeN5CQKKHyk/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8aHVldm9zJTIwcmFuY2hlcm9zJTIwc2tpbGxldCUyMGJsYWNrJTIwYmVhbnMlMjBlZ2dzfGVufDF8MXx8fDE3OTcwMTIxNDN8MA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "fix",
+        "issues": [
+          "Ground poultry (turkey) must be cooked to a minimum internal temperature of 165°F (74°C) according to USDA food safety standards, not 160°F (71°C)."
+        ],
+        "sources": [
+          {
+            "name": "Serious Eats - Quick and Easy Huevos Rancheros",
+            "url": "https://www.seriouseats.com/huevos-rancheros-recipe"
+          },
+          {
+            "name": "RecipeTin Eats - Huevos Rancheros",
+            "url": "https://www.recipetineats.com/huevos-rancheros/"
+          }
+        ],
+        "grounded": false
+      },
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "EatingWell - Turkey & Black Bean Huevos Rancheros Skillet",
+            "url": "https://www.eatingwell.com/recipe/252672/turkey-huevos-rancheros-skillet/"
+          },
+          {
+            "name": "Serious Eats - Quick and Easy Huevos Rancheros",
+            "url": "https://www.seriouseats.com/huevos-rancheros-recipe"
+          },
+          {
+            "name": "RecipeTin Eats - Huevos Rancheros",
+            "url": "https://www.recipetineats.com/huevos-rancheros/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [
+      "unusual unit 'can (15 oz)' for 'black beans'"
+    ],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-12-11"
+}

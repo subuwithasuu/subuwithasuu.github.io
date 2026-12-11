@@ -5690,5 +5690,741 @@
       ]
     },
     "date": "2026-12-10"
+  },
+  {
+    "title": "High-Protein Canned Tuna and White Bean Salad",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Step 2 specifies adding '560 g drained tuna', which contradicts the ingredient specification where 560 g is the gross un-drained weight of four 5 oz cans and the drained weight is 448 g."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Tuna and White Bean Salad",
+              "url": "https://www.seriouseats.com/classic-tuna-and-white-bean-salad-recipe"
+            },
+            {
+              "name": "NYT Cooking - Tuna and White Bean Salad",
+              "url": "https://cooking.nytimes.com/recipes/1014529-tuna-and-white-bean-salad"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The 1:1 ratio of olive oil to lemon juice (2 tbsp / 30 ml each) for 448 g of water-packed tuna produces a dry, overly acidic salad. Water-packed albacore absorbs fat heavily, requiring at least 3 tbsp (45 ml) of extra-virgin olive oil for 2 tbsp of lemon juice to achieve proper lubrication and balanced acidity."
+          ],
+          "sources": [
+            {
+              "name": "NYT Cooking - Tuscan Tuna and White Bean Salad",
+              "url": "https://cooking.nytimes.com/recipes/1014526-tuscan-tuna-and-white-bean-salad"
+            },
+            {
+              "name": "Serious Eats - Quick and Easy Tuna and Bean Salad",
+              "url": "https://www.seriouseats.com/quick-easy-tuna-bean-salad-recipe"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Quick High-Protein Ground Turkey Keema Curry",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Ground turkey must reach a minimum internal temperature of 165°F (74°C) according to USDA food safety standards, whereas the recipe specifies 160°F (71°C)."
+          ],
+          "sources": [
+            {
+              "name": "BBC Good Food - Healthy turkey keema curry",
+              "url": "https://www.bbcgoodfood.com/recipes/healthy-turkey-keema"
+            },
+            {
+              "name": "RecipeTin Eats - Keema Curry (Indian Minced Meat Curry)",
+              "url": "https://www.recipetineats.com/keema-curry-indian-minced-meat-curry/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Sautéing minced garlic and ginger with onions for 4 to 5 minutes risks burning the garlic, creating a bitter flavor. Garlic and ginger should be added after the onions have softened.",
+            "Cooking ground turkey all the way to 165°F (74°C) in Step 2 before adding liquid and simmering for another 8 to 10 minutes will result in dry, overcooked turkey. The turkey should be browned until no longer pink, then simmered in the sauce to reach the safe internal temperature of 165°F (74°C).",
+            "1/2 tsp (3 g) salt is under-seasoned for 1.5 lbs (680 g) of ground turkey plus canned tomatoes and broth; 3/4 tsp (4.5 g) salt is required for balanced flavor."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - Indian Ground Beef Curry (Keema)",
+              "url": "https://www.recipetineats.com/indian-ground-beef-curry-keema/"
+            },
+            {
+              "name": "BBC Good Food - Turkey keema",
+              "url": "https://www.bbcgoodfood.com/recipes/turkey-keema"
+            },
+            {
+              "name": "Serious Eats - Quick and Easy Indian-Style Ground Meat (Keema)",
+              "url": "https://www.seriouseats.com/keema-matar-indian-spiced-ground-meat-peas-recipe"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-11"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Broccoli Cheddar Soup",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cottage cheese contains a high amount of whey and moisture; adding 2 cups of it directly into only 2 cups of chicken broth without an emulsifier or tempering can cause the dairy to curdle or break when combined with hot liquid and cheddar cheese.",
+            "The blending step requires blending cold cottage cheese separately and then stirring it in off-heat, which can drastically cool down the soup before the cheddar cheese has a chance to melt properly."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "NYT Cooking - Broccoli Cheddar Soup",
+              "url": "https://cooking.nytimes.com/recipes/1020815-broccoli-cheddar-soup"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Adding cottage cheese directly to a hot soup off the heat or whisking it into a simmered broth can cause the dairy proteins to curdle or separate, especially with low-fat cottage cheese. Standard procedure for cottage cheese-based high-protein soups is to temper it or blend it with some warm liquid/soup first, and ensure the heat is turned completely down to low to prevent breaking.",
+            "The recipe calls for 2 cups of shredded cheddar (200g) with 150g used in the soup and 50g reserved, but step 7 mentions adding 150 grams of shredded sharp cheddar cheese, which accurately uses the intended amount. However, adding pre-shredded cheddar directly to a hot soup without emulsifiers can also cause clumping; recommending freshly grated cheese in the notes helps prevent this."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Creamy Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/creamy-broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "Allrecipes - Homemade Broccoli Cheddar Soup",
+              "url": "https://www.allrecipes.com/recipe/13296/broccoli-cheddar-soup/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Quick Lemon Pepper Chicken Breast and Quinoa Skillet",
+    "board": "30 Minute High Protein Meals",
+    "reason": "only 0 matching real photos",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Garlic Butter Shrimp and Quinoa Meal Prep Bowls",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 35g, ingredients give ~29g"
+      ]
+    },
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Ground Turkey and Spinach Protein Power Skillet",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "rules": [
+        "poultry recipe must state internal temp 165°F (74°C)",
+        "protein overclaimed: says 35g, ingredients give ~24g",
+        "only ~23g protein per serving (board needs 25g+)"
+      ]
+    },
+    "date": "2026-12-11"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Broccoli Cheddar Soup",
+    "board": "High Protein Dinners",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe lacks a thickening agent (like flour or cornstarch). Without a roux or starch, the soup will be thin and watery, as cottage cheese and cheddar do not provide sufficient body on their own.",
+            "The cottage cheese may curdle if added to a pot that is too hot. The instructions should emphasize tempering or low heat to maintain a creamy texture.",
+            "The seasoning is insufficient; standard recipes require salt and pepper to balance the acidity of the cottage cheese and the richness of the cheddar."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Broccoli Cheese Soup",
+              "url": "https://www.recipetineats.com/broccoli-cheese-soup/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The ratio of liquid to solids is too low; 2 cups of broth for 4 cups of broccoli and 2 cups of cheese will result in a very thick, paste-like consistency rather than a soup.",
+            "The cooking time for broccoli is insufficient to soften the stems if they are not very finely chopped, and the total cook time is tight for a roux-based soup.",
+            "Adding shredded cheddar directly to the pot without tempering or ensuring low heat can cause the cheese to break and become oily/grainy."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Broccoli Cheddar Soup",
+              "url": "https://www.recipetineats.com/broccoli-cheddar-soup/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-11"
+  },
+  {
+    "title": "High-Protein Creamy Garlic Parmesan Chicken Pasta",
+    "board": "High Protein Dinners",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Greek yogurt is prone to curdling when added directly to a hot skillet; it requires tempering or lower heat to maintain a smooth sauce.",
+            "The recipe lacks a liquid base (like pasta water or broth) to emulsify the cheese and yogurt into a sauce, as 1/4 cup is insufficient for 8oz of pasta.",
+            "The salt content is low for 8oz of pasta and 1lb of chicken; standard ratios suggest closer to 1 tsp total."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Creamy Garlic Parmesan Pasta",
+              "url": "https://www.seriouseats.com"
+            },
+            {
+              "name": "RecipeTin Eats - Creamy Garlic Chicken Pasta",
+              "url": "https://www.recipetineats.com"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The yogurt-based sauce is prone to curdling if added to a hot pan, even with tempering. The recipe lacks a fat/liquid base (like butter or cream) to stabilize the emulsion.",
+            "The salt quantity is slightly low for 8oz of pasta and 1lb of chicken; 1 tsp total is insufficient for seasoning both components adequately.",
+            "The recipe lacks a liquid component (like chicken broth or butter) to create a cohesive sauce, relying solely on pasta water and yogurt."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Creamy Garlic Pasta",
+              "url": "https://www.seriouseats.com"
+            },
+            {
+              "name": "RecipeTin Eats - Creamy Garlic Chicken Pasta",
+              "url": "https://www.recipetineats.com"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Seared Salmon with Roasted Sweet Potatoes and Asparagus",
+    "board": "High Protein Dinners",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The sweet potatoes are cut into 1/2-inch cubes but only roasted for 15-18 minutes total; this is insufficient time for them to become tender, which typically requires 25-30 minutes at 400°F.",
+            "The total cook time is underestimated; the vegetables require more time than the salmon, making the 15-minute total cook time inaccurate.",
+            "The recipe lacks a clear instruction to preheat the oven long enough to ensure the potatoes begin cooking immediately."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Pan-Seared Salmon",
+              "url": "https://www.seriouseats.com/pan-seared-salmon-recipe"
+            },
+            {
+              "name": "NYT Cooking - Roasted Sweet Potatoes and Asparagus",
+              "url": "https://cooking.nytimes.com/recipes/1020966-sheet-pan-roasted-vegetables"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The sweet potatoes (1/2-inch cubes) will not be fully tender in 20 minutes at 400°F; they typically require 30-35 minutes total.",
+            "The total cook time is underestimated; the vegetables require 30-35 minutes, and the salmon requires 10 minutes, making the total cook time closer to 40 minutes rather than 30.",
+            "The salmon sear time of 4-5 minutes per side is excessive for a standard 6oz fillet and will likely overcook the fish; 3-4 minutes per side is standard."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Pan-Seared Salmon",
+              "url": "https://www.seriouseats.com/pan-seared-salmon-recipe"
+            },
+            {
+              "name": "NYT Cooking - Roasted Sweet Potatoes and Asparagus",
+              "url": "https://cooking.nytimes.com/recipes/1020956-sheet-pan-salmon-with-sweet-potatoes-and-asparagus"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Lean Beef and Black Bean Enchilada Skillet",
+    "board": "High Protein Dinners",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The ratio of liquid (1 cup enchilada sauce) to solids (1 lb beef, 1 can beans, 1 cup corn, 2 cups tortillas) is too low. Standard recipes require 1.5 to 2 cups of sauce to prevent the dish from being dry and to properly soften the tortilla strips.",
+            "The total cook time is slightly underestimated for the volume of ingredients provided."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Skillet Enchiladas",
+              "url": "https://www.seriouseats.com/skillet-enchiladas-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Beef Enchilada Skillet",
+              "url": "https://www.recipetineats.com/beef-enchilada-skillet/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe lacks aromatics (onion, garlic) and seasoning (cumin, chili powder, salt) which are standard in reputable recipes to ensure flavor depth.",
+            "The liquid ratio is slightly low; 1.5 cups of sauce for 200g of tortillas and 454g of beef may result in a dry skillet as the corn tortillas absorb significant moisture.",
+            "The cooking time for the tortillas is slightly aggressive; 4-5 minutes can lead to mushy, disintegrated tortillas if stirred too frequently."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Skillet Enchiladas",
+              "url": "https://www.seriouseats.com/skillet-enchiladas-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Beef Enchilada Skillet",
+              "url": "https://www.recipetineats.com/beef-enchilada-skillet/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-11"
+  },
+  {
+    "title": "High-Protein Creamy Cottage Cheese Broccoli Cheddar Soup",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Missing thickener: Standard broccoli cheddar soup requires a roux (flour and butter) to prevent the cheese from breaking and to provide body. Cottage cheese alone will not provide the necessary viscosity for a soup consistency.",
+            "Temperature control: Adding shredded cheddar to a pot that is too hot or boiling will cause the cheese to separate and become oily/grainy. The recipe needs to specify low heat or off-heat incorporation.",
+            "Seasoning: The recipe lacks salt and pepper, which are essential for balancing the acidity of the cottage cheese and the richness of the cheddar."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Broccoli Cheddar Soup",
+              "url": "https://www.recipetineats.com/broccoli-cheddar-soup/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The roux ratio is insufficient for the volume of liquid (2 cups broth + 1 cup cottage cheese). Standard ratios for a creamy soup require more flour or a thicker base to prevent a thin, watery consistency.",
+            "The cooking time for broccoli is slightly aggressive; 7-8 minutes is sufficient, but the addition of cheese requires careful temperature control to prevent the cottage cheese from curdling or the cheddar from breaking."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Broccoli Cheddar Soup",
+              "url": "https://www.recipetineats.com/broccoli-cheddar-soup/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Slow Cooker High-Protein Shredded Chicken & Creamy Mashed Potatoes",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The cooking time for 1.5 lbs of chicken breast in a slow cooker on LOW is typically 4-6 hours, but 4 hours is sufficient for shredded chicken. However, the recipe lacks a seasoning adjustment for the potatoes, which will be bland compared to the ranch-seasoned chicken.",
+            "The recipe is technically safe, but the potatoes are prepared separately, which is efficient but requires clarification on seasoning (salt/pepper) to match the flavor profile of the ranch chicken."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - Slow Cooker Shredded Chicken",
+              "url": "https://www.recipetineats.com/slow-cooker-shredded-chicken/"
+            },
+            {
+              "name": "Serious Eats - The Best Basic Mashed Potatoes",
+              "url": "https://www.seriouseats.com/best-mashed-potatoes-recipe"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The cook time for chicken breasts in a slow cooker is often too long at 4-5 hours on LOW, which leads to dry, stringy meat. 2-3 hours is sufficient for 1.5 lbs of breast meat to reach 165°F.",
+            "The recipe title implies a 'one-pot' or integrated slow cooker meal, but the steps require a separate pot for boiling potatoes, which is inefficient for a slow cooker recipe. The potatoes can be cooked in the slow cooker with the chicken to simplify the process."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - Slow Cooker Shredded Chicken",
+              "url": "https://www.recipetineats.com/slow-cooker-shredded-chicken/"
+            },
+            {
+              "name": "Serious Eats - The Best Basic Mashed Potatoes",
+              "url": "https://www.seriouseats.com/best-mashed-potatoes-recipe"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-11"
+  },
+  {
+    "title": "High-Protein Spicy Lentil and Tofu Meal Prep Boxes",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The tofu will not become crispy with only 1 tbsp of oil for 14oz of tofu; standard practice requires cornstarch coating for texture.",
+            "The seasoning ratio is insufficient for 4 servings; 2 tbsp soy sauce and 1 tbsp sriracha will result in a bland dish.",
+            "The cooking time for the tofu is optimistic; without a starch coating, it takes longer to brown."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Tofu Stir-Fry",
+              "url": "https://www.seriouseats.com/crispy-tofu-stir-fry-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Crispy Tofu Stir Fry",
+              "url": "https://www.recipetineats.com/crispy-tofu-stir-fry/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The sauce ratio is too low for the volume of lentils and tofu; 4 tbsp soy sauce and 2 tbsp sriracha will be absorbed instantly by the lentils, leaving the dish dry.",
+            "The cornstarch amount (1 tbsp) is insufficient to coat 14oz of tofu effectively for a crispy texture; 2 tbsp is standard.",
+            "The cooking time for the tofu is slightly aggressive for a non-stick pan; 10-12 minutes is more realistic for achieving a golden crust."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Tofu Stir-Fry",
+              "url": "https://www.seriouseats.com/crispy-tofu-stir-fry-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Crispy Tofu with Spicy Sauce",
+              "url": "https://www.recipetineats.com/crispy-tofu/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-11"
+  },
+  {
+    "title": "High-Protein Greek Yogurt Chicken Noodle Soup",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe lacks aromatics (onion, garlic) which are standard for the flavor base of chicken noodle soup.",
+            "The total cook time is insufficient to develop flavor in the broth; 15 minutes is too short for a soup base.",
+            "The yogurt addition is risky; adding 1 cup of cold yogurt to a soup pot can cause curdling if not handled carefully, even with tempering. It is better to stir it in off-heat or temper with more liquid.",
+            "The recipe lacks salt and pepper, which are essential for seasoning."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Chicken Noodle Soup",
+              "url": "https://www.seriouseats.com/classic-chicken-noodle-soup-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Chicken Noodle Soup",
+              "url": "https://www.recipetineats.com/chicken-noodle-soup/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Total time calculation is mathematically incorrect (prep 10 + cook 30 = 40, not 25).",
+            "Adding Greek yogurt directly to a boiling or near-boiling soup base risks curdling/separation; tempering is required, but the recipe lacks a warning about not boiling after addition.",
+            "The chicken is cooked separately and then added back; while safe, it often results in dry chicken. Standard practice is to poach chicken in the broth or simmer it with the vegetables."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Chicken Noodle Soup",
+              "url": "https://www.seriouseats.com/classic-chicken-noodle-soup-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Chicken Noodle Soup",
+              "url": "https://www.recipetineats.com/chicken-noodle-soup/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-11"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Buffalo Chicken Meatball Skewers",
+    "board": "High Protein Snacks",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The mixture lacks a binder (egg) to hold the lean ground chicken and cottage cheese together, which will likely result in the meatballs falling apart during handling or baking.",
+            "The salt content is insufficient; ground chicken requires added salt (approx. 1 tsp) to be palatable, as buffalo sauce alone is not enough to season the interior of the meat.",
+            "The cooking time is slightly aggressive for 16 meatballs; 15-20 minutes is more standard for ground chicken to ensure even cooking without drying out."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - The Best Basic Meatballs",
+              "url": "https://www.seriouseats.com/the-best-meatballs-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Buffalo Chicken Meatballs",
+              "url": "https://www.recipetineats.com/buffalo-chicken-meatballs/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The salt content (1 tsp for 1 lb of meat) is slightly high when combined with the sodium content of buffalo sauce and cottage cheese, which can lead to an overly salty result.",
+            "The cooking time is sufficient, but the method of brushing sauce on after baking is less effective for flavor penetration than tossing them in sauce; however, the primary issue is the lack of a binder/moisture balance check for lean ground chicken.",
+            "The internal temperature of 165°F is correct for food safety, but the recipe lacks a resting period, which is essential for meatball texture."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - The Best Chicken Meatballs",
+              "url": "https://www.seriouseats.com/chicken-meatballs-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Buffalo Chicken Meatballs",
+              "url": "https://www.recipetineats.com/buffalo-chicken-meatballs/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Cream of Rice Egg White Breakfast Bowl with Cinnamon",
+    "board": "High Protein Snacks",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The liquid ratio is insufficient. 1/4 cup of dry cream of rice typically requires 3/4 to 1 cup of liquid to reach a porridge consistency. Using only 1/2 cup of water will result in a dry, gummy paste before the egg whites are even added.",
+            "The cooking time for the cereal is too short; standard cream of rice requires 5-7 minutes of simmering to fully hydrate the starch, not 3 minutes."
+          ],
+          "sources": [
+            {
+              "name": "Cream of Rice - Standard Preparation",
+              "url": "https://www.creamofrice.com/recipes/"
+            },
+            {
+              "name": "Bodybuilding.com - Egg White Oatmeal/Cream of Rice Method",
+              "url": "https://www.bodybuilding.com/content/the-ultimate-anabolic-breakfast-bowl.html"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The liquid ratio is too low. 1/4 cup of dry Cream of Rice typically requires 1 cup of liquid to reach a porridge consistency. Adding 1 cup of egg whites to only 3/4 cup of water will result in a rubbery, overly thick, and potentially scorched mixture.",
+            "The cooking time for the egg whites is excessive. Whisking egg whites into a hot porridge for 5-7 minutes will result in overcooked, rubbery egg proteins. 1-2 minutes is sufficient for pasteurized egg whites to reach a safe internal temperature of 160°F (71°C)."
+          ],
+          "sources": [
+            {
+              "name": "Cream of Rice - Standard Preparation",
+              "url": "https://www.creamofrice.com/recipes/"
+            },
+            {
+              "name": "Bodybuilding.com - Egg White Oatmeal/Cream of Rice Method",
+              "url": "https://www.bodybuilding.com/content/the-ultimate-anabolic-breakfast-bowl.html"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-11"
+  },
+  {
+    "title": "High-Protein Gingerbread Protein Balls",
+    "board": "High Protein Snacks",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The ingredient ratio is too dry. 1 cup of whey protein powder is highly absorbent; combined with only 1/2 cup almond butter and 1/4 cup molasses, the dough will be crumbly and difficult to roll into 16 balls without significantly more liquid or fat.",
+            "The serving size calculation is inconsistent. The recipe states 8 servings but instructs to make 16 balls, implying 2 balls per serving, which is not clearly defined in the instructions."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - No-Bake Protein Balls",
+              "url": "https://www.recipetineats.com/no-bake-protein-balls/"
+            },
+            {
+              "name": "Allrecipes - Gingerbread Energy Bites",
+              "url": "https://www.allrecipes.com/recipe/268459/gingerbread-energy-bites/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The ratio of liquid/sticky binders (molasses and almond butter) to dry ingredients (protein powder and oats) is too high. 1/3 cup of molasses is excessive for this volume of dry ingredients and will result in a sticky, unrollable batter rather than a firm dough.",
+            "The serving size calculation is inconsistent; the recipe yields 16 balls but states 8 servings of 2 balls each, which is correct, but the ingredient quantities are scaled for a much larger batch than typical for 8 servings."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - No-Bake Energy Bites",
+              "url": "https://www.seriouseats.com/no-bake-energy-bites-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Healthy Protein Balls",
+              "url": "https://www.recipetineats.com/protein-balls/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Vanilla Whey and Berry Cream of Rice Bowl",
+    "board": "High Protein Snacks",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The liquid-to-cereal ratio is too high for a standard Cream of Rice consistency; 1/2 cup of dry cereal typically requires 1 to 1.25 cups of liquid to avoid a watery result.",
+            "Adding protein powder directly to a hot mixture often causes clumping or denaturing; it is standard practice to temper the powder with a small amount of liquid or add it off-heat after the cereal has cooled slightly."
+          ],
+          "sources": [
+            {
+              "name": "Bob's Red Mill - Cream of Rice Cereal",
+              "url": "https://www.bobsredmill.com/recipes/how-to-make/cream-of-rice-cereal/"
+            },
+            {
+              "name": "RecipeTin Eats - Creamy Rice Porridge",
+              "url": "https://www.recipetineats.com/creamy-rice-porridge/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The liquid-to-cereal ratio is slightly low for a smooth porridge; 1/2 cup dry cereal typically requires 1.5 cups of liquid to prevent it from becoming a solid block upon cooling.",
+            "The cooking time is excessive; Cream of Rice is a precooked cereal that thickens in 1-2 minutes, not 3-5 minutes.",
+            "The protein powder slurry method is correct, but the cooling time is unnecessary if the slurry is prepared correctly."
+          ],
+          "sources": [
+            {
+              "name": "Cream of Rice - Standard Preparation",
+              "url": "https://www.creamofrice.com/recipes/"
+            },
+            {
+              "name": "Bodybuilding.com - Protein Cream of Rice Guide",
+              "url": "https://www.bodybuilding.com/content/the-ultimate-guide-to-cream-of-rice.html"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-11"
   }
 ]

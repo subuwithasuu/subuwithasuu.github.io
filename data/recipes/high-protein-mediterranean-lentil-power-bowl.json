@@ -1,0 +1,334 @@
+{
+  "title": "High-Protein Mediterranean Lentil Power Bowl",
+  "description": "This Mediterranean lentil power bowl features tender lentils, crisp fresh vegetables, and a creamy garlic-herb Greek yogurt dressing. Packed with 33g of protein per serving for an easy, budget-friendly meal prep.",
+  "cuisine": "Mediterranean",
+  "category": "Lunch",
+  "servings": 4,
+  "protein_g_per_serving": 35,
+  "prep_minutes": 15,
+  "cook_minutes": 20,
+  "total_minutes": 35,
+  "ingredients": [
+    {
+      "qty": "1 1/2",
+      "unit": "cups",
+      "item": "dry brown lentils",
+      "metric": "300 g",
+      "note": "rinsed"
+    },
+    {
+      "qty": "3 1/2",
+      "unit": "cups",
+      "item": "vegetable broth",
+      "metric": "830 ml"
+    },
+    {
+      "qty": "1",
+      "unit": "can (15 oz)",
+      "item": "chickpeas",
+      "metric": "425 g",
+      "note": "rinsed and drained"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "plain non-fat Greek yogurt",
+      "metric": "240 g"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "feta cheese",
+      "metric": "75 g",
+      "note": "crumbled"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "raw pumpkin seeds",
+      "metric": "64 g",
+      "note": "pepitas"
+    },
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "baby spinach",
+      "metric": "60 g",
+      "note": "packed"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "cherry tomatoes",
+      "metric": "150 g",
+      "note": "halved"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "English cucumber",
+      "metric": "150 g",
+      "note": "diced"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "red onion",
+      "metric": "40 g",
+      "note": "finely diced"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "Kalamata olives",
+      "metric": "40 g",
+      "note": "pitted and sliced"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "extra virgin olive oil",
+      "metric": "30 ml"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "lemon juice",
+      "metric": "30 ml",
+      "note": "freshly squeezed"
+    },
+    {
+      "qty": "2",
+      "unit": "cloves",
+      "item": "garlic",
+      "metric": "6 g",
+      "note": "minced"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "dried oregano",
+      "metric": "1 g"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "salt",
+      "metric": "3 g"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "1 g"
+    }
+  ],
+  "steps": [
+    "In a medium saucepan over high heat, bring dry brown lentils and vegetable broth to a boil, then cover and reduce heat to medium-low for 18 to 20 minutes until lentils are tender and broth is fully absorbed.",
+    "Heat a small dry skillet over medium heat, add pumpkin seeds, and toast while stirring constantly for 3 to 4 minutes until golden brown and fragrant.",
+    "Whisk plain non-fat Greek yogurt, minced garlic, lemon juice, dried oregano, salt, and black pepper in a small bowl at room temperature for 1 minute until smooth and emulsified.",
+    "Assemble bowls by dividing baby spinach, cooked lentils, and drained chickpeas evenly among four containers for 2 minutes until bases are neatly layered.",
+    "Garnish each bowl with tomatoes, cucumber, red onion, olives, toasted pumpkin seeds, feta cheese, olive oil, and prepared Greek yogurt dressing for 2 minutes until brightly dressed and ready to serve."
+  ],
+  "tips": [
+    "Cook lentils in bone broth or low-sodium chicken broth for extra savory flavor and higher protein content.",
+    "Pack the Greek yogurt dressing in a separate small container to keep the fresh vegetables crisp during meal prep storage.",
+    "Swap brown lentils for French green lentils if you prefer a firmer grain texture that retains its shape even longer."
+  ],
+  "storage": "Store assembled bowls (without yogurt dressing) in airtight containers in the refrigerator for up to 4 days. Keep sauce separate for up to 5 days.",
+  "tools": [
+    "medium saucepan",
+    "small dry skillet",
+    "mixing bowl",
+    "chef's knife",
+    "4 meal prep containers"
+  ],
+  "keywords": [
+    "high protein lentil bowl",
+    "mediterranean power bowl",
+    "budget high protein meal prep",
+    "vegetarian high protein lunch",
+    "mediterranean lentil bowl recipe",
+    "high protein meal prep bowls",
+    "healthy lentil bowl recipe",
+    "easy high protein lunch ideas"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Mediterranean Lentil Power Bowl (33g Protein)",
+      "description": "This Mediterranean lentil power bowl packs 33g of protein and takes just 35 minutes to assemble. Loaded with tender lentils, Greek yogurt dressing, chickpeas, and feta cheese. Save it for your next meal prep.",
+      "overlay": "33g Protein Mediterranean Lentil Bowl",
+      "subline": "Ready in 35 Minutes",
+      "alt_text": "A colorful Mediterranean lentil power bowl topped with cherry tomatoes, cucumbers, feta, and Greek yogurt dressing."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Budget Mediterranean Lentil Power Bowl | High Protein Prep",
+      "description": "Make this budget-friendly Mediterranean lentil power bowl for a low cost lunch with 33g protein per serving in 35 minutes. Fresh, crisp, and high in fiber. Save it for your next meal prep.",
+      "overlay": "Cheap High Protein Lentil Bowl",
+      "subline": "Budget Meal Prep Friendly",
+      "alt_text": "Four meal prep glass bowls packed with lentils, chickpeas, fresh Mediterranean vegetables, and crumbled feta."
+    },
+    {
+      "hook_type": "speed",
+      "title": "35-Minute Mediterranean Lentil Power Bowl (High Protein)",
+      "description": "Whip up a fresh Mediterranean lentil power bowl in 35 minutes with 33g of protein per serving. Built with simple pantry staples and a garlic-herb Greek yogurt sauce. Save it for your next meal prep.",
+      "overlay": "35 Minute Lentil Power Bowl",
+      "subline": "Fast 33g Protein Lunch",
+      "alt_text": "Close-up view of a Mediterranean lentil bowl garnished with toasted pumpkin seeds and lemon yogurt sauce."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "Prep Once Mediterranean Lentil Power Bowl (33g Protein)",
+      "description": "Prep once and enjoy a high protein Mediterranean lentil power bowl all week with 33g of protein per serving in 35 minutes total. Simple assembly and big flavor. Save it for your next meal prep.",
+      "overlay": "Prep Once High Protein Bowls",
+      "subline": "33g Protein Per Bowl",
+      "alt_text": "Glass containers arranged on a kitchen counter featuring assembled Mediterranean lentil power bowls."
+    }
+  ],
+  "video_script": {
+    "hook": "This Mediterranean lentil power bowl packs 33 grams of protein.",
+    "steps_short": [
+      "Simmer brown lentils in vegetable broth until tender.",
+      "Toast pumpkin seeds in a dry skillet until fragrant.",
+      "Whisk Greek yogurt with garlic lemon and oregano.",
+      "Assemble bowls with spinach lentils chickpeas and vegetables.",
+      "Top with feta seeds and drizzled yogurt dressing."
+    ],
+    "outro": "Get the full budget high protein recipe on our website."
+  },
+  "photo_queries": [
+    "mediterranean lentil power bowl with feta and tomatoes",
+    "high protein lentil bowl meal prep container",
+    "mediterranean lentil salad with greek yogurt dressing"
+  ],
+  "must_match": [
+    "lentil",
+    "bowl",
+    "mediterranean"
+  ],
+  "board": "Budget High Protein Meals",
+  "slug": "high-protein-mediterranean-lentil-power-bowl",
+  "protein_g": 33,
+  "photos": [
+    {
+      "id": "u-tdMTNQHOhcs",
+      "width": 3360,
+      "height": 5041,
+      "alt": "red cherry tomatoes in white ceramic bowl",
+      "photographer": "Matthew Craggs",
+      "photographer_url": "https://unsplash.com/@mlcraggs?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/red-cherry-tomatoes-in-white-ceramic-bowl-tdMTNQHOhcs?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1627400008832-e743a0c69e30?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjh8fG1lZGl0ZXJyYW5lYW4lMjBsZW50aWwlMjBwb3dlciUyMGJvd2wlMjB3aXRoJTIwZmV0YSUyMGFuZCUyMHRvbWF0b2VzfGVufDF8MXx8fDE3OTcwMTE3OTJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1627400008832-e743a0c69e30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjh8fG1lZGl0ZXJyYW5lYW4lMjBsZW50aWwlMjBwb3dlciUyMGJvd2wlMjB3aXRoJTIwZmV0YSUyMGFuZCUyMHRvbWF0b2VzfGVufDF8MXx8fDE3OTcwMTE3OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/tdMTNQHOhcs/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjh8fG1lZGl0ZXJyYW5lYW4lMjBsZW50aWwlMjBwb3dlciUyMGJvd2wlMjB3aXRoJTIwZmV0YSUyMGFuZCUyMHRvbWF0b2VzfGVufDF8MXx8fDE3OTcwMTE3OTJ8MA",
+      "score": 8
+    },
+    {
+      "id": "u-JrtqmK78kpQ",
+      "width": 4160,
+      "height": 6240,
+      "alt": "a wooden bowl filled with food next to a spoon",
+      "photographer": "Büşra İnce",
+      "photographer_url": "https://unsplash.com/@muverrihhanim?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-wooden-bowl-filled-with-food-next-to-a-spoon-JrtqmK78kpQ?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1678395643860-033d2f359e9d?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fG1lZGl0ZXJyYW5lYW4lMjBsZW50aWwlMjBwb3dlciUyMGJvd2wlMjB3aXRoJTIwZmV0YSUyMGFuZCUyMHRvbWF0b2VzfGVufDF8MXx8fDE3OTcwMTE3OTJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1678395643860-033d2f359e9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fG1lZGl0ZXJyYW5lYW4lMjBsZW50aWwlMjBwb3dlciUyMGJvd2wlMjB3aXRoJTIwZmV0YSUyMGFuZCUyMHRvbWF0b2VzfGVufDF8MXx8fDE3OTcwMTE3OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/JrtqmK78kpQ/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fG1lZGl0ZXJyYW5lYW4lMjBsZW50aWwlMjBwb3dlciUyMGJvd2wlMjB3aXRoJTIwZmV0YSUyMGFuZCUyMHRvbWF0b2VzfGVufDF8MXx8fDE3OTcwMTE3OTJ8MA",
+      "score": 6
+    },
+    {
+      "id": "u-9G72FQabMsk",
+      "width": 2384,
+      "height": 4240,
+      "alt": "a white bowl filled with vegetables on top of a table",
+      "photographer": "Mary Borysova",
+      "photographer_url": "https://unsplash.com/@mary_borysova?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-white-bowl-filled-with-vegetables-on-top-of-a-table-9G72FQabMsk?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1622790176973-2c27952176fe?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fG1lZGl0ZXJyYW5lYW4lMjBsZW50aWwlMjBwb3dlciUyMGJvd2wlMjB3aXRoJTIwZmV0YSUyMGFuZCUyMHRvbWF0b2VzfGVufDF8MXx8fDE3OTcwMTE3OTJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1622790176973-2c27952176fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fG1lZGl0ZXJyYW5lYW4lMjBsZW50aWwlMjBwb3dlciUyMGJvd2wlMjB3aXRoJTIwZmV0YSUyMGFuZCUyMHRvbWF0b2VzfGVufDF8MXx8fDE3OTcwMTE3OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/9G72FQabMsk/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fG1lZGl0ZXJyYW5lYW4lMjBsZW50aWwlMjBwb3dlciUyMGJvd2wlMjB3aXRoJTIwZmV0YSUyMGFuZCUyMHRvbWF0b2VzfGVufDF8MXx8fDE3OTcwMTE3OTJ8MA",
+      "score": 6
+    },
+    {
+      "id": "u-1YHI0xTJfkg",
+      "width": 3000,
+      "height": 5332,
+      "alt": "a bowl of food with a spoon in it",
+      "photographer": "Cosmin Ursea",
+      "photographer_url": "https://unsplash.com/@cosminursea?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-food-with-a-spoon-in-it-1YHI0xTJfkg?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1639389827174-2a4be06dcaae?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fG1lZGl0ZXJyYW5lYW4lMjBsZW50aWwlMjBwb3dlciUyMGJvd2wlMjB3aXRoJTIwZmV0YSUyMGFuZCUyMHRvbWF0b2VzfGVufDF8MXx8fDE3OTcwMTE3OTJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1639389827174-2a4be06dcaae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fG1lZGl0ZXJyYW5lYW4lMjBsZW50aWwlMjBwb3dlciUyMGJvd2wlMjB3aXRoJTIwZmV0YSUyMGFuZCUyMHRvbWF0b2VzfGVufDF8MXx8fDE3OTcwMTE3OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/1YHI0xTJfkg/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fG1lZGl0ZXJyYW5lYW4lMjBsZW50aWwlMjBwb3dlciUyMGJvd2wlMjB3aXRoJTIwZmV0YSUyMGFuZCUyMHRvbWF0b2VzfGVufDF8MXx8fDE3OTcwMTE3OTJ8MA",
+      "score": 6
+    },
+    {
+      "id": "u-UzmWI5LwP70",
+      "width": 4011,
+      "height": 6016,
+      "alt": "vegetable dish on black round bowl",
+      "photographer": "micheile henderson",
+      "photographer_url": "https://unsplash.com/@micheile?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/vegetable-dish-on-black-round-bowl-UzmWI5LwP70?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1616170687881-32188ae1b6d7?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fG1lZGl0ZXJyYW5lYW4lMjBsZW50aWwlMjBwb3dlciUyMGJvd2wlMjB3aXRoJTIwZmV0YSUyMGFuZCUyMHRvbWF0b2VzfGVufDF8MXx8fDE3OTcwMTE3OTJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1616170687881-32188ae1b6d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fG1lZGl0ZXJyYW5lYW4lMjBsZW50aWwlMjBwb3dlciUyMGJvd2wlMjB3aXRoJTIwZmV0YSUyMGFuZCUyMHRvbWF0b2VzfGVufDF8MXx8fDE3OTcwMTE3OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/UzmWI5LwP70/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fG1lZGl0ZXJyYW5lYW4lMjBsZW50aWwlMjBwb3dlciUyMGJvd2wlMjB3aXRoJTIwZmV0YSUyMGFuZCUyMHRvbWF0b2VzfGVufDF8MXx8fDE3OTcwMTE3OTJ8MA",
+      "score": 6
+    },
+    {
+      "id": "u-A0uOVKbxn0Y",
+      "width": 5327,
+      "height": 7986,
+      "alt": "a bowl of food New Lens new Bowl",
+      "photographer": "Filipp Romanovski",
+      "photographer_url": "https://unsplash.com/@filipp_roman_photography?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-food-A0uOVKbxn0Y?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1660744563058-bc47472f9adc?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fG1lZGl0ZXJyYW5lYW4lMjBsZW50aWwlMjBwb3dlciUyMGJvd2wlMjB3aXRoJTIwZmV0YSUyMGFuZCUyMHRvbWF0b2VzfGVufDF8MXx8fDE3OTcwMTE3OTJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1660744563058-bc47472f9adc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fG1lZGl0ZXJyYW5lYW4lMjBsZW50aWwlMjBwb3dlciUyMGJvd2wlMjB3aXRoJTIwZmV0YSUyMGFuZCUyMHRvbWF0b2VzfGVufDF8MXx8fDE3OTcwMTE3OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/A0uOVKbxn0Y/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fG1lZGl0ZXJyYW5lYW4lMjBsZW50aWwlMjBwb3dlciUyMGJvd2wlMjB3aXRoJTIwZmV0YSUyMGFuZCUyMHRvbWF0b2VzfGVufDF8MXx8fDE3OTcwMTE3OTJ8MA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "EatingWell - Greek Lentil Power Bowl",
+            "url": "https://www.eatingwell.com/recipe/277259/greek-lentil-power-bowl/"
+          },
+          {
+            "name": "BBC Good Food - Mediterranean Lentil & Chickpea Bowl",
+            "url": "https://www.bbcgoodfood.com/recipes/mediterranean-lentil-chickpea-bowl"
+          },
+          {
+            "name": "Cookie and Kate - Mediterranean Lentil Salad",
+            "url": "https://cookieandkate.com/mediterranean-lentil-salad-recipe/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [
+      "unusual unit 'can (15 oz)' for 'chickpeas'"
+    ],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-12-11"
+}

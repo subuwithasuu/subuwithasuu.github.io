@@ -1,0 +1,336 @@
+{
+  "title": "One-Skillet Crispy Chicken Thighs with Black Beans and Rice",
+  "description": "Crispy bone-in chicken thighs simmered over seasoned rice and black beans in one pan. A savory, high-protein meal perfect for weeknight dinners and easy meal prep.",
+  "cuisine": "Mexican-Inspired",
+  "category": "Dinner",
+  "servings": 4,
+  "protein_g_per_serving": 38,
+  "prep_minutes": 10,
+  "cook_minutes": 30,
+  "total_minutes": 40,
+  "ingredients": [
+    {
+      "qty": "4",
+      "unit": "large",
+      "item": "bone-in, skin-on chicken thighs",
+      "metric": "680 g",
+      "note": "trimmed of excess fat"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "smoked paprika",
+      "metric": "2 g",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "ground cumin",
+      "metric": "2 g",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "garlic powder",
+      "metric": "3 g",
+      "note": ""
+    },
+    {
+      "qty": "1 1/2",
+      "unit": "tsp",
+      "item": "kosher salt",
+      "metric": "6 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "1 g",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "medium",
+      "item": "yellow onion",
+      "metric": "150 g",
+      "note": "diced"
+    },
+    {
+      "qty": "1",
+      "unit": "medium",
+      "item": "red bell pepper",
+      "metric": "150 g",
+      "note": "diced"
+    },
+    {
+      "qty": "3",
+      "unit": "cloves",
+      "item": "garlic",
+      "metric": "15 g",
+      "note": "minced"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "long-grain white rice",
+      "metric": "185 g",
+      "note": "rinsed until water runs clear"
+    },
+    {
+      "qty": "1",
+      "unit": "can (15 oz)",
+      "item": "black beans",
+      "metric": "425 g",
+      "note": "rinsed and drained"
+    },
+    {
+      "qty": "1 3/4",
+      "unit": "cups",
+      "item": "low-sodium chicken broth",
+      "metric": "420 ml",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "whole",
+      "item": "lime",
+      "metric": "50 g",
+      "note": "juiced"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "fresh cilantro",
+      "metric": "8 g",
+      "note": "chopped"
+    }
+  ],
+  "steps": [
+    "Pat 4 chicken thighs (680 g) thoroughly dry with paper towels. Combine smoked paprika, ground cumin, garlic powder, 1 tsp kosher salt, and black pepper in a small bowl, then season both sides of the chicken evenly.",
+    "Place a cold 12-inch oven-safe heavy skillet over medium heat. Add chicken thighs skin-side down and sear for 8 to 10 minutes without moving, rendering fat until skin turns deep golden brown and crispy. Flip and sear flesh side for 3 minutes, then transfer chicken to a plate.",
+    "Drain all but 1 tablespoon of rendered chicken fat from the skillet. Return heat to medium, add diced yellow onion (150 g) and red bell pepper (150 g), and cook for 4 minutes until vegetables soften. Add minced garlic (15 g) and stir for 1 minute until fragrant.",
+    "Add rinsed long-grain white rice (185 g) to skillet and stir for 1 to 2 minutes until grains are lightly toasted. Stir in remaining 1/2 tsp kosher salt, drained black beans (425 g), and low-sodium chicken broth (420 ml), scraping up any browned bits from bottom. Bring liquid to a boil over high heat.",
+    "Nestle seared chicken thighs skin-side up on top of rice mixture, keeping skin exposed above liquid level. Cover tightly with lid, reduce heat to low, and simmer for 20 minutes until rice is tender and chicken internal temperature reaches 165°F (74°C) on an instant-read thermometer.",
+    "Uncover skillet and place under oven broiler for 2 to 3 minutes to re-crisp chicken skin. Remove from heat and let rest 5 minutes. Drizzle with fresh lime juice and garnish with chopped cilantro before serving."
+  ],
+  "tips": [
+    "Pat chicken skin completely dry before seasoning to get maximum crispness during searing.",
+    "For meal prep, store chicken separately from rice to keep skin crisp, reheating chicken in an air fryer at 375°F (190°C) for 3-4 minutes.",
+    "Swap long-grain white rice for long-grain brown rice if preferred, adding an extra 1/4 cup chicken broth and simmering for 40-45 minutes."
+  ],
+  "storage": "Store leftovers in an airtight container in the refrigerator for up to 4 days.",
+  "tools": [
+    "12-inch heavy skillet with lid",
+    "instant-read meat thermometer",
+    "tongs",
+    "paper towels"
+  ],
+  "keywords": [
+    "one skillet chicken thighs",
+    "crispy chicken thighs and rice",
+    "chicken thighs black beans and rice",
+    "high protein meal prep",
+    "budget high protein dinner",
+    "one pan chicken dinner"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "38g Protein One-Skillet Crispy Chicken Thighs and Rice",
+      "description": "This 38g protein one-skillet chicken thighs with black beans and rice recipe delivers big flavor in 40 minutes. Everything cooks in one pan for fast cleanup. Save it for your next meal prep.",
+      "overlay": "38g Protein One Skillet Meal",
+      "subline": "Ready in 40 Minutes",
+      "alt_text": "Crispy golden chicken thighs resting on seasoned rice and black beans in a cast iron skillet."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Budget High-Protein Chicken Thighs with Black Beans and Rice",
+      "description": "Cook a delicious, high-protein dinner using budget-friendly staples like black beans, rice, and chicken thighs. Yields 38g of protein per serving with minimal cleanup. Save it for your next meal prep.",
+      "overlay": "Budget High Protein Skillet Dinner",
+      "subline": "38g Protein Per Serving",
+      "alt_text": "One skillet dinner featuring crispy chicken thighs, red peppers, black beans, and fluffy rice."
+    },
+    {
+      "hook_type": "speed",
+      "title": "40-Minute One-Skillet Chicken Thighs and Black Bean Rice",
+      "description": "Crispy skin chicken thighs cooked with black beans and seasoned rice in just 40 minutes. Each serving provides 38g of protein with easy pan cleanup. Save it for your next meal prep.",
+      "overlay": "40 Minute Chicken and Rice",
+      "subline": "One Pan High Protein",
+      "alt_text": "A skillet with cooked chicken thighs, black beans, rice, fresh cilantro, and lime wedges."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "Easy High-Protein Meal Prep Chicken Thighs and Rice",
+      "description": "Build high-protein meal prep containers with crispy chicken thighs, black beans, and seasoned rice cooked in one skillet. Provides 38g protein per serving. Save it for your next meal prep.",
+      "overlay": "Prep 4 High Protein Meals",
+      "subline": "38g Protein Easy Skillet",
+      "alt_text": "Meal prep containers packed with crispy chicken thighs over black beans and rice."
+    }
+  ],
+  "video_script": {
+    "hook": "Pack 38 grams of protein into this easy one skillet chicken dinner.",
+    "steps_short": [
+      "Sear seasoned chicken thighs skin side down until golden and crispy.",
+      "Sauté onion, red bell pepper, and garlic in rendered chicken fat.",
+      "Stir in white rice, black beans, and low sodium chicken broth.",
+      "Nestle chicken back on top and simmer covered for twenty minutes.",
+      "Ensure chicken hits 165°F and garnish with lime and cilantro."
+    ],
+    "outro": "Find the full printable recipe on our website."
+  },
+  "photo_queries": [
+    "one skillet crispy chicken thighs black beans rice",
+    "crispy chicken thighs and black bean rice skillet",
+    "chicken thighs and rice pan meal prep"
+  ],
+  "must_match": [
+    "chicken",
+    "rice",
+    "skillet"
+  ],
+  "board": "Budget High Protein Meals",
+  "slug": "one-skillet-crispy-chicken-thighs-with-black-beans-and-rice",
+  "protein_g": 38,
+  "photos": [
+    {
+      "id": "u-EY9ajqIl9c0",
+      "width": 3024,
+      "height": 3544,
+      "alt": "cooked rice with fried chicken",
+      "photographer": "Faris Mohammed",
+      "photographer_url": "https://unsplash.com/@pkmfaris?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/cooked-rice-with-fried-chicken-EY9ajqIl9c0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1577110632782-397c0dea76b4?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8Y2hpY2tlbiUyMHRoaWdocyUyMGFuZCUyMHJpY2UlMjBwYW4lMjBtZWFsJTIwcHJlcHxlbnwxfDF8fHwxNzk3MDExOTY5fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1577110632782-397c0dea76b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8Y2hpY2tlbiUyMHRoaWdocyUyMGFuZCUyMHJpY2UlMjBwYW4lMjBtZWFsJTIwcHJlcHxlbnwxfDF8fHwxNzk3MDExOTY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/EY9ajqIl9c0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8Y2hpY2tlbiUyMHRoaWdocyUyMGFuZCUyMHJpY2UlMjBwYW4lMjBtZWFsJTIwcHJlcHxlbnwxfDF8fHwxNzk3MDExOTY5fDA",
+      "score": 11
+    },
+    {
+      "id": "u-7ZGOtqVZtAk",
+      "width": 4672,
+      "height": 5840,
+      "alt": "Chicken tikka masala with white rice on a black plate",
+      "photographer": "gabbiistudios",
+      "photographer_url": "https://unsplash.com/@gabrielonodegba?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/chicken-tikka-masala-dinner-plate-7ZGOtqVZtAk?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1788462613018-40916ff6415c?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MzB8fGNoaWNrZW4lMjB0aGlnaHMlMjBhbmQlMjByaWNlJTIwcGFuJTIwbWVhbCUyMHByZXB8ZW58MXwxfHx8MTc5NzAxMTk2OXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1788462613018-40916ff6415c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MzB8fGNoaWNrZW4lMjB0aGlnaHMlMjBhbmQlMjByaWNlJTIwcGFuJTIwbWVhbCUyMHByZXB8ZW58MXwxfHx8MTc5NzAxMTk2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/7ZGOtqVZtAk/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MzB8fGNoaWNrZW4lMjB0aGlnaHMlMjBhbmQlMjByaWNlJTIwcGFuJTIwbWVhbCUyMHByZXB8ZW58MXwxfHx8MTc5NzAxMTk2OXww",
+      "score": 11
+    },
+    {
+      "id": "u-TZ7hpDCAux8",
+      "width": 4160,
+      "height": 6240,
+      "alt": "Plates of food with rice are served on a table African food, Rice.",
+      "photographer": "Precious Madubuike",
+      "photographer_url": "https://unsplash.com/@preciousm?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/plates-of-food-with-rice-are-served-on-a-table-TZ7hpDCAux8?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1748724526421-c6f882583683?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8b25lJTIwc2tpbGxldCUyMGNyaXNweSUyMGNoaWNrZW4lMjB0aGlnaHMlMjBibGFjayUyMGJlYW5zJTIwcmljZXxlbnwxfDF8fHwxNzk3MDExOTY4fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1748724526421-c6f882583683?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8b25lJTIwc2tpbGxldCUyMGNyaXNweSUyMGNoaWNrZW4lMjB0aGlnaHMlMjBibGFjayUyMGJlYW5zJTIwcmljZXxlbnwxfDF8fHwxNzk3MDExOTY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/TZ7hpDCAux8/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8b25lJTIwc2tpbGxldCUyMGNyaXNweSUyMGNoaWNrZW4lMjB0aGlnaHMlMjBibGFjayUyMGJlYW5zJTIwcmljZXxlbnwxfDF8fHwxNzk3MDExOTY4fDA",
+      "score": 6
+    },
+    {
+      "id": "u-2dEUgi4pHQ0",
+      "width": 2231,
+      "height": 2789,
+      "alt": "A hearty serving of chili in a cast iron skillet",
+      "photographer": "Oliver Esquivel",
+      "photographer_url": "https://unsplash.com/@olibear?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-hearty-serving-of-chili-in-a-cast-iron-skillet-2dEUgi4pHQ0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1760322327906-397d8c28de1b?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fG9uZSUyMHNraWxsZXQlMjBjcmlzcHklMjBjaGlja2VuJTIwdGhpZ2hzJTIwYmxhY2slMjBiZWFucyUyMHJpY2V8ZW58MXwxfHx8MTc5NzAxMTk2OHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1760322327906-397d8c28de1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fG9uZSUyMHNraWxsZXQlMjBjcmlzcHklMjBjaGlja2VuJTIwdGhpZ2hzJTIwYmxhY2slMjBiZWFucyUyMHJpY2V8ZW58MXwxfHx8MTc5NzAxMTk2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/2dEUgi4pHQ0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fG9uZSUyMHNraWxsZXQlMjBjcmlzcHklMjBjaGlja2VuJTIwdGhpZ2hzJTIwYmxhY2slMjBiZWFucyUyMHJpY2V8ZW58MXwxfHx8MTc5NzAxMTk2OHww",
+      "score": 6
+    },
+    {
+      "id": "u--JVcWBfNasE",
+      "width": 3024,
+      "height": 4032,
+      "alt": "bowl of rice",
+      "photographer": "Alina Chernysheva",
+      "photographer_url": "https://unsplash.com/@achera?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/bowl-of-rice--JVcWBfNasE?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1574215928106-e43f87f6b369?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fG9uZSUyMHNraWxsZXQlMjBjcmlzcHklMjBjaGlja2VuJTIwdGhpZ2hzJTIwYmxhY2slMjBiZWFucyUyMHJpY2V8ZW58MXwxfHx8MTc5NzAxMTk2OHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1574215928106-e43f87f6b369?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fG9uZSUyMHNraWxsZXQlMjBjcmlzcHklMjBjaGlja2VuJTIwdGhpZ2hzJTIwYmxhY2slMjBiZWFucyUyMHJpY2V8ZW58MXwxfHx8MTc5NzAxMTk2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/-JVcWBfNasE/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fG9uZSUyMHNraWxsZXQlMjBjcmlzcHklMjBjaGlja2VuJTIwdGhpZ2hzJTIwYmxhY2slMjBiZWFucyUyMHJpY2V8ZW58MXwxfHx8MTc5NzAxMTk2OHww",
+      "score": 6
+    },
+    {
+      "id": "u-jZ6oDWVDeaM",
+      "width": 2598,
+      "height": 4618,
+      "alt": "a bowl of food Chicken Teriyaki",
+      "photographer": "Muhammad Fawdy",
+      "photographer_url": "https://unsplash.com/@ffawdyy_?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-food-jZ6oDWVDeaM?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1661831236743-76d640ceadfc?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fG9uZSUyMHNraWxsZXQlMjBjcmlzcHklMjBjaGlja2VuJTIwdGhpZ2hzJTIwYmxhY2slMjBiZWFucyUyMHJpY2V8ZW58MXwxfHx8MTc5NzAxMTk2OHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1661831236743-76d640ceadfc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fG9uZSUyMHNraWxsZXQlMjBjcmlzcHklMjBjaGlja2VuJTIwdGhpZ2hzJTIwYmxhY2slMjBiZWFucyUyMHJpY2V8ZW58MXwxfHx8MTc5NzAxMTk2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/jZ6oDWVDeaM/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fG9uZSUyMHNraWxsZXQlMjBjcmlzcHklMjBjaGlja2VuJTIwdGhpZ2hzJTIwYmxhY2slMjBiZWFucyUyMHJpY2V8ZW58MXwxfHx8MTc5NzAxMTk2OHww",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "fix",
+        "issues": [
+          "Starting chicken skin-side down in a cold skillet over medium-high heat can burn the skin before fat renders properly; medium heat is standard for cold-skillet fat rendering.",
+          "Simmering covered on the stovetop traps steam inside the pan, making the seared skin soft and soggy. To preserve skin crispness as titled, the pan should be finished in the oven or broiled briefly after cooking.",
+          "1 tsp kosher salt weighs approximately 3–5 g (depending on brand, Diamond Crystal vs Morton), not 6 g. Furthermore, 1 tsp salt across 680 g chicken, 1 cup rice, black beans, and low-sodium broth leaves the dish under-seasoned; 1 1/2 tsp (6 g Diamond / 7.5 g Morton equivalent) divided between chicken and rice is appropriate."
+        ],
+        "sources": [
+          {
+            "name": "NYT Cooking - One-Pan Chicken and Rice With Black Beans",
+            "url": "https://cooking.nytimes.com/recipes/1020083-one-pan-chicken-and-rice-with-black-beans"
+          },
+          {
+            "name": "RecipeTin Eats - One Pot Spanish Chicken and Rice",
+            "url": "https://www.recipetineats.com/spanish-chicken-and-rice-one-pot/"
+          }
+        ],
+        "grounded": false
+      },
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Crispy Skillet Chicken Thighs",
+            "url": "https://www.seriouseats.com/crispy-skinned-chicken-thighs"
+          },
+          {
+            "name": "RecipeTin Eats - One Pot Mexican Chicken and Rice",
+            "url": "https://www.recipetineats.com/one-pot-mexican-chicken-and-rice/"
+          },
+          {
+            "name": "NYT Cooking - One-Pan Chicken Thighs With Black Beans and Rice",
+            "url": "https://cooking.nytimes.com/recipes/1020275-one-pan-chicken-thighs-with-black-beans-and-rice"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [
+      "unusual unit 'can (15 oz)' for 'black beans'"
+    ],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-12-11"
+}
