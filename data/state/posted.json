@@ -3552,5 +3552,27 @@
     "category": "Breakfast",
     "protein_g": 25,
     "total_minutes": 10
+  },
+  {
+    "pin_id": "2026-12-11-00",
+    "via": "rss",
+    "slot": "2026-12-11#00",
+    "slug": "high-protein-peanut-butter-chocolate-whey-oatmeal",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Meal Prep",
+    "title": "Pantry High-Protein Peanut Butter Chocolate Whey Oatmeal",
+    "description": "Pantry-friendly high-protein peanut butter chocolate whey oatmeal combines oats, peanut butter, and protein powder for 32g of protein. This budget-friendly breakfast takes only 15 minutes to cook. Save it for your next meal prep.",
+    "alt_text": "Overhead shot of oats, cocoa powder, and peanut butter next to a bowl of protein oatmeal.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-peanut-butter-chocolate-whey-oatmeal/?pin=2026-12-11-00",
+    "image": "pins/2026-12-11-00.jpg",
+    "posted_at": "2026-12-11T13:01:48.955060+00:00",
+    "hook_type": "budget",
+    "overlay": "Pantry Staples High-Protein Breakfast",
+    "layout": "band",
+    "palette": 1,
+    "category": "Breakfast",
+    "protein_g": 32,
+    "total_minutes": 15
   }
 ]
