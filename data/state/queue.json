@@ -2839,6 +2839,111 @@
         "palette": 3
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-14#00",
+      "due": "2026-12-14T12:44:18+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "savory-cottage-cheese-bowl-with-soft-boiled-eggs",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-14#01",
+      "due": "2026-12-14T13:40:33+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "one-skillet-honey-soy-chicken-thighs-with-steamed-edamame",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "single",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-14#02",
+      "due": "2026-12-14T17:01:22+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "10-minute-cottage-cheese-scrambled-eggs",
+        "board": "High Protein Breakfast",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "contrarian",
+        "layout": "band",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-14#03",
+      "due": "2026-12-14T22:24:10+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-cajun-chicken-and-quinoa-meal-prep-containers",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "teacher",
+        "layout": "split",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-14#04",
+      "due": "2026-12-14T23:27:00+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "air-fryer-buffalo-chicken-breast-tenders-with-greek-yogurt-ranch",
+        "board": "High Protein Chicken Recipes",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "contrarian",
+        "layout": "single",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-14#05",
+      "due": "2026-12-15T00:23:51+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "post-workout-chocolate-protein-cream-of-rice-bowl",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-14#06",
+      "due": "2026-12-15T01:30:28+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-smoky-tempeh-and-egg-breakfast-wrap",
+        "board": "High Protein Vegetarian",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "contrarian",
+        "layout": "band",
+        "palette": 2
+      },
+      "attempts": 0
     }
   ]
 }
