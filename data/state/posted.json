@@ -3530,5 +3530,27 @@
     "category": "Dinner",
     "protein_g": 32,
     "total_minutes": 45
+  },
+  {
+    "pin_id": "2026-12-10-05",
+    "via": "rss",
+    "slot": "2026-12-10#05",
+    "slug": "high-protein-peanut-butter-banana-overnight-oats-30g-protein",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Breakfast",
+    "title": "Skip the Shake: High-Protein Peanut Butter Banana Oats",
+    "description": "Skip the boring protein shake and eat high-protein peanut butter banana overnight oats with 25g protein and 10-minute prep. Real food ingredients create a thick, satisfying breakfast. Save it for your next meal prep.",
+    "alt_text": "A spoon scooping creamy overnight oats with peanut butter and banana from a glass jar.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-peanut-butter-banana-overnight-oats-30g-protein/?pin=2026-12-10-05",
+    "image": "pins/2026-12-10-05.jpg",
+    "posted_at": "2026-12-11T01:41:52.290271+00:00",
+    "hook_type": "contrarian",
+    "overlay": "Skip the Shake: 25g Protein Oats",
+    "layout": "split",
+    "palette": 2,
+    "category": "Breakfast",
+    "protein_g": 25,
+    "total_minutes": 10
   }
 ]
