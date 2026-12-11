@@ -1,6 +1,14 @@
 {
-  "checked": "2026-12-11T12:01:41.735852+00:00",
+  "checked": "2026-12-11T15:42:01.661000+00:00",
   "where": "github",
-  "ok": true,
-  "issues": []
+  "ok": false,
+  "issues": [
+    {
+      "id": "views-drop",
+      "who": "auto",
+      "title": "Pinterest views fell by half: 57 this week vs 118 the week before",
+      "detail": "daily: 11-27=0, 11-28=0, 11-29=35, 11-30=0, 12-01=0, 12-02=0, 12-03=83, 12-04=0, 12-05=5, 12-06=6, 12-07=6, 12-08=4, 12-09=9, 12-10=27",
+      "fix": "Claude: find out why (pins still importing? a format or board that stopped? a policy/spam flag?) and fix"
+    }
+  ]
 }
