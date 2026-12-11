@@ -3508,5 +3508,27 @@
     "category": "Snack",
     "protein_g": 12,
     "total_minutes": 10
+  },
+  {
+    "pin_id": "2026-12-10-04",
+    "via": "rss",
+    "slot": "2026-12-10#04",
+    "slug": "sheet-pan-chicken-thighs-with-roasted-sweet-potatoes",
+    "kind": "image",
+    "variant": 1,
+    "board": "Budget High Protein Meals",
+    "title": "Budget Sheet Pan Chicken Thighs with Sweet Potatoes",
+    "description": "Sheet pan chicken thighs with roasted sweet potatoes make high-protein cooking affordable and straightforward. Roast chicken thighs and sweet potatoes together for 32g of protein per portion with fast cleanup. Save it for your next meal prep.",
+    "alt_text": "Single sheet pan meal featuring seasoned chicken thighs and roasted sweet potato cubes",
+    "link": "https://easyproteinkitchen.online/recipes/sheet-pan-chicken-thighs-with-roasted-sweet-potatoes/?pin=2026-12-10-04",
+    "image": "pins/2026-12-10-04.jpg",
+    "posted_at": "2026-12-11T00:42:11.436827+00:00",
+    "hook_type": "budget",
+    "overlay": "Cheap High-Protein Sheet Pan",
+    "layout": "split",
+    "palette": 1,
+    "category": "Dinner",
+    "protein_g": 32,
+    "total_minutes": 45
   }
 ]
