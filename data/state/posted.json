@@ -3594,5 +3594,27 @@
     "layout": "roundup",
     "palette": 16,
     "protein_g": 20
+  },
+  {
+    "pin_id": "2026-12-11-02",
+    "via": "rss",
+    "slot": "2026-12-11#02",
+    "slug": "smashed-edamame-and-white-bean-toast-with-feta",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Vegetarian",
+    "title": "High Protein Edamame Toast (Ditch Avocado Toast)",
+    "description": "Trade low-protein avocado toast for this high-protein smashed edamame and white bean alternative. Packed with 27g of plant protein and rich feta cheese. Save it for your next post-workout meal.",
+    "alt_text": "Close-up of vibrant green smashed edamame toast topped with red pepper flakes and feta cheese.",
+    "link": "https://easyproteinkitchen.online/recipes/smashed-edamame-and-white-bean-toast-with-feta/?pin=2026-12-11-02",
+    "image": "pins/2026-12-11-02.jpg",
+    "posted_at": "2026-12-11T18:11:33.334819+00:00",
+    "hook_type": "contrarian",
+    "overlay": "Ditch Avocado Toast for 25g Protein",
+    "layout": "band",
+    "palette": 4,
+    "category": "Lunch",
+    "protein_g": 25,
+    "total_minutes": 15
   }
 ]
