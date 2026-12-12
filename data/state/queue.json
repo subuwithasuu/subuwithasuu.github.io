@@ -2960,6 +2960,111 @@
         "palette": 2
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-15#00",
+      "due": "2026-12-15T12:20:28+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "blackened-salmon-with-quinoa-and-roasted-asparagus-high-protein-dinner",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "split",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-15#01",
+      "due": "2026-12-15T13:49:52+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-honey-roasted-peanut-butter-protein-balls",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "budget",
+        "layout": "split",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-15#02",
+      "due": "2026-12-15T16:55:45+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-huevos-rancheros-breakfast-skillet",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-15#03",
+      "due": "2026-12-15T22:17:37+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-greek-yogurt-chicken-salad-meal-prep-containers",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "contrarian",
+        "layout": "single",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-15#04",
+      "due": "2026-12-15T23:37:35+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-egg-and-black-bean-breakfast-burrito",
+        "board": "High Protein Breakfast",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "teacher",
+        "layout": "split",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-15#05",
+      "due": "2026-12-16T00:54:25+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "air-fryer-parmesan-crusted-chicken-breasts",
+        "board": "High Protein Chicken Recipes",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "teacher",
+        "layout": "single",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-15#06",
+      "due": "2026-12-16T01:36:39+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-cottage-cheese-buffalo-chicken-dip",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 0
+      },
+      "attempts": 0
     }
   ]
 }
