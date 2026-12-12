@@ -3680,5 +3680,27 @@
     "category": "Dinner",
     "protein_g": 35,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-11-05",
+    "via": "rss",
+    "slot": "2026-12-11#05",
+    "slug": "no-bake-peanut-butter-oatmeal-protein-balls",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Snacks",
+    "title": "No-Bake Peanut Butter Protein Balls (Skip the Store Bars)",
+    "description": "Skip packaged protein bars and make these peanut butter oatmeal protein balls instead. Takes 15 minutes with real oats, peanut butter, and 18g protein per serving. Save it for your next meal prep.",
+    "alt_text": "Hand picking up a peanut butter oatmeal protein ball from a plate.",
+    "link": "https://easyproteinkitchen.online/recipes/no-bake-peanut-butter-oatmeal-protein-balls/?pin=2026-12-11-05",
+    "image": "pins/2026-12-11-05.jpg",
+    "posted_at": "2026-12-12T02:00:55.653287+00:00",
+    "hook_type": "contrarian",
+    "overlay": "Skip Bars: 18g Protein Oat Bites",
+    "layout": "single",
+    "palette": 1,
+    "category": "Snack",
+    "protein_g": 18,
+    "total_minutes": 15
   }
 ]
