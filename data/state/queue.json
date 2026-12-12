@@ -2668,7 +2668,7 @@
     {
       "slot": "2026-12-12#02",
       "due": "2026-12-12T16:53:38+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "meal-prep-turkey-sausage-and-spinach-egg-muffins",
         "board": "High Protein Meal Prep",
@@ -2678,7 +2678,10 @@
         "layout": "split",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-12-02",
+      "posted_at": "2026-12-12T17:21:16.127148+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-12#03",

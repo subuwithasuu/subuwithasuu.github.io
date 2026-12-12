@@ -3744,5 +3744,27 @@
     "layout": "roundup",
     "palette": 18,
     "protein_g": 35
+  },
+  {
+    "pin_id": "2026-12-12-02",
+    "via": "rss",
+    "slot": "2026-12-12#02",
+    "slug": "meal-prep-turkey-sausage-and-spinach-egg-muffins",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Meal Prep",
+    "title": "Fluffy Turkey Sausage Egg Muffins Recipe",
+    "description": "Learn the simple whisking secret for fluffy egg muffins packed with turkey sausage, spinach, and 31g of protein per serving. Ready in 40 minutes. Save it for your next meal prep.",
+    "alt_text": "Close-up of a warm turkey sausage and spinach egg muffin cut open showing creamy interior.",
+    "link": "https://easyproteinkitchen.online/recipes/meal-prep-turkey-sausage-and-spinach-egg-muffins/?pin=2026-12-12-02",
+    "image": "pins/2026-12-12-02.jpg",
+    "posted_at": "2026-12-12T17:21:16.127148+00:00",
+    "hook_type": "teacher",
+    "overlay": "The Secret to Fluffy Egg Muffins",
+    "layout": "split",
+    "palette": 2,
+    "category": "Breakfast",
+    "protein_g": 31,
+    "total_minutes": 40
   }
 ]
