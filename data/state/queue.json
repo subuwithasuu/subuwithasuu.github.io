@@ -2686,7 +2686,7 @@
     {
       "slot": "2026-12-12#03",
       "due": "2026-12-12T18:01:21+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-chicken-and-broccoli-stir-fry-with-brown-rice",
         "board": "High Protein Chicken Recipes",
@@ -2696,7 +2696,10 @@
         "layout": "single",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-12-03",
+      "posted_at": "2026-12-12T18:21:09.836298+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-12#04",

@@ -3766,5 +3766,27 @@
     "category": "Breakfast",
     "protein_g": 31,
     "total_minutes": 40
+  },
+  {
+    "pin_id": "2026-12-12-03",
+    "via": "rss",
+    "slot": "2026-12-12#03",
+    "slug": "high-protein-chicken-and-broccoli-stir-fry-with-brown-rice",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Chicken Recipes",
+    "title": "How to Make High-Protein Chicken and Broccoli Stir-Fry",
+    "description": "Learn how to make a high-protein chicken and broccoli stir-fry over brown rice that hits 35g of protein in 35 minutes. Simple cooking techniques keep the chicken juicy and the broccoli crisp. Save it for your next meal prep.",
+    "alt_text": "A wooden spoon scooping up chicken breast and broccoli from a skillet.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-chicken-and-broccoli-stir-fry-with-brown-rice/?pin=2026-12-12-03",
+    "image": "pins/2026-12-12-03.jpg",
+    "posted_at": "2026-12-12T18:21:09.836298+00:00",
+    "hook_type": "teacher",
+    "overlay": "Juicy Chicken Stir-Fry Trick",
+    "layout": "single",
+    "palette": 2,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 35
   }
 ]
