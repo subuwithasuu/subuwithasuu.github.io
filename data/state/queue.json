@@ -2580,7 +2580,7 @@
     {
       "slot": "2026-12-11#03",
       "due": "2026-12-11T23:05:13+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "pan-seared-salmon-with-lemon-herb-quinoa",
         "board": "High Protein Dinners",
@@ -2590,12 +2590,15 @@
         "layout": "single",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-11-03",
+      "posted_at": "2026-12-12T00:03:38.442772+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-11#04",
       "due": "2026-12-11T23:55:56+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "garlic-butter-shrimp-and-zucchini-noodles",
         "board": "30 Minute High Protein Meals",
@@ -2605,7 +2608,10 @@
         "layout": "split",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-11-04",
+      "posted_at": "2026-12-12T00:03:38.689054+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-11#05",
