@@ -3830,5 +3830,27 @@
     "category": "Dinner",
     "protein_g": 24,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-12-05",
+    "via": "rss",
+    "slot": "2026-12-12#05",
+    "slug": "high-protein-mongolian-ground-beef-rice-bowls",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Dinners",
+    "title": "How to Make High-Protein Mongolian Ground Beef Rice Bowls",
+    "description": "High-Protein Mongolian Ground Beef Rice Bowls combine lean beef and a quick cornstarch-thickened glaze for 32 grams of protein in 25 minutes. Master this easy skillet technique for fast weeknight cooking. Save it for your next meal prep.",
+    "alt_text": "A wooden spoon scooping savory Mongolian ground beef from a skillet onto a bed of white rice.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-mongolian-ground-beef-rice-bowls/?pin=2026-12-12-05",
+    "image": "pins/2026-12-12-05.jpg",
+    "posted_at": "2026-12-13T00:00:54.628334+00:00",
+    "hook_type": "teacher",
+    "overlay": "The Secret to Sticky Mongolian Beef",
+    "layout": "band",
+    "palette": 0,
+    "category": "Dinner",
+    "protein_g": 32,
+    "total_minutes": 25
   }
 ]
