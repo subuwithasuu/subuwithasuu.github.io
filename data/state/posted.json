@@ -3938,5 +3938,27 @@
     "layout": "roundup",
     "palette": 20,
     "protein_g": 35
+  },
+  {
+    "pin_id": "2026-12-13-01",
+    "via": "rss",
+    "slot": "2026-12-13#01",
+    "slug": "high-protein-cottage-cheese-pancakes",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Breakfast",
+    "title": "High Protein Pancakes Made Without Protein Powder",
+    "description": "Skip the dry powder and make high-protein cottage cheese pancakes using whole food ingredients. Rich in protein, ready in 20 minutes, and naturally delicious. Save it for your next meal prep.",
+    "alt_text": "Close up of fluffy oat and cottage cheese pancakes cooked to golden perfection",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-cottage-cheese-pancakes/?pin=2026-12-13-01",
+    "image": "pins/2026-12-13-01.jpg",
+    "posted_at": "2026-12-13T15:04:35.814626+00:00",
+    "hook_type": "contrarian",
+    "overlay": "High Protein Pancakes No Protein Powder",
+    "layout": "split",
+    "palette": 3,
+    "category": "Breakfast",
+    "protein_g": 27,
+    "total_minutes": 20
   }
 ]
