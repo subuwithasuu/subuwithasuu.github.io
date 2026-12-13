@@ -4002,5 +4002,25 @@
     "category": "Lunch",
     "protein_g": 35,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "roundup-20261213-19",
+    "via": "rss",
+    "slot": "roundup-20261213-19",
+    "slug": "c/high-protein-breakfast",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Breakfast",
+    "title": "6 High Protein Breakfast Ideas (20g+ Protein Each)",
+    "description": "6 easy high protein breakfast ideas with 20g+ protein per serving: Vanilla Berry Greek Yogurt Protein Bowl, Savory Cottage Cheese and Avocado Toast, Peanut Butter Banana Overnight Oats, Cottage Cheese Scrambled Eggs, Cottage Cheese Pancakes, Egg White and Turkey Bacon Breakfast Burrito. Real recipes with exact amounts and protein per serving. Save this pin for your next meal plan.",
+    "alt_text": "Collage of 6 high-protein dishes: Vanilla Berry Greek Yogurt Protein Bowl, Savory Cottage Cheese and Avocado Toast, Peanut Butter Banana Overnight Oats, Cottage Cheese Scrambled Eggs, Cottage Cheese Pancakes, Egg White and Turkey Bacon Breakfast Burrito",
+    "link": "https://easyproteinkitchen.online/c/high-protein-breakfast/?pin=roundup-20261213-19",
+    "image": "pins/roundup-20261213-19.jpg",
+    "posted_at": "2026-12-13T19:00:23.174836+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "High Protein Breakfast Ideas",
+    "layout": "roundup",
+    "palette": 22,
+    "protein_g": 20
   }
 ]
