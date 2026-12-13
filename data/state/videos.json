@@ -940,5 +940,44 @@
     "file": "v-sheet-pan-chicken-thighs-with-roasted-sweet-potatoes.mp4",
     "status": "ready",
     "created": "2026-12-13T13:32:44.882002+00:00"
+  },
+  {
+    "id": "v-high-protein-spinach-and-feta-cottage-cheese-frittata",
+    "slug": "high-protein-spinach-and-feta-cottage-cheese-frittata",
+    "board": "High Protein Vegetarian",
+    "variant": 3,
+    "title": "Macro-Friendly Spinach and Feta Frittata for Meal Prep",
+    "description": "Prep this high-protein spinach and feta cottage cheese frittata to enjoy 21g of protein all week long. Ready in just 25 minutes using wholesome vegetarian ingredients for a filling breakfast. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-spinach-and-feta-cottage-cheese-frittata/?pin=v-high-protein-spinach-and-feta-cottage-cheese-frittata",
+    "keywords": "high protein breakfast vegetarian, cottage cheese frittata recipe, spinach and feta frittata, high protein egg recipes, healthy meal prep breakfast, easy vegetarian high protein dinner, keto cottage cheese breakfast",
+    "file": "v-high-protein-spinach-and-feta-cottage-cheese-frittata.mp4",
+    "status": "ready",
+    "created": "2026-12-13T16:53:46.950535+00:00"
+  },
+  {
+    "id": "v-pan-seared-tuna-steaks-with-sesame-garlic-edamame-and-jasmin",
+    "slug": "pan-seared-tuna-steaks-with-sesame-garlic-edamame-and-jasmine-rice",
+    "board": "High Protein Dinners",
+    "variant": 0,
+    "title": "High Protein Pan-Seared Tuna Steaks with Edamame & Rice | 42g Protein",
+    "description": "Hit your macro goals with these 42g protein pan-seared tuna steaks served with sesame garlic edamame and jasmine rice. Ready in just 25 minutes for an easy weeknight meal. Save it for your next high protein dinner.",
+    "link": "https://easyproteinkitchen.online/recipes/pan-seared-tuna-steaks-with-sesame-garlic-edamame-and-jasmine-rice/?pin=v-pan-seared-tuna-steaks-with-sesame-garlic-edamame-and-jasmin",
+    "keywords": "high protein dinner, pan seared tuna steaks, edamame rice bowl, ahi tuna recipe, healthy seafood dinner, gym meal ideas, protein packed dinner",
+    "file": "v-pan-seared-tuna-steaks-with-sesame-garlic-edamame-and-jasmin.mp4",
+    "status": "ready",
+    "created": "2026-12-13T16:54:51.958011+00:00"
+  },
+  {
+    "id": "v-high-protein-sweet-chili-shrimp-and-edamame-stir-fry",
+    "slug": "high-protein-sweet-chili-shrimp-and-edamame-stir-fry",
+    "board": "30 Minute High Protein Meals",
+    "variant": 1,
+    "title": "25-Minute High-Protein Sweet Chili Shrimp Stir-Fry",
+    "description": "Whip up a 25-minute high protein meal featuring sweet chili shrimp and edamame packed with 38g of protein per serving. This simple skillet dinner is quick, flavorful, and macro-friendly. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-sweet-chili-shrimp-and-edamame-stir-fry/?pin=v-high-protein-sweet-chili-shrimp-and-edamame-stir-fry",
+    "keywords": "high protein shrimp recipes, sweet chili shrimp stir fry, edamame stir fry high protein, 30 minute high protein meals, healthy shrimp and broccoli dinner, quick macro friendly dinner, high protein meal prep ideas",
+    "file": "v-high-protein-sweet-chili-shrimp-and-edamame-stir-fry.mp4",
+    "status": "ready",
+    "created": "2026-12-13T16:56:00.829846+00:00"
   }
 ]
