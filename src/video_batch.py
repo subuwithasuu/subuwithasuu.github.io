@@ -32,7 +32,10 @@ OUT = BUILD / "videos_out"
 
 
 def pick(cfg: dict, pool: list[dict], n: int) -> list[dict]:
-    done = {v["slug"] for v in pool}
+    # a recipe can get a new video (new look + music) 4 weeks after its last one
+    recent = now_utc() - timedelta(days=28)
+    done = {v["slug"] for v in pool if v["status"] != "failed"
+            and datetime.fromisoformat(v.get("created") or v.get("uploaded_at") or now_utc().isoformat()) > recent}
     recipes = [r for r in load_recipes() if r.get("video_script") and r.get("photos")
                and r["slug"] not in done]
     recipes.sort(key=lambda r: r.get("created", ""), reverse=True)
@@ -73,11 +76,12 @@ def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     made = 0
     for r in pick(cfg, pool, need):
-        vid = f"v-{r['slug'][:60]}"
+        k = sum(v["slug"] == r["slug"] for v in pool if v["status"] != "failed")
+        vid = f"v-{r['slug'][:60]}" + (f"-{k + 1}" if k else "")
         variant = len([v for v in pool if v["board"] == r["board"]]) % len(r["pin_variants"])
         pv = r["pin_variants"][variant]
         try:
-            src = make_video.render_for_recipe(cfg, r)
+            src = make_video.render_for_recipe(cfg, r, seed=vid, variant=variant)
         except Exception as e:                     # bad photo, voice hiccup: skip this recipe
             log(f"ERROR {r['slug']}: {e}")
             pool.append({"id": vid, "slug": r["slug"], "board": r["board"], "status": "failed",
