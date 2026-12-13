@@ -80,7 +80,7 @@ KEYWORDS = [
     ("Easy High Protein Meals", ["High Protein Dinners", "30 Minute High Protein Meals",
                                  "Budget High Protein Meals"]),
 ]
-SLOT_HOURS = [14, 21]          # UTC: US morning + US afternoon
+SLOT_HOURS = [13, 16, 19, 22]  # UTC: 4 a day across the US day (was 2)
 
 
 def short_name(title: str) -> str:

@@ -80,7 +80,7 @@ schedule:
   timezone: "America/New_York"       # US audience
   start_date: null                    # null = the day of the first real post run
   ramp_days: 24                       # phase 1: build the boards
-  ramp_pins_per_day: [6, 8]   # + 2 roundup pins/day (roundups.py); 10-12 repeated recipes too often
+  ramp_pins_per_day: [10, 12]  # + 4 roundups/day (roundups.py). Raised 2026-12-13 for reach; was [6, 8]
   steady_pins_per_day: 4              # phase 2: 3-5/day
   total_days: 150                     # ~5 months
   windows: ["07:00-09:30", "11:30-13:30", "17:00-21:30"]
@@ -124,8 +124,8 @@ video:
   max_steps_shown: 6
 
 video_batch:                          # weekly video pins via Pinterest's bulk .csv upload
-  per_week: 14                        # 2 video pins a day
-  post_times_utc: ["01:00", "19:00"]  # evening + afternoon in the US
+  per_week: 28                        # 4 video pins a day (was 14, raised 2026-12-13)
+  post_times_utc: ["01:00", "13:00", "19:00", "23:00"]  # US night, morning, afternoon, evening
   keep_days: 21                       # delete hosted files this long after upload
   upload_every_days: 6                # Mac uploader waits at least this long between uploads
 
