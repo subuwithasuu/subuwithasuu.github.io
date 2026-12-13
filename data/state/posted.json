@@ -3852,5 +3852,27 @@
     "category": "Dinner",
     "protein_g": 32,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-12-06",
+    "via": "rss",
+    "slot": "2026-12-12#06",
+    "slug": "high-protein-creamy-tuscan-chicken-skillet",
+    "kind": "image",
+    "variant": 3,
+    "board": "30 Minute High Protein Meals",
+    "title": "How to Make High-Protein Creamy Tuscan Chicken Skillet",
+    "description": "Learn the secret to a velvety yogurt-based sauce in this high-protein creamy Tuscan chicken skillet with 35g protein and 25 minutes total time. Juicy seared chicken meets vibrant Italian flavors. Save it for your next meal prep.",
+    "alt_text": "Sliced high-protein Tuscan chicken breast in a skillet with a creamy parmesan and sun-dried tomato sauce.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-creamy-tuscan-chicken-skillet/?pin=2026-12-12-06",
+    "image": "pins/2026-12-12-06.jpg",
+    "posted_at": "2026-12-13T01:00:44.051369+00:00",
+    "hook_type": "teacher",
+    "overlay": "The Secret to Creamy Tuscan Chicken",
+    "layout": "band",
+    "palette": 3,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 25
   }
 ]
