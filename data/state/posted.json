@@ -3874,5 +3874,27 @@
     "category": "Dinner",
     "protein_g": 35,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-12-07",
+    "via": "rss",
+    "slot": "2026-12-12#07",
+    "slug": "high-protein-savory-cottage-cheese-and-herb-dip-with-vegetable-crudite",
+    "kind": "image",
+    "variant": 1,
+    "board": "High Protein Snacks",
+    "title": "10-Minute High-Protein Savory Cottage Cheese and Herb Dip",
+    "description": "Make this 10-minute high-protein savory cottage cheese and herb dip with vegetable crudites when you need a fast snack. Fresh herbs, garlic, and whipped cottage cheese create a flavorful dip for crunchy vegetables. Save it for your next meal prep.",
+    "alt_text": "Overhead view of a creamy herb cottage cheese dip in a white bowl with colorful raw vegetable sticks arranged around it.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-savory-cottage-cheese-and-herb-dip-with-vegetable-crudite/?pin=2026-12-12-07",
+    "image": "pins/2026-12-12-07.jpg",
+    "posted_at": "2026-12-13T03:01:10.947060+00:00",
+    "hook_type": "speed",
+    "overlay": "Ready in 10 Minutes Flat",
+    "layout": "band",
+    "palette": 2,
+    "category": "Snack",
+    "protein_g": 12,
+    "total_minutes": 10
   }
 ]
