@@ -2812,7 +2812,7 @@
     {
       "slot": "2026-12-13#02",
       "due": "2026-12-13T17:18:18+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "greek-lemon-herb-chicken-and-quinoa-meal-prep-bowls",
         "board": "High Protein Meal Prep",
@@ -2822,7 +2822,10 @@
         "layout": "single",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-13-02",
+      "posted_at": "2026-12-13T18:04:33.078138+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-13#03",
