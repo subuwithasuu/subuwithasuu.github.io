@@ -6426,5 +6426,510 @@
       ]
     },
     "date": "2026-12-11"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Broccoli Cheddar Soup",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 32g, ingredients give ~19g",
+        "only ~19g protein per serving (board needs 25g+)"
+      ]
+    },
+    "date": "2026-12-13"
+  },
+  {
+    "title": "High-Protein Shredded Chicken Taco Bowls",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Chicken breasts (1 1/2 lbs) in only 1 cup of broth simmered for 12 minutes after a quick sear may not fully cook through if thick, and chicken breasts sliced or whole usually require 15-20 minutes of simmering or lower heat poaching to shred easily.",
+            "The remaining half of the taco seasoning was not utilized in the steps (only half was sprinkled on the chicken during searing, leaving the rest unaddressed)."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Easy Skillet Shredded Chicken Tacos",
+              "url": "https://www.seriouseats.com/"
+            },
+            {
+              "name": "BBC Good Food - Mexican Chicken Bowls",
+              "url": "https://www.bbcgoodfood.com/"
+            },
+            {
+              "name": "RecipeTin Eats - Mexican Chicken Burrito Bowls",
+              "url": "https://www.recipetineats.com/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Chicken breasts cooked whole in only 1 cup of liquid for 15-18 minutes at a gentle simmer may not be fully tender enough to easily shred without being cut or pounded thinner first. Standard skillet shredding chicken recipes either cut the chicken into smaller cutlets or increase simmer time/liquid volume to ensure it reaches fork-tender shreddable consistency at 165°F (74°C).",
+            "Prep minutes (10 mins) and cook minutes (18 mins) for simultaneous rice cooking, chicken searing and simmering, bean/corn warming, and multi-component assembly is slightly underestimated, though manageable."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Easy Skillet Shredded Chicken Tacos",
+              "url": "https://www.seriouseats.com/"
+            },
+            {
+              "name": "BBC Good Food - Mexican Chicken Bowls",
+              "url": "https://www.bbcgoodfood.com/"
+            },
+            {
+              "name": "RecipeTin Eats - Mexican Shredded Chicken",
+              "url": "https://www.recipetineats.com/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Spiced Lentil and Tofu Meal Prep Boxes",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 32g, ingredients give ~26g"
+      ]
+    },
+    "date": "2026-12-13"
+  },
+  {
+    "title": "High-Protein Greek Yogurt Chicken Noodle Soup",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Salt is extremely low for 6 cups of broth, 4 oz of noodles, 1 lb of chicken, and vegetables (only 1/2 tsp for the entire batch). Standard recipes use about 1 to 1.5 tsp of salt for this volume of soup.",
+            "Simmering raw bite-sized chicken breasts and dry egg noodles together for only 6 minutes may be insufficient to fully cook the chicken safely and tenderize the noodles depending on the noodle thickness, and cutting raw chicken into small pieces directly risks cross-contamination if not handled carefully. Standard practice is to simmer chicken until thoroughly cooked (165°F/74°C) or poach/shred it separately, or ensure clear simmer timing."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Easy Chicken Noodle Soup",
+              "url": "https://www.seriouseats.com/easy-chicken-noodle-soup-recipe"
+            },
+            {
+              "name": "BBC Good Food - Greek lemon chicken & orzo soup",
+              "url": "https://www.bbcgoodfood.com/recipes/greek-lemon-chicken-orzo-soup"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Adding raw bite-sized chicken pieces directly into boiling/simmering soup broth with noodles causes the chicken to overcook and toughen during the 12-14 minutes total simmer time, and risks boiling the soup over.",
+            "Nonfat Greek yogurt added directly to hot soup without stabilization can easily curdle. While tempering helps, nonfat yogurt lacks the fat content to withstand direct heat well; it is safer to whisk it in off the heat or use whole/low-fat yogurt, or instruct to ensure the heat is completely off."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Easy Chicken Noodle Soup",
+              "url": "https://www.seriouseats.com/easy-chicken-noodle-soup-recipe"
+            },
+            {
+              "name": "BBC Good Food - Classic chicken soup",
+              "url": "https://www.bbcgoodfood.com/recipes/classic-chicken-soup"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Crockpot Cottage Cheese Chili",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "rules": [
+        "poultry recipe must state internal temp 165°F (74°C)"
+      ]
+    },
+    "date": "2026-12-13"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Broccoli Cheddar Soup",
+    "board": "High Protein Dinners",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cottage cheese can curdle or separate if added directly to a hot pot off the heat without tempering or careful temperature management, and blended cold cottage cheese will drop the overall soup temperature significantly, preventing the remaining cheddar from melting properly.",
+            "Adding all the chicken broth at once with only 2 tablespoons of flour yields a very thin base for 4 cups of broccoli and dairy, requiring either a higher flour-to-liquid ratio or reduction time."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Creamy Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/creamy-broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "Allrecipes - Homemade Broccoli Cheddar Soup",
+              "url": "https://www.allrecipes.com/recipe/13123/cheese-and-broccoli-soup/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cottage cheese can curdle if added directly or overheated in a simmering broth, even with tempering; it is much safer and results in a smoother texture when blended directly into the liquid base or stirred in off the heat.",
+            "Broccoli cook time of 6 minutes may leave florets slightly undercooked if added in large chunks, and simmering needs to ensure the broccoli is fully tender before adding cheeses."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Creamy Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/creamy-broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "BBC Good Food - Broccoli and cheese soup",
+              "url": "https://www.bbcgoodfood.com/recipes/broccoli-cheese-soup"
+            },
+            {
+              "name": "RecipeTin Eats - Broccoli Cheese Soup",
+              "url": "https://www.recipetineats.com/broccoli-cheese-soup/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-13"
+  },
+  {
+    "title": "High-Protein Shredded Chicken Taco Bowls",
+    "board": "High Protein Dinners",
+    "reason": {
+      "rules": [
+        "variant 0: claims 25 Minutes but recipe takes 28 min",
+        "variant 2: claims 25-Minute but recipe takes 28 min",
+        "variant 2: claims 25-Minute but recipe takes 28 min",
+        "variant 2: number 25 in pin text is not a fact of this recipe",
+        "variant 2: number 25 in pin text is not a fact of this recipe"
+      ]
+    },
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Lean Steak and Sweet Potato January Reset Meal Prep Bowls",
+    "board": "High Protein Dinners",
+    "reason": {
+      "rules": [
+        "variant 0: claims 25 Minutes but recipe takes 35 min",
+        "variant 2: claims 25-Minute but recipe takes 35 min",
+        "variant 2: claims 25-Minute but recipe takes 35 min"
+      ]
+    },
+    "date": "2026-12-13"
+  },
+  {
+    "title": "High-Protein Red Lentil Pasta Bolognese with Lean Ground Beef",
+    "board": "High Protein Dinners",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Red lentil pasta cooks significantly faster than traditional wheat pasta (usually 5-7 minutes, and overcooks and disintegrates very easily). The recipe's 7-8 minute time for 8 oz is slightly high for red lentil penne, which often turns mushy past 6 minutes.",
+            "Garlic is added after the meat is browned, but before the sauce; minced garlic cooks very quickly and can easily burn within 1 minute on medium heat, producing a bitter taste. It should be added with or just before the sauce, or cooked briefly with the onions."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Quick Pasta Bolognese",
+              "url": "https://www.seriouseats.com/"
+            },
+            {
+              "name": "BBC Good Food - Easy spaghetti Bolognese",
+              "url": "https://www.bbcgoodfood.com/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Red lentil pasta typically requires 7 to 9 minutes of boiling time according to package instructions and standard legume pasta guidelines; 5 to 6 minutes will result in undercooked, chalky pasta.",
+            "Garlic is added after the ground beef, which can get trapped or burn if not properly sweated; adding it with or slightly before the beef or with the onions is safer, but the timing in step 4 is mostly acceptable if adjusted."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Quick and Easy Beef Bolognese",
+              "url": "https://www.seriouseats.com/fast-easy-pasta-bolognese-recipe"
+            },
+            {
+              "name": "BBC Good Food - Simple Bolognese",
+              "url": "https://www.bbcgoodfood.com/recipes/best-spaghetti-bolognese"
+            },
+            {
+              "name": "Barilla - Red Lentil Pasta Cooking Guide",
+              "url": "https://www.barilla.com/en-us/products/pasta/legume-pasta/red-lentil-penne"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-13"
+  },
+  {
+    "title": "High-Protein Greek Yogurt Berry Breakfast Bowl",
+    "board": "High Protein Snacks",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 30g, ingredients give ~24g"
+      ]
+    },
+    "date": "2026-12-13"
+  },
+  {
+    "title": "No-Bake Almond Butter Protein Balls",
+    "board": "High Protein Snacks",
+    "reason": "only 0 matching real photos",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Broccoli Cheddar Soup",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cottage cheese can curdle or separate if mixed into a boiling or very hot pot of soup directly off the burner, and it requires enough liquid to emulsify properly. Furthermore, the original recipe omits salt in the ingredient list despite advising to season with salt and pepper to taste, and the liquid-to-solid ratio is slightly too low for the amount of broccoli and thickeners used."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "NYT Cooking - Broccoli Cheddar Soup",
+              "url": "https://cooking.nytimes.com/recipes/1020785-broccoli-cheddar-soup"
+            },
+            {
+              "name": "EatingWell - Healthy Broccoli-Cheddar Soup",
+              "url": "https://www.eatingwell.com/recipe/7908077/lib-cottage-cheese-broccoli-cheddar-soup"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Adding cottage cheese and cheddar directly to a simmering or recently boiled pot without tempering can cause the dairy to curdle, separate, or fail to melt smoothly. The soup must be removed from heat entirely or reduced to the lowest possible setting, and the cheddar should be added gradually.",
+            "Low-fat cottage cheese contains high water content and can make the soup watery if not blended properly or balanced with sufficient fat/thickener; whole-milk or 4% cottage cheese is standard in modern high-protein adaptations for better stability and mouthfeel."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "NYT Cooking - Broccoli Cheddar Soup",
+              "url": "https://cooking.nytimes.com/recipes/1020815-broccoli-cheddar-soup"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-13"
+  },
+  {
+    "title": "High-Protein Greek Yogurt Chicken Noodle Soup",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Simmering whole chicken breasts for only 10 minutes at medium-low heat is insufficient to cook 1 pound of chicken through to 165°F (74°C) safely, especially after dropping cold raw meat into broth that was only brought to a brief boil.",
+            "Adding the noodles directly to the soup pot with only 6 cups of broth without accounting for liquid absorption by the noodles and evaporation can cause the soup to become overly dry or thick."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Chicken Noodle Soup",
+              "url": "https://www.seriouseats.com/classic-chicken-noodle-soup-recipe"
+            },
+            {
+              "name": "BBC Good Food - Easy chicken noodle soup",
+              "url": "https://www.bbcgoodfood.com/recipes/easy-chicken-noodle-soup"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Adding nonfat Greek yogurt directly to a hot soup base can cause it to curdle or separate, even with basic tempering, because dairy lack fat and stabilizers. Full-fat or low-fat Greek yogurt is much more stable, and it should be stirred in off the heat with the soup slightly cooled.",
+            "Cooking egg noodles directly in the remaining broth with the chicken removed can absorb too much liquid, leaving the soup overly thick. The noodles should either be cooked separately or extra broth/water added."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Chicken Noodle Soup",
+              "url": "https://www.seriouseats.com/classic-chicken-noodle-soup-recipe"
+            },
+            {
+              "name": "Allrecipes - Homemade Chicken Noodle Soup",
+              "url": "https://www.allrecipes.com/recipe/26487/quick-and-easy-chicken-noodle-soup/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-13"
+  },
+  {
+    "title": "High-Protein Ground Turkey and Spinach Skillet Lasagna",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "rules": [
+        "poultry recipe must state internal temp 165°F (74°C)",
+        "variant 0: claims 25 Minutes but recipe takes 30 min",
+        "variant 1: claims 25-Minute but recipe takes 30 min",
+        "variant 1: claims 25-Minute but recipe takes 30 min",
+        "variant 1: number 25 in pin text is not a fact of this recipe",
+        "variant 1: number 25 in pin text is not a fact of this recipe"
+      ]
+    },
+    "date": "2026-12-13"
+  },
+  {
+    "title": "High-Protein Mediterranean Lentil Power Bowls",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "1 1/2 cups of dry brown or green lentils will yield roughly 3.5 to 4 cups of cooked lentils, but the cooking time of 15 minutes is insufficient for 1 1/2 cups of dry lentils (standard is 25-30 minutes). Furthermore, 3 cups of liquid is slightly low for 1 1/2 cups of dry lentils; standard ratio is around 3.5 to 4 cups of liquid.",
+            "The recipe references adding salt and black pepper in step 3 for the olive oil dressing, but salt and pepper were missing from the ingredients list."
+          ],
+          "sources": [
+            {
+              "name": "Minimalist Baker - Mediterranean Lentil Bowls",
+              "url": "https://minimalistbaker.com/mediterranean-lentil-bowls/"
+            },
+            {
+              "name": "Cookie and Kate - Mediterranean Lentil Salad",
+              "url": "https://cookieandkate.com/mediterranean-lentil-salad/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Lentil to liquid ratio is too high for boiling; 1 cup of dry brown/green lentils typically requires 2 to 2.5 cups of liquid, not 3 cups, to avoid excess water that needs draining.",
+            "Salt content is slightly low for 4 servings of lentils and vegetables; standard recipes use around 1 tsp of salt total."
+          ],
+          "sources": [
+            {
+              "name": "NYT Cooking - Mediterranean Lentil Salad",
+              "url": "https://cooking.nytimes.com/"
+            },
+            {
+              "name": "Serious Eats - Warm Lentil Salad with Feta and Tomatoes",
+              "url": "https://www.seriouseats.com/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Jennifer Aniston-Style Protein Egg White Oatmeal",
+    "board": "High Protein Breakfast",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 22g, ingredients give ~14g",
+        "only ~13g protein per serving (board needs 20g+)"
+      ]
+    },
+    "date": "2026-12-13"
+  },
+  {
+    "title": "High-Protein Greek Yogurt and Spinach Omelet",
+    "board": "High Protein Breakfast",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cooking spinach in the pan first and then pouring whole raw eggs directly over it with yogurt creates a wet, dense frittata-like mixture rather than a proper folded omelet. Standard technique requires wilting spinach separately, draining excess moisture, and either folding it in as a filling or thoroughly incorporating it so the eggs can set properly in a thin layer.",
+            "Pouring all the egg and yogurt mixture (4 eggs + 1/3 cup yogurt) into an 8-inch pan and cooking for 4-5 minutes on medium-low without stirring or agitation will result in a tough, rubbery bottom and an unevenly cooked, watery top due to the moisture released by the yogurt and spinach."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic French Omelette",
+              "url": "https://www.seriouseats.com/classic-french-omelette-recipe"
+            },
+            {
+              "name": "BBC Good Food - Spinach Omelette",
+              "url": "https://www.bbcgoodfood.com/recipes/spinach-omelette"
+            },
+            {
+              "name": "Bon Appetit - Yogurt Omelet Technique",
+              "url": "https://www.bonappetit.com"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The step of wiping the pan clean after wilting spinach is unnecessary and wastes the butter used for sautéing.",
+            "The method instructs to stir constantly like scrambled eggs and then fold, which results in a scrambled egg mess rather than a proper folded omelet."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic French Omelette Recipe",
+              "url": "https://www.seriouseats.com/classic-french-omelette-recipe"
+            },
+            {
+              "name": "BBC Good Food - Spinach Omelette",
+              "url": "https://www.bbcgoodfood.com/recipes/spinach-omelette"
+            },
+            {
+              "name": "Bon Appétit - Yogurt Omelet",
+              "url": "https://www.bonappetit.com/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-13"
+  },
+  {
+    "title": "High-Protein Cinnamon Apple Protein Oats",
+    "board": "High Protein Breakfast",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 35g, ingredients give ~18g",
+        "only ~18g protein per serving (board needs 20g+)"
+      ]
+    },
+    "date": "2026-12-13"
   }
 ]

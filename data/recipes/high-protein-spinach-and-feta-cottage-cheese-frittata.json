@@ -1,0 +1,290 @@
+{
+  "title": "High-Protein Spinach and Feta Cottage Cheese Frittata",
+  "description": "Start your morning with a high-protein spinach and feta cottage cheese frittata packed with 21g of protein per serving and ready in 25 minutes. This fluffy stovetop-to-oven egg dish blends creamy cottage cheese and sharp feta for a flavorful breakfast. Save it for your next meal prep.",
+  "cuisine": "American",
+  "category": "Breakfast",
+  "servings": 4,
+  "protein_g_per_serving": 26,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "8",
+      "unit": "large",
+      "item": "eggs",
+      "metric": "400 g",
+      "note": "beaten"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "full-fat cottage cheese",
+      "metric": "226 g",
+      "note": "blended or whole"
+    },
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "fresh baby spinach",
+      "metric": "60 g",
+      "note": "roughly chopped"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "crumbled feta cheese",
+      "metric": "75 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "olive oil",
+      "metric": "15 ml",
+      "note": "for the skillet"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "salt",
+      "metric": "3 g",
+      "note": "kosher salt"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "1 g",
+      "note": "freshly cracked"
+    }
+  ],
+  "steps": [
+    "Preheat the oven broiler to high or set the oven to 400°F [200°C].",
+    "In a medium bowl, whisk together the 8 large eggs, 1 cup cottage cheese, 1/2 tsp salt, and 1/4 tsp black pepper until fully combined.",
+    "Heat 1 tbsp olive oil in a 10-inch oven-safe skillet over medium heat for 2 minutes until shimmering.",
+    "Add the 2 cups chopped baby spinach to the skillet and cook, stirring frequently for 2 minutes until completely wilted and bright green.",
+    "Pour the egg and cottage cheese mixture evenly over the wilted spinach, shaking the skillet gently to distribute.",
+    "Scatter half of the 1/2 cup crumbled feta cheese evenly across the top.",
+    "Cook undisturbed on the stovetop over medium-low heat for 5 minutes until the edges begin to set and pull away slightly from the sides of the skillet.",
+    "Transfer the skillet to the preheated oven and bake at 400°F [200°C] for 6 to 8 minutes (ensuring the center reaches an internal temperature of 160°F / 71°C), or place under the broiler for 3 to 4 minutes, until the center is puffed, set, and lightly browned on top."
+  ],
+  "tips": [
+    "Blend the cottage cheese for a smoother texture if you prefer not to see curds in the frittata.",
+    "Store leftovers in an airtight container in the refrigerator for up to 4 days.",
+    "Reheat individual slices in the microwave for 30 to 45 seconds until warm."
+  ],
+  "storage": "Keep in an airtight container in the refrigerator for up to 4 days.",
+  "tools": [
+    "10-inch oven-safe skillet",
+    "Medium mixing bowl",
+    "Whisk"
+  ],
+  "keywords": [
+    "high protein breakfast vegetarian",
+    "cottage cheese frittata recipe",
+    "spinach and feta frittata",
+    "high protein egg recipes",
+    "healthy meal prep breakfast",
+    "easy vegetarian high protein dinner",
+    "keto cottage cheese breakfast"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High-Protein Spinach and Feta Cottage Cheese Frittata (21g Protein)",
+      "description": "Whip up this high-protein spinach and feta cottage cheese frittata delivering 21g of protein in just 25 minutes. Made with 7 simple ingredients including fresh eggs and creamy cottage cheese for a macro-friendly breakfast. Save it for your next meal prep.",
+      "overlay": "21g Protein Cottage Cheese Frittata",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "Golden baked frittata in a skillet garnished with spinach and crumbled feta cheese"
+    },
+    {
+      "hook_type": "speed",
+      "title": "25-Minute High-Protein Spinach and Feta Frittata",
+      "description": "Make a 25-minute high-protein spinach and feta cottage cheese frittata loaded with 21g of protein per serving. This easy vegetarian breakfast uses real food ingredients for a fast and satisfying meal. Save it for your next meal prep.",
+      "overlay": "25-Minute High Protein Frittata",
+      "subline": "21g Protein Per Serving",
+      "alt_text": "A slice of fluffy egg and feta frittata on a white plate with fresh spinach"
+    },
+    {
+      "hook_type": "budget",
+      "title": "Pantry-Friendly High-Protein Spinach and Feta Cottage Cheese Frittata",
+      "description": "Build an affordable, high-protein spinach and feta cottage cheese frittata featuring 21g of protein and 7 pantry staples. Ready in 25 minutes from stovetop to oven for a quick vegetarian meal. Save it for your next meal prep.",
+      "overlay": "Easy 7-Ingredient Frittata Recipe",
+      "subline": "Budget Friendly Breakfast",
+      "alt_text": "Whole frittata in a cast iron skillet with melted feta cheese on top"
+    },
+    {
+      "hook_type": "outcome",
+      "title": "Macro-Friendly Spinach and Feta Frittata for Meal Prep",
+      "description": "Prep this high-protein spinach and feta cottage cheese frittata to enjoy 21g of protein all week long. Ready in just 25 minutes using wholesome vegetarian ingredients for a filling breakfast. Save it for your next meal prep.",
+      "overlay": "Prep Once, Eat High Protein",
+      "subline": "Macro Friendly Breakfast",
+      "alt_text": "Close up view of a fluffy frittata slice showing cottage cheese and spinach texture"
+    }
+  ],
+  "video_script": {
+    "hook": "Need 21 grams of protein? Try this spinach and feta frittata.",
+    "steps_short": [
+      "Whisk together eight eggs and one cup of cottage cheese.",
+      "Sauté fresh spinach in a hot oven-safe skillet.",
+      "Pour the egg mixture over the wilted spinach.",
+      "Top with crumbled feta cheese and bake until set."
+    ],
+    "outro": "Find the complete recipe details and instructions on our website."
+  },
+  "photo_queries": [
+    "cottage cheese frittata slice in skillet",
+    "spinach and feta frittata breakfast",
+    "high protein vegetarian egg dish"
+  ],
+  "must_match": [
+    "frittata",
+    "cheese",
+    "spinach",
+    "eggs"
+  ],
+  "board": "High Protein Vegetarian",
+  "slug": "high-protein-spinach-and-feta-cottage-cheese-frittata",
+  "protein_g": 21,
+  "photos": [
+    {
+      "id": "u-4tdpSMklbUk",
+      "width": 3840,
+      "height": 5370,
+      "alt": "Delicious breakfast with coffee, eggs, potatoes and toast",
+      "photographer": "iKshana Productions",
+      "photographer_url": "https://unsplash.com/@ikshanaproductions?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/delicious-breakfast-with-coffee-eggs-potatoes-and-toast-4tdpSMklbUk?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1746649341106-cc9ef819cf27?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fHNwaW5hY2glMjBhbmQlMjBmZXRhJTIwZnJpdHRhdGElMjBicmVha2Zhc3R8ZW58MXwxfHx8MTc5NzE3NzMzM3ww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1746649341106-cc9ef819cf27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fHNwaW5hY2glMjBhbmQlMjBmZXRhJTIwZnJpdHRhdGElMjBicmVha2Zhc3R8ZW58MXwxfHx8MTc5NzE3NzMzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/4tdpSMklbUk/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fHNwaW5hY2glMjBhbmQlMjBmZXRhJTIwZnJpdHRhdGElMjBicmVha2Zhc3R8ZW58MXwxfHx8MTc5NzE3NzMzM3ww",
+      "score": 6
+    },
+    {
+      "id": "u-fdlZBWIP0aM",
+      "width": 3673,
+      "height": 5207,
+      "alt": "sandwich with boiled egg Avocado and Egg Toast",
+      "photographer": "Joseph Gonzalez",
+      "photographer_url": "https://unsplash.com/@miracletwentyone?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sandwich-with-boiled-egg-fdlZBWIP0aM?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8aGlnaCUyMHByb3RlaW4lMjB2ZWdldGFyaWFuJTIwZWdnJTIwZGlzaHxlbnwxfDF8fHwxNzk3MTc3MzMzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8aGlnaCUyMHByb3RlaW4lMjB2ZWdldGFyaWFuJTIwZWdnJTIwZGlzaHxlbnwxfDF8fHwxNzk3MTc3MzMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/fdlZBWIP0aM/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8aGlnaCUyMHByb3RlaW4lMjB2ZWdldGFyaWFuJTIwZWdnJTIwZGlzaHxlbnwxfDF8fHwxNzk3MTc3MzMzfDA",
+      "score": 6
+    },
+    {
+      "id": "u-AC4LyXZG1Is",
+      "width": 3648,
+      "height": 5472,
+      "alt": "a white plate topped with eggs and vegetables",
+      "photographer": "Ft. Talebi",
+      "photographer_url": "https://unsplash.com/@fitl?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-white-plate-topped-with-eggs-and-vegetables-AC4LyXZG1Is?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1634843466433-98d3aa48767e?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8aGlnaCUyMHByb3RlaW4lMjB2ZWdldGFyaWFuJTIwZWdnJTIwZGlzaHxlbnwxfDF8fHwxNzk3MTc3MzMzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1634843466433-98d3aa48767e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8aGlnaCUyMHByb3RlaW4lMjB2ZWdldGFyaWFuJTIwZWdnJTIwZGlzaHxlbnwxfDF8fHwxNzk3MTc3MzMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/AC4LyXZG1Is/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8aGlnaCUyMHByb3RlaW4lMjB2ZWdldGFyaWFuJTIwZWdnJTIwZGlzaHxlbnwxfDF8fHwxNzk3MTc3MzMzfDA",
+      "score": 6
+    },
+    {
+      "id": "u-JESuM1hVYXY",
+      "width": 4000,
+      "height": 6000,
+      "alt": "egg with sliced tomato and green vegetable on white ceramic plate",
+      "photographer": "Nick Kimel",
+      "photographer_url": "https://unsplash.com/@nickkimel?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/egg-with-sliced-tomato-and-green-vegetable-on-white-ceramic-plate-JESuM1hVYXY?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1618666185697-b4aabeedd8bb?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8aGlnaCUyMHByb3RlaW4lMjB2ZWdldGFyaWFuJTIwZWdnJTIwZGlzaHxlbnwxfDF8fHwxNzk3MTc3MzMzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1618666185697-b4aabeedd8bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8aGlnaCUyMHByb3RlaW4lMjB2ZWdldGFyaWFuJTIwZWdnJTIwZGlzaHxlbnwxfDF8fHwxNzk3MTc3MzMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/JESuM1hVYXY/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8aGlnaCUyMHByb3RlaW4lMjB2ZWdldGFyaWFuJTIwZWdnJTIwZGlzaHxlbnwxfDF8fHwxNzk3MTc3MzMzfDA",
+      "score": 6
+    },
+    {
+      "id": "u-evzCt_lYuXo",
+      "width": 3971,
+      "height": 5284,
+      "alt": "a black plate topped with hard boiled eggs and chips",
+      "photographer": "Andrea Hajdu",
+      "photographer_url": "https://unsplash.com/@andrea1988?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-black-plate-topped-with-hard-boiled-eggs-and-chips-evzCt_lYuXo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1675869639470-0c4b65e282de?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8aGlnaCUyMHByb3RlaW4lMjB2ZWdldGFyaWFuJTIwZWdnJTIwZGlzaHxlbnwxfDF8fHwxNzk3MTc3MzMzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1675869639470-0c4b65e282de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8aGlnaCUyMHByb3RlaW4lMjB2ZWdldGFyaWFuJTIwZWdnJTIwZGlzaHxlbnwxfDF8fHwxNzk3MTc3MzMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/evzCt_lYuXo/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8aGlnaCUyMHByb3RlaW4lMjB2ZWdldGFyaWFuJTIwZWdnJTIwZGlzaHxlbnwxfDF8fHwxNzk3MTc3MzMzfDA",
+      "score": 6
+    },
+    {
+      "id": "u-C921W1IXYD8",
+      "width": 4000,
+      "height": 6000,
+      "alt": "egg with sliced tomato and green vegetable on white ceramic plate",
+      "photographer": "Nick Kimel",
+      "photographer_url": "https://unsplash.com/@nickkimel?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/egg-with-sliced-tomato-and-green-vegetable-on-white-ceramic-plate-C921W1IXYD8?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1618666185595-2e1d2df74258?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGhpZ2glMjBwcm90ZWluJTIwdmVnZXRhcmlhbiUyMGVnZyUyMGRpc2h8ZW58MXwxfHx8MTc5NzE3NzMzM3ww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1618666185595-2e1d2df74258?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGhpZ2glMjBwcm90ZWluJTIwdmVnZXRhcmlhbiUyMGVnZyUyMGRpc2h8ZW58MXwxfHx8MTc5NzE3NzMzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/C921W1IXYD8/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGhpZ2glMjBwcm90ZWluJTIwdmVnZXRhcmlhbiUyMGVnZyUyMGRpc2h8ZW58MXwxfHx8MTc5NzE3NzMzM3ww",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "fix",
+        "issues": [
+          "Salt content is too low (1/4 tsp for 8 eggs and 1 cup cottage cheese plus salted feta will be under-seasoned, standard ratio is roughly 1/2 tsp to 3/4 tsp salt for this volume of eggs and dairy).",
+          "Oven baking time/temp at 400°F [200°C] for 6-8 minutes following 5 minutes on the stovetop is generally sufficient, but food safety requires the internal temperature to reach 160°F (71°C) to ensure eggs are safely cooked through."
+        ],
+        "sources": [
+          {
+            "name": "Serious Eats - Classic Frittata",
+            "url": "https://www.seriouseats.com/frittata-recipe"
+          },
+          {
+            "name": "BBC Good Food - Spinach and feta frittata",
+            "url": "https://www.bbcgoodfood.com/recipes/spanakopita-frittata"
+          },
+          {
+            "name": "NYT Cooking - Cottage Cheese Frittata",
+            "url": "https://cooking.nytimes.com/"
+          }
+        ],
+        "grounded": false
+      },
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Classic Spinach and Feta Frittata",
+            "url": "https://www.seriouseats.com/"
+          },
+          {
+            "name": "BBC Good Food - Spinach & feta frittata",
+            "url": "https://www.bbcgoodfood.com/recipes/spinach-feta-frittata"
+          },
+          {
+            "name": "NYT Cooking - Cottage Cheese Frittata",
+            "url": "https://cooking.nytimes.com/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "created": "2026-12-13"
+}

@@ -1,0 +1,283 @@
+{
+  "title": "High-Protein Sweet Chili Shrimp and Edamame Stir-Fry",
+  "description": "A quick and flavorful sweet chili shrimp and edamame stir-fry packed with protein and ready in under 30 minutes. Tossed with crisp vegetables in a savory sauce, it makes an ideal weeknight dinner.",
+  "cuisine": "Asian-Inspired",
+  "category": "Dinner",
+  "servings": 4,
+  "protein_g_per_serving": 38,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "1 1/2",
+      "unit": "lbs",
+      "item": "large shrimp, peeled and deveined",
+      "metric": "680 g",
+      "note": "tails removed, patted dry"
+    },
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "shelled edamame",
+      "metric": "300 g",
+      "note": "thawed if frozen"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "avocado oil",
+      "metric": "30 ml",
+      "note": "divided"
+    },
+    {
+      "qty": "3",
+      "unit": "cups",
+      "item": "broccoli florets",
+      "metric": "250 g",
+      "note": "cut into bite-sized pieces"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "sliced bell peppers",
+      "metric": "120 g",
+      "note": "red and yellow"
+    },
+    {
+      "qty": "1/3",
+      "unit": "cup",
+      "item": "sweet chili sauce",
+      "metric": "80 ml",
+      "note": "store-bought"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "low-sodium soy sauce",
+      "metric": "30 ml",
+      "note": "or tamari"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "fresh ginger",
+      "metric": "15 g",
+      "note": "minced"
+    },
+    {
+      "qty": "2",
+      "unit": "cloves",
+      "item": "garlic",
+      "metric": "6 g",
+      "note": "minced"
+    }
+  ],
+  "steps": [
+    "Whisk together the sweet chili sauce, low-sodium soy sauce, minced ginger, and minced garlic in a small bowl until combined; set aside.",
+    "Heat 1 tablespoon of avocado oil in a 12-inch skillet over medium-high heat. Add the patted-dry shrimp and cook for 2 minutes per side until pink and opaque, then transfer the shrimp to a clean plate.",
+    "Add the remaining 1 tablespoon of avocado oil to the same skillet over medium-high heat. Add the broccoli florets and sliced bell peppers, stir-frying for 4 to 5 minutes until tender-crisp and slightly charred.",
+    "Toss in the shelled edamame and cook for 2 minutes, stirring frequently until heated through.",
+    "Pour the prepared sweet chili sauce mixture into the skillet with the vegetables and edamame, simmering for 1 minute until the sauce bubbles and thickens slightly.",
+    "Return the cooked shrimp to the skillet and toss everything together for 1 minute until the shrimp is fully coated and hot throughout, then remove from heat."
+  ],
+  "tips": [
+    "Pat the shrimp completely dry with paper towels before cooking to ensure a proper sear rather than steaming.",
+    "Serve over jasmine rice, brown rice, or cauliflower rice to fit your carbohydrate goals.",
+    "Leftovers can be stored in an airtight container for up to 3 days."
+  ],
+  "storage": "Store in an airtight container in the refrigerator for up to 3 days. Reheat gently in a skillet over medium-low heat until warmed through.",
+  "tools": [
+    "12-inch skillet",
+    "small mixing bowl",
+    "whisk",
+    "measuring cups and spoons",
+    "chef's knife"
+  ],
+  "keywords": [
+    "high protein shrimp recipes",
+    "sweet chili shrimp stir fry",
+    "edamame stir fry high protein",
+    "30 minute high protein meals",
+    "healthy shrimp and broccoli dinner",
+    "quick macro friendly dinner",
+    "high protein meal prep ideas"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High-Protein Sweet Chili Shrimp Stir-Fry | 38g Protein Dinner",
+      "description": "Make this 38g protein sweet chili shrimp and edamame stir-fry in just 25 minutes for an easy macro-friendly dinner. Featuring succulent shrimp, tender edamame, and crisp veggies coated in a savory sauce. Save it for your next meal prep.",
+      "overlay": "38g Protein Shrimp Stir-Fry",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "A colorful skillet filled with pink shrimp, green edamame, and broccoli in a glossy sweet chili sauce."
+    },
+    {
+      "hook_type": "speed",
+      "title": "25-Minute High-Protein Sweet Chili Shrimp Stir-Fry",
+      "description": "Whip up a 25-minute high protein meal featuring sweet chili shrimp and edamame packed with 38g of protein per serving. This simple skillet dinner is quick, flavorful, and macro-friendly. Save it for your next meal prep.",
+      "overlay": "25-Minute Shrimp Stir-Fry",
+      "subline": "38g Protein Per Serving",
+      "alt_text": "Close-up of cooked shrimp and edamame tossed in sweet chili sauce in a skillet."
+    },
+    {
+      "hook_type": "budget",
+      "title": "High-Protein Sweet Chili Shrimp and Edamame Dinner",
+      "description": "Combine frozen shrimp and edamame for a fast 38g protein sweet chili stir-fry ready in 25 minutes. A simple, macro-friendly weeknight meal that comes together in one pan. Save it for your next meal prep.",
+      "overlay": "Quick Edamame Shrimp Dinner",
+      "subline": "9 Ingredients Total",
+      "alt_text": "A skillet of sweet chili shrimp and vibrant green edamame garnished and ready to serve."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High-Protein Shrimp Stir-Fry Recipe | Quick Macro Dinner",
+      "description": "Achieve your macro goals with this high protein sweet chili shrimp and edamame stir-fry loaded with 38g of protein. Ready in 25 minutes using just 9 simple ingredients. Save it for your next meal prep.",
+      "overlay": "Easy Macro-Friendly Dinner",
+      "subline": "Packed With 38g Protein",
+      "alt_text": "Finished sweet chili shrimp and edamame stir-fry served in a bowl with chopsticks."
+    }
+  ],
+  "video_script": {
+    "hook": "Make this sweet chili shrimp stir-fry with thirty-eight grams of protein!",
+    "steps_short": [
+      "Whisk together the sweet chili sauce, soy sauce, ginger, and garlic.",
+      "Sear the shrimp in a hot skillet for two minutes per side until pink.",
+      "Cook the broccoli and bell peppers until tender-crisp.",
+      "Toss in the edamame and pour the sauce over the vegetables.",
+      "Return the shrimp to the pan and toss until warm and coated."
+    ],
+    "outro": "Find the full recipe details on the website."
+  },
+  "photo_queries": [
+    "shrimp and edamame stir fry in skillet",
+    "sweet chili shrimp bowl with broccoli",
+    "high protein shrimp dinner"
+  ],
+  "must_match": [
+    "shrimp",
+    "edamame",
+    "stir-fry",
+    "skillet"
+  ],
+  "board": "30 Minute High Protein Meals",
+  "slug": "high-protein-sweet-chili-shrimp-and-edamame-stir-fry",
+  "protein_g": 38,
+  "photos": [
+    {
+      "id": "u-RUsbaGve7yI",
+      "width": 4354,
+      "height": 6531,
+      "alt": "a bowl of rice with shrimp and avocado",
+      "photographer": "Ryan Vargas",
+      "photographer_url": "https://unsplash.com/@rvargasphoto?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-rice-with-shrimp-and-avocado-RUsbaGve7yI?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1685458695838-ac47c5233947?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8c3dlZXQlMjBjaGlsaSUyMHNocmltcCUyMGJvd2wlMjB3aXRoJTIwYnJvY2NvbGl8ZW58MXwxfHx8MTc5NzE3NzI1NXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1685458695838-ac47c5233947?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8c3dlZXQlMjBjaGlsaSUyMHNocmltcCUyMGJvd2wlMjB3aXRoJTIwYnJvY2NvbGl8ZW58MXwxfHx8MTc5NzE3NzI1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/RUsbaGve7yI/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8c3dlZXQlMjBjaGlsaSUyMHNocmltcCUyMGJvd2wlMjB3aXRoJTIwYnJvY2NvbGl8ZW58MXwxfHx8MTc5NzE3NzI1NXww",
+      "score": 8
+    },
+    {
+      "id": "u-Za_haKkO0ns",
+      "width": 2716,
+      "height": 4074,
+      "alt": "cooked food in brown ceramic bowl Poke Bowl with Shrimp",
+      "photographer": "micheile henderson",
+      "photographer_url": "https://unsplash.com/@micheile?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/cooked-food-in-brown-ceramic-bowl-Za_haKkO0ns?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1587497539328-7e140d2ec8d1?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8c3dlZXQlMjBjaGlsaSUyMHNocmltcCUyMGJvd2wlMjB3aXRoJTIwYnJvY2NvbGl8ZW58MXwxfHx8MTc5NzE3NzI1NXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1587497539328-7e140d2ec8d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8c3dlZXQlMjBjaGlsaSUyMHNocmltcCUyMGJvd2wlMjB3aXRoJTIwYnJvY2NvbGl8ZW58MXwxfHx8MTc5NzE3NzI1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/Za_haKkO0ns/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8c3dlZXQlMjBjaGlsaSUyMHNocmltcCUyMGJvd2wlMjB3aXRoJTIwYnJvY2NvbGl8ZW58MXwxfHx8MTc5NzE3NzI1NXww",
+      "score": 8
+    },
+    {
+      "id": "u-__TumkEP3kA",
+      "width": 4672,
+      "height": 7008,
+      "alt": "a bowl of rice with shrimp and avocado",
+      "photographer": "Ryan Vargas",
+      "photographer_url": "https://unsplash.com/@rvargasphoto?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-rice-with-shrimp-and-avocado-__TumkEP3kA?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1685458695779-970549dcf004?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8c3dlZXQlMjBjaGlsaSUyMHNocmltcCUyMGJvd2wlMjB3aXRoJTIwYnJvY2NvbGl8ZW58MXwxfHx8MTc5NzE3NzI1NXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1685458695779-970549dcf004?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8c3dlZXQlMjBjaGlsaSUyMHNocmltcCUyMGJvd2wlMjB3aXRoJTIwYnJvY2NvbGl8ZW58MXwxfHx8MTc5NzE3NzI1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/__TumkEP3kA/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8c3dlZXQlMjBjaGlsaSUyMHNocmltcCUyMGJvd2wlMjB3aXRoJTIwYnJvY2NvbGl8ZW58MXwxfHx8MTc5NzE3NzI1NXww",
+      "score": 8
+    },
+    {
+      "id": "u-bwVf056h4TI",
+      "width": 4160,
+      "height": 6240,
+      "alt": "a fork that has some food on it Shrimp",
+      "photographer": "Tetiana Padurets",
+      "photographer_url": "https://unsplash.com/@tetianapadurets?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-fork-that-has-some-food-on-it-bwVf056h4TI?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1636391886989-da35ee18cbdb?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8aGlnaCUyMHByb3RlaW4lMjBzaHJpbXAlMjBkaW5uZXJ8ZW58MXwxfHx8MTc5NzE3NzI1NXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1636391886989-da35ee18cbdb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8aGlnaCUyMHByb3RlaW4lMjBzaHJpbXAlMjBkaW5uZXJ8ZW58MXwxfHx8MTc5NzE3NzI1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/bwVf056h4TI/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8aGlnaCUyMHByb3RlaW4lMjBzaHJpbXAlMjBkaW5uZXJ8ZW58MXwxfHx8MTc5NzE3NzI1NXww",
+      "score": 6
+    },
+    {
+      "id": "u-xL2QKuQfhAc",
+      "width": 4000,
+      "height": 6000,
+      "alt": "Delicious, cooked shrimp sit ready to be served",
+      "photographer": "Benjamin Jauregui",
+      "photographer_url": "https://unsplash.com/@maplelabmx?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/delicious-cooked-shrimp-sit-ready-to-be-served-xL2QKuQfhAc?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1749169385764-33d8b8ed0f19?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8aGlnaCUyMHByb3RlaW4lMjBzaHJpbXAlMjBkaW5uZXJ8ZW58MXwxfHx8MTc5NzE3NzI1NXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1749169385764-33d8b8ed0f19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8aGlnaCUyMHByb3RlaW4lMjBzaHJpbXAlMjBkaW5uZXJ8ZW58MXwxfHx8MTc5NzE3NzI1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/xL2QKuQfhAc/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8aGlnaCUyMHByb3RlaW4lMjBzaHJpbXAlMjBkaW5uZXJ8ZW58MXwxfHx8MTc5NzE3NzI1NXww",
+      "score": 6
+    },
+    {
+      "id": "u-eddhX4ydTrQ",
+      "width": 4000,
+      "height": 6000,
+      "alt": "Close-up of cooked shrimp with vegetables on a plate",
+      "photographer": "joe boshra",
+      "photographer_url": "https://unsplash.com/@joestudios?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/close-up-of-cooked-shrimp-with-vegetables-on-a-plate-eddhX4ydTrQ?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1762631882592-25bc08678af6?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8aGlnaCUyMHByb3RlaW4lMjBzaHJpbXAlMjBkaW5uZXJ8ZW58MXwxfHx8MTc5NzE3NzI1NXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1762631882592-25bc08678af6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8aGlnaCUyMHByb3RlaW4lMjBzaHJpbXAlMjBkaW5uZXJ8ZW58MXwxfHx8MTc5NzE3NzI1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/eddhX4ydTrQ/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8aGlnaCUyMHByb3RlaW4lMjBzaHJpbXAlMjBkaW5uZXJ8ZW58MXwxfHx8MTc5NzE3NzI1NXww",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Easy Stir-Fried Shrimp with Vegetables",
+            "url": "https://www.seriouseats.com"
+          },
+          {
+            "name": "BBC Good Food - Sweet chilli shrimp & broccoli stir-fry",
+            "url": "https://www.bbcgoodfood.com"
+          },
+          {
+            "name": "RecipeTin Eats - Easy Shrimp Stir Fry",
+            "url": "https://www.recipetineats.com"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "created": "2026-12-13"
+}

@@ -1,0 +1,243 @@
+{
+  "title": "Pan-Seared Tuna Steaks with Sesame Garlic Edamame and Jasmine Rice",
+  "description": "Tender tuna steaks paired with protein-packed edamame and fluffy jasmine rice come together quickly for a satisfying meal. Save it for your next high protein dinner.",
+  "cuisine": "Asian-Inspired",
+  "category": "Dinner",
+  "servings": 4,
+  "protein_g_per_serving": 42,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "4",
+      "unit": "fillets",
+      "item": "ahi tuna steaks",
+      "metric": "680 g",
+      "note": "about 170 g each"
+    },
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "shelled edamame",
+      "metric": "300 g",
+      "note": "frozen, thawed"
+    },
+    {
+      "qty": "1 1/2",
+      "unit": "cups",
+      "item": "jasmine rice",
+      "metric": "300 g",
+      "note": "dry"
+    },
+    {
+      "qty": "3",
+      "unit": "cloves",
+      "item": "garlic",
+      "metric": "9 g",
+      "note": "minced"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "fresh ginger",
+      "metric": "6 g",
+      "note": "grated"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "sesame oil",
+      "metric": "30 ml",
+      "note": "divided"
+    },
+    {
+      "qty": "3",
+      "unit": "tbsp",
+      "item": "low-sodium soy sauce",
+      "metric": "45 ml",
+      "note": "divided"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "rice vinegar",
+      "metric": "15 ml",
+      "note": "for the edamame"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "sesame seeds",
+      "metric": "3 g",
+      "note": "for garnish"
+    },
+    {
+      "qty": "1",
+      "unit": "pinch",
+      "item": "salt and black pepper",
+      "metric": "2 g",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    "Combine jasmine rice with 3 cups of water in a medium saucepan, bring to a boil over high heat, then reduce heat to low, cover with a tight-fitting lid, and simmer for 15 minutes until tender and liquid is absorbed.",
+    "While the rice cooks, pat the tuna steaks completely dry with paper towels and season both sides evenly with salt and black pepper.",
+    "Heat 1 tablespoon of sesame oil in a 12-inch cast-iron skillet over high heat until shimmering hot. Add the tuna steaks and sear for 90 seconds per side for medium-rare, ensuring a nicely browned crust forms on the outside while the center remains vibrant red.",
+    "Transfer the seared tuna steaks to a cutting board and let them rest for 3 minutes before slicing.",
+    "In a separate skillet, heat the remaining 1 tablespoon of sesame oil over medium-high heat. Add the minced garlic and grated ginger, cooking for 30 seconds until fragrant, then toss in the thawed edamame, remaining soy sauce, and rice vinegar.",
+    "Sauté the edamame mixture for 3 to 4 minutes over medium heat until heated through and glazed.",
+    "Divide the cooked jasmine rice and sesame garlic edamame among four bowls, top with sliced seared tuna, garnish with sesame seeds, and serve immediately."
+  ],
+  "tips": [
+    "Ensure your skillet is smoking hot before adding the tuna to get a great sear without overcooking the inside.",
+    "Buy flash-frozen ahi tuna steaks if fresh high-grade tuna is unavailable; thaw completely and pat dry before cooking."
+  ],
+  "storage": "Best enjoyed immediately. Leftover cooked rice and edamame can be stored in an airtight container in the refrigerator for up to 3 days.",
+  "tools": [
+    "12-inch cast-iron skillet",
+    "medium saucepan",
+    "cutting board",
+    "chef's knife"
+  ],
+  "keywords": [
+    "high protein dinner",
+    "pan seared tuna steaks",
+    "edamame rice bowl",
+    "ahi tuna recipe",
+    "healthy seafood dinner",
+    "gym meal ideas",
+    "protein packed dinner"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Pan-Seared Tuna Steaks with Edamame & Rice | 42g Protein",
+      "description": "Hit your macro goals with these 42g protein pan-seared tuna steaks served with sesame garlic edamame and jasmine rice. Ready in just 25 minutes for an easy weeknight meal. Save it for your next high protein dinner.",
+      "overlay": "42g Protein Tuna Rice Bowl",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "Sliced seared ahi tuna steak served over jasmine rice and sesame garlic edamame."
+    },
+    {
+      "hook_type": "speed",
+      "title": "25-Minute High Protein Dinner: Pan-Seared Tuna & Edamame Rice",
+      "description": "Make this 25-minute high protein dinner featuring pan-seared tuna steaks, garlic edamame, and jasmine rice. Packed with 42 grams of protein per serving for a quick fitness-friendly meal. Save it for your next high protein dinner.",
+      "overlay": "25-Minute Tuna Dinner",
+      "subline": "42g Protein Per Serving",
+      "alt_text": "Close-up of pan-seared tuna steaks with green edamame and white rice."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Pantry-Friendly High Protein Pan-Seared Tuna & Edamame Rice",
+      "description": "Upgrade your weeknight routine with pan-seared tuna steaks, frozen edamame, and jasmine rice delivering 42g of protein in 25 minutes. Simple ingredients make healthy cooking effortless. Save it for your next high protein dinner.",
+      "overlay": "Easy High Protein Tuna Dinner",
+      "subline": "Simple Pantry Ingredients",
+      "alt_text": "Ahi tuna steaks plated next to seasoned edamame and fluffy jasmine rice."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "Healthy Seafood Meal: Pan-Seared Tuna & Sesame Edamame Rice",
+      "description": "Achieve your nutrition goals with this 25-minute seafood recipe featuring pan-seared tuna steaks and 42g of protein. Perfectly balanced with jasmine rice and garlic edamame. Save it for your next high protein dinner.",
+      "overlay": "Healthy Seafood Macro Bowl",
+      "subline": "42g Protein Dinner",
+      "alt_text": "Overhead view of tuna steaks with sesame seeds, edamame, and rice."
+    }
+  ],
+  "video_script": {
+    "hook": "Get 42 grams of protein with this pan-seared tuna dinner!",
+    "steps_short": [
+      "Simmer jasmine rice in a saucepan until fluffy.",
+      "Sear seasoned tuna steaks in a hot skillet for 90 seconds per side.",
+      "Let the tuna rest before slicing into tender pieces.",
+      "Sauté edamame with garlic, ginger, and soy sauce.",
+      "Plate the rice, edamame, and tuna together."
+    ],
+    "outro": "Find the full recipe details and instructions on the website."
+  },
+  "photo_queries": [
+    "pan seared tuna steaks with rice and edamame",
+    "ahi tuna bowl with edamame",
+    "seafood high protein dinner"
+  ],
+  "must_match": [
+    "tuna",
+    "rice",
+    "edamame"
+  ],
+  "board": "High Protein Dinners",
+  "slug": "pan-seared-tuna-steaks-with-sesame-garlic-edamame-and-jasmine-rice",
+  "protein_g": 42,
+  "photos": [
+    {
+      "id": "u-aRfRhBqpF_I",
+      "width": 4160,
+      "height": 6156,
+      "alt": "A table topped with plates of food and chopsticks an overhead shot of raw bluefin tuna sashimi with rice and edamame on a japanese newspaper covered table",
+      "photographer": "Nancy Ingersoll",
+      "photographer_url": "https://unsplash.com/@thecreativeresource?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-table-topped-with-plates-of-food-and-chopsticks-aRfRhBqpF_I?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1731460202229-295e879feb53?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8cGFuJTIwc2VhcmVkJTIwdHVuYSUyMHN0ZWFrcyUyMHdpdGglMjByaWNlJTIwYW5kJTIwZWRhbWFtZXxlbnwxfDF8fHwxNzk3MTc3MTI5fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1731460202229-295e879feb53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8cGFuJTIwc2VhcmVkJTIwdHVuYSUyMHN0ZWFrcyUyMHdpdGglMjByaWNlJTIwYW5kJTIwZWRhbWFtZXxlbnwxfDF8fHwxNzk3MTc3MTI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/aRfRhBqpF_I/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8cGFuJTIwc2VhcmVkJTIwdHVuYSUyMHN0ZWFrcyUyMHdpdGglMjByaWNlJTIwYW5kJTIwZWRhbWFtZXxlbnwxfDF8fHwxNzk3MTc3MTI5fDA",
+      "score": 16
+    },
+    {
+      "id": "u--lvFkJo7FTw",
+      "width": 3000,
+      "height": 4495,
+      "alt": "Fried seafood and vegetables with rice",
+      "photographer": "Diego Arenas de Rodrigo",
+      "photographer_url": "https://unsplash.com/@diegoarenasderodrigo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/fried-seafood-and-vegetables-with-rice--lvFkJo7FTw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1761314025807-34cfab3c18e6?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTh8fHNlYWZvb2QlMjBoaWdoJTIwcHJvdGVpbiUyMGRpbm5lcnxlbnwxfDF8fHwxNzk3MTc3MTMwfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1761314025807-34cfab3c18e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTh8fHNlYWZvb2QlMjBoaWdoJTIwcHJvdGVpbiUyMGRpbm5lcnxlbnwxfDF8fHwxNzk3MTc3MTMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/-lvFkJo7FTw/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTh8fHNlYWZvb2QlMjBoaWdoJTIwcHJvdGVpbiUyMGRpbm5lcnxlbnwxfDF8fHwxNzk3MTc3MTMwfDA",
+      "score": 6
+    },
+    {
+      "id": "u-tFwzxawNsDc",
+      "width": 3000,
+      "height": 4495,
+      "alt": "Fried seafood and vegetables with rice and rice",
+      "photographer": "Diego Arenas de Rodrigo",
+      "photographer_url": "https://unsplash.com/@diegoarenasderodrigo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/fried-seafood-and-vegetables-with-rice-and-rice-tFwzxawNsDc?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1761314026108-09a62aa78ae3?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjh8fHNlYWZvb2QlMjBoaWdoJTIwcHJvdGVpbiUyMGRpbm5lcnxlbnwxfDF8fHwxNzk3MTc3MTMwfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1761314026108-09a62aa78ae3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjh8fHNlYWZvb2QlMjBoaWdoJTIwcHJvdGVpbiUyMGRpbm5lcnxlbnwxfDF8fHwxNzk3MTc3MTMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/tFwzxawNsDc/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjh8fHNlYWZvb2QlMjBoaWdoJTIwcHJvdGVpbiUyMGRpbm5lcnxlbnwxfDF8fHwxNzk3MTc3MTMwfDA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Seared Tuna Steaks with Ginger-Scallion Sauce",
+            "url": "https://www.seriouseats.com/"
+          },
+          {
+            "name": "BBC Good Food - Pan-Seared Tuna with Sesame Edamame",
+            "url": "https://www.bbcgoodfood.com/"
+          },
+          {
+            "name": "RecipeTin Eats - Pan Seared Tuna",
+            "url": "https://www.recipetineats.com/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "created": "2026-12-13"
+}
