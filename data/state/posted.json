@@ -4236,5 +4236,27 @@
     "layout": "roundup",
     "palette": 25,
     "protein_g": 30
+  },
+  {
+    "pin_id": "2026-12-14-04",
+    "via": "rss",
+    "slot": "2026-12-14#04",
+    "slug": "air-fryer-buffalo-chicken-breast-tenders-with-greek-yogurt-ranch",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Chicken Recipes",
+    "title": "Skip Takeout: Air Fryer Buffalo Chicken Tenders",
+    "description": "Skip takeout and make crispy air fryer buffalo chicken breast tenders at home with a lighter Greek yogurt ranch. Each serving delivers 35g of protein in only 25 minutes. Save it for your next meal prep.",
+    "alt_text": "Homemade crispy chicken tenders tossed in buffalo sauce arranged neatly on a plate.",
+    "link": "https://easyproteinkitchen.online/recipes/air-fryer-buffalo-chicken-breast-tenders-with-greek-yogurt-ranch/?pin=2026-12-14-04",
+    "image": "pins/2026-12-14-04.jpg",
+    "posted_at": "2026-12-14T18:02:52.473026+00:00",
+    "hook_type": "contrarian",
+    "overlay": "Skip Takeout Buffalo Chicken Tenders",
+    "layout": "single",
+    "palette": 1,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 25
   }
 ]

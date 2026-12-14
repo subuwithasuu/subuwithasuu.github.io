@@ -2956,7 +2956,7 @@
     {
       "slot": "2026-12-14#03",
       "due": "2026-12-14T17:07:10+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "high-protein-cajun-chicken-and-quinoa-meal-prep-containers",
         "board": "High Protein Meal Prep",
@@ -2966,12 +2966,13 @@
         "layout": "split",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-14#04",
       "due": "2026-12-14T17:47:00+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "air-fryer-buffalo-chicken-breast-tenders-with-greek-yogurt-ranch",
         "board": "High Protein Chicken Recipes",
@@ -2981,7 +2982,10 @@
         "layout": "single",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-14-04",
+      "posted_at": "2026-12-14T18:02:52.473026+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-14#05",
