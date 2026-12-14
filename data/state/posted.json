@@ -4130,5 +4130,27 @@
     "category": "Dinner",
     "protein_g": 35,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-14-00",
+    "via": "rss",
+    "slot": "2026-12-14#00",
+    "slug": "savory-cottage-cheese-bowl-with-soft-boiled-eggs",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Snacks",
+    "title": "31g Protein Savory Cottage Cheese Power Bowl",
+    "description": "Savory Cottage Cheese Bowl with Soft Boiled Eggs packs 31g of protein into a fast 17-minute snack. Loaded with fresh herbs and crunchy veggies. Save it for your next meal prep.",
+    "alt_text": "A shallow white bowl filled with herbed cottage cheese, halved soft-boiled eggs with runny yolks, diced cucumbers, and halved cherry tomatoes.",
+    "link": "https://easyproteinkitchen.online/recipes/savory-cottage-cheese-bowl-with-soft-boiled-eggs/?pin=2026-12-14-00",
+    "image": "pins/2026-12-14-00.jpg",
+    "posted_at": "2026-12-14T12:44:09.702116+00:00",
+    "hook_type": "number",
+    "overlay": "31g Protein Savory Bowl",
+    "layout": "band",
+    "palette": 1,
+    "category": "Snack",
+    "protein_g": 31,
+    "total_minutes": 17
   }
 ]

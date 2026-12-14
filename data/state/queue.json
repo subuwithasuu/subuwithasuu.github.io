@@ -2902,7 +2902,7 @@
     {
       "slot": "2026-12-14#00",
       "due": "2026-12-14T12:28:18+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "savory-cottage-cheese-bowl-with-soft-boiled-eggs",
         "board": "High Protein Snacks",
@@ -2912,7 +2912,10 @@
         "layout": "band",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-14-00",
+      "posted_at": "2026-12-14T12:44:09.702116+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-14#01",
