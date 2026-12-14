@@ -7405,5 +7405,726 @@
       ]
     },
     "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Greek Yogurt Berry Protein Balls",
+    "board": "High Protein Snacks",
+    "reason": {
+      "rules": [
+        "variant 2: number 6 in pin text is not a fact of this recipe"
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Savory Crispy Protein Balls with Parmesan and Herbs",
+    "board": "High Protein Snacks",
+    "reason": {
+      "rules": [
+        "variant 2: number 30 in pin text is not a fact of this recipe",
+        "variant 2: number 30 in pin text is not a fact of this recipe"
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Vanilla Bean Greek Yogurt Bowl with Almond Butter",
+    "board": "High Protein Snacks",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 35g, ingredients give ~27g"
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Mini High-Protein Chicken Meatball Skewers",
+    "board": "High Protein Snacks",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The mixture is likely too wet to roll into meatballs due to the high ratio of Greek yogurt (1/2 cup per lb of meat). Standard recipes use binders like egg or smaller amounts of dairy to maintain structural integrity.",
+            "The steps suggest threading the meatballs onto skewers after baking, which is difficult and prone to crumbling; skewers should be assembled before cooking or the meatballs should be firm enough to handle.",
+            "The recipe lacks a fat source (like olive oil) or aromatics (like onion/fresh garlic) which are standard for flavor development in chicken meatballs."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - The Best Chicken Meatballs",
+              "url": "https://www.seriouseats.com/chicken-meatballs-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Chicken Meatballs",
+              "url": "https://www.recipetineats.com/chicken-meatballs/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The mixture lacks a binder/moisture balance for lean ground chicken; while yogurt is a good addition, the ratio of breadcrumbs to meat is slightly low for structural integrity on a skewer.",
+            "The recipe lacks a fat source (like olive oil) or aromatics (like onion/fresh garlic) which are standard in reputable recipes to prevent the lean chicken from becoming dry or bland.",
+            "The cooking time is accurate, but the recipe fails to mention oiling the meatballs or the pan, which is necessary to prevent sticking and ensure browning."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Easy Ground Chicken Meatballs",
+              "url": "https://www.seriouseats.com/easy-ground-chicken-meatballs-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Chicken Meatballs",
+              "url": "https://www.recipetineats.com/chicken-meatballs/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Broccoli Cheddar Soup",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe lacks a thickening agent (flour or starch). Without a roux or starch, the soup will be thin and watery, as cottage cheese does not provide the necessary body for a traditional cheddar soup.",
+            "The cottage cheese may curdle or separate if added to a pot that is too hot. The instructions should emphasize removing from heat and tempering.",
+            "The seasoning profile is incomplete; standard recipes require salt and pepper as core ingredients, not optional additions."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Broccoli Cheddar Soup",
+              "url": "https://www.recipetineats.com/broccoli-cheddar-soup/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The flour-to-liquid ratio is insufficient for a standard roux-based soup; 2 tbsp flour for 2 cups broth plus 2 cups cottage cheese will result in a very thin soup.",
+            "Adding shredded cheddar directly to the pot after removing from heat may result in clumping if the temperature is not carefully managed; it is safer to add it gradually over very low heat.",
+            "The cooking time for broccoli is sufficient, but the flour needs to be cooked with the fat (roux) before adding liquid to ensure proper thickening."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Broccoli Cheese Soup",
+              "url": "https://www.recipetineats.com/broccoli-cheese-soup/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Greek Yogurt Chicken Noodle Soup",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The cooking time is insufficient for the volume of liquid and ingredients; 15 minutes total cook time is unrealistic for bringing 6 cups of broth to a boil and cooking noodles.",
+            "The ratio of chicken to liquid is high, which is fine for protein, but the vegetable sauté step is inefficient; adding aromatics (onion/garlic) is standard for flavor depth.",
+            "The yogurt addition is technically sound for tempering, but the recipe lacks seasoning (salt, pepper, herbs) which is essential for a soup of this volume."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Chicken Noodle Soup",
+              "url": "https://www.seriouseats.com/classic-chicken-noodle-soup-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Chicken Noodle Soup",
+              "url": "https://www.recipetineats.com/chicken-noodle-soup/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The addition of Greek yogurt to a boiling soup base carries a high risk of curdling if not handled correctly. While tempering is included, the acidity and protein structure of yogurt often break in thin broths. A small amount of flour or cornstarch is standard to stabilize dairy-based soups.",
+            "The cook time for the chicken (5-6 minutes) is sufficient for 1/2-inch cubes, but returning them to the pot after the noodles are cooked is correct to prevent overcooking."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Chicken Noodle Soup",
+              "url": "https://www.seriouseats.com/classic-chicken-noodle-soup-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Chicken Noodle Soup",
+              "url": "https://www.recipetineats.com/chicken-noodle-soup/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Spiced Lentil & Tofu Meal Prep Boxes",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe lacks salt, which is essential for seasoning both the tofu and the lentils to make the dish palatable.",
+            "The spice quantity (1 tsp cumin, 1 tsp paprika) is insufficient for 400g of tofu and 380g of lentils, resulting in a bland dish."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Tofu Stir-Fry",
+              "url": "https://www.seriouseats.com/crispy-tofu-stir-fry-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Lentil Salad with Tofu",
+              "url": "https://www.recipetineats.com/lentil-salad-with-tofu/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe lacks a binding agent or sauce; dry spices added to cooked lentils and tofu without liquid will not adhere well and may taste powdery.",
+            "1 tbsp of oil is insufficient to crisp 400g of tofu in a 12-inch skillet; it will likely stick or steam rather than brown.",
+            "The flavor profile is under-seasoned for 4 servings; adding a small amount of liquid (lemon juice or broth) is standard for lentil-based bowls."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Tofu Stir-Fry",
+              "url": "https://www.seriouseats.com/crispy-tofu-stir-fry-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Lentil Salad with Tofu",
+              "url": "https://www.recipetineats.com/lentil-salad/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Turkey Sausage and Vegetable Breakfast Frittata",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The cook time is too short; 6-8 minutes at 375°F is insufficient to set 8 eggs and 1/2 cup of cottage cheese, which will result in a runny, undercooked center.",
+            "The recipe lacks seasoning (salt, pepper, herbs), which is standard for a frittata to ensure flavor.",
+            "The total cook time should be adjusted to reflect the actual time required for the eggs to set in the oven."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Frittata",
+              "url": "https://www.seriouseats.com/frittata-recipe"
+            },
+            {
+              "name": "BBC Good Food - Spinach and feta frittata",
+              "url": "https://www.bbcgoodfood.com/recipes/spinach-feta-frittata"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The total time is inconsistent; prep (10) + cook (25) equals 35 minutes, not 25.",
+            "The seasoning is insufficient for 1lb of turkey and 8 eggs; 1/2 tsp salt is too low for this volume of protein.",
+            "The recipe lacks aromatics (onion/garlic) which are standard in reputable frittata recipes to balance the lean turkey."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Frittata",
+              "url": "https://www.seriouseats.com/frittata-recipe"
+            },
+            {
+              "name": "BBC Good Food - Spinach and feta frittata",
+              "url": "https://www.bbcgoodfood.com/recipes/spinach-feta-frittata"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Sheet Pan Harissa Chicken with Chickpeas and Roasted Peppers",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The salt content is insufficient for 1.5 lbs of chicken plus vegetables; standard ratios suggest 1 to 1.5 tsp of kosher salt for this volume.",
+            "The cooking time is slightly aggressive for 1-inch chicken breast pieces; 20 minutes at 425°F may result in dry chicken. A range of 15-20 minutes with a focus on internal temperature is safer.",
+            "The recipe lacks an acid component (lemon juice) which is standard in harissa-based tray bakes to balance the heat and fat."
+          ],
+          "sources": [
+            {
+              "name": "NYT Cooking - Sheet-Pan Harissa Chicken With Chickpeas",
+              "url": "https://cooking.nytimes.com/recipes/1020836-sheet-pan-harissa-chicken-with-chickpeas"
+            },
+            {
+              "name": "RecipeTin Eats - Harissa Chicken Tray Bake",
+              "url": "https://www.recipetineats.com/harissa-chicken-tray-bake/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The cook time is slightly aggressive for 1-inch chicken breast pieces alongside raw peppers and chickpeas; 20 minutes is the absolute minimum, but 25-30 minutes is safer to ensure the peppers are properly roasted and the chicken is cooked through without overcrowding.",
+            "The recipe lacks a fat/liquid balance for the chickpeas; chickpeas tend to dry out and become hard at 425°F without sufficient oil coating."
+          ],
+          "sources": [
+            {
+              "name": "NYT Cooking - Sheet-Pan Harissa Chicken With Chickpeas",
+              "url": "https://cooking.nytimes.com/recipes/1020836-sheet-pan-harissa-chicken-with-chickpeas"
+            },
+            {
+              "name": "RecipeTin Eats - Harissa Chicken Tray Bake",
+              "url": "https://www.recipetineats.com/harissa-chicken-tray-bake/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Broccoli Cheddar Soup",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe lacks a thickening agent (flour or cornstarch). Without a roux or starch, the soup will be thin and the cottage cheese/cheddar mixture may separate or become grainy when heated.",
+            "The salt content is insufficient; 2 cups of broth and 2 cups of cheese require additional seasoning to balance the acidity of the cottage cheese."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - Broccoli Cheddar Soup",
+              "url": "https://www.recipetineats.com/broccoli-cheddar-soup/"
+            },
+            {
+              "name": "Serious Eats - Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/broccoli-cheddar-soup-recipe"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The roux-to-liquid ratio is slightly low for a creamy soup; 2 tbsp flour to 2 cups broth + 2 cups cottage cheese may result in a very thin consistency.",
+            "Adding 2 cups of cold/room temperature blended cottage cheese to the pot after removing from heat may result in a lukewarm soup. The cottage cheese should be tempered or added while the soup is still on low heat to ensure it reaches a safe serving temperature without boiling.",
+            "The cook time for broccoli is sufficient, but the total time is tight given the prep of chopping broccoli and blending cottage cheese."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Broccoli Cheddar Soup",
+              "url": "https://www.recipetineats.com/broccoli-cheddar-soup/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Mini High-Protein Chicken Meatball Skewers",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The mixture is likely too wet to hold a shape for skewering due to the high ratio of Greek yogurt (1/2 cup per lb of meat). Standard recipes use binders like egg or smaller amounts of dairy to maintain structural integrity.",
+            "The cooking time is insufficient for the size of the meatballs; 8-10 minutes is often too short to ensure the center is cooked through without burning the exterior, especially with the added moisture from the yogurt.",
+            "The steps suggest threading onto skewers after cooking, which is unconventional and difficult; skewers are typically used to hold meatballs during cooking or for presentation, but threading cooked, soft meatballs risks them falling apart."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Chicken Meatballs",
+              "url": "https://www.seriouseats.com/chicken-meatballs-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Chicken Meatballs",
+              "url": "https://www.recipetineats.com/chicken-meatballs/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The mixture is too wet to hold a shape for skewering without additional binding or chilling time; 15 minutes is insufficient for lean ground chicken to firm up enough to handle.",
+            "Cooking meatballs in a skillet before skewering is difficult; it is standard practice to either bake them on skewers or sear them and then thread, but the current instructions suggest threading after cooking, which risks breaking the meatballs."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - The Best Chicken Meatballs",
+              "url": "https://www.seriouseats.com/chicken-meatballs-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Chicken Meatballs",
+              "url": "https://www.recipetineats.com/chicken-meatballs/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Greek Yogurt & Cottage Cheese Pancake Bake",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The ratio of liquid (yogurt, cottage cheese, eggs) to dry (oats) is too high for a 15-minute bake time at 400°F; the center will remain raw/custard-like.",
+            "1 tsp of baking powder is insufficient to lift this volume of heavy, wet batter, resulting in a dense, rubbery texture.",
+            "The cook time is insufficient for a 1-cup oat base with this much moisture; 25-30 minutes is standard for baked oat dishes of this volume."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - Baked Oatmeal",
+              "url": "https://www.recipetineats.com/baked-oatmeal/"
+            },
+            {
+              "name": "Serious Eats - Cottage Cheese Pancakes",
+              "url": "https://www.seriouseats.com/cottage-cheese-pancakes-recipe"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The total_minutes field is mathematically incorrect; it should be the sum of prep and cook time (40 minutes, not 25).",
+            "The recipe lacks a pinch of salt, which is essential to balance the sweetness and enhance the flavor of the cottage cheese and oats."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - Baked Oatmeal",
+              "url": "https://www.recipetineats.com/baked-oatmeal/"
+            },
+            {
+              "name": "Serious Eats - Cottage Cheese Pancakes",
+              "url": "https://www.seriouseats.com/cottage-cheese-pancakes-recipe"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Broccoli Cheddar Soup",
+    "board": "High Protein Dinners",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe lacks a thickening agent (like flour or cornstarch) to stabilize the soup, which may result in a thin, watery consistency despite the cottage cheese.",
+            "Adding the cottage cheese and cheddar off-heat may not provide enough residual heat to fully melt the cheddar into a smooth emulsion, risking a grainy or separated texture.",
+            "The recipe lacks salt, which is necessary to balance the acidity of the cottage cheese and the bitterness of the broccoli."
+          ],
+          "sources": [
+            {
+              "name": "NYT Cooking - Broccoli Cheddar Soup",
+              "url": "https://cooking.nytimes.com/recipes/1020757-broccoli-cheddar-soup"
+            },
+            {
+              "name": "Serious Eats - Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/broccoli-cheddar-soup-recipe"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The ratio of liquid (2 cups broth) to solids (4 cups broccoli + 2 cups cottage cheese + 2 cups cheddar) is too low, resulting in a thick paste rather than a soup. Standard recipes use a 1:1 or 1:1.5 ratio of liquid to solid vegetables.",
+            "The cooking time for broccoli (6-8 minutes) is sufficient, but the total liquid volume needs to be increased to 3-4 cups to achieve a proper soup consistency."
+          ],
+          "sources": [
+            {
+              "name": "NYT Cooking - Broccoli Cheddar Soup",
+              "url": "https://cooking.nytimes.com/recipes/1020757-broccoli-cheddar-soup"
+            },
+            {
+              "name": "Serious Eats - Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/broccoli-cheddar-soup-recipe"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Lean Beef and Protein Pasta Bolognese",
+    "board": "High Protein Dinners",
+    "reason": {
+      "rules": [
+        "variant 0: claims 25 Minutes but recipe takes 45 min",
+        "variant 1: claims 25-Minute but recipe takes 45 min",
+        "variant 1: claims 25-Minute but recipe takes 45 min",
+        "variant 1: number 25 in pin text is not a fact of this recipe",
+        "variant 1: number 25 in pin text is not a fact of this recipe",
+        "variant 2: claims 25 Minutes but recipe takes 45 min",
+        "variant 3: claims 25 Minutes but recipe takes 45 min"
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Sheet Pan Greek Yogurt Marinated Chicken Kebabs",
+    "board": "High Protein Dinners",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Missing salt: The original recipe lacks salt, which is essential for seasoning the chicken and drawing out moisture for a better texture.",
+            "Missing acid: While lemon zest is present, lemon juice is standard in yogurt marinades to tenderize the chicken.",
+            "Insufficient marination time: 10 minutes is insufficient for a yogurt-based marinade to tenderize or flavor the meat; 1-4 hours is the industry standard."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Greek-Style Chicken Souvlaki",
+              "url": "https://www.seriouseats.com/greek-style-chicken-souvlaki-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Chicken Souvlaki",
+              "url": "https://www.recipetineats.com/chicken-souvlaki-gyros/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The marinade lacks an acid-to-fat balance for tenderizing; 1 tbsp of lemon juice for 1.5 lbs of chicken is insufficient for a yogurt-based marinade. Standard ratios suggest 2-3 tbsp.",
+            "The salt content (1.5 tsp for 1.5 lbs) is slightly low for a marinade that is partially wiped off or cooked on skewers; 2 tsp is standard for this volume.",
+            "The cooking time is aggressive for 1-inch cubes at 425°F; 12-15 minutes is likely to dry out breast meat. 10-12 minutes is safer for moisture retention."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Greek-Style Chicken Souvlaki",
+              "url": "https://www.seriouseats.com/greek-style-chicken-souvlaki-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Chicken Souvlaki",
+              "url": "https://www.recipetineats.com/chicken-souvlaki-gyros/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "White Bean and Seared Cod Mediterranean Skillet",
+    "board": "High Protein Dinners",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe lacks salt and pepper in the ingredient list, which is essential for seasoning the fish and the sauce.",
+            "The cooking time for the cod (3-4 minutes per side) is likely to overcook standard 150g fillets, which typically require 2-3 minutes per side to reach the safe internal temperature of 145°F (63°C).",
+            "The recipe lacks an acid component (like lemon juice) which is standard in Mediterranean white bean and fish skillet dishes to balance the starchiness of the beans."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Pan-Seared Cod with Tomatoes and White Beans",
+              "url": "https://www.seriouseats.com/pan-seared-cod-with-tomatoes-and-white-beans"
+            },
+            {
+              "name": "NYT Cooking - Cod With Tomatoes and White Beans",
+              "url": "https://cooking.nytimes.com/recipes/1019251-cod-with-tomatoes-and-white-beans"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The internal temperature of 145°F (63°C) is the USDA recommendation for safety, but for delicate white fish like cod, it is often overcooked and dry. 130°F-135°F (54°C-57°C) is the culinary standard for flaky, moist fish.",
+            "The total cook time is slightly underestimated given the need to sear 4 fillets and reduce the sauce; 15 minutes is tight for a 4-serving skillet meal."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Pan-Seared Cod with Tomatoes and White Beans",
+              "url": "https://www.seriouseats.com/pan-seared-cod-with-tomatoes-and-white-beans"
+            },
+            {
+              "name": "BBC Good Food - Mediterranean Cod with Beans",
+              "url": "https://www.bbcgoodfood.com/recipes/mediterranean-cod-beans"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Mediterranean Tuna and White Bean Salad",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 35g, ingredients give ~8g",
+        "only ~8g protein per serving (board needs 25g+)"
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Crispy Skin Chicken Thighs with Garlic Lentils",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The total cook time is insufficient for bone-in chicken thighs; they typically require 20-25 minutes of total cooking time to reach a safe internal temperature of 165°F-175°F.",
+            "The salt quantity is too low for 680g of chicken; 1/2 tsp is insufficient for seasoning both the chicken and the lentils.",
+            "The cooking method for the chicken is likely to result in undercooked meat if only cooked for 15 minutes total."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Pan-Seared Chicken Thighs",
+              "url": "https://www.seriouseats.com/crispy-pan-seared-chicken-thighs-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Crispy Chicken Thighs with Garlic Lentils",
+              "url": "https://www.recipetineats.com/crispy-chicken-thighs-with-garlic-lentils/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The cook time is insufficient for bone-in thighs; 25 minutes total is too short for the chicken to reach a safe internal temperature of 165°F while rendering the skin properly.",
+            "The internal temperature target of 175°F is higher than necessary for chicken thighs, which are best at 165°F-170°F; 175°F can lead to overcooked, dry meat.",
+            "The total cook time in the metadata (25 minutes) contradicts the sum of the steps (approx 30 minutes of active cooking)."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Pan-Seared Chicken Thighs",
+              "url": "https://www.seriouseats.com/crispy-pan-seared-chicken-thighs-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Garlic Butter Chicken Thighs with Lentils",
+              "url": "https://www.recipetineats.com/garlic-butter-chicken-thighs-with-lentils/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Spicy Ground Turkey and Lentil Sloppy Joes",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The liquid-to-solids ratio is too low. 1/2 cup of tomato sauce for 1 lb of meat and 1 cup of lentils will result in a dry, crumbly mixture rather than the signature 'sloppy' sauce.",
+            "Missing seasoning: The recipe lacks salt, pepper, and a sweetener (like brown sugar or molasses), which are essential to balance the acidity of the tomato and the bitterness of the chili powder in a Sloppy Joe."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - The Best Sloppy Joes",
+              "url": "https://www.seriouseats.com/sloppy-joes-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Sloppy Joes",
+              "url": "https://www.recipetineats.com/sloppy-joes/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe lacks sufficient liquid/acid balance for a traditional Sloppy Joe consistency; standard recipes usually include a splash of vinegar or mustard to cut the sweetness and acidity of the tomato sauce.",
+            "The seasoning ratio is slightly low for 1.5 lbs of total protein (turkey + lentils); 1 tsp of Worcestershire and 1/2 tsp of salt may result in a bland dish.",
+            "The cooking time for the aromatics (onion/pepper) is insufficient when cooked simultaneously with the turkey, as they will not soften properly before the meat is cooked through."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - The Best Sloppy Joes",
+              "url": "https://www.seriouseats.com/sloppy-joes-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Sloppy Joes",
+              "url": "https://www.recipetineats.com/sloppy-joes/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
   }
 ]

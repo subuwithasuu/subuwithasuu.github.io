@@ -1,0 +1,246 @@
+{
+  "title": "Vanilla Whey & Cream of Rice Berry Bowl",
+  "description": "This Vanilla Whey and Cream of Rice Berry Bowl delivers a creamy, satisfying texture with a significant protein boost. It is a quick, balanced option that combines smooth protein powder with warm, comforting rice cereal and fresh berries.",
+  "cuisine": "American",
+  "category": "Breakfast",
+  "servings": 1,
+  "protein_g_per_serving": 32,
+  "prep_minutes": 5,
+  "cook_minutes": 5,
+  "total_minutes": 10,
+  "ingredients": [
+    {
+      "qty": "1/3",
+      "unit": "cup",
+      "item": "cream of rice cereal",
+      "metric": "50 g",
+      "note": "dry"
+    },
+    {
+      "qty": "1",
+      "unit": "scoop",
+      "item": "vanilla whey protein powder",
+      "metric": "32 g",
+      "note": "approx. 25g protein"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "water or unsweetened almond milk",
+      "metric": "240 ml",
+      "note": "for cooking"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "fresh blueberries or strawberries",
+      "metric": "75 g",
+      "note": "washed"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "Greek yogurt",
+      "metric": "15 g",
+      "note": "plain, non-fat"
+    }
+  ],
+  "steps": [
+    "In a small saucepan, bring the water or almond milk to a gentle boil over medium-high heat.",
+    "Whisk in the cream of rice cereal, reduce heat to low, and simmer for 3-4 minutes, stirring constantly until the mixture is thick and smooth.",
+    "Remove the saucepan from the heat and let it cool for 1 minute to prevent the protein from clumping.",
+    "Stir in the vanilla whey protein powder until fully incorporated and the texture is creamy.",
+    "Transfer to a bowl and top with fresh berries and a dollop of Greek yogurt before serving."
+  ],
+  "tips": [
+    "If the consistency becomes too thick after adding the protein powder, stir in an extra tablespoon of water or milk.",
+    "For extra texture, add a teaspoon of chia seeds or sliced almonds on top.",
+    "Use a high-quality whey isolate for the smoothest texture."
+  ],
+  "storage": "Best served immediately; does not store well as the rice will absorb liquid and become gummy.",
+  "tools": [
+    "Small saucepan",
+    "Whisk",
+    "Measuring cups",
+    "Serving bowl"
+  ],
+  "keywords": [
+    "high protein breakfast",
+    "cream of rice recipe",
+    "vanilla whey breakfast",
+    "quick protein bowl",
+    "gym breakfast ideas",
+    "post workout meal"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "Vanilla Whey & Cream of Rice Berry Bowl | 28g Protein Breakfast",
+      "description": "This Vanilla Whey and Cream of Rice Berry Bowl provides 28g of protein and is ready in just 10 minutes. It is a simple, effective way to start your morning with a balanced meal. Save it for your next meal prep.",
+      "overlay": "28g Protein Cream of Rice Bowl",
+      "subline": "Ready in 10 Minutes",
+      "alt_text": "A warm bowl of creamy white rice cereal topped with fresh blueberries, strawberries, and a dollop of yogurt."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Easy Vanilla Whey & Cream of Rice Berry Bowl",
+      "description": "This Vanilla Whey and Cream of Rice Berry Bowl is a budget-friendly way to hit your protein goals, packing 28g of protein in under 10 minutes. Use pantry staples for a quick and filling breakfast. Save it for your next meal prep.",
+      "overlay": "Affordable 28g Protein Breakfast Bowl",
+      "subline": "Ready in 10 Minutes",
+      "alt_text": "Close up of a protein-packed breakfast bowl with fresh berries."
+    },
+    {
+      "hook_type": "speed",
+      "title": "10-Minute High Protein Cream of Rice Berry Bowl",
+      "description": "This Vanilla Whey and Cream of Rice Berry Bowl is a 10-minute high-protein meal that delivers 28g of protein per serving. It is the perfect quick breakfast for busy mornings. Save it for your next meal prep.",
+      "overlay": "10-Minute High Protein Berry Bowl",
+      "subline": "Packed with 28g Protein",
+      "alt_text": "A bowl of warm cream of rice topped with fresh fruit and protein."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "Vanilla Whey & Cream of Rice Berry Bowl for Muscle Recovery",
+      "description": "Fuel your morning with this Vanilla Whey and Cream of Rice Berry Bowl, featuring 28g of protein in a 10-minute recipe. It is designed for those who need a fast, effective meal. Save it for your next meal prep.",
+      "overlay": "Build Muscle With 28g Protein",
+      "subline": "Ready in 10 Minutes",
+      "alt_text": "A clean, high-protein breakfast bowl served in a modern kitchen setting."
+    }
+  ],
+  "video_script": {
+    "hook": "Need a quick breakfast? This bowl packs 28 grams of protein.",
+    "steps_short": [
+      "Bring your water to a boil in a small saucepan.",
+      "Whisk in the cream of rice and simmer until thick.",
+      "Remove from heat and stir in the vanilla whey.",
+      "Top with fresh berries and a spoonful of Greek yogurt."
+    ],
+    "outro": "Find the full recipe and instructions on our website."
+  },
+  "photo_queries": [
+    "cream of rice breakfast bowl with berries",
+    "protein porridge bowl",
+    "healthy high protein breakfast"
+  ],
+  "must_match": [
+    "rice",
+    "berries",
+    "protein"
+  ],
+  "board": "30 Minute High Protein Meals",
+  "slug": "vanilla-whey-cream-of-rice-berry-bowl",
+  "protein_g": 28,
+  "photos": [
+    {
+      "id": "u-sOcYVb5WaHk",
+      "width": 2848,
+      "height": 4288,
+      "alt": "white cream with black berries on white ceramic bowl oh honey, you're berry sweet.",
+      "photographer": "Skylar Michael",
+      "photographer_url": "https://unsplash.com/@waryxfox?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/white-cream-with-black-berries-on-white-ceramic-bowl-sOcYVb5WaHk?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1584141953335-c213d61cffc2?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGNyZWFtJTIwb2YlMjByaWNlJTIwYnJlYWtmYXN0JTIwYm93bCUyMHdpdGglMjBiZXJyaWVzfGVufDF8MXx8fDE3OTcyNjQ4NzJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1584141953335-c213d61cffc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGNyZWFtJTIwb2YlMjByaWNlJTIwYnJlYWtmYXN0JTIwYm93bCUyMHdpdGglMjBiZXJyaWVzfGVufDF8MXx8fDE3OTcyNjQ4NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/sOcYVb5WaHk/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGNyZWFtJTIwb2YlMjByaWNlJTIwYnJlYWtmYXN0JTIwYm93bCUyMHdpdGglMjBiZXJyaWVzfGVufDF8MXx8fDE3OTcyNjQ4NzJ8MA",
+      "score": 10
+    },
+    {
+      "id": "u-cyDCSbAbvXs",
+      "width": 2897,
+      "height": 3832,
+      "alt": "person holding white ceramic bowl with red and black berries Berries for breakfast ",
+      "photographer": "Priyanka D",
+      "photographer_url": "https://unsplash.com/@priyanka_d?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/person-holding-white-ceramic-bowl-with-red-and-black-berries-cyDCSbAbvXs?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1605010728635-7f78d008e0ac?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fGNyZWFtJTIwb2YlMjByaWNlJTIwYnJlYWtmYXN0JTIwYm93bCUyMHdpdGglMjBiZXJyaWVzfGVufDF8MXx8fDE3OTcyNjQ4NzJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1605010728635-7f78d008e0ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fGNyZWFtJTIwb2YlMjByaWNlJTIwYnJlYWtmYXN0JTIwYm93bCUyMHdpdGglMjBiZXJyaWVzfGVufDF8MXx8fDE3OTcyNjQ4NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/cyDCSbAbvXs/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fGNyZWFtJTIwb2YlMjByaWNlJTIwYnJlYWtmYXN0JTIwYm93bCUyMHdpdGglMjBiZXJyaWVzfGVufDF8MXx8fDE3OTcyNjQ4NzJ8MA",
+      "score": 10
+    },
+    {
+      "id": "u-5gTixp6KwtI",
+      "width": 4480,
+      "height": 6720,
+      "alt": "a bowl of oatmeal with berries on top",
+      "photographer": "Eiliv Aceron",
+      "photographer_url": "https://unsplash.com/@shootdelicious?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-oatmeal-with-berries-on-top-5gTixp6KwtI?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1594490150174-b349c66d93c5?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Y3JlYW0lMjBvZiUyMHJpY2UlMjBicmVha2Zhc3QlMjBib3dsJTIwd2l0aCUyMGJlcnJpZXN8ZW58MXwxfHx8MTc5NzI2NDg3Mnww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1594490150174-b349c66d93c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Y3JlYW0lMjBvZiUyMHJpY2UlMjBicmVha2Zhc3QlMjBib3dsJTIwd2l0aCUyMGJlcnJpZXN8ZW58MXwxfHx8MTc5NzI2NDg3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/5gTixp6KwtI/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Y3JlYW0lMjBvZiUyMHJpY2UlMjBicmVha2Zhc3QlMjBib3dsJTIwd2l0aCUyMGJlcnJpZXN8ZW58MXwxfHx8MTc5NzI2NDg3Mnww",
+      "score": 8
+    },
+    {
+      "id": "u-_7pyFNWQCOE",
+      "width": 3648,
+      "height": 5472,
+      "alt": "red and black berries on white ceramic bowl",
+      "photographer": "Ellie Ellien",
+      "photographer_url": "https://unsplash.com/@ellienelie?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/red-and-black-berries-on-white-ceramic-bowl-_7pyFNWQCOE?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1587708062699-8553e1b270ba?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y3JlYW0lMjBvZiUyMHJpY2UlMjBicmVha2Zhc3QlMjBib3dsJTIwd2l0aCUyMGJlcnJpZXN8ZW58MXwxfHx8MTc5NzI2NDg3Mnww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1587708062699-8553e1b270ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y3JlYW0lMjBvZiUyMHJpY2UlMjBicmVha2Zhc3QlMjBib3dsJTIwd2l0aCUyMGJlcnJpZXN8ZW58MXwxfHx8MTc5NzI2NDg3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/_7pyFNWQCOE/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y3JlYW0lMjBvZiUyMHJpY2UlMjBicmVha2Zhc3QlMjBib3dsJTIwd2l0aCUyMGJlcnJpZXN8ZW58MXwxfHx8MTc5NzI2NDg3Mnww",
+      "score": 8
+    },
+    {
+      "id": "u-Ntgm1JF-xR0",
+      "width": 5304,
+      "height": 7952,
+      "alt": "Bowl of granola with fresh berries and mint",
+      "photographer": "Nellie Adamyan",
+      "photographer_url": "https://unsplash.com/@nellie_adamyan?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/bowl-of-granola-with-fresh-berries-and-mint-Ntgm1JF-xR0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1764607277415-dc4e2f598bbf?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fGNyZWFtJTIwb2YlMjByaWNlJTIwYnJlYWtmYXN0JTIwYm93bCUyMHdpdGglMjBiZXJyaWVzfGVufDF8MXx8fDE3OTcyNjQ4NzJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1764607277415-dc4e2f598bbf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fGNyZWFtJTIwb2YlMjByaWNlJTIwYnJlYWtmYXN0JTIwYm93bCUyMHdpdGglMjBiZXJyaWVzfGVufDF8MXx8fDE3OTcyNjQ4NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/Ntgm1JF-xR0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fGNyZWFtJTIwb2YlMjByaWNlJTIwYnJlYWtmYXN0JTIwYm93bCUyMHdpdGglMjBiZXJyaWVzfGVufDF8MXx8fDE3OTcyNjQ4NzJ8MA",
+      "score": 8
+    },
+    {
+      "id": "u-2opDTO---K4",
+      "width": 3858,
+      "height": 4822,
+      "alt": "woman in white and gray stripe dress holding bowl of berries",
+      "photographer": "Svitlana",
+      "photographer_url": "https://unsplash.com/@kekse_und_ich?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/woman-in-white-and-gray-stripe-dress-holding-bowl-of-berries-2opDTO---K4?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1594626252150-577047d2131b?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjZ8fGNyZWFtJTIwb2YlMjByaWNlJTIwYnJlYWtmYXN0JTIwYm93bCUyMHdpdGglMjBiZXJyaWVzfGVufDF8MXx8fDE3OTcyNjQ4NzJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1594626252150-577047d2131b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjZ8fGNyZWFtJTIwb2YlMjByaWNlJTIwYnJlYWtmYXN0JTIwYm93bCUyMHdpdGglMjBiZXJyaWVzfGVufDF8MXx8fDE3OTcyNjQ4NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/2opDTO---K4/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjZ8fGNyZWFtJTIwb2YlMjByaWNlJTIwYnJlYWtmYXN0JTIwYm93bCUyMHdpdGglMjBiZXJyaWVzfGVufDF8MXx8fDE3OTcyNjQ4NzJ8MA",
+      "score": 8
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "RecipeTin Eats - Cream of Rice",
+            "url": "https://www.recipetineats.com/cream-of-rice/"
+          },
+          {
+            "name": "Bodybuilding.com - Protein Cream of Rice",
+            "url": "https://www.bodybuilding.com/content/the-ultimate-protein-oatmeal-and-cream-of-rice-guide.html"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "created": "2026-12-14"
+}
