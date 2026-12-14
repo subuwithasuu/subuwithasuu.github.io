@@ -1,14 +1,6 @@
 {
-  "checked": "2026-12-13T22:10:19.514850+00:00",
+  "checked": "2026-12-14T05:00:42.252228+00:00",
   "where": "github",
-  "ok": false,
-  "issues": [
-    {
-      "id": "feeds",
-      "who": "auto",
-      "title": "RSS feeds broken",
-      "detail": "https://easyproteinkitchen.online/feeds/high-protein-breakfast.xml -> HTTP 200; https://easyproteinkitchen.online/feeds/high-protein-vegetarian.xml -> HTTP 200; https://easyproteinkitchen.online/feeds/high-protein-snacks.xml -> HTTP 200; https://easyproteinkitchen.online/feeds/30-minute-high-protein-meals.xml -> HTTP 200; https://easyproteinkitchen.online/feeds/budget-high-protein-meals.xml -> HTTP 200",
-      "fix": "Claude: rebuild the site, check build_site.write_feeds"
-    }
-  ]
+  "ok": true,
+  "issues": []
 }
