@@ -1,0 +1,274 @@
+{
+  "title": "Slow Cooker High-Protein Chicken and Creamy Mashed Potatoes",
+  "description": "Tender shredded chicken and creamy mashed potatoes made effortlessly in the slow cooker with Greek yogurt. Packed with 35 grams of protein per serving and ready with just 15 minutes of hands-on prep. Save it for your next meal prep.",
+  "cuisine": "American",
+  "category": "Dinner",
+  "servings": 4,
+  "protein_g_per_serving": 35,
+  "prep_minutes": 15,
+  "cook_minutes": 360,
+  "total_minutes": 375,
+  "ingredients": [
+    {
+      "qty": "1 1/2",
+      "unit": "lbs",
+      "item": "boneless skinless chicken breasts",
+      "metric": "680 g",
+      "note": "trimmed"
+    },
+    {
+      "qty": "2",
+      "unit": "lbs",
+      "item": "Yukon Gold potatoes",
+      "metric": "900 g",
+      "note": "peeled and cubed"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "low-sodium chicken broth",
+      "metric": "240 ml",
+      "note": ""
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "plain non-fat Greek yogurt",
+      "metric": "120 g",
+      "note": ""
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "unsalted butter",
+      "metric": "30 g",
+      "note": ""
+    },
+    {
+      "qty": "2",
+      "unit": "cloves",
+      "item": "garlic",
+      "metric": "6 g",
+      "note": "minced"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "salt",
+      "metric": "6 g",
+      "note": ""
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "1 g",
+      "note": ""
+    }
+  ],
+  "steps": [
+    "Place the cubed Yukon Gold potatoes, minced garlic, and low-sodium chicken broth into a 6-quart slow cooker and stir to combine.",
+    "Season the boneless skinless chicken breasts with half of the salt and all of the black pepper, then place them directly on top of the potatoes in the slow cooker.",
+    "Cover the slow cooker with the lid and cook on LOW heat for 6 hours (or on HIGH heat for 3 to 4 hours) until the potatoes are completely fork-tender and the chicken reaches an internal temperature of 165°F (74°C).",
+    "Remove the cooked chicken breasts from the slow cooker and transfer them to a mixing bowl, then shred the meat completely using two forks.",
+    "Add the plain non-fat Greek yogurt, unsalted butter, and the remaining salt directly into the potatoes and broth still in the slow cooker, and mash thoroughly with a potato masher until smooth and creamy.",
+    "Return the shredded chicken to the slow cooker and stir well to combine with the creamy mashed potatoes until evenly incorporated and warmed through."
+  ],
+  "tips": [
+    "Use Yukon Gold potatoes for the creamiest texture and naturally buttery flavor without extra fat.",
+    "Store leftovers in an airtight container in the refrigerator for up to 4 days.",
+    "Reheat gently in the microwave with a splash of chicken broth to restore the creamy texture."
+  ],
+  "storage": "Keeps well in an airtight container in the refrigerator for up to 4 days. Not recommended for freezing due to the dairy content.",
+  "tools": [
+    "6-quart slow cooker",
+    "potato masher",
+    "two forks",
+    "mixing bowl"
+  ],
+  "keywords": [
+    "high protein chicken dinner",
+    "slow cooker chicken and potatoes",
+    "healthy crockpot chicken recipe",
+    "high protein meal prep ideas",
+    "creamy mashed potatoes and chicken",
+    "easy high protein dinner"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High-Protein Chicken and Mashed Potatoes: 35g Protein Dinner",
+      "description": "Enjoy comforting slow cooker chicken and creamy mashed potatoes packed with 35g of protein per serving. This easy recipe takes 15 minutes of prep for a satisfying high-protein dinner. Save it for your next meal prep.",
+      "overlay": "35g Protein Slow Cooker Chicken",
+      "subline": "Easy Meal Prep Dinner",
+      "alt_text": "Shredded chicken served over creamy mashed potatoes in a bowl"
+    },
+    {
+      "hook_type": "budget",
+      "title": "Slow Cooker Chicken and Potatoes: High-Protein Comfort Food",
+      "description": "Make wholesome slow cooker chicken and creamy mashed potatoes using simple pantry ingredients. Delivering 35g of protein per serving, this set-and-forget meal is ready in 375 minutes total. Save it for your next meal prep.",
+      "overlay": "Simple 8-Ingredient Protein Dinner",
+      "subline": "Crockpot Comfort Food",
+      "alt_text": "Close-up of shredded chicken and mashed potatoes with a fork"
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Chicken and Potatoes for Easy Meal Prep",
+      "description": "Master this effortless high-protein chicken and creamy mashed potatoes recipe made entirely in the slow cooker. Each serving delivers 35g of protein with only 15 minutes of active prep time. Save it for your next meal prep.",
+      "overlay": "Make-Ahead Protein Dinner Bowl",
+      "subline": "35g Protein Per Serving",
+      "alt_text": "Bowl of tender shredded chicken and smooth mashed potatoes"
+    },
+    {
+      "hook_type": "teacher",
+      "title": "High-Protein Chicken and Potatoes with Greek Yogurt Mash",
+      "description": "Learn how to make ultra-creamy mashed potatoes using Greek yogurt paired with tender slow-cooked chicken. This recipe delivers 35g of protein per serving and simple instructions. Save it for your next meal prep.",
+      "overlay": "The Secret to Creamy Protein Mash",
+      "subline": "Greek Yogurt Upgrade",
+      "alt_text": "Creamy mashed potatoes topped with tender shredded chicken"
+    }
+  ],
+  "video_script": {
+    "hook": "Make this slow cooker chicken and mashed potatoes with 35 grams of protein.",
+    "steps_short": [
+      "Add potatoes, garlic, and broth to the slow cooker.",
+      "Place seasoned chicken breasts on top of the potatoes.",
+      "Cook on low heat until the chicken reaches 165 degrees.",
+      "Shred the chicken and mash the potatoes with Greek yogurt.",
+      "Combine the shredded chicken and creamy mashed potatoes."
+    ],
+    "outro": "Find the full recipe and measurements on our website."
+  },
+  "photo_queries": [
+    "shredded chicken and mashed potatoes in a bowl",
+    "crockpot chicken and mashed potatoes",
+    "high protein chicken dinner bowl"
+  ],
+  "must_match": [
+    "chicken",
+    "potatoes"
+  ],
+  "board": "High Protein Dinners",
+  "slug": "slow-cooker-high-protein-chicken-and-creamy-mashed-potatoes",
+  "protein_g": 35,
+  "photos": [
+    {
+      "id": "u-UdO-JP67I-4",
+      "width": 4322,
+      "height": 5402,
+      "alt": "Chicken breast with mushroom sauce, mashed potatoes, and steamed vegetables on a black plate",
+      "photographer": "gabbiistudios",
+      "photographer_url": "https://unsplash.com/@gabrielonodegba?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/chicken-dinner-with-mushroom-sauce-UdO-JP67I-4?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1788462612914-44793f2980f2?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8Y3JvY2twb3QlMjBjaGlja2VuJTIwYW5kJTIwbWFzaGVkJTIwcG90YXRvZXN8ZW58MXwxfHx8MTc5NzIxNzYyOXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1788462612914-44793f2980f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8Y3JvY2twb3QlMjBjaGlja2VuJTIwYW5kJTIwbWFzaGVkJTIwcG90YXRvZXN8ZW58MXwxfHx8MTc5NzIxNzYyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/UdO-JP67I-4/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8Y3JvY2twb3QlMjBjaGlja2VuJTIwYW5kJTIwbWFzaGVkJTIwcG90YXRvZXN8ZW58MXwxfHx8MTc5NzIxNzYyOXww",
+      "score": 13
+    },
+    {
+      "id": "u-VgTndyt0xa0",
+      "width": 3000,
+      "height": 4000,
+      "alt": "a white plate topped with meat and mashed potatoes Bake chicken along with green beans and serve with mashed potatoes and gravy.",
+      "photographer": "Michael Davis",
+      "photographer_url": "https://unsplash.com/@texjoker?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-white-plate-topped-with-meat-and-mashed-potatoes-VgTndyt0xa0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1703803968792-35753ef18b21?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGNyb2NrcG90JTIwY2hpY2tlbiUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTcyMTc2Mjl8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1703803968792-35753ef18b21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGNyb2NrcG90JTIwY2hpY2tlbiUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTcyMTc2Mjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/VgTndyt0xa0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGNyb2NrcG90JTIwY2hpY2tlbiUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTcyMTc2Mjl8MA",
+      "score": 13
+    },
+    {
+      "id": "u-j259XKsLvgI",
+      "width": 3376,
+      "height": 6000,
+      "alt": "a white plate topped with mashed potatoes and meat",
+      "photographer": "Cosmin Ursea",
+      "photographer_url": "https://unsplash.com/@cosminursea?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-white-plate-topped-with-mashed-potatoes-and-meat-j259XKsLvgI?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1690195127088-4c33687723b5?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8c2hyZWRkZWQlMjBjaGlja2VuJTIwYW5kJTIwbWFzaGVkJTIwcG90YXRvZXMlMjBpbiUyMGElMjBib3dsfGVufDF8MXx8fDE3OTcyMTc2Mjl8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1690195127088-4c33687723b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8c2hyZWRkZWQlMjBjaGlja2VuJTIwYW5kJTIwbWFzaGVkJTIwcG90YXRvZXMlMjBpbiUyMGElMjBib3dsfGVufDF8MXx8fDE3OTcyMTc2Mjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/j259XKsLvgI/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8c2hyZWRkZWQlMjBjaGlja2VuJTIwYW5kJTIwbWFzaGVkJTIwcG90YXRvZXMlMjBpbiUyMGElMjBib3dsfGVufDF8MXx8fDE3OTcyMTc2Mjl8MA",
+      "score": 8
+    },
+    {
+      "id": "u-GPta6bE6Nvw",
+      "width": 3376,
+      "height": 6000,
+      "alt": "a red plate topped with meat patties and mashed potatoes",
+      "photographer": "Kristóf Koródy",
+      "photographer_url": "https://unsplash.com/@korodykrstf?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-red-plate-topped-with-meat-patties-and-mashed-potatoes-GPta6bE6Nvw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1652690772758-45df96e11c50?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGNyb2NrcG90JTIwY2hpY2tlbiUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTcyMTc2Mjl8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1652690772758-45df96e11c50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGNyb2NrcG90JTIwY2hpY2tlbiUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTcyMTc2Mjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/GPta6bE6Nvw/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGNyb2NrcG90JTIwY2hpY2tlbiUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTcyMTc2Mjl8MA",
+      "score": 8
+    },
+    {
+      "id": "u-LDgpDK9tS_g",
+      "width": 3072,
+      "height": 4096,
+      "alt": "a person preparing food in a green bowl Preparation of baked chicken with the vegetables",
+      "photographer": "Andrew Danilov",
+      "photographer_url": "https://unsplash.com/@dnlv_a?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-person-preparing-food-in-a-green-bowl-LDgpDK9tS_g?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1644780764179-c11da8ac5c7b?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8Y3JvY2twb3QlMjBjaGlja2VuJTIwYW5kJTIwbWFzaGVkJTIwcG90YXRvZXN8ZW58MXwxfHx8MTc5NzIxNzYyOXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1644780764179-c11da8ac5c7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8Y3JvY2twb3QlMjBjaGlja2VuJTIwYW5kJTIwbWFzaGVkJTIwcG90YXRvZXN8ZW58MXwxfHx8MTc5NzIxNzYyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/LDgpDK9tS_g/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8Y3JvY2twb3QlMjBjaGlja2VuJTIwYW5kJTIwbWFzaGVkJTIwcG90YXRvZXN8ZW58MXwxfHx8MTc5NzIxNzYyOXww",
+      "score": 6
+    },
+    {
+      "id": "u-YrEfyWkms1k",
+      "width": 2056,
+      "height": 2741,
+      "alt": "dish on white ceramic plate Roasted Chicken - Gallopin Paris",
+      "photographer": "Arielle Allouche",
+      "photographer_url": "https://unsplash.com/@themiscellanista?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/dish-on-white-ceramic-plate-YrEfyWkms1k?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1575844939732-e497982c1a44?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fGNyb2NrcG90JTIwY2hpY2tlbiUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTcyMTc2Mjl8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1575844939732-e497982c1a44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fGNyb2NrcG90JTIwY2hpY2tlbiUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTcyMTc2Mjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/YrEfyWkms1k/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fGNyb2NrcG90JTIwY2hpY2tlbiUyMGFuZCUyMG1hc2hlZCUyMHBvdGF0b2VzfGVufDF8MXx8fDE3OTcyMTc2Mjl8MA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Allrecipes - Slow Cooker Chicken and Potatoes",
+            "url": "https://www.allrecipes.com/"
+          },
+          {
+            "name": "BBC Good Food - Slow cooker chicken stew",
+            "url": "https://www.bbcgoodfood.com/"
+          },
+          {
+            "name": "Serious Eats - Techniques for Slow Cooker Chicken and Mashed Potatoes",
+            "url": "https://www.seriouseats.com/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [
+      "total time 375 min is above the 45 min target"
+    ],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-12-14"
+}

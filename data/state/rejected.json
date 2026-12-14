@@ -6931,5 +6931,479 @@
       ]
     },
     "date": "2026-12-13"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Broccoli Cheddar Soup",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 32g, ingredients give ~19g",
+        "only ~18g protein per serving (board needs 25g+)"
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Turkey Sausage and Sweet Potato Meal Prep Bowls",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 38g, ingredients give ~21g",
+        "only ~20g protein per serving (board needs 25g+)",
+        "variant 0: claims 25 Minutes but recipe takes 40 min",
+        "variant 1: claims 25-Minute but recipe takes 40 min",
+        "variant 1: claims 25-Minute but recipe takes 40 min",
+        "variant 1: number 25 in pin text is not a fact of this recipe",
+        "variant 1: number 25 in pin text is not a fact of this recipe"
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Meal Prep Cottage Cheese Egg Muffins with Ham and Spinach",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe yields 4 servings (meaning 2 muffins per person for 8 total muffins), but the recipe instructs to use 12 muffin cups in step 1, while step 3 instructs to divide the filling among 8 cups, creating a mismatch in muffin counts.",
+            "Missing salt in the ingredient list (cottage cheese and ham provide sodium, but 6 eggs and vegetables require additional salt for proper flavor)."
+          ],
+          "sources": [
+            {
+              "name": "Allrecipes - Cottage Cheese Egg Muffins",
+              "url": "https://www.allrecipes.com"
+            },
+            {
+              "name": "Serious Eats - Savory Egg Muffins Reference",
+              "url": "https://www.seriouseats.com"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The ingredient quantities for 6 eggs and 1 cup of cottage cheese will yield far more than 8 standard muffin cups (typically filling 10-12 cups). Greasing only 8 cups will lead to overflowing batter in the tin.",
+            "Spinach should be briefly sautéed or squeezed dry to remove excess moisture, otherwise it will release water into the muffins and make them soggy."
+          ],
+          "sources": [
+            {
+              "name": "Allrecipes - Cottage Cheese Egg Muffins",
+              "url": "https://www.allrecipes.com/"
+            },
+            {
+              "name": "Cookie and Kate - Healthy Egg Muffins",
+              "url": "https://cookieandkate.com/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Meal Prep Honey Chipotle Chicken and Rice Bowls",
+    "board": "High Protein Meal Prep",
+    "reason": "only 2 matching real photos",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Berry and Greek Yogurt Breakfast Bowl",
+    "board": "High Protein Snacks",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 30g, ingredients give ~19g"
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "No-Bake Dark Chocolate Chip Protein Balls",
+    "board": "High Protein Snacks",
+    "reason": "only 2 matching real photos",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Cookie Dough Dip",
+    "board": "High Protein Snacks",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 14g, ingredients give ~7g",
+        "only ~6g protein per serving (board needs 10g+)"
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Blended Cottage Cheese Tomato Basil Soup with Grilled Chicken",
+    "board": "High Protein Dinners",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 42g, ingredients give ~31g"
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Lean Beef and Red Lentil Pasta Bolognese",
+    "board": "High Protein Dinners",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cook times are too short for a total time of 15 minutes given that boiling water, browning meat, simmering sauce, and cooking lentil pasta sequentially take longer than 15 minutes.",
+            "Red lentil pasta breaks apart easily and can become mushy if cooked separately for 8-10 minutes and then tossed in a skillet for another 1-2 minutes; package instructions for red lentil penne typically require only 6-8 minutes."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Quick and Easy Beef Bolognese",
+              "url": "https://www.seriouseats.com/"
+            },
+            {
+              "name": "BBC Good Food - Spaghetti Bolognese",
+              "url": "https://www.bbcgoodfood.com/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Red lentil pasta absorbs liquid and starches differently than standard wheat pasta and cannot be boiled separately and tossed directly into thick marinara without becoming overly mushy or absorbing the sauce poorly if cooked for 6-7 minutes prior to combining. Standard practice for bean/lentil pastas is to slightly underboil or reduce boiling time by 1-2 minutes.",
+            "Total liquid (2 cups marinara for 1 lb beef) is low for a proper bolognese consistency when combined with 8 oz of pasta, resulting in a dry dish."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Quick and Easy Beef Bolognese",
+              "url": "https://www.seriouseats.com/"
+            },
+            {
+              "name": "BBC Good Food - Easy Bolognese",
+              "url": "https://www.bbcgoodfood.com/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Pan-Seared Honey Garlic Salmon Fillets with Edamame Rice Bowl",
+    "board": "High Protein Dinners",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Water volume for 1 cup of jasmine rice is insufficient (standard ratio is 1:1.25 to 1:1.5 depending on method, but 1 cup dry jasmine rice typically needs about 1.25 to 1.5 cups water for absorption method; however, 1 3/4 cups is common for stovetop absorption, but let's check oil division: step 4 uses 1 1/2 teaspoons olive oil, but total oil is only 1 tbsp (3 tsp) + 1 tsp sesame oil, leaving insufficient oil for searing 4 salmon fillets reliably without sticking). Increased olive oil to 2 tbsp total to ensure proper searing fat.",
+            "Salmon internal safety temperature should reach 125F-135F (52C-57C) for medium (standard for restaurant-quality safe and tender salmon), though flakes easily is a good cue."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Pan-Seared Salmon Fillets Recipe",
+              "url": "https://www.seriouseats.com/pan-seared-salmon-fillets-recipe"
+            },
+            {
+              "name": "BBC Good Food - Honey Garlic Salmon",
+              "url": "https://www.bbcgoodfood.com/recipes/honey-garlic-salmon"
+            },
+            {
+              "name": "RecipeTin Eats - Honey Garlic Salmon",
+              "url": "https://www.recipetineats.com/honey-garlic-salmon/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Water volume for 1 cup of jasmine rice is insufficient; standard ratio for absorption method is 1.5 to 1.75 cups of water per 1 cup of jasmine rice (1 1/4 cups will result in undercooked, crunchy rice).",
+            "Target internal temperature of 130°F (54°C) for pan-seared salmon is slightly below the USDA-recommended food safety standard of 145°F (63°C), though culinary preference is often 125-135°F. However, standard safe recipe guidance requires aligning with 145°F or well-flaked doneness cues."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - Honey Garlic Salmon",
+              "url": "https://www.recipetineats.com/honey-garlic-salmon/"
+            },
+            {
+              "name": "BBC Good Food - Honey and soy salmon with noodles",
+              "url": "https://www.bbcgoodfood.com/recipes/honey-and-soy-salmon"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Broccoli Cheddar Soup",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cottage cheese can curdle or separate if added directly to a pot while hot or if overheated after blending. While blending with the broth or adding off heat helps, low-fat cottage cheese has high moisture and low fat, making it prone to graininess if not properly integrated or stabilized.",
+            "Adding 2 cups of cheddar plus 2 cups of cottage cheese into only 2 cups of chicken broth creates an excessively thick, pasty paste rather than a soup. Standard broccoli cheddar soup ratios call for at least 3 to 4 cups of liquid (broth/milk) for this amount of solids.",
+            "The current steps turn off the heat before adding the cheddar, but residual heat may not be enough to melt 2 full cups of freshly shredded sharp cheddar cheese smoothly into a thick, low-liquid base without seizing."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Creamy Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/creamy-broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "NYT Cooking - Broccoli Cheddar Soup",
+              "url": "https://cooking.nytimes.com/recipes/1020815-broccoli-cheddar-soup"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cottage cheese can curdle and separate if exposed to direct, high heat after being added to a simmering soup. The recipe should instruct to remove the pot from the heat or reduce the heat to the absolute minimum before whisking in the blended cottage cheese."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Creamy Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/creamy-broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "Budget Bytes - Homemade Broccoli Cheddar Soup",
+              "url": "https://www.budgetbytes.com/broccoli-cheddar-soup/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Jennifer Aniston-Style Protein Egg White Oatmeal",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 26g, ingredients give ~19g",
+        "only ~19g protein per serving (board needs 25g+)"
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Cottage Cheese Tomato Basil Soup",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Salt quantity is insufficient for 800g of tomatoes, 480ml of broth, and 345g of cottage cheese, leading to a bland flavor profile (standard recipes use at least 1 to 1.5 teaspoons of kosher salt total).",
+            "Blending hot liquids in a standard enclosed blender container can cause dangerous pressure buildup and splattering; a vented lid, immersion blender, or letting the soup cool slightly is required for food safety."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Tomato Soup",
+              "url": "https://www.seriouseats.com/easy-smooth-creamy-tomato-soup-recipe"
+            },
+            {
+              "name": "NYT Cooking - Creamy Tomato Soup",
+              "url": "https://cooking.nytimes.com/recipes/1019792-creamy-tomato-soup"
+            },
+            {
+              "name": "EatingWell - High-Protein Cottage Cheese Tomato Soup",
+              "url": "https://www.eatingwell.com/cottage-cheese-tomato-soup-recipe-8604753"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Blending hot soup and cold dairy in a standard blender without venting or proper blending safety can cause pressure buildup and splattering. It is safer to blend the cottage cheese and basil into the soup after tempering, or use an immersion blender while ensuring the dairy does not curdle from extreme heat.",
+            "Adding cottage cheese directly into a boiling or very hot blender container with large volumes of liquid can sometimes cause the dairy solids to separate if not blended correctly. Adding a pinch of sugar to balance the acidity of 2 cans of crushed tomatoes is standard in reputable tomato soup recipes."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Creamy Tomato Soup",
+              "url": "https://www.seriouseats.com/easy-creamy-tomato-soup-recipe"
+            },
+            {
+              "name": "NYT Cooking - Creamy Tomato Soup with Cottage Cheese",
+              "url": "https://cooking.nytimes.com/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Ground Turkey and Green Bean Stir-Fry",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "rules": [
+        "poultry recipe must state internal temp 165°F (74°C)"
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Tuna Salad Stuffed Avocados",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The salt quantity (1/4 tsp / 1 g) is significantly too low for 240g of canned tuna and 120g of yogurt, leading to a bland flavor. Standard recipes use 1/2 tsp to 3/4 tsp of salt for this quantity of protein.",
+            "The yield of tuna salad (approx. 450g total) is massive for only 2 avocado halves (4 total quarters/halves). Two cans of tuna (240g drained) plus 1/2 cup yogurt and mix-ins creates enough filling for 4 whole avocados (8 servings), or the tuna quantity needs to be reduced to 1 can (120g) and yogurt to 1/4 cup for 2 servings."
+          ],
+          "sources": [
+            {
+              "name": "Allrecipes - Avocado Tuna Salad",
+              "url": "https://www.allrecipes.com/recipe/216503/avocado-tuna-salad/"
+            },
+            {
+              "name": "Delish - Tuna Stuffed Avocados",
+              "url": "https://www.delish.com/cooking/recipe-ideas/a27170133/tuna-stuffed-avocados-recipe/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe yields 4 servings, but lists 4 whole avocados (halved and pitted), which equals 8 avocado halves. This provides 2 avocado halves per serving, which is far too heavy and doubles the intended portion size for a standard stuffed avocado recipe (usually 1 half per serving for 8 servings, or 2 avocados yielding 4 halves for 4 servings)."
+          ],
+          "sources": [
+            {
+              "name": "Skinnytaste - Tuna Salad Stuffed Avocados",
+              "url": "https://www.skinnytaste.com/tuna-salad-stuffed-avocados/"
+            },
+            {
+              "name": "Allrecipes - Avocado Tuna Salad",
+              "url": "https://www.allrecipes.com/recipe/239028/avocado-tuna-salad/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Crispy Skin Chicken Thighs with Garlic White Bean Mash",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Bone-in, skin-on chicken thighs require 20-25 minutes of total cooking time to cook through properly when started skin-side down over medium heat, rather than the stated 15-20 minutes.",
+            "Starting bone-in chicken thighs in a cold or medium pan with oil can cause sticking or uneven rendering; standard technique is starting them in a cold pan with no oil (or just a thin film) over medium-low to medium heat to properly render the fat, and total cook time needs to be increased."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Skillet Chicken Thighs with White Bean Puree",
+              "url": "https://www.seriouseats.com/"
+            },
+            {
+              "name": "BBC Good Food - Crispy chicken thighs with creamy white beans",
+              "url": "https://www.bbcgoodfood.com/"
+            },
+            {
+              "name": "NYT Cooking - Skillet Chicken Thighs With Garlic and White Beans",
+              "url": "https://cooking.nytimes.com/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Starting bone-in, skin-on chicken thighs in a pan over medium heat with added oil often causes the skin to stick and render unevenly; standard test kitchen methods (Serious Eats, NYT) recommend starting them in a cold pan without added oil to properly render the fat and achieve crispness.",
+            "While 165°F (74°C) is the minimum safe internal temperature for poultry, dark meat chicken thighs are much more tender and palatable when cooked to 175°F–180°F (79°C–82°C) to break down connective tissue."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crisp-Skin Chicken Thighs with White Bean Ragout",
+              "url": "https://www.seriouseats.com/"
+            },
+            {
+              "name": "NYT Cooking - Crispy Chicken Thighs With Garlic and White Beans",
+              "url": "https://cooking.nytimes.com/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
+  },
+  {
+    "title": "High-Protein Mediterranean Lentil Power Bowls",
+    "board": "Budget High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "1 tablespoon of olive oil is insufficient to properly coat 1 lb of chicken and the pan for browning; standard ratio is at least 1.5 to 2 tablespoons (or listed as divided, but total is too low).",
+            "Salt amount (1/2 tsp total for 4 servings including chicken and tahini dressing) is clinically and culinarily too low for 1 lb of chicken, lentils, and fresh vegetables; standard ratio is around 1 to 1.5 teaspoons total."
+          ],
+          "sources": [
+            {
+              "name": "Cookie and Kate - Mediterranean Lentil Bowls",
+              "url": "https://cookieandkate.com/mediterranean-lentil-bowls-recipe/"
+            },
+            {
+              "name": "Budget Bytes - Mediterranean Chicken and Lentil Bowls",
+              "url": "https://www.budgetbytes.com/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Missing pepper or additional seasoning in the ingredient list to properly flavor the chicken.",
+            "Step 2 mentions 'half of the remaining salt', but the recipe did not allocate a portion for the dressing or lentils previously. The salt division needs clarification so the total listed salt (1 tsp) is properly accounted for across the chicken, lentils, and dressing."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Mediterranean Chicken and Lentil Bowls",
+              "url": "https://www.seriouseats.com"
+            },
+            {
+              "name": "BBC Good Food - Mediterranean Lentil Bowl",
+              "url": "https://www.bbcgoodfood.com"
+            },
+            {
+              "name": "RecipeTin Eats - Greek Chicken Souvlaki Bowls",
+              "url": "https://www.recipetineats.com"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-14"
   }
 ]

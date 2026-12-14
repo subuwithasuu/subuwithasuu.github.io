@@ -1,0 +1,282 @@
+{
+  "title": "Jennifer Aniston-Style Protein Egg White Oatmeal: Fluffy & Creamy",
+  "description": "Make Jennifer Aniston-style protein egg white oatmeal for a fluffy, high-protein breakfast that keeps you full all morning. This easy morning bowl comes together in just 15 minutes using real ingredients. Save it for your next fast breakfast idea.",
+  "cuisine": "American",
+  "category": "Breakfast",
+  "servings": 2,
+  "protein_g_per_serving": 24,
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "total_minutes": 15,
+  "ingredients": [
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "rolled oats",
+      "metric": "90 g",
+      "note": "old-fashioned"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "unsweetened almond milk",
+      "metric": "240 ml",
+      "note": "or water"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "water",
+      "metric": "240 ml",
+      "note": "additional liquid for cooking oats"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "liquid egg whites",
+      "metric": "240 g",
+      "note": "pasteurized"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "chia seeds",
+      "metric": "12 g",
+      "note": "optional"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "ground cinnamon",
+      "metric": "2 g",
+      "note": "to taste"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "vanilla extract",
+      "metric": "5 ml",
+      "note": "pure"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "fresh blueberries",
+      "metric": "75 g",
+      "note": "for topping"
+    }
+  ],
+  "steps": [
+    "Combine the rolled oats, almond milk, additional water, and cinnamon in a medium saucepan over medium heat, bringing the mixture to a gentle simmer for 5 minutes until the oats begin to absorb the liquid and soften.",
+    "Reduce the heat to low, pour in the liquid egg whites and vanilla extract, and immediately begin whisking vigorously for 3 to 4 minutes until the whites are fully incorporated and the oatmeal becomes incredibly thick and fluffy.",
+    "Remove the saucepan from the heat once the mixture steams lightly and no liquid egg white streaks remain.",
+    "Divide the warm oatmeal between two bowls, top with fresh blueberries and chia seeds, and serve immediately while hot."
+  ],
+  "tips": [
+    "Whisk continuously when adding the egg whites to prevent them from scrambling into hard chunks.",
+    "Swap blueberries for sliced bananas or raspberries based on your preference."
+  ],
+  "storage": "Best enjoyed immediately. Leftovers can be stored in an airtight container in the refrigerator for up to 2 days, though texture will thicken.",
+  "tools": [
+    "Medium saucepan",
+    "Wire whisk",
+    "Measuring cups",
+    "Serving bowls"
+  ],
+  "keywords": [
+    "high protein egg white oatmeal",
+    "jennifer aniston oatmeal recipe",
+    "fluffy egg white oats",
+    "high protein breakfast ideas",
+    "oatmeal with egg whites",
+    "quick gym breakfast recipe"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Egg White Oatmeal: 20g Protein Morning Bowl",
+      "description": "Try this Jennifer Aniston-style high protein egg white oatmeal delivering 20g protein in just 15 minutes. This creamy breakfast uses real ingredients to keep your morning fueled. Save it for your next fast breakfast idea.",
+      "overlay": "20g Protein Egg White Oatmeal",
+      "subline": "Ready in 15 Minutes",
+      "alt_text": "A warm bowl of fluffy oatmeal topped with fresh blueberries and chia seeds."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Pantry High Protein Breakfast: Egg White Oatmeal Recipe",
+      "description": "Make a budget-friendly high protein breakfast using simple pantry staples and fresh egg whites. This 15-minute oatmeal recipe yields 20g protein per serving without expensive powders. Save it for your next meal prep.",
+      "overlay": "Simple Pantry High Protein Breakfast",
+      "subline": "Budget Friendly Ingredients",
+      "alt_text": "Close up of creamy textured oatmeal in a ceramic bowl with fruit."
+    },
+    {
+      "hook_type": "speed",
+      "title": "15-Minute High Protein Egg White Oatmeal Recipe",
+      "description": "Whip up a fast 15-minute high protein breakfast with this egg white oatmeal recipe that delivers 20g protein. Simple stovetop instructions create an amazingly fluffy texture. Save it for busy weekday mornings.",
+      "overlay": "15-Minute Protein Breakfast",
+      "subline": "Fast Stovetop Method",
+      "alt_text": "A spoon lifting a bite of creamy oatmeal loaded with blueberries."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "How to Make Fluffy Egg White Oatmeal for High Protein",
+      "description": "Learn the secret technique to whisking liquid egg whites into oats for a velvety, high protein breakfast with 20g protein. Ready in just 15 minutes from start to finish. Save it for your next healthy breakfast.",
+      "overlay": "The Secret to Fluffy Oats",
+      "subline": "Master the Whisk Technique",
+      "alt_text": "Overhead shot of oatmeal cooking in a saucepan with a whisk nearby."
+    }
+  ],
+  "video_script": {
+    "hook": "Want 20 grams of protein from a bowl of oatmeal?",
+    "steps_short": [
+      "Simmer rolled oats and almond milk in a saucepan.",
+      "Pour in liquid egg whites and vanilla extract.",
+      "Whisk vigorously on low heat until fluffy and thick.",
+      "Top with fresh blueberries and serve warm."
+    ],
+    "outro": "Find the full recipe details on our website."
+  },
+  "photo_queries": [
+    "bowl of oatmeal with blueberries",
+    "egg white oatmeal breakfast",
+    "high protein oatmeal bowl"
+  ],
+  "must_match": [
+    "oatmeal",
+    "breakfast",
+    "berries"
+  ],
+  "board": "High Protein Breakfast",
+  "slug": "jennifer-aniston-style-protein-egg-white-oatmeal-fluffy-creamy",
+  "protein_g": 20,
+  "photos": [
+    {
+      "id": "u-_1kvvJoPXxM",
+      "width": 3483,
+      "height": 5225,
+      "alt": "a bowl of oatmeal with blueberries and nuts Oat porridge with berries",
+      "photographer": "Elena Leya",
+      "photographer_url": "https://unsplash.com/@foodistika?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-oatmeal-with-blueberries-and-nuts-_1kvvJoPXxM?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1650265929273-00c7ac3cb0e7?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGJvd2wlMjBvZiUyMG9hdG1lYWwlMjB3aXRoJTIwYmx1ZWJlcnJpZXN8ZW58MXwxfHx8MTc5NzIxNzczN3ww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1650265929273-00c7ac3cb0e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGJvd2wlMjBvZiUyMG9hdG1lYWwlMjB3aXRoJTIwYmx1ZWJlcnJpZXN8ZW58MXwxfHx8MTc5NzIxNzczN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/_1kvvJoPXxM/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGJvd2wlMjBvZiUyMG9hdG1lYWwlMjB3aXRoJTIwYmx1ZWJlcnJpZXN8ZW58MXwxfHx8MTc5NzIxNzczN3ww",
+      "score": 13
+    },
+    {
+      "id": "u-a3yeIeVMtOs",
+      "width": 4000,
+      "height": 6016,
+      "alt": "A bowl of oatmeal with blueberries and bananas",
+      "photographer": "Dilara",
+      "photographer_url": "https://unsplash.com/@dilara_?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-oatmeal-with-blueberries-and-bananas-a3yeIeVMtOs?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1728078467144-5ceb5226b362?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGJvd2wlMjBvZiUyMG9hdG1lYWwlMjB3aXRoJTIwYmx1ZWJlcnJpZXN8ZW58MXwxfHx8MTc5NzIxNzczN3ww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1728078467144-5ceb5226b362?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGJvd2wlMjBvZiUyMG9hdG1lYWwlMjB3aXRoJTIwYmx1ZWJlcnJpZXN8ZW58MXwxfHx8MTc5NzIxNzczN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/a3yeIeVMtOs/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGJvd2wlMjBvZiUyMG9hdG1lYWwlMjB3aXRoJTIwYmx1ZWJlcnJpZXN8ZW58MXwxfHx8MTc5NzIxNzczN3ww",
+      "score": 10
+    },
+    {
+      "id": "u-qjFNN6VmHCM",
+      "width": 4000,
+      "height": 6016,
+      "alt": "A bowl of oatmeal with blueberries and bananas",
+      "photographer": "Dilara",
+      "photographer_url": "https://unsplash.com/@dilara_?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-oatmeal-with-blueberries-and-bananas-qjFNN6VmHCM?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1728078466146-793501657a71?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fGJvd2wlMjBvZiUyMG9hdG1lYWwlMjB3aXRoJTIwYmx1ZWJlcnJpZXN8ZW58MXwxfHx8MTc5NzIxNzczN3ww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1728078466146-793501657a71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fGJvd2wlMjBvZiUyMG9hdG1lYWwlMjB3aXRoJTIwYmx1ZWJlcnJpZXN8ZW58MXwxfHx8MTc5NzIxNzczN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/qjFNN6VmHCM/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fGJvd2wlMjBvZiUyMG9hdG1lYWwlMjB3aXRoJTIwYmx1ZWJlcnJpZXN8ZW58MXwxfHx8MTc5NzIxNzczN3ww",
+      "score": 10
+    },
+    {
+      "id": "u-4mAkuCwvZRM",
+      "width": 4000,
+      "height": 6000,
+      "alt": "a bowl of oatmeal with strawberries and blueberries #vegan porridge \nFollow for more on insta @briivegan",
+      "photographer": "Brigitta Baranyi",
+      "photographer_url": "https://unsplash.com/@bribrnyi?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-oatmeal-with-strawberries-and-blueberries-4mAkuCwvZRM?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1607030298395-ed979957b555?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGJvd2wlMjBvZiUyMG9hdG1lYWwlMjB3aXRoJTIwYmx1ZWJlcnJpZXN8ZW58MXwxfHx8MTc5NzIxNzczN3ww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1607030298395-ed979957b555?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGJvd2wlMjBvZiUyMG9hdG1lYWwlMjB3aXRoJTIwYmx1ZWJlcnJpZXN8ZW58MXwxfHx8MTc5NzIxNzczN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/4mAkuCwvZRM/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGJvd2wlMjBvZiUyMG9hdG1lYWwlMjB3aXRoJTIwYmx1ZWJlcnJpZXN8ZW58MXwxfHx8MTc5NzIxNzczN3ww",
+      "score": 10
+    },
+    {
+      "id": "u-FlUuWJ-OLAE",
+      "width": 4000,
+      "height": 6000,
+      "alt": "a bowl of oatmeal with strawberries and blueberries",
+      "photographer": "Cosmin Ursea",
+      "photographer_url": "https://unsplash.com/@cosminursea?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-oatmeal-with-strawberries-and-blueberries-FlUuWJ-OLAE?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1640767485112-02da9fd009c6?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fGJvd2wlMjBvZiUyMG9hdG1lYWwlMjB3aXRoJTIwYmx1ZWJlcnJpZXN8ZW58MXwxfHx8MTc5NzIxNzczN3ww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1640767485112-02da9fd009c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fGJvd2wlMjBvZiUyMG9hdG1lYWwlMjB3aXRoJTIwYmx1ZWJlcnJpZXN8ZW58MXwxfHx8MTc5NzIxNzczN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/FlUuWJ-OLAE/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fGJvd2wlMjBvZiUyMG9hdG1lYWwlMjB3aXRoJTIwYmx1ZWJlcnJpZXN8ZW58MXwxfHx8MTc5NzIxNzczN3ww",
+      "score": 10
+    },
+    {
+      "id": "u-DeuK1GpcJmc",
+      "width": 3648,
+      "height": 5472,
+      "alt": "a person holding a glass of oatmeal with blueberries",
+      "photographer": "Ellie Ellien",
+      "photographer_url": "https://unsplash.com/@ellienelie?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-person-holding-a-glass-of-oatmeal-with-blueberries-DeuK1GpcJmc?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1567769541695-3598ee6ea57b?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8Ym93bCUyMG9mJTIwb2F0bWVhbCUyMHdpdGglMjBibHVlYmVycmllc3xlbnwxfDF8fHwxNzk3MjE3NzM3fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1567769541695-3598ee6ea57b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8Ym93bCUyMG9mJTIwb2F0bWVhbCUyMHdpdGglMjBibHVlYmVycmllc3xlbnwxfDF8fHwxNzk3MjE3NzM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/DeuK1GpcJmc/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8Ym93bCUyMG9mJTIwb2F0bWVhbCUyMHdpdGglMjBibHVlYmVycmllc3xlbnwxfDF8fHwxNzk3MjE3NzM3fDA",
+      "score": 8
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "fix",
+        "issues": [
+          "Insufficient liquid for 1 cup of rolled oats plus 1 cup of egg whites; standard oatmeal ratios require at least 2 cups of total liquid for 1 cup of rolled oats to cook properly without burning or becoming overly dry/paste-like."
+        ],
+        "sources": [
+          {
+            "name": "EatingWell - Jennifer Aniston's Protein Oatmeal",
+            "url": "https://www.eatingwell.com/jennifer-anistons-protein-oatmeal-recipe-8664183"
+          },
+          {
+            "name": "Shape - How to Make Jennifer Aniston's Famous Protein Oatmeal",
+            "url": "https://www.shape.com/jennifer-anistons-protein-oatmeal-recipe-8604803"
+          }
+        ],
+        "grounded": false
+      },
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "EatingWell - Jennifer Aniston's Oatmeal Recipe",
+            "url": "https://www.eatingwell.com/jennifer-anistons-oatmeal-recipe-7569106"
+          },
+          {
+            "name": "Shape - Jennifer Aniston's Viral Egg White Oatmeal Recipe",
+            "url": "https://www.shape.com/jennifer-anistons-viral-egg-white-oatmeal-recipe-7554900"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-12-14"
+}
