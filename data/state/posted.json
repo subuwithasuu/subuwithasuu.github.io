@@ -4194,5 +4194,27 @@
     "layout": "roundup",
     "palette": 24,
     "protein_g": 30
+  },
+  {
+    "pin_id": "2026-12-14-02",
+    "via": "rss",
+    "slot": "2026-12-14#02",
+    "slug": "10-minute-cottage-cheese-scrambled-eggs",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Breakfast",
+    "title": "Cottage Cheese Scrambled Eggs Fast Protein Breakfast",
+    "description": "Upgrade your morning routine with cottage cheese scrambled eggs containing 24g of protein in 10 minutes. Real food ingredients create rich, soft scrambled eggs without protein powder. Save it for your breakfast prep.",
+    "alt_text": "Fluffy scrambled eggs garnished with green chives on a white plate next to toast.",
+    "link": "https://easyproteinkitchen.online/recipes/10-minute-cottage-cheese-scrambled-eggs/?pin=2026-12-14-02",
+    "image": "pins/2026-12-14-02.jpg",
+    "posted_at": "2026-12-14T14:09:00.125675+00:00",
+    "hook_type": "contrarian",
+    "overlay": "Skip the Powder: Creamy Eggs",
+    "layout": "band",
+    "palette": 3,
+    "category": "Breakfast",
+    "protein_g": 24,
+    "total_minutes": 10
   }
 ]
