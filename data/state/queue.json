@@ -3378,6 +3378,156 @@
         "palette": 2
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-17#00",
+      "due": "2026-12-17T12:35:39+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "jennifer-aniston-style-protein-egg-white-oatmeal-fluffy-creamy",
+        "board": "High Protein Breakfast",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-17#01",
+      "due": "2026-12-17T13:22:38+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "slow-cooker-cottage-cheese-beef-chili",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-17#02",
+      "due": "2026-12-17T13:56:54+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-sweet-chili-shrimp-and-edamame-stir-fry",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-17#03",
+      "due": "2026-12-17T17:03:41+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-spinach-and-feta-cottage-cheese-frittata",
+        "board": "High Protein Vegetarian",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-17#04",
+      "due": "2026-12-17T18:03:15+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-chicken-burrito-bowl-with-greek-yogurt-crema",
+        "board": "High Protein Chicken Recipes",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "teacher",
+        "layout": "band",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-17#05",
+      "due": "2026-12-17T22:26:02+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "pan-seared-tuna-steaks-with-sesame-garlic-edamame-and-jasmine-rice",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "split",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-17#06",
+      "due": "2026-12-17T23:17:35+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "ground-turkey-egg-roll-in-a-bowl",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "speed",
+        "layout": "single",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-17#07",
+      "due": "2026-12-18T00:12:27+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "meal-prep-turkey-sausage-and-spinach-egg-muffins",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "single",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-17#08",
+      "due": "2026-12-18T01:00:13+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-egg-white-and-turkey-bacon-breakfast-burrito",
+        "board": "High Protein Breakfast",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "split",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-17#09",
+      "due": "2026-12-18T02:10:12+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "garlic-butter-shrimp-and-zucchini-noodles",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "teacher",
+        "layout": "split",
+        "palette": 4
+      },
+      "attempts": 0
     }
   ]
 }
