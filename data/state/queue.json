@@ -2920,7 +2920,7 @@
     {
       "slot": "2026-12-14#01",
       "due": "2026-12-14T13:03:33+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-huevos-rancheros-breakfast-skillet",
         "board": "Budget High Protein Meals",
@@ -2930,7 +2930,10 @@
         "layout": "single",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-14-01",
+      "posted_at": "2026-12-14T13:44:03.348280+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-14#02",
