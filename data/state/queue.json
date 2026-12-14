@@ -2830,7 +2830,7 @@
     {
       "slot": "2026-12-13#03",
       "due": "2026-12-13T22:05:29+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "honey-garlic-glazed-chicken-thighs",
         "board": "High Protein Chicken Recipes",
@@ -2840,12 +2840,15 @@
         "layout": "single",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-13-03",
+      "posted_at": "2026-12-14T02:43:04.275451+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-13#04",
       "due": "2026-12-13T22:50:14+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "spicy-edamame-and-crispy-tempeh-buddha-bowl",
         "board": "High Protein Vegetarian",
@@ -2855,12 +2858,15 @@
         "layout": "split",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-13-04",
+      "posted_at": "2026-12-14T02:43:04.904917+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-13#05",
       "due": "2026-12-14T00:25:46+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-turkey-meatball-marinara-with-chickpea-pasta",
         "board": "High Protein Dinners",
@@ -2870,12 +2876,15 @@
         "layout": "single",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-13-05",
+      "posted_at": "2026-12-14T02:43:06.431123+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-13#06",
       "due": "2026-12-14T01:36:45+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "quick-lemon-garlic-shrimp-and-white-bean-skillet",
         "board": "30 Minute High Protein Meals",
@@ -2885,7 +2894,10 @@
         "layout": "split",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-13-06",
+      "posted_at": "2026-12-14T02:43:07.087943+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-14#00",
