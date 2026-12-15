@@ -4510,5 +4510,27 @@
     "layout": "roundup",
     "palette": 31,
     "protein_g": 25
+  },
+  {
+    "pin_id": "2026-12-15-06",
+    "via": "rss",
+    "slot": "2026-12-15#06",
+    "slug": "one-skillet-crispy-chicken-thighs-with-black-beans-and-rice",
+    "kind": "image",
+    "variant": 0,
+    "board": "Budget High Protein Meals",
+    "title": "38g Protein One-Skillet Crispy Chicken Thighs and Rice",
+    "description": "This 38g protein one-skillet chicken thighs with black beans and rice recipe delivers big flavor in 40 minutes. Everything cooks in one pan for fast cleanup. Save it for your next meal prep.",
+    "alt_text": "Crispy golden chicken thighs resting on seasoned rice and black beans in a cast iron skillet.",
+    "link": "https://easyproteinkitchen.online/recipes/one-skillet-crispy-chicken-thighs-with-black-beans-and-rice/?pin=2026-12-15-06",
+    "image": "pins/2026-12-15-06.jpg",
+    "posted_at": "2026-12-15T23:21:07.712482+00:00",
+    "hook_type": "number",
+    "overlay": "38g Protein One Skillet Meal",
+    "layout": "single",
+    "palette": 0,
+    "category": "Dinner",
+    "protein_g": 38,
+    "total_minutes": 40
   }
 ]

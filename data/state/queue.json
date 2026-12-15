@@ -3194,7 +3194,7 @@
     {
       "slot": "2026-12-15#06",
       "due": "2026-12-15T22:39:39+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "one-skillet-crispy-chicken-thighs-with-black-beans-and-rice",
         "board": "Budget High Protein Meals",
@@ -3204,7 +3204,10 @@
         "layout": "single",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-15-06",
+      "posted_at": "2026-12-15T23:21:07.712482+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-15#07",
