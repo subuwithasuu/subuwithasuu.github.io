@@ -4342,5 +4342,27 @@
     "category": "Snack",
     "protein_g": 12,
     "total_minutes": 15
+  },
+  {
+    "pin_id": "2026-12-14-09",
+    "via": "rss",
+    "slot": "2026-12-14#09",
+    "slug": "high-protein-mediterranean-lentil-power-bowl",
+    "kind": "image",
+    "variant": 0,
+    "board": "Budget High Protein Meals",
+    "title": "High Protein Mediterranean Lentil Power Bowl (33g Protein)",
+    "description": "This Mediterranean lentil power bowl packs 33g of protein and takes just 35 minutes to assemble. Loaded with tender lentils, Greek yogurt dressing, chickpeas, and feta cheese. Save it for your next meal prep.",
+    "alt_text": "A colorful Mediterranean lentil power bowl topped with cherry tomatoes, cucumbers, feta, and Greek yogurt dressing.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-mediterranean-lentil-power-bowl/?pin=2026-12-14-09",
+    "image": "pins/2026-12-14-09.jpg",
+    "posted_at": "2026-12-15T02:02:08.933245+00:00",
+    "hook_type": "number",
+    "overlay": "33g Protein Mediterranean Lentil Bowl",
+    "layout": "split",
+    "palette": 3,
+    "category": "Lunch",
+    "protein_g": 33,
+    "total_minutes": 35
   }
 ]
