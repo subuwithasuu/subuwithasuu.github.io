@@ -3146,7 +3146,7 @@
     {
       "slot": "2026-12-15#03",
       "due": "2026-12-15T17:02:37+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "air-fryer-crispy-garlic-parmesan-edamame",
         "board": "High Protein Vegetarian",
@@ -3156,7 +3156,8 @@
         "layout": "single",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-15#04",
