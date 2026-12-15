@@ -4320,5 +4320,27 @@
     "layout": "roundup",
     "palette": 27,
     "protein_g": 25
+  },
+  {
+    "pin_id": "2026-12-14-08",
+    "via": "rss",
+    "slot": "2026-12-14#08",
+    "slug": "high-protein-honey-roasted-peanut-butter-protein-balls",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Snacks",
+    "title": "High Protein Peanut Butter Protein Balls - Quick Meal Prep Snack",
+    "description": "Get your post-workout fuel with these high protein peanut butter protein balls delivering 12g protein and ready in 15 minutes. They store easily for the entire week. Save it for your next meal prep.",
+    "alt_text": "A glass container filled with homemade protein energy bites.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-honey-roasted-peanut-butter-protein-balls/?pin=2026-12-14-08",
+    "image": "pins/2026-12-14-08.jpg",
+    "posted_at": "2026-12-15T01:01:22.300025+00:00",
+    "hook_type": "outcome",
+    "overlay": "Prep Once, Snack All Week",
+    "layout": "single",
+    "palette": 1,
+    "category": "Snack",
+    "protein_g": 12,
+    "total_minutes": 15
   }
 ]
