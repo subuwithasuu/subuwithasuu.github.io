@@ -4364,5 +4364,27 @@
     "category": "Lunch",
     "protein_g": 33,
     "total_minutes": 35
+  },
+  {
+    "pin_id": "2026-12-14-10",
+    "via": "rss",
+    "slot": "2026-12-14#10",
+    "slug": "high-protein-greek-yogurt-chicken-salad-meal-prep-containers",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Meal Prep",
+    "title": "No Mayo Greek Yogurt Chicken Salad Meal Prep",
+    "description": "Swap mayonnaise for non-fat Greek yogurt to make a creamy, light chicken salad packed with 42g of protein per portion. Great for weekly lunch planning. Save it for your next meal prep.",
+    "alt_text": "A close up shot of creamy diced chicken salad served in food storage containers with crisp vegetables.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-greek-yogurt-chicken-salad-meal-prep-containers/?pin=2026-12-14-10",
+    "image": "pins/2026-12-14-10.jpg",
+    "posted_at": "2026-12-15T03:00:37.444834+00:00",
+    "hook_type": "contrarian",
+    "overlay": "No Mayo High Protein Prep",
+    "layout": "band",
+    "palette": 3,
+    "category": "Lunch",
+    "protein_g": 42,
+    "total_minutes": 30
   }
 ]
