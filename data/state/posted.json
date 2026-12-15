@@ -4386,5 +4386,27 @@
     "category": "Lunch",
     "protein_g": 42,
     "total_minutes": 30
+  },
+  {
+    "pin_id": "2026-12-15-00",
+    "via": "rss",
+    "slot": "2026-12-15#00",
+    "slug": "high-protein-egg-and-black-bean-breakfast-burrito",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Breakfast",
+    "title": "High Protein Egg and Black Bean Breakfast Burrito - Easy Meal Prep",
+    "description": "Prep delicious high protein egg and black bean breakfast burritos ahead of time for quick mornings. Each serving delivers 27g of protein and comes together in 25 minutes. Save it for your next meal prep.",
+    "alt_text": "A stack of wrapped breakfast burritos ready for weekly meal prep in the refrigerator.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-egg-and-black-bean-breakfast-burrito/?pin=2026-12-15-00",
+    "image": "pins/2026-12-15-00.jpg",
+    "posted_at": "2026-12-15T12:22:56.136650+00:00",
+    "hook_type": "outcome",
+    "overlay": "Prep Ahead Breakfast Burritos",
+    "layout": "split",
+    "palette": 2,
+    "category": "Breakfast",
+    "protein_g": 27,
+    "total_minutes": 25
   }
 ]
