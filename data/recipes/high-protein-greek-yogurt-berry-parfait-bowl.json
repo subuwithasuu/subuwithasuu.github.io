@@ -1,0 +1,237 @@
+{
+  "title": "High Protein Greek Yogurt Berry Parfait Bowl",
+  "description": "This high-protein Greek yogurt berry parfait bowl features creamy Greek yogurt and crunchy nuts for a balanced snack. It provides 22g of protein and is ready in just 5 minutes for a quick energy boost.",
+  "cuisine": "American",
+  "category": "Snack",
+  "servings": 1,
+  "protein_g_per_serving": 22,
+  "prep_minutes": 5,
+  "cook_minutes": 0,
+  "total_minutes": 5,
+  "ingredients": [
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "plain non-fat Greek yogurt",
+      "metric": "225 g",
+      "note": "chilled"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "fresh blueberries",
+      "metric": "75 g",
+      "note": "washed"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "chopped almonds",
+      "metric": "20 g",
+      "note": "raw or toasted"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "chia seeds",
+      "metric": "12 g",
+      "note": "whole"
+    }
+  ],
+  "steps": [
+    "Spoon the chilled Greek yogurt into a medium-sized serving bowl, smoothing the top with a spoon.",
+    "Arrange the fresh blueberries evenly over the surface of the yogurt.",
+    "Sprinkle the chopped almonds and chia seeds over the berries for added texture.",
+    "Serve immediately while the yogurt remains cold and the nuts are crisp."
+  ],
+  "tips": [
+    "Use full-fat Greek yogurt if you prefer a thicker, creamier consistency.",
+    "Toast the almonds in a dry pan over medium heat for 2-3 minutes until fragrant and golden brown to enhance flavor.",
+    "Assemble in a mason jar for a grab-and-go snack option."
+  ],
+  "storage": "Keep refrigerated in an airtight container for up to 2 days; add nuts and seeds just before eating to maintain crunch.",
+  "tools": [
+    "medium bowl",
+    "spoon",
+    "small knife"
+  ],
+  "keywords": [
+    "high protein snack",
+    "greek yogurt bowl",
+    "healthy protein snack",
+    "easy protein breakfast",
+    "berry parfait recipe",
+    "macro friendly snacks"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Greek Yogurt Berry Parfait Bowl",
+      "description": "This high-protein Greek yogurt berry parfait bowl delivers 22g of protein in 5 minutes. It is a simple, refreshing snack perfect for post-workout recovery or a quick afternoon pick-me-up. Save it for your next meal prep.",
+      "overlay": "22g Protein Greek Yogurt Parfait",
+      "subline": "Ready in 5 Minutes",
+      "alt_text": "A white bowl filled with thick Greek yogurt topped with fresh blueberries, chia seeds, and chopped almonds."
+    },
+    {
+      "hook_type": "budget",
+      "title": "High Protein Greek Yogurt Berry Parfait Bowl",
+      "description": "Create a high-protein Greek yogurt berry parfait bowl using simple, affordable pantry staples. This 22g protein snack takes 5 minutes to assemble and keeps you full between meals. Save it for your next meal prep.",
+      "overlay": "Affordable High Protein Yogurt Bowl",
+      "subline": "Simple Pantry Ingredients",
+      "alt_text": "Close up of a yogurt bowl with blueberries and nuts on a wooden table."
+    },
+    {
+      "hook_type": "speed",
+      "title": "High Protein Greek Yogurt Berry Parfait Bowl",
+      "description": "Need a high-protein Greek yogurt berry parfait bowl in 5 minutes? This recipe provides 22g of protein using fresh berries and nuts for a satisfying crunch. Save it for your next meal prep.",
+      "overlay": "5-Minute High Protein Parfait",
+      "subline": "22g Protein Per Serving",
+      "alt_text": "A healthy yogurt parfait bowl served in a glass dish with a silver spoon."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Greek Yogurt Berry Parfait Bowl",
+      "description": "Master the perfect high-protein Greek yogurt berry parfait bowl for a balanced snack. With 22g of protein and a 5-minute prep time, it is the ideal way to hit your daily goals. Save it for your next meal prep.",
+      "overlay": "The Perfect High Protein Snack",
+      "subline": "22g Protein Bowl",
+      "alt_text": "A colorful berry and yogurt parfait bowl topped with seeds and nuts."
+    }
+  ],
+  "video_script": {
+    "hook": "Need a snack with 22 grams of protein in 5 minutes?",
+    "steps_short": [
+      "Start by scooping one cup of Greek yogurt into a bowl.",
+      "Top with a generous handful of fresh blueberries.",
+      "Add two tablespoons of chopped almonds for a crunch.",
+      "Finish with a tablespoon of chia seeds for extra fiber."
+    ],
+    "outro": "Find the full recipe details on our website now."
+  },
+  "photo_queries": [
+    "greek yogurt parfait bowl berries",
+    "healthy high protein yogurt snack",
+    "blueberry almond yogurt bowl"
+  ],
+  "must_match": [
+    "yogurt",
+    "berries",
+    "protein"
+  ],
+  "board": "High Protein Snacks",
+  "slug": "high-protein-greek-yogurt-berry-parfait-bowl",
+  "protein_g": 22,
+  "photos": [
+    {
+      "id": "u-Xpsufu4vqnA",
+      "width": 3000,
+      "height": 5332,
+      "alt": "a bowl of greek style yogurt sitting in front of a computer",
+      "photographer": "Cosmin Ursea",
+      "photographer_url": "https://unsplash.com/@cosminursea?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-greek-style-yogurt-sitting-in-front-of-a-computer-Xpsufu4vqnA?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1691043795570-9478750e7fd2?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGdyZWVrJTIweW9ndXJ0JTIwcGFyZmFpdCUyMGJvd2wlMjBiZXJyaWVzfGVufDF8MXx8fDE3OTczMzM4NjB8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1691043795570-9478750e7fd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGdyZWVrJTIweW9ndXJ0JTIwcGFyZmFpdCUyMGJvd2wlMjBiZXJyaWVzfGVufDF8MXx8fDE3OTczMzM4NjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/Xpsufu4vqnA/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGdyZWVrJTIweW9ndXJ0JTIwcGFyZmFpdCUyMGJvd2wlMjBiZXJyaWVzfGVufDF8MXx8fDE3OTczMzM4NjB8MA",
+      "score": 10
+    },
+    {
+      "id": "u-GbCEo-Nwyj4",
+      "width": 2852,
+      "height": 3886,
+      "alt": "shallow focus photo of clear drinking glass Greek Yogurt Granola",
+      "photographer": "Tanaphong Toochinda",
+      "photographer_url": "https://unsplash.com/@goshdanyou?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/shallow-focus-photo-of-clear-drinking-glass-GbCEo-Nwyj4?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1571230389215-b34a89739ef1?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Z3JlZWslMjB5b2d1cnQlMjBwYXJmYWl0JTIwYm93bCUyMGJlcnJpZXN8ZW58MXwxfHx8MTc5NzMzMzg2MHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1571230389215-b34a89739ef1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Z3JlZWslMjB5b2d1cnQlMjBwYXJmYWl0JTIwYm93bCUyMGJlcnJpZXN8ZW58MXwxfHx8MTc5NzMzMzg2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/GbCEo-Nwyj4/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Z3JlZWslMjB5b2d1cnQlMjBwYXJmYWl0JTIwYm93bCUyMGJlcnJpZXN8ZW58MXwxfHx8MTc5NzMzMzg2MHww",
+      "score": 8
+    },
+    {
+      "id": "u-9oDxUu6CUOw",
+      "width": 3024,
+      "height": 3494,
+      "alt": "a bowl of yogurt with raspberries on top #raspberry #red #breakfast #healthy eating",
+      "photographer": "Mari Helin",
+      "photographer_url": "https://unsplash.com/@mari?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-yogurt-with-raspberries-on-top-9oDxUu6CUOw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1678651561454-64dfc5d113db?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGdyZWVrJTIweW9ndXJ0JTIwcGFyZmFpdCUyMGJvd2wlMjBiZXJyaWVzfGVufDF8MXx8fDE3OTczMzM4NjB8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1678651561454-64dfc5d113db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGdyZWVrJTIweW9ndXJ0JTIwcGFyZmFpdCUyMGJvd2wlMjBiZXJyaWVzfGVufDF8MXx8fDE3OTczMzM4NjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/9oDxUu6CUOw/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGdyZWVrJTIweW9ndXJ0JTIwcGFyZmFpdCUyMGJvd2wlMjBiZXJyaWVzfGVufDF8MXx8fDE3OTczMzM4NjB8MA",
+      "score": 8
+    },
+    {
+      "id": "u-guY-yGzclao",
+      "width": 3360,
+      "height": 5040,
+      "alt": "Berries and strawberries are in a white bowl",
+      "photographer": "Hannah Busing",
+      "photographer_url": "https://unsplash.com/@hannahbusing?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/berries-and-strawberries-are-in-a-white-bowl-guY-yGzclao?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1743356629113-f6696bbb4453?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fGdyZWVrJTIweW9ndXJ0JTIwcGFyZmFpdCUyMGJvd2wlMjBiZXJyaWVzfGVufDF8MXx8fDE3OTczMzM4NjB8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1743356629113-f6696bbb4453?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fGdyZWVrJTIweW9ndXJ0JTIwcGFyZmFpdCUyMGJvd2wlMjBiZXJyaWVzfGVufDF8MXx8fDE3OTczMzM4NjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/guY-yGzclao/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fGdyZWVrJTIweW9ndXJ0JTIwcGFyZmFpdCUyMGJvd2wlMjBiZXJyaWVzfGVufDF8MXx8fDE3OTczMzM4NjB8MA",
+      "score": 8
+    },
+    {
+      "id": "u-XTAuJSbBV8c",
+      "width": 3024,
+      "height": 4032,
+      "alt": "blue berries in clear glass bowl",
+      "photographer": "Alex Vinogradov",
+      "photographer_url": "https://unsplash.com/@vinahradau?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/blue-berries-in-clear-glass-bowl-XTAuJSbBV8c?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1595065264773-d232e9f7260a?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGdyZWVrJTIweW9ndXJ0JTIwcGFyZmFpdCUyMGJvd2wlMjBiZXJyaWVzfGVufDF8MXx8fDE3OTczMzM4NjB8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1595065264773-d232e9f7260a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGdyZWVrJTIweW9ndXJ0JTIwcGFyZmFpdCUyMGJvd2wlMjBiZXJyaWVzfGVufDF8MXx8fDE3OTczMzM4NjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/XTAuJSbBV8c/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGdyZWVrJTIweW9ndXJ0JTIwcGFyZmFpdCUyMGJvd2wlMjBiZXJyaWVzfGVufDF8MXx8fDE3OTczMzM4NjB8MA",
+      "score": 8
+    },
+    {
+      "id": "u-ZtiQef_SLTE",
+      "width": 3648,
+      "height": 5472,
+      "alt": "strawberries and blueberries in white ceramic bowl Berries mix",
+      "photographer": "Nicholas Grande",
+      "photographer_url": "https://unsplash.com/@ndg_visuals?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/strawberries-and-blueberries-in-white-ceramic-bowl-ZtiQef_SLTE?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1611270631141-ec7d25fb7aad?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fGdyZWVrJTIweW9ndXJ0JTIwcGFyZmFpdCUyMGJvd2wlMjBiZXJyaWVzfGVufDF8MXx8fDE3OTczMzM4NjB8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1611270631141-ec7d25fb7aad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fGdyZWVrJTIweW9ndXJ0JTIwcGFyZmFpdCUyMGJvd2wlMjBiZXJyaWVzfGVufDF8MXx8fDE3OTczMzM4NjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/ZtiQef_SLTE/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fGdyZWVrJTIweW9ndXJ0JTIwcGFyZmFpdCUyMGJvd2wlMjBiZXJyaWVzfGVufDF8MXx8fDE3OTczMzM4NjB8MA",
+      "score": 8
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "BBC Good Food - Greek yogurt with berries & nuts",
+            "url": "https://www.bbcgoodfood.com/recipes/greek-yogurt-berries-nuts"
+          },
+          {
+            "name": "EatingWell - Greek Yogurt with Fruit & Nuts",
+            "url": "https://www.eatingwell.com/recipe/268366/greek-yogurt-with-fruit-nuts/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "created": "2026-12-15"
+}

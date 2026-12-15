@@ -1,0 +1,244 @@
+{
+  "title": "Savory Cottage Cheese and Smoked Salmon Rice Cakes",
+  "description": "These savory cottage cheese and smoked salmon rice cakes offer a satisfying crunch topped with creamy, high-protein ingredients. Perfect for a quick snack, this assembly-only recipe provides a balanced flavor profile in minutes.",
+  "cuisine": "American",
+  "category": "Snack",
+  "servings": 2,
+  "protein_g_per_serving": 14,
+  "prep_minutes": 5,
+  "cook_minutes": 0,
+  "total_minutes": 5,
+  "ingredients": [
+    {
+      "qty": "4",
+      "unit": "whole",
+      "item": "brown rice cakes",
+      "metric": "36 g",
+      "note": "unsalted"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "low-fat cottage cheese",
+      "metric": "113 g",
+      "note": "strained if very watery"
+    },
+    {
+      "qty": "3",
+      "unit": "oz",
+      "item": "smoked salmon",
+      "metric": "85 g",
+      "note": "cold-smoked"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "fresh dill",
+      "metric": "1 g",
+      "note": "chopped"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "cracked black pepper",
+      "metric": "1 g",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    "Place 4 rice cakes on a clean work surface or plate.",
+    "Divide the 113 g of cottage cheese evenly among the cakes, spreading it to the edges with a butter knife.",
+    "Drape the 85 g of smoked salmon over the cottage cheese layer on each cake.",
+    "Sprinkle the fresh dill and black pepper over the top of the salmon.",
+    "Serve immediately while the rice cakes are crisp to ensure the best texture."
+  ],
+  "tips": [
+    "If you prefer a smoother texture, pulse the cottage cheese in a blender for 10 seconds before spreading.",
+    "Add thin slices of cucumber underneath the salmon for extra crunch.",
+    "Assemble immediately before eating to prevent the rice cakes from becoming soft."
+  ],
+  "storage": "Not suitable for storage; best enjoyed immediately after assembly.",
+  "tools": [
+    "butter knife",
+    "cutting board"
+  ],
+  "keywords": [
+    "high protein snacks",
+    "cottage cheese recipes",
+    "smoked salmon rice cakes",
+    "easy protein snacks",
+    "macro friendly snacks",
+    "quick healthy snacks"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "Savory Cottage Cheese and Smoked Salmon Rice Cakes: 14g Protein",
+      "description": "Savory cottage cheese and smoked salmon rice cakes provide 14g of protein in just 5 minutes. This simple snack is perfect for those needing a quick boost between gym sessions. Save it for your next meal prep.",
+      "overlay": "14g Protein Smoked Salmon Cakes",
+      "subline": "Ready in 5 Minutes",
+      "alt_text": "Four crispy rice cakes topped with creamy cottage cheese and ribbons of smoked salmon garnished with fresh dill."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Savory Cottage Cheese and Smoked Salmon Rice Cakes",
+      "description": "Savory cottage cheese and smoked salmon rice cakes are a budget-friendly way to hit your protein goals with 14g per serving in 5 minutes. Use pantry staples to build a fresh, savory snack anytime. Save it for your next meal prep.",
+      "overlay": "Budget Friendly 14g Protein Snack",
+      "subline": "5 Minute Prep",
+      "alt_text": "Close up of a rice cake topped with cottage cheese and smoked salmon on a wooden board."
+    },
+    {
+      "hook_type": "speed",
+      "title": "Savory Cottage Cheese and Smoked Salmon Rice Cakes",
+      "description": "Savory cottage cheese and smoked salmon rice cakes take only 5 minutes to prepare and deliver 14g of protein. This assembly-only snack is perfect for busy days when you need something fast. Save it for your next meal prep.",
+      "overlay": "5-Minute High Protein Snack",
+      "subline": "14g Protein Per Serving",
+      "alt_text": "Top-down view of rice cakes topped with smoked salmon and cottage cheese."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "Savory Cottage Cheese and Smoked Salmon Rice Cakes",
+      "description": "Savory cottage cheese and smoked salmon rice cakes offer a delicious outcome with 14g of protein in 5 minutes. Perfect for a quick, macro-friendly snack that keeps you satisfied. Save it for your next meal prep.",
+      "overlay": "Satisfying 14g Protein Snack",
+      "subline": "Ready in 5 Minutes",
+      "alt_text": "Two rice cakes topped with smoked salmon and dill on a white plate."
+    }
+  ],
+  "video_script": {
+    "hook": "Need a quick snack? These rice cakes pack 14 grams of protein.",
+    "steps_short": [
+      "Start with four crisp brown rice cakes.",
+      "Spread 113 grams of cottage cheese over the top.",
+      "Add 85 grams of smoked salmon to each cake.",
+      "Finish with fresh dill and cracked black pepper."
+    ],
+    "outro": "Find the full recipe and nutrition breakdown on our website."
+  },
+  "photo_queries": [
+    "smoked salmon rice cakes cottage cheese",
+    "high protein snack rice cakes",
+    "healthy smoked salmon appetizer"
+  ],
+  "must_match": [
+    "salmon",
+    "rice",
+    "cheese"
+  ],
+  "board": "High Protein Snacks",
+  "slug": "savory-cottage-cheese-and-smoked-salmon-rice-cakes",
+  "protein_g": 14,
+  "photos": [
+    {
+      "id": "u-bjrc_4HhuE0",
+      "width": 2160,
+      "height": 3840,
+      "alt": "sliced vegetables on white ceramic plate healthy lunch with smoked salmon and advocado",
+      "photographer": "judith girard-marczak",
+      "photographer_url": "https://unsplash.com/@judithgirardmarczak?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sliced-vegetables-on-white-ceramic-plate-bjrc_4HhuE0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1598441764246-9badfc83e3a7?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8aGVhbHRoeSUyMHNtb2tlZCUyMHNhbG1vbiUyMGFwcGV0aXplcnxlbnwxfDF8fHwxNzk3MzMzOTMxfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1598441764246-9badfc83e3a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8aGVhbHRoeSUyMHNtb2tlZCUyMHNhbG1vbiUyMGFwcGV0aXplcnxlbnwxfDF8fHwxNzk3MzMzOTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/bjrc_4HhuE0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8aGVhbHRoeSUyMHNtb2tlZCUyMHNhbG1vbiUyMGFwcGV0aXplcnxlbnwxfDF8fHwxNzk3MzMzOTMxfDA",
+      "score": 8
+    },
+    {
+      "id": "u-D5Zlml6vxyc",
+      "width": 3632,
+      "height": 5456,
+      "alt": "Smoked salmon bagels with orange juice and coffee",
+      "photographer": "Leonardo Ziaja",
+      "photographer_url": "https://unsplash.com/@leoziaja?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/smoked-salmon-bagels-with-orange-juice-and-coffee-D5Zlml6vxyc?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1774988552970-dea71ae90f5a?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8aGVhbHRoeSUyMHNtb2tlZCUyMHNhbG1vbiUyMGFwcGV0aXplcnxlbnwxfDF8fHwxNzk3MzMzOTMxfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1774988552970-dea71ae90f5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8aGVhbHRoeSUyMHNtb2tlZCUyMHNhbG1vbiUyMGFwcGV0aXplcnxlbnwxfDF8fHwxNzk3MzMzOTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/D5Zlml6vxyc/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8aGVhbHRoeSUyMHNtb2tlZCUyMHNhbG1vbiUyMGFwcGV0aXplcnxlbnwxfDF8fHwxNzk3MzMzOTMxfDA",
+      "score": 8
+    },
+    {
+      "id": "u-a7G3zH3ffvQ",
+      "width": 2000,
+      "height": 3000,
+      "alt": "a white plate topped with rice and vegetables Tabulé, Taboule or Tabbouleh.",
+      "photographer": "Gaby Yerden",
+      "photographer_url": "https://unsplash.com/@gbyz13?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-white-plate-topped-with-rice-and-vegetables-a7G3zH3ffvQ?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1633022891262-79c1ba8bf445?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8aGlnaCUyMHByb3RlaW4lMjBzbmFjayUyMHJpY2UlMjBjYWtlc3xlbnwxfDF8fHwxNzk3MzMzOTMxfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1633022891262-79c1ba8bf445?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8aGlnaCUyMHByb3RlaW4lMjBzbmFjayUyMHJpY2UlMjBjYWtlc3xlbnwxfDF8fHwxNzk3MzMzOTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/a7G3zH3ffvQ/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8aGlnaCUyMHByb3RlaW4lMjBzbmFjayUyMHJpY2UlMjBjYWtlc3xlbnwxfDF8fHwxNzk3MzMzOTMxfDA",
+      "score": 6
+    },
+    {
+      "id": "u-J-YovO9FLYw",
+      "width": 4313,
+      "height": 5391,
+      "alt": "A stack of crispy rice treats on a dark background Rice crispy treat",
+      "photographer": "Jonathan Adams",
+      "photographer_url": "https://unsplash.com/@jonathanadamsphoto?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-stack-of-crispy-rice-treats-on-a-dark-background-J-YovO9FLYw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1782227032216-b5d8810a6828?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGhpZ2glMjBwcm90ZWluJTIwc25hY2slMjByaWNlJTIwY2FrZXN8ZW58MXwxfHx8MTc5NzMzMzkzMXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1782227032216-b5d8810a6828?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGhpZ2glMjBwcm90ZWluJTIwc25hY2slMjByaWNlJTIwY2FrZXN8ZW58MXwxfHx8MTc5NzMzMzkzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/J-YovO9FLYw/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGhpZ2glMjBwcm90ZWluJTIwc25hY2slMjByaWNlJTIwY2FrZXN8ZW58MXwxfHx8MTc5NzMzMzkzMXww",
+      "score": 6
+    },
+    {
+      "id": "u-p3Q0xOxiXj0",
+      "width": 2000,
+      "height": 3000,
+      "alt": "a white plate topped with rice and vegetables Tabulé, Taboule or Tabbouleh.",
+      "photographer": "Gaby Yerden",
+      "photographer_url": "https://unsplash.com/@gbyz13?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-white-plate-topped-with-rice-and-vegetables-p3Q0xOxiXj0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1633022891374-2adbc06edd6f?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGhpZ2glMjBwcm90ZWluJTIwc25hY2slMjByaWNlJTIwY2FrZXN8ZW58MXwxfHx8MTc5NzMzMzkzMXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1633022891374-2adbc06edd6f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGhpZ2glMjBwcm90ZWluJTIwc25hY2slMjByaWNlJTIwY2FrZXN8ZW58MXwxfHx8MTc5NzMzMzkzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/p3Q0xOxiXj0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGhpZ2glMjBwcm90ZWluJTIwc25hY2slMjByaWNlJTIwY2FrZXN8ZW58MXwxfHx8MTc5NzMzMzkzMXww",
+      "score": 6
+    },
+    {
+      "id": "u-HxJy3BilsHA",
+      "width": 3000,
+      "height": 4495,
+      "alt": "Hand squeezing lime over baked scallops with cheese scallops",
+      "photographer": "Diego Arenas de Rodrigo",
+      "photographer_url": "https://unsplash.com/@diegoarenasderodrigo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/hand-squeezing-lime-over-baked-scallops-with-cheese-scallops-HxJy3BilsHA?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1761314036992-c510c93ff30c?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fGhpZ2glMjBwcm90ZWluJTIwc25hY2slMjByaWNlJTIwY2FrZXN8ZW58MXwxfHx8MTc5NzMzMzkzMXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1761314036992-c510c93ff30c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fGhpZ2glMjBwcm90ZWluJTIwc25hY2slMjByaWNlJTIwY2FrZXN8ZW58MXwxfHx8MTc5NzMzMzkzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/HxJy3BilsHA/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fGhpZ2glMjBwcm90ZWluJTIwc25hY2slMjByaWNlJTIwY2FrZXN8ZW58MXwxfHx8MTc5NzMzMzkzMXww",
+      "score": 4
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "BBC Good Food - Smoked salmon & cottage cheese rice cakes",
+            "url": "https://www.bbcgoodfood.com/recipes/smoked-salmon-cottage-cheese-rice-cakes"
+          },
+          {
+            "name": "EatingWell - Smoked Salmon & Cottage Cheese Rice Cakes",
+            "url": "https://www.eatingwell.com/recipe/279867/smoked-salmon-cottage-cheese-rice-cakes/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "created": "2026-12-15"
+}

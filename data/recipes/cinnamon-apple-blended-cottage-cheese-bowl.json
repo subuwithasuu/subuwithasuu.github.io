@@ -1,0 +1,245 @@
+{
+  "title": "Cinnamon Apple Blended Cottage Cheese Bowl",
+  "description": "This cinnamon apple blended cottage cheese bowl is a smooth, high-protein snack that comes together in just 5 minutes. It features creamy whipped cottage cheese topped with warm, sautéed apples and a hint of spice.",
+  "cuisine": "American",
+  "category": "Snack",
+  "servings": 1,
+  "protein_g_per_serving": 28,
+  "prep_minutes": 2,
+  "cook_minutes": 3,
+  "total_minutes": 5,
+  "ingredients": [
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "low-fat cottage cheese",
+      "metric": "226 g",
+      "note": "plain"
+    },
+    {
+      "qty": "1",
+      "unit": "medium",
+      "item": "apple",
+      "metric": "180 g",
+      "note": "peeled and diced"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "ground cinnamon",
+      "metric": "1 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "honey",
+      "metric": "7 g",
+      "note": "optional"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "butter",
+      "metric": "5 g",
+      "note": "unsalted"
+    }
+  ],
+  "steps": [
+    "Place the cottage cheese in a food processor or high-speed blender and pulse for 30-60 seconds until completely smooth and creamy.",
+    "In a small non-stick skillet, melt the butter over medium heat. Add the diced apples and 1/4 teaspoon of cinnamon.",
+    "Sauté the apples for 2-3 minutes, stirring occasionally, until they are softened and lightly browned.",
+    "Transfer the whipped cottage cheese to a bowl, top with the warm apples, drizzle with honey, and sprinkle with the remaining cinnamon."
+  ],
+  "tips": [
+    "Use a high-speed blender for the smoothest texture; if using a food processor, scrape down the sides halfway through.",
+    "You can swap the apple for pears or peaches depending on the season.",
+    "Store the whipped cottage cheese and sautéed apples in separate containers if prepping ahead to keep the texture fresh."
+  ],
+  "storage": "Keep in an airtight container in the refrigerator for up to 2 days.",
+  "tools": [
+    "food processor",
+    "small non-stick skillet",
+    "spatula"
+  ],
+  "keywords": [
+    "high protein snack",
+    "cottage cheese bowl",
+    "cinnamon apple snack",
+    "healthy protein snack",
+    "whipped cottage cheese",
+    "easy protein recipes"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "Cinnamon Apple Blended Cottage Cheese Bowl | 24g Protein",
+      "description": "Enjoy a Cinnamon Apple Blended Cottage Cheese Bowl with 24g of protein in just 5 minutes. This creamy, high-protein snack is perfect for a quick energy boost after the gym. Save it for your next meal prep.",
+      "overlay": "24g Protein Cinnamon Apple Bowl",
+      "subline": "Ready in 5 minutes",
+      "alt_text": "A bowl of smooth, whipped cottage cheese topped with warm sautéed cinnamon apples."
+    },
+    {
+      "hook_type": "speed",
+      "title": "5-Minute High Protein Cottage Cheese Bowl",
+      "description": "This 5-minute high protein cottage cheese bowl combines whipped cottage cheese with warm sautéed apples for a satisfying snack. It provides 24g of protein to keep you fueled throughout the day. Save it for your next meal prep.",
+      "overlay": "5-Minute High Protein Snack",
+      "subline": "24g protein per serving",
+      "alt_text": "Close up of a creamy cottage cheese bowl with diced apples and cinnamon."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Affordable High Protein Snack: Cinnamon Apple Cottage Cheese",
+      "description": "Looking for an affordable high protein snack? Try this Cinnamon Apple Blended Cottage Cheese Bowl, packing 24g of protein in just 5 minutes using pantry staples. Save it for your next meal prep.",
+      "overlay": "Budget Friendly 24g Protein Snack",
+      "subline": "Made with 5 ingredients",
+      "alt_text": "A healthy snack bowl featuring whipped cottage cheese and cinnamon-spiced apples."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "How to Make Whipped Cottage Cheese Bowls",
+      "description": "Learn the trick to perfect whipped cottage cheese in this Cinnamon Apple Blended Cottage Cheese Bowl recipe. With 24g of protein and a 5-minute prep time, it is the ultimate snack. Save it for your next meal prep.",
+      "overlay": "The Secret to Creamy Cottage Cheese",
+      "subline": "24g protein in 5 minutes",
+      "alt_text": "A bowl of blended cottage cheese topped with fresh cooked apples and cinnamon."
+    }
+  ],
+  "video_script": {
+    "hook": "Need a quick snack? This bowl has 24 grams of protein.",
+    "steps_short": [
+      "First, blend your cottage cheese until it is perfectly smooth and creamy.",
+      "Sauté your diced apples in butter and cinnamon over medium heat.",
+      "Cook for three minutes until the apples are soft and golden.",
+      "Top your whipped cottage cheese with the warm apple mixture."
+    ],
+    "outro": "Find the full recipe and more high protein snacks on our website."
+  },
+  "photo_queries": [
+    "whipped cottage cheese bowl with apples",
+    "high protein snack bowl",
+    "cinnamon apple cottage cheese"
+  ],
+  "must_match": [
+    "cottage",
+    "cheese",
+    "apple",
+    "protein"
+  ],
+  "board": "High Protein Snacks",
+  "slug": "cinnamon-apple-blended-cottage-cheese-bowl",
+  "protein_g": 24,
+  "photos": [
+    {
+      "id": "u-jLdDGe_V9o8",
+      "width": 2246,
+      "height": 2993,
+      "alt": "A white plate topped with apple slices and cheese",
+      "photographer": "Daria Mushtaieva 🇺🇦",
+      "photographer_url": "https://unsplash.com/@dmushtaieva?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-white-plate-topped-with-apple-slices-and-cheese-jLdDGe_V9o8?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1722169474601-b551533be650?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y2lubmFtb24lMjBhcHBsZSUyMGNvdHRhZ2UlMjBjaGVlc2V8ZW58MXwxfHx8MTc5NzMzMzk0NHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1722169474601-b551533be650?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y2lubmFtb24lMjBhcHBsZSUyMGNvdHRhZ2UlMjBjaGVlc2V8ZW58MXwxfHx8MTc5NzMzMzk0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/jLdDGe_V9o8/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y2lubmFtb24lMjBhcHBsZSUyMGNvdHRhZ2UlMjBjaGVlc2V8ZW58MXwxfHx8MTc5NzMzMzk0NHww",
+      "score": 11
+    },
+    {
+      "id": "u-4zG050fMarw",
+      "width": 3239,
+      "height": 4858,
+      "alt": "bowl of oatmeal topped with chopped green apples",
+      "photographer": "K8",
+      "photographer_url": "https://unsplash.com/@_k8_?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/bowl-of-oatmeal-topped-with-chopped-green-apples-4zG050fMarw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1559329607-43c470fd9aac?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8d2hpcHBlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk3MzMzOTQzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1559329607-43c470fd9aac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8d2hpcHBlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk3MzMzOTQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/4zG050fMarw/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8d2hpcHBlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk3MzMzOTQzfDA",
+      "score": 8
+    },
+    {
+      "id": "u-Bz6Lavu8Gho",
+      "width": 3264,
+      "height": 4080,
+      "alt": "bowl of red apples",
+      "photographer": "Reka Biro-Horvath",
+      "photographer_url": "https://unsplash.com/@allwithzest?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/bowl-of-red-apples-Bz6Lavu8Gho?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1565612206220-36cf35f32ff1?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8d2hpcHBlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk3MzMzOTQzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1565612206220-36cf35f32ff1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8d2hpcHBlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk3MzMzOTQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/Bz6Lavu8Gho/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8d2hpcHBlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk3MzMzOTQzfDA",
+      "score": 8
+    },
+    {
+      "id": "u-BoO6178B_Ak",
+      "width": 4160,
+      "height": 6240,
+      "alt": "a table topped with bowls of food and a basket of apples",
+      "photographer": "Daria",
+      "photographer_url": "https://unsplash.com/@rolig_basseng?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-table-topped-with-bowls-of-food-and-a-basket-of-apples-BoO6178B_Ak?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1682802810355-a1caccd40bb0?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8d2hpcHBlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk3MzMzOTQzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1682802810355-a1caccd40bb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8d2hpcHBlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk3MzMzOTQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/BoO6178B_Ak/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8d2hpcHBlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk3MzMzOTQzfDA",
+      "score": 8
+    },
+    {
+      "id": "u-qneR3xMul_M",
+      "width": 2592,
+      "height": 3888,
+      "alt": "red apples in white ceramic bowl",
+      "photographer": "Ben Ashby",
+      "photographer_url": "https://unsplash.com/@folk?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/red-apples-in-white-ceramic-bowl-qneR3xMul_M?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1581523611779-a69b86b701bc?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8d2hpcHBlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk3MzMzOTQzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1581523611779-a69b86b701bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8d2hpcHBlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk3MzMzOTQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/qneR3xMul_M/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8d2hpcHBlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk3MzMzOTQzfDA",
+      "score": 8
+    },
+    {
+      "id": "u-XXU0NXLfUEc",
+      "width": 2268,
+      "height": 4032,
+      "alt": "a blue bowl filled with green and red apples",
+      "photographer": "John Nupp",
+      "photographer_url": "https://unsplash.com/@jwknopf?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-blue-bowl-filled-with-green-and-red-apples-XXU0NXLfUEc?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1694120159496-4fa4751bda80?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fHdoaXBwZWQlMjBjb3R0YWdlJTIwY2hlZXNlJTIwYm93bCUyMHdpdGglMjBhcHBsZXN8ZW58MXwxfHx8MTc5NzMzMzk0M3ww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1694120159496-4fa4751bda80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fHdoaXBwZWQlMjBjb3R0YWdlJTIwY2hlZXNlJTIwYm93bCUyMHdpdGglMjBhcHBsZXN8ZW58MXwxfHx8MTc5NzMzMzk0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/XXU0NXLfUEc/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fHdoaXBwZWQlMjBjb3R0YWdlJTIwY2hlZXNlJTIwYm93bCUyMHdpdGglMjBhcHBsZXN8ZW58MXwxfHx8MTc5NzMzMzk0M3ww",
+      "score": 8
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "EatingWell - Whipped Cottage Cheese Bowl",
+            "url": "https://www.eatingwell.com/article/8053566/whipped-cottage-cheese-bowl-recipe/"
+          },
+          {
+            "name": "The Kitchn - Whipped Cottage Cheese",
+            "url": "https://www.thekitchn.com/whipped-cottage-cheese-23546768"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "created": "2026-12-15"
+}

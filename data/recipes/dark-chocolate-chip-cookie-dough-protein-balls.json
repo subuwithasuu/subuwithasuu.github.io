@@ -1,0 +1,251 @@
+{
+  "title": "Dark Chocolate Chip Cookie Dough Protein Balls",
+  "description": "These Dark Chocolate Chip Cookie Dough Protein Balls provide 11g of protein per serving and come together in just 15 minutes. Made with creamy Greek yogurt and oats, they offer a satisfying texture for a quick high-protein snack.",
+  "cuisine": "American",
+  "category": "Snack",
+  "servings": 8,
+  "protein_g_per_serving": 11,
+  "prep_minutes": 15,
+  "cook_minutes": 0,
+  "total_minutes": 15,
+  "ingredients": [
+    {
+      "qty": "1 1/2",
+      "unit": "cups",
+      "item": "rolled oats",
+      "metric": "135 g",
+      "note": "finely ground"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "vanilla protein powder",
+      "metric": "60 g",
+      "note": "whey or plant-based"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "almond butter",
+      "metric": "128 g",
+      "note": "creamy"
+    },
+    {
+      "qty": "1/3",
+      "unit": "cup",
+      "item": "maple syrup",
+      "metric": "80 g",
+      "note": "pure"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "dark chocolate chips",
+      "metric": "45 g",
+      "note": "mini chips"
+    }
+  ],
+  "steps": [
+    "In a medium mixing bowl, combine the ground oats and protein powder.",
+    "Add the almond butter and maple syrup to the dry mixture and stir until a thick, uniform dough forms. If the dough is too dry, add 1 teaspoon of water or almond milk at a time.",
+    "Fold in the dark chocolate chips until evenly distributed.",
+    "Using a tablespoon measure, scoop the dough and roll into 16 uniform balls using your palms.",
+    "Place the balls on a parchment-lined tray and refrigerate for 30 minutes to set before serving. Store in an airtight container in the refrigerator for up to 1 week."
+  ],
+  "tips": [
+    "If the dough feels too sticky, add an extra tablespoon of ground oats.",
+    "Store in an airtight container in the refrigerator for up to 5 days.",
+    "These can be frozen for up to 1 month; thaw in the fridge for 30 minutes before eating."
+  ],
+  "storage": "Keep refrigerated in an airtight container for up to 5 days.",
+  "tools": [
+    "medium mixing bowl",
+    "silicone spatula",
+    "tablespoon measure",
+    "parchment paper",
+    "baking sheet"
+  ],
+  "keywords": [
+    "protein balls recipe",
+    "high protein snacks",
+    "cookie dough protein bites",
+    "easy protein snacks",
+    "no bake protein balls",
+    "healthy snack prep"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "Dark Chocolate Chip Cookie Dough Protein Balls - 11g Protein",
+      "description": "These Dark Chocolate Chip Cookie Dough Protein Balls feature 11g of protein per serving and are ready in 15 minutes. They are the perfect solution for a quick, satisfying snack during a busy week. Save it for your next meal prep.",
+      "overlay": "11g Protein Cookie Dough Balls",
+      "subline": "Ready in 15 Minutes",
+      "alt_text": "Close up of dark chocolate chip protein balls on a plate"
+    },
+    {
+      "hook_type": "speed",
+      "title": "15-Minute Dark Chocolate Chip Cookie Dough Protein Balls",
+      "description": "These 15-Minute Dark Chocolate Chip Cookie Dough Protein Balls pack 11g of protein per serving into a delicious, snackable treat. Simple to mix and store, they make hitting your protein goals effortless. Save it for your next meal prep.",
+      "overlay": "15-Minute High Protein Snack",
+      "subline": "11g Protein Per Serving",
+      "alt_text": "Top down view of protein balls with chocolate chips"
+    },
+    {
+      "hook_type": "budget",
+      "title": "Pantry-Friendly Dark Chocolate Chip Cookie Dough Protein Balls",
+      "description": "Make these Dark Chocolate Chip Cookie Dough Protein Balls with 11g of protein per serving using simple pantry staples. This 15-minute recipe is perfect for gym-goers needing a quick boost. Save it for your next meal prep.",
+      "overlay": "Simple Pantry Protein Balls",
+      "subline": "11g Protein Per Serving",
+      "alt_text": "A bowl filled with rolled oat and chocolate chip protein balls"
+    },
+    {
+      "hook_type": "outcome",
+      "title": "Easy High Protein Snack: Dark Chocolate Chip Cookie Dough Balls",
+      "description": "Get your protein fix with these Dark Chocolate Chip Cookie Dough Protein Balls, offering 11g of protein per serving in just 15 minutes. They are the ideal grab-and-go snack for any time of day. Save it for your next meal prep.",
+      "overlay": "Easy High Protein Snack Prep",
+      "subline": "11g Protein Per Serving",
+      "alt_text": "Protein balls arranged on a wooden board"
+    }
+  ],
+  "video_script": {
+    "hook": "Make these 11 gram protein cookie dough balls in 15 minutes.",
+    "steps_short": [
+      "Mix your ground oats and protein powder in a bowl.",
+      "Add yogurt, almond butter, and maple syrup, then stir until combined.",
+      "Fold in the dark chocolate chips until evenly mixed.",
+      "Roll the dough into small balls using your palms.",
+      "Chill for 15 minutes until firm and ready to eat."
+    ],
+    "outro": "Find the full recipe for these protein balls on our website."
+  },
+  "photo_queries": [
+    "protein balls with chocolate chips",
+    "healthy snack meal prep",
+    "homemade protein bites"
+  ],
+  "must_match": [
+    "protein",
+    "chocolate",
+    "oats"
+  ],
+  "board": "High Protein Snacks",
+  "slug": "dark-chocolate-chip-cookie-dough-protein-balls",
+  "protein_g": 11,
+  "photos": [
+    {
+      "id": "u-YmxtVaajk_Q",
+      "width": 3024,
+      "height": 4032,
+      "alt": "A batch of freshly baked chocolate chip muffins cooling on a wire rack",
+      "photographer": "Madalyn Cox",
+      "photographer_url": "https://unsplash.com/@madalyncox?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/chocolate-chip-muffins-on-cooling-rack-YmxtVaajk_Q?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1793141397886-d819ff0650fa?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fHByb3RlaW4lMjBiYWxscyUyMHdpdGglMjBjaG9jb2xhdGUlMjBjaGlwc3xlbnwxfDF8fHwxNzk3MzMzOTg0fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1793141397886-d819ff0650fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fHByb3RlaW4lMjBiYWxscyUyMHdpdGglMjBjaG9jb2xhdGUlMjBjaGlwc3xlbnwxfDF8fHwxNzk3MzMzOTg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/YmxtVaajk_Q/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fHByb3RlaW4lMjBiYWxscyUyMHdpdGglMjBjaG9jb2xhdGUlMjBjaGlwc3xlbnwxfDF8fHwxNzk3MzMzOTg0fDA",
+      "score": 8
+    },
+    {
+      "id": "u-LxJUq18LQlQ",
+      "width": 4000,
+      "height": 5000,
+      "alt": "chocolate pastry on surface",
+      "photographer": "Tetiana Bykovets",
+      "photographer_url": "https://unsplash.com/@tetiana_bykovets?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/chocolate-pastry-on-surface-LxJUq18LQlQ?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1555426095-c988684a6f3d?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fHByb3RlaW4lMjBiYWxscyUyMHdpdGglMjBjaG9jb2xhdGUlMjBjaGlwc3xlbnwxfDF8fHwxNzk3MzMzOTg0fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1555426095-c988684a6f3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fHByb3RlaW4lMjBiYWxscyUyMHdpdGglMjBjaG9jb2xhdGUlMjBjaGlwc3xlbnwxfDF8fHwxNzk3MzMzOTg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/LxJUq18LQlQ/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fHByb3RlaW4lMjBiYWxscyUyMHdpdGglMjBjaG9jb2xhdGUlMjBjaGlwc3xlbnwxfDF8fHwxNzk3MzMzOTg0fDA",
+      "score": 6
+    },
+    {
+      "id": "u-Oq2hMv3kchU",
+      "width": 2000,
+      "height": 4000,
+      "alt": "brown cookies on white ceramic bowl Chocolate truffle.\n\nFollow IG : https://www.instagram.com/nicwij/",
+      "photographer": "Nico Wijaya",
+      "photographer_url": "https://unsplash.com/@nicowijaya?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/brown-cookies-on-white-ceramic-bowl-Oq2hMv3kchU?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1583480241328-87b2795fbb8f?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjF8fGhvbWVtYWRlJTIwcHJvdGVpbiUyMGJpdGVzfGVufDF8MXx8fDE3OTczMzM5ODV8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1583480241328-87b2795fbb8f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjF8fGhvbWVtYWRlJTIwcHJvdGVpbiUyMGJpdGVzfGVufDF8MXx8fDE3OTczMzM5ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/Oq2hMv3kchU/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjF8fGhvbWVtYWRlJTIwcHJvdGVpbiUyMGJpdGVzfGVufDF8MXx8fDE3OTczMzM5ODV8MA",
+      "score": 4
+    },
+    {
+      "id": "u-f5h27ouLYaE",
+      "width": 3456,
+      "height": 5184,
+      "alt": "a cup of coffee next to a plate of chocolate truffles",
+      "photographer": "Vladimir Gladkov",
+      "photographer_url": "https://unsplash.com/@vovkapanda?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-cup-of-coffee-next-to-a-plate-of-chocolate-truffles-f5h27ouLYaE?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1610701595975-193cc5cf350b?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fGhvbWVtYWRlJTIwcHJvdGVpbiUyMGJpdGVzfGVufDF8MXx8fDE3OTczMzM5ODV8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1610701595975-193cc5cf350b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fGhvbWVtYWRlJTIwcHJvdGVpbiUyMGJpdGVzfGVufDF8MXx8fDE3OTczMzM5ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/f5h27ouLYaE/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fGhvbWVtYWRlJTIwcHJvdGVpbiUyMGJpdGVzfGVufDF8MXx8fDE3OTczMzM5ODV8MA",
+      "score": 4
+    },
+    {
+      "id": "u-weXwSvQKBkU",
+      "width": 4000,
+      "height": 6000,
+      "alt": "brown round food on black plate Chocolate Truffles",
+      "photographer": "Dessy Dimcheva",
+      "photographer_url": "https://unsplash.com/@dessy_dmch?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/brown-round-food-on-black-plate-weXwSvQKBkU?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1597184694636-2986838febd3?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGhvbWVtYWRlJTIwcHJvdGVpbiUyMGJpdGVzfGVufDF8MXx8fDE3OTczMzM5ODV8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1597184694636-2986838febd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGhvbWVtYWRlJTIwcHJvdGVpbiUyMGJpdGVzfGVufDF8MXx8fDE3OTczMzM5ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/weXwSvQKBkU/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGhvbWVtYWRlJTIwcHJvdGVpbiUyMGJpdGVzfGVufDF8MXx8fDE3OTczMzM5ODV8MA",
+      "score": 4
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "fix",
+        "issues": [
+          "The inclusion of Greek yogurt makes these highly perishable and prone to spoilage at room temperature. Standard no-bake energy balls use nut butter and honey/syrup as the primary binder to ensure shelf stability and food safety.",
+          "The ratio of wet ingredients (1/2 cup yogurt + 1/4 cup almond butter + 2 tbsp syrup) to dry ingredients (1 cup oats + 1/2 cup protein powder) is too high, resulting in a batter that is too sticky to roll into balls without significant chilling time or additional dry ingredients."
+        ],
+        "sources": [
+          {
+            "name": "EatingWell - No-Bake Energy Bites",
+            "url": "https://www.eatingwell.com/recipe/265355/no-bake-energy-bites/"
+          },
+          {
+            "name": "The Kitchn - How to Make No-Bake Energy Bites",
+            "url": "https://www.thekitchn.com/how-to-make-no-bake-energy-bites-222439"
+          }
+        ],
+        "grounded": false
+      },
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "EatingWell - No-Bake Energy Bites",
+            "url": "https://www.eatingwell.com/recipe/265053/no-bake-energy-bites/"
+          },
+          {
+            "name": "Minimalist Baker - 5-Ingredient No-Bake Energy Bites",
+            "url": "https://minimalistbaker.com/5-ingredient-no-bake-energy-bites/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "created": "2026-12-15"
+}

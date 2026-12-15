@@ -1,0 +1,255 @@
+{
+  "title": "Peanut Butter Protein Energy Balls",
+  "description": "These peanut butter protein energy balls deliver 11 grams of protein per serving and come together in just 10 minutes without any baking required. Made with natural peanut butter, oats, and whey protein powder, they make a quick snack for post-workout recovery or busy afternoons. Save this recipe for your next meal prep session.",
+  "cuisine": "American",
+  "category": "Snack",
+  "servings": 6,
+  "protein_g_per_serving": 11,
+  "prep_minutes": 10,
+  "cook_minutes": 0,
+  "total_minutes": 10,
+  "ingredients": [
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "rolled oats",
+      "metric": "90 g",
+      "note": "dry"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "creamy peanut butter",
+      "metric": "128 g",
+      "note": "natural"
+    },
+    {
+      "qty": "1/3",
+      "unit": "cup",
+      "item": "honey",
+      "metric": "115 g",
+      "note": "liquid"
+    },
+    {
+      "qty": "2",
+      "unit": "scoops",
+      "item": "vanilla whey protein powder",
+      "metric": "60 g",
+      "note": "powder"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "chia seeds",
+      "metric": "20 g",
+      "note": "whole"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "vanilla extract",
+      "metric": "5 ml",
+      "note": "liquid"
+    }
+  ],
+  "steps": [
+    "Combine the rolled oats, vanilla whey protein powder, and chia seeds in a large mixing bowl, stirring until evenly distributed.",
+    "Add the creamy peanut butter, honey, and vanilla extract to the dry mixture, stirring with a rubber spatula until a thick, sticky dough forms and no dry pockets remain.",
+    "Scoop out portions of the mixture using a tablespoon and roll firmly between your palms until smooth, round energy balls are formed.",
+    "Place the formed balls on a parchment-lined baking sheet and refrigerate for at least 30 minutes until firm to the touch."
+  ],
+  "tips": [
+    "If the mixture feels too dry or crumbly, mix in an extra tablespoon of peanut butter.",
+    "Substitute maple syrup for honey if preferred.",
+    "Store in an airtight container in the refrigerator for up to one week."
+  ],
+  "storage": "Store in an airtight container in the refrigerator for up to 7 days, or freeze for up to 2 months.",
+  "tools": [
+    "large mixing bowl",
+    "rubber spatula",
+    "measuring cups",
+    "measuring spoons",
+    "baking sheet"
+  ],
+  "keywords": [
+    "peanut butter protein energy balls",
+    "high protein snacks",
+    "protein ball recipe",
+    "no bake protein snacks",
+    "peanut butter protein bites",
+    "healthy meal prep snacks"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "Peanut Butter Protein Energy Balls: 11g Protein Snack",
+      "description": "These peanut butter protein energy balls deliver 11 grams of protein per serving and take only 10 minutes to make without baking. Perfect for post-workout fuel or quick snacking during a busy week. Save it for your next meal prep.",
+      "overlay": "11g Protein Peanut Butter Energy Balls",
+      "subline": "Ready in 10 Minutes",
+      "alt_text": "Close-up of homemade peanut butter protein energy balls dusted with chia seeds on a plate."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Peanut Butter Protein Energy Balls: Pantry-Friendly Fuel",
+      "description": "Make these simple peanut butter protein energy balls using everyday pantry staples for 11 grams of protein in just 10 minutes. A reliable no-bake snack that satisfies sweet cravings. Save it for your next meal prep.",
+      "overlay": "Simple Pantry Protein Energy Balls",
+      "subline": "6 Ingredients Total",
+      "alt_text": "A stack of round peanut butter protein balls resting on parchment paper."
+    },
+    {
+      "hook_type": "speed",
+      "title": "Peanut Butter Protein Energy Balls: 10-Minute Snack",
+      "description": "Whip up these fast peanut butter protein energy balls in just 10 minutes for 11 grams of protein per serving. No cooking or baking required to enjoy this sweet, wholesome treat. Save it for your next meal prep.",
+      "overlay": "10-Minute Protein Energy Balls",
+      "subline": "No Baking Required",
+      "alt_text": "A bowl filled with peanut butter protein energy balls ready to eat."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "Peanut Butter Protein Energy Balls: Easy Meal Prep Snack",
+      "description": "Prep once and grab these peanut butter protein energy balls all week for 11 grams of protein per serving in 10 minutes. A convenient snack to keep in your fridge. Save it for your next meal prep.",
+      "overlay": "Easy Meal Prep Protein Snacks",
+      "subline": "Make Ahead Friendly",
+      "alt_text": "Several peanut butter protein balls arranged neatly on a dark surface."
+    }
+  ],
+  "video_script": {
+    "hook": "Need a quick snack with 11 grams of protein?",
+    "steps_short": [
+      "Combine rolled oats, protein powder, and chia seeds in a bowl.",
+      "Stir in peanut butter, honey, and vanilla extract until sticky.",
+      "Scoop and roll the mixture into firm balls with your hands.",
+      "Chill in the refrigerator for thirty minutes until set."
+    ],
+    "outro": "Find the full recipe details on our website."
+  },
+  "photo_queries": [
+    "peanut butter protein balls",
+    "energy bites recipe",
+    "healthy protein snacks"
+  ],
+  "must_match": [
+    "balls",
+    "peanut",
+    "snack"
+  ],
+  "board": "High Protein Snacks",
+  "slug": "peanut-butter-protein-energy-balls",
+  "protein_g": 11,
+  "photos": [
+    {
+      "id": "u-WsBPjuF95v4",
+      "width": 2252,
+      "height": 3580,
+      "alt": "A person holding a bar of protein bar on a boat Healthy protein snacks on the go. Wherever your journeys take you",
+      "photographer": "gold touch nutrition",
+      "photographer_url": "https://unsplash.com/@gold_touch_nutrition?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-person-holding-a-bar-of-protein-bar-on-a-boat-WsBPjuF95v4?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1727430866275-14e88355a747?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8aGVhbHRoeSUyMHByb3RlaW4lMjBzbmFja3N8ZW58MXwxfHx8MTc5NzMzMzQ4Mnww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1727430866275-14e88355a747?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8aGVhbHRoeSUyMHByb3RlaW4lMjBzbmFja3N8ZW58MXwxfHx8MTc5NzMzMzQ4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/WsBPjuF95v4/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8aGVhbHRoeSUyMHByb3RlaW4lMjBzbmFja3N8ZW58MXwxfHx8MTc5NzMzMzQ4Mnww",
+      "score": 6
+    },
+    {
+      "id": "u-z-0pedsRxps",
+      "width": 2669,
+      "height": 4000,
+      "alt": "m ms candy pack PULSÍTOS: \nHealthy People. Healthy Planet -\nPlastic free superfood snacks",
+      "photographer": "PULSÍTOS.com",
+      "photographer_url": "https://unsplash.com/@pulsitos?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/m-ms-candy-pack-z-0pedsRxps?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1580314552228-5a7ce023fc9e?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGhlYWx0aHklMjBwcm90ZWluJTIwc25hY2tzfGVufDF8MXx8fDE3OTczMzM0ODJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1580314552228-5a7ce023fc9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGhlYWx0aHklMjBwcm90ZWluJTIwc25hY2tzfGVufDF8MXx8fDE3OTczMzM0ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/z-0pedsRxps/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGhlYWx0aHklMjBwcm90ZWluJTIwc25hY2tzfGVufDF8MXx8fDE3OTczMzM0ODJ8MA",
+      "score": 6
+    },
+    {
+      "id": "u-KXL9v2bD8Vs",
+      "width": 3024,
+      "height": 4032,
+      "alt": "a hand holding a bag of crave next to a wheat field Delicious summer snacks from The Organic Crave Company. Bringing yo the World's cleanest, functional snacks on the planet! enjoy!",
+      "photographer": "THE ORGANIC CRAVE Ⓡ",
+      "photographer_url": "https://unsplash.com/@theorganiccrave?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-hand-holding-a-bag-of-crave-next-to-a-wheat-field-KXL9v2bD8Vs?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1644841135313-bf5fb206884c?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGhlYWx0aHklMjBwcm90ZWluJTIwc25hY2tzfGVufDF8MXx8fDE3OTczMzM0ODJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1644841135313-bf5fb206884c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGhlYWx0aHklMjBwcm90ZWluJTIwc25hY2tzfGVufDF8MXx8fDE3OTczMzM0ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/KXL9v2bD8Vs/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGhlYWx0aHklMjBwcm90ZWluJTIwc25hY2tzfGVufDF8MXx8fDE3OTczMzM0ODJ8MA",
+      "score": 6
+    },
+    {
+      "id": "u-mhNq2sxyejc",
+      "width": 6243,
+      "height": 7142,
+      "alt": "Hand placing bag of protein chips into pocket Fast Good snacks from The Organic Crave",
+      "photographer": "THE ORGANIC CRAVE Ⓡ",
+      "photographer_url": "https://unsplash.com/@theorganiccrave?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/hand-placing-bag-of-protein-chips-into-pocket-mhNq2sxyejc?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1759465201184-d0b1be9f5e3e?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fGhlYWx0aHklMjBwcm90ZWluJTIwc25hY2tzfGVufDF8MXx8fDE3OTczMzM0ODJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1759465201184-d0b1be9f5e3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fGhlYWx0aHklMjBwcm90ZWluJTIwc25hY2tzfGVufDF8MXx8fDE3OTczMzM0ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/mhNq2sxyejc/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fGhlYWx0aHklMjBwcm90ZWluJTIwc25hY2tzfGVufDF8MXx8fDE3OTczMzM0ODJ8MA",
+      "score": 6
+    },
+    {
+      "id": "u-jnva3aOU77o",
+      "width": 5021,
+      "height": 8160,
+      "alt": "A dense pile of raw peanuts in their brown papery skins A close-up texture of lightly dried peanut kernels (Arachis hypogaea), commonly known as groundnuts or singdana, showcasing their pale pinkish-brown papery skin and oblong shape.",
+      "photographer": "Zoshua Colah",
+      "photographer_url": "https://unsplash.com/@zoshuacolah?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/raw-peanuts-in-brown-skins-jnva3aOU77o?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1788631982154-a45901547354?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fGhlYWx0aHklMjBwcm90ZWluJTIwc25hY2tzfGVufDF8MXx8fDE3OTczMzM0ODJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1788631982154-a45901547354?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fGhlYWx0aHklMjBwcm90ZWluJTIwc25hY2tzfGVufDF8MXx8fDE3OTczMzM0ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/jnva3aOU77o/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fGhlYWx0aHklMjBwcm90ZWluJTIwc25hY2tzfGVufDF8MXx8fDE3OTczMzM0ODJ8MA",
+      "score": 4
+    },
+    {
+      "id": "u-3lsG4h8pUZY",
+      "width": 5991,
+      "height": 8160,
+      "alt": "A large pile of whole in-shell peanuts with textured tan pods Pile of whole in-shell peanuts, showcasing their earthy, textured pods.",
+      "photographer": "Zoshua Colah",
+      "photographer_url": "https://unsplash.com/@zoshuacolah?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/whole-in-shell-peanuts-pile-3lsG4h8pUZY?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1791328374585-e5eca7a1eb29?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MzB8fGhlYWx0aHklMjBwcm90ZWluJTIwc25hY2tzfGVufDF8MXx8fDE3OTczMzM0ODJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1791328374585-e5eca7a1eb29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MzB8fGhlYWx0aHklMjBwcm90ZWluJTIwc25hY2tzfGVufDF8MXx8fDE3OTczMzM0ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/3lsG4h8pUZY/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MzB8fGhlYWx0aHklMjBwcm90ZWluJTIwc25hY2tzfGVufDF8MXx8fDE3OTczMzM0ODJ8MA",
+      "score": 4
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Allrecipes - Peanut Butter Energy Bites",
+            "url": "https://www.allrecipes.com/recipe/244304/peanut-butter-energy-bites/"
+          },
+          {
+            "name": "Gimme Some Oven - No-Bake Energy Bites",
+            "url": "https://www.gimmesomeoven.com/no-bake-energy-bites/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [
+      "unusual unit 'scoops' for 'vanilla whey protein powder'"
+    ],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "created": "2026-12-15"
+}

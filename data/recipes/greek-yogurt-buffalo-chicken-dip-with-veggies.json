@@ -1,0 +1,240 @@
+{
+  "title": "Greek Yogurt Buffalo Chicken Dip with Veggies",
+  "description": "This high protein Greek yogurt buffalo chicken dip delivers 24g of protein per serving and comes together in just 25 minutes. Serve it warm with crisp fresh vegetables for a macro-friendly snack.",
+  "cuisine": "American",
+  "category": "Snack",
+  "servings": 4,
+  "protein_g_per_serving": 24,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "cooked shredded chicken breast",
+      "metric": "280 g",
+      "note": "or rotisserie chicken"
+    },
+    {
+      "qty": "4",
+      "unit": "oz",
+      "item": "cream cheese",
+      "metric": "113 g",
+      "note": "softened to room temperature for a stable base"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "plain full-fat Greek yogurt",
+      "metric": "120 g",
+      "note": "at room temperature"
+    },
+    {
+      "qty": "1/3",
+      "unit": "cup",
+      "item": "buffalo hot sauce",
+      "metric": "80 ml",
+      "note": "standard vinegar-based hot sauce"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "shredded sharp cheddar cheese",
+      "metric": "110 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "crumbled blue cheese",
+      "metric": "30 g",
+      "note": "optional topping"
+    },
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "carrots and celery sticks",
+      "metric": "200 g",
+      "note": "for serving"
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 375°F (190°C).",
+    "In a medium mixing bowl, beat the softened cream cheese and Greek yogurt together until smooth and creamy.",
+    "Stir in the buffalo hot sauce and half of the shredded cheddar cheese until well combined.",
+    "Fold in the shredded chicken breast until completely coated in the mixture.",
+    "Transfer the chicken mixture to a small oven-safe baking dish and sprinkle the remaining cheddar cheese and blue cheese over the top.",
+    "Bake on the middle rack at 375°F (190°C) for 15 to 20 minutes, or until the cheese is melted and bubbling around the edges.",
+    "Remove from the oven, let cool for 3 minutes, and serve warm alongside fresh carrot and celery sticks."
+  ],
+  "tips": [
+    "Use store-bought rotisserie chicken to cut prep time in half.",
+    "Let the Greek yogurt come to room temperature before mixing to prevent curdling when baked."
+  ],
+  "storage": "Store leftover dip in an airtight container in the refrigerator for up to 3 days. Reheat in the microwave or oven before serving.",
+  "tools": [
+    "medium mixing bowl",
+    "measuring cups",
+    "small baking dish",
+    "spoon"
+  ],
+  "keywords": [
+    "high protein buffalo chicken dip",
+    "greek yogurt buffalo chicken dip",
+    "healthy buffalo chicken dip recipe",
+    "high protein snack ideas",
+    "easy macro friendly dip",
+    "buffalo chicken dip with veggies"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Buffalo Chicken Dip with Greek Yogurt - 24g Protein",
+      "description": "Make this high protein Greek yogurt buffalo chicken dip with 24g of protein and get a creamy, spicy snack ready in 25 minutes. This macro-friendly recipe pairs perfectly with fresh veggies. Save it for your next meal prep.",
+      "overlay": "24g Protein Buffalo Chicken Dip",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "Warm buffalo chicken dip in a baking dish topped with melted cheese, served with fresh carrot and celery sticks."
+    },
+    {
+      "hook_type": "budget",
+      "title": "High Protein Buffalo Chicken Dip with Greek Yogurt - Quick Snack",
+      "description": "Whip up an affordable high protein Greek yogurt buffalo chicken dip packed with 24g of protein in just 25 minutes using simple pantry staples and rotisserie chicken. Serve it warm with crunchy vegetables for an easy macro-friendly snack. Save it for your next meal prep.",
+      "overlay": "Budget Friendly Buffalo Chicken Dip",
+      "subline": "Simple Pantry Ingredients",
+      "alt_text": "Close-up of cheesy buffalo chicken dip being scooped with a celery stick."
+    },
+    {
+      "hook_type": "speed",
+      "title": "25-Minute Buffalo Chicken Dip - High Protein Greek Yogurt Recipe",
+      "description": "This 25-minute high protein Greek yogurt buffalo chicken dip provides 24g of protein per serving and uses simple ingredients for a fast, macro-friendly snack. Bake it until bubbly and serve with fresh vegetables. Save it for your next meal prep.",
+      "overlay": "25-Minute High Protein Dip",
+      "subline": "Quick & Easy Snack",
+      "alt_text": "Baking dish filled with spicy buffalo chicken dip surrounded by fresh celery and carrot sticks."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "Healthy Buffalo Chicken Dip - High Protein Greek Yogurt Snack",
+      "description": "Satisfy your cravings with this high protein Greek yogurt buffalo chicken dip delivering 24g of protein in a creamy 25-minute recipe. Enjoy the ultimate macro-friendly snack with fresh crunchy vegetables. Save it for your next meal prep.",
+      "overlay": "Macro-Friendly Buffalo Chicken Dip",
+      "subline": "High Protein Snack",
+      "alt_text": "Golden brown baked buffalo chicken dip with melted cheese on top."
+    }
+  ],
+  "video_script": {
+    "hook": "Make this creamy buffalo chicken dip with 24 grams of protein.",
+    "steps_short": [
+      "Combine Greek yogurt, buffalo hot sauce, and cheddar in a bowl.",
+      "Fold in shredded chicken and transfer to a baking dish.",
+      "Top with remaining cheese and blue cheese.",
+      "Bake at 375 degrees Fahrenheit for 15 minutes until bubbly and heated through.",
+      "Serve warm with crisp fresh vegetables."
+    ],
+    "outro": "Find the full recipe and measurements on our website."
+  },
+  "photo_queries": [
+    "buffalo chicken dip with vegetables",
+    "high protein chicken dip",
+    "baked buffalo chicken dip"
+  ],
+  "must_match": [
+    "chicken",
+    "dip",
+    "buffalo"
+  ],
+  "board": "High Protein Snacks",
+  "slug": "greek-yogurt-buffalo-chicken-dip-with-veggies",
+  "protein_g": 24,
+  "photos": [
+    {
+      "id": "u-gE28aTnlqJA",
+      "width": 4160,
+      "height": 5027,
+      "alt": "Buffalo chicken wings with green onions and a side of ranch dressing Thai Chili Chicken Wings\n@briewilly",
+      "photographer": "Chad Montano",
+      "photographer_url": "https://unsplash.com/@briewilly?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/buffalo-chicken-wings-appetizer-gE28aTnlqJA?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGJha2VkJTIwYnVmZmFsbyUyMGNoaWNrZW4lMjBkaXB8ZW58MXwxfHx8MTc5NzMzMzQ2Mnww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGJha2VkJTIwYnVmZmFsbyUyMGNoaWNrZW4lMjBkaXB8ZW58MXwxfHx8MTc5NzMzMzQ2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/gE28aTnlqJA/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGJha2VkJTIwYnVmZmFsbyUyMGNoaWNrZW4lMjBkaXB8ZW58MXwxfHx8MTc5NzMzMzQ2Mnww",
+      "score": 11
+    },
+    {
+      "id": "u-QrqlUxI5K2A",
+      "width": 2149,
+      "height": 2865,
+      "alt": "A jar of dip surrounded by potato chips Smoked Trout Dip served in the tin, nestled into a bag of potato chips for serving.",
+      "photographer": "sheri silver",
+      "photographer_url": "https://unsplash.com/@sheri_silver?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-jar-of-dip-surrounded-by-potato-chips-QrqlUxI5K2A?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1763386954233-5df0a16e7e59?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGhpZ2glMjBwcm90ZWluJTIwY2hpY2tlbiUyMGRpcHxlbnwxfDF8fHwxNzk3MzMzNDYxfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1763386954233-5df0a16e7e59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGhpZ2glMjBwcm90ZWluJTIwY2hpY2tlbiUyMGRpcHxlbnwxfDF8fHwxNzk3MzMzNDYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/QrqlUxI5K2A/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGhpZ2glMjBwcm90ZWluJTIwY2hpY2tlbiUyMGRpcHxlbnwxfDF8fHwxNzk3MzMzNDYxfDA",
+      "score": 6
+    },
+    {
+      "id": "u-JZa90efA8eY",
+      "width": 3024,
+      "height": 4032,
+      "alt": "Savory shredded meat dish with crispy crackers Chips with chicken",
+      "photographer": "Jasmin Shultana",
+      "photographer_url": "https://unsplash.com/@j_s_1998?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/savory-shredded-meat-dish-with-crispy-crackers-JZa90efA8eY?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1761166638721-5783a5b1f815?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjN8fGhpZ2glMjBwcm90ZWluJTIwY2hpY2tlbiUyMGRpcHxlbnwxfDF8fHwxNzk3MzMzNDYxfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1761166638721-5783a5b1f815?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjN8fGhpZ2glMjBwcm90ZWluJTIwY2hpY2tlbiUyMGRpcHxlbnwxfDF8fHwxNzk3MzMzNDYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/JZa90efA8eY/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjN8fGhpZ2glMjBwcm90ZWluJTIwY2hpY2tlbiUyMGRpcHxlbnwxfDF8fHwxNzk3MzMzNDYxfDA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "fix",
+        "issues": [
+          "Using 100% non-fat Greek yogurt without cream cheese or mayonnaise tends to curdle or separate into a watery mess when baked at high heat (375°F). Standard recipes use cream cheese as a structural base for stability and richness.",
+          "The amount of cheddar cheese (1/2 cup total) is quite low for a rich dip, and adding cream cheese or increasing the melted cheese ratio aligns with reputable tested recipes.",
+          "The step checking internal temperature of 165°F for the chicken is unnecessary since the chicken is already fully cooked and shredded (e.g. rotisserie), and the bake time is meant to heat the dip through and melt cheese."
+        ],
+        "sources": [
+          {
+            "name": "Serious Eats - Classic Buffalo Chicken Dip",
+            "url": "https://www.seriouseats.com/easy-buffalo-chicken-dip-recipe"
+          },
+          {
+            "name": "Allrecipes - Buffalo Chicken Dip",
+            "url": "https://www.allrecipes.com/recipe/69027/buffalo-chicken-dip/"
+          }
+        ],
+        "grounded": false
+      },
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Buffalo Chicken Dip",
+            "url": "https://www.seriouseats.com/buffalo-chicken-dip-recipe"
+          },
+          {
+            "name": "Allrecipes - Buffalo Chicken Dip",
+            "url": "https://www.allrecipes.com/recipe/69027/buffalo-chicken-dip/"
+          },
+          {
+            "name": "Frank's RedHot - Buffalo Chicken Dip",
+            "url": "https://www.franksredhot.com/en-us/recipes/franks-redhot-buffalo-chicken-dip"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "created": "2026-12-15"
+}

@@ -8126,5 +8126,317 @@
       ]
     },
     "date": "2026-12-14"
+  },
+  {
+    "title": "Crispy Roasted Edamame Snack Mix",
+    "board": "High Protein Snacks",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The cooking time of 20 minutes at 400°F is likely to burn or over-dry the edamame, leading to a bitter taste. Standard practice is 15-20 minutes at 375°F-400°F, but 20 minutes at 400°F often results in charred beans.",
+            "The recipe lacks a specific instruction to ensure the edamame is thoroughly dried. Moisture is the primary enemy of crispiness in this dish."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Roasted Edamame",
+              "url": "https://www.seriouseats.com/crispy-roasted-edamame-recipe"
+            },
+            {
+              "name": "Allrecipes - Roasted Edamame",
+              "url": "https://www.allrecipes.com/recipe/236681/roasted-edamame/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The cook time of 15 minutes at 400°F is often insufficient to achieve a true 'crunch' for edamame; most reputable sources recommend 20-30 minutes at 400°F to ensure the moisture is fully evaporated.",
+            "The recipe lacks a specific instruction to ensure the edamame is thoroughly dry, which is the most critical factor for crispiness."
+          ],
+          "sources": [
+            {
+              "name": "Allrecipes - Roasted Edamame",
+              "url": "https://www.allrecipes.com/recipe/236672/roasted-edamame/"
+            },
+            {
+              "name": "The Kitchn - How to Make Crispy Roasted Edamame",
+              "url": "https://www.thekitchn.com/recipe-crispy-roasted-edamame-229467"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Hard-Boiled Egg and Everything Bagel Seasoning Snack Plate",
+    "board": "High Protein Snacks",
+    "reason": {
+      "rules": [
+        "total time 15 < prep 5 + cook 12"
+      ]
+    },
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Chocolate Peanut Butter Greek Yogurt Protein Bark",
+    "board": "High Protein Snacks",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe lists 15 minutes of cook time, but this is a no-bake freezer recipe; the cook time should be 0.",
+            "The ingredient list for the peanut butter is inconsistent; the steps call for 'remaining peanut butter' but the ingredient list only provides one total amount, which is already fully incorporated in step 2.",
+            "The chocolate drizzle step is missing the remaining peanut butter as a topping ingredient."
+          ],
+          "sources": [
+            {
+              "name": "EatingWell - Frozen Yogurt Bark",
+              "url": "https://www.eatingwell.com/recipe/268766/frozen-yogurt-bark/"
+            },
+            {
+              "name": "The Kitchn - How to Make Frozen Yogurt Bark",
+              "url": "https://www.thekitchn.com/how-to-make-frozen-yogurt-bark-229468"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The cook_minutes field is misleading as this is a no-bake recipe; the 15 minutes listed is unnecessary.",
+            "The total_minutes field is inaccurate because the freezing time (3 hours) is significantly longer than the 25 minutes stated.",
+            "The peanut butter quantity is inconsistent; the ingredients list says 1/3 cup total, but the steps imply using 2 tablespoons in the mix and the 'remaining' amount, which would be less than 1/3 cup total if not specified clearly."
+          ],
+          "sources": [
+            {
+              "name": "EatingWell - Frozen Yogurt Bark",
+              "url": "https://www.eatingwell.com/recipe/265437/frozen-yogurt-bark/"
+            },
+            {
+              "name": "The Kitchn - How to Make Frozen Yogurt Bark",
+              "url": "https://www.thekitchn.com/how-to-make-frozen-yogurt-bark-229469"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Greek Yogurt Ranch Cucumber Slices",
+    "board": "High Protein Snacks",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The ratio of yogurt to cucumber is excessive; 450g of yogurt for 600g of cucumber results in a very thick, heavy layer that will slide off the rounds.",
+            "The recipe lacks a binding agent or acid balance; standard ranch-style dips typically include a small amount of milk, buttermilk, or lemon juice to achieve the correct consistency for dipping or topping.",
+            "The seasoning ratio is low; 2 tablespoons of ranch mix for 2 cups of yogurt is significantly under-seasoned compared to standard commercial or homemade ranch dip ratios (usually 1 tbsp per 1 cup of base)."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Creamy Cucumber Salad",
+              "url": "https://www.seriouseats.com/creamy-cucumber-salad-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Creamy Cucumber Salad",
+              "url": "https://www.recipetineats.com/creamy-cucumber-salad/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The ratio of yogurt to cucumber is too high for a topping application; 225g of yogurt for 600g of cucumber results in excessive leftover sauce or overly thick layers.",
+            "The seasoning ratio (2 tbsp ranch mix to 1 cup yogurt) is slightly high in sodium compared to standard ranch dip ratios (usually 1 tbsp per cup), which may result in an overly salty topping."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Creamy Cucumber Salad",
+              "url": "https://www.seriouseats.com/creamy-cucumber-salad-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Creamy Cucumber Salad",
+              "url": "https://www.recipetineats.com/creamy-cucumber-salad/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Slow Cooker Beef and Lentil Stew",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe lacks added fat (oil/butter) for sautéing or flavor depth, which is standard in reputable recipes.",
+            "The recipe lacks seasoning (salt and pepper), which is essential for a stew of this volume.",
+            "The liquid-to-lentil ratio is slightly high (4 cups broth to 1 cup lentils), which may result in a thin soup rather than a stew; 3 cups is standard for a thicker consistency.",
+            "The internal temperature for beef stew is typically 195°F-205°F (90°C-96°C) for fork-tenderness; 160°F is the minimum safety temperature but will result in tough, chewy meat."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Slow-Cooker Beef Stew",
+              "url": "https://www.seriouseats.com/slow-cooker-beef-stew-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Beef and Lentil Stew",
+              "url": "https://www.recipetineats.com/beef-and-lentil-stew/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The liquid-to-lentil ratio is slightly low; 1 cup of dry lentils typically requires 3-4 cups of liquid to prevent the stew from becoming too thick or burning, especially when accounting for evaporation and absorption by the beef.",
+            "The recipe lacks a searing step for the beef, which is standard practice in reputable test kitchens to develop depth of flavor (Maillard reaction).",
+            "The salt content is low for 1lb of beef and 1 cup of lentils; 1 tsp of kosher salt is insufficient for this volume of ingredients."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - Slow Cooker Beef Stew",
+              "url": "https://www.recipetineats.com/slow-cooker-beef-stew/"
+            },
+            {
+              "name": "BBC Good Food - Slow Cooker Lentil Stew",
+              "url": "https://www.bbcgoodfood.com/recipes/slow-cooker-lentil-stew"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Mediterranean White Bean and Tuna Salad",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 35g, ingredients give ~9g",
+        "only ~8g protein per serving (board needs 25g+)"
+      ]
+    },
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Crispy Roasted Chickpea and Greek Yogurt Buddha Bowl",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The roasting time for chickpeas is insufficient; 15 minutes at 400°F will result in chewy, not crispy, chickpeas. Standard practice requires 30-40 minutes.",
+            "The recipe lacks salt and pepper, which are essential for seasoning the chickpeas and quinoa.",
+            "The quinoa-to-water ratio is slightly tight; 1 cup of dry quinoa typically requires 2 cups of water, but often benefits from a slightly higher ratio or a rest period to ensure fluffiness."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Roasted Chickpeas",
+              "url": "https://www.seriouseats.com/crispy-roasted-chickpeas-recipe"
+            },
+            {
+              "name": "NYT Cooking - Quinoa Salad with Roasted Chickpeas",
+              "url": "https://cooking.nytimes.com/recipes/1019772-quinoa-salad-with-roasted-chickpeas"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Total time is mathematically incorrect; 10 mins prep + 40 mins cook = 50 mins, not 25 mins.",
+            "Quinoa-to-water ratio is standard, but the recipe lacks a dressing or acid component (lemon juice/vinegar) to balance the heavy Greek yogurt and feta.",
+            "The chickpeas require a higher temperature or longer time to achieve true crispness, but 40 minutes at 400°F is sufficient if the chickpeas are thoroughly dried."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Roasted Chickpeas",
+              "url": "https://www.seriouseats.com/crispy-roasted-chickpeas-recipe"
+            },
+            {
+              "name": "NYT Cooking - Quinoa Salad with Roasted Chickpeas",
+              "url": "https://cooking.nytimes.com/recipes/1019772-quinoa-salad-with-roasted-chickpeas"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-15"
+  },
+  {
+    "title": "High-Protein Turkey Sausage and White Bean Skillet",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The order of operations is inefficient; cooking the onion before the turkey allows the aromatics to flavor the fat and prevents the turkey from steaming in its own juices while waiting for the onions to soften.",
+            "The recipe lacks salt and pepper, which are essential for seasoning 1lb of turkey and two cans of beans."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Skillet Turkey and White Bean Hash",
+              "url": "https://www.seriouseats.com"
+            },
+            {
+              "name": "RecipeTin Eats - Ground Turkey Skillet",
+              "url": "https://www.recipetineats.com"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe lacks a 'sausage' flavor profile; ground turkey is bland and requires fennel seeds or additional herbs to mimic Italian sausage.",
+            "The salt content is slightly high for 4 servings when using canned beans and chicken broth, which are already salted.",
+            "The cooking order is inefficient; browning the turkey before the onions allows for better Maillard reaction on the meat."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - Ground Turkey Skillet",
+              "url": "https://www.recipetineats.com/ground-turkey-skillet/"
+            },
+            {
+              "name": "Serious Eats - White Bean and Sausage Skillet",
+              "url": "https://www.seriouseats.com/white-bean-sausage-skillet-recipe"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Crockpot Shredded Chicken Taco Bowls with Black Beans",
+    "board": "High Protein Meal Prep",
+    "reason": "only 0 matching real photos",
+    "date": "2026-12-15"
   }
 ]

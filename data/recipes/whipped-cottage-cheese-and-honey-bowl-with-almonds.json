@@ -1,0 +1,191 @@
+{
+  "title": "Whipped Cottage Cheese and Honey Bowl with Almonds",
+  "description": "This whipped cottage cheese and honey bowl is a smooth, protein-packed snack that comes together in just 5 minutes. It features creamy blended cottage cheese topped with crunchy almonds and a drizzle of honey for a satisfying texture.",
+  "cuisine": "American",
+  "category": "Snack",
+  "servings": 2,
+  "protein_g_per_serving": 28,
+  "prep_minutes": 5,
+  "cook_minutes": 0,
+  "total_minutes": 5,
+  "ingredients": [
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "low-fat cottage cheese",
+      "metric": "450 g",
+      "note": "chilled"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "raw almonds",
+      "metric": "35 g",
+      "note": "roughly chopped"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "honey",
+      "metric": "42 g",
+      "note": "raw or clover"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "cinnamon",
+      "metric": "1 g",
+      "note": "ground"
+    }
+  ],
+  "steps": [
+    "Place the chilled cottage cheese into a high-speed blender or food processor.",
+    "Blend on high speed for 60 seconds until the cottage cheese reaches a completely smooth, airy, and whipped consistency.",
+    "Transfer the whipped mixture into two individual serving bowls.",
+    "Top each bowl with the chopped almonds, a drizzle of honey, and a dusting of cinnamon; serve immediately while cold."
+  ],
+  "tips": [
+    "For extra texture, toast the almonds in a dry pan over medium heat for 3 minutes until fragrant before chopping.",
+    "You can store the whipped base in an airtight container in the fridge for up to 3 days, but add the toppings just before serving."
+  ],
+  "storage": "Keep the whipped cottage cheese in an airtight container in the refrigerator for up to 3 days.",
+  "tools": [
+    "high-speed blender or food processor",
+    "rubber spatula",
+    "serving bowls"
+  ],
+  "keywords": [
+    "high protein snack",
+    "cottage cheese bowl",
+    "whipped cottage cheese",
+    "easy protein snack",
+    "healthy snack ideas",
+    "post workout snack"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "Whipped Cottage Cheese and Honey Bowl with 28g Protein",
+      "description": "This whipped cottage cheese and honey bowl provides 28g of protein per serving and takes only 5 minutes to prepare. It is the perfect creamy, high-protein snack for busy days. Save it for your next meal prep.",
+      "overlay": "28g Protein Whipped Cottage Cheese Bowl",
+      "subline": "Ready in 5 minutes",
+      "alt_text": "A bowl of whipped cottage cheese topped with honey and chopped almonds."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Whipped Cottage Cheese and Honey Bowl for Easy Snacking",
+      "description": "This whipped cottage cheese and honey bowl is an affordable, high-protein snack that packs 28g of protein into a 5-minute prep time. It uses simple pantry staples for a quick energy boost. Save it for your next meal prep.",
+      "overlay": "Budget Friendly 28g Protein Snack",
+      "subline": "Only 4 ingredients used",
+      "alt_text": "Close up of smooth whipped cottage cheese with honey drizzle."
+    },
+    {
+      "hook_type": "speed",
+      "title": "5-Minute Whipped Cottage Cheese and Honey Snack",
+      "description": "Make this 5-minute whipped cottage cheese and honey bowl for a quick 28g protein snack. It is a simple way to enjoy a creamy, satisfying treat between workouts. Save it for your next meal prep.",
+      "overlay": "5-Minute High Protein Snack Bowl",
+      "subline": "Packed with 28g protein",
+      "alt_text": "Whipped cottage cheese in a glass bowl topped with almonds."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "Whipped Cottage Cheese and Honey Bowl for Protein Gains",
+      "description": "Achieve your protein goals with this whipped cottage cheese and honey bowl, offering 28g of protein in just 5 minutes. It is a delicious, creamy snack that fits perfectly into a busy schedule. Save it for your next meal prep.",
+      "overlay": "Creamy 28g Protein Snack Goal",
+      "subline": "Ready in 5 minutes",
+      "alt_text": "A healthy snack bowl featuring cottage cheese and honey."
+    }
+  ],
+  "video_script": {
+    "hook": "Need a quick snack? This bowl has 28 grams of protein.",
+    "steps_short": [
+      "Add two cups of cottage cheese to your blender.",
+      "Blend on high for one minute until completely smooth.",
+      "Pour the whipped mixture into your favorite bowl.",
+      "Top with crunchy almonds, honey, and a dash of cinnamon."
+    ],
+    "outro": "Find the full recipe and more protein snacks on our website."
+  },
+  "photo_queries": [
+    "whipped cottage cheese bowl with honey and almonds",
+    "high protein cottage cheese snack",
+    "healthy cottage cheese breakfast bowl"
+  ],
+  "must_match": [
+    "cottage cheese",
+    "almonds",
+    "honey"
+  ],
+  "board": "High Protein Snacks",
+  "slug": "whipped-cottage-cheese-and-honey-bowl-with-almonds",
+  "protein_g": 28,
+  "photos": [
+    {
+      "id": "u-njCk7YUuu9I",
+      "width": 3446,
+      "height": 4308,
+      "alt": "a white plate topped with a scoop of ice cream Burrata with honey & nuts",
+      "photographer": "Max Griss",
+      "photographer_url": "https://unsplash.com/@grissphoto?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-white-plate-topped-with-a-scoop-of-ice-cream-njCk7YUuu9I?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1653565922895-4c08e12ea9f5?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8d2hpcHBlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMGhvbmV5JTIwYW5kJTIwYWxtb25kc3xlbnwxfDF8fHwxNzk3MzMzODc0fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1653565922895-4c08e12ea9f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8d2hpcHBlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMGhvbmV5JTIwYW5kJTIwYWxtb25kc3xlbnwxfDF8fHwxNzk3MzMzODc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/njCk7YUuu9I/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8d2hpcHBlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMGhvbmV5JTIwYW5kJTIwYWxtb25kc3xlbnwxfDF8fHwxNzk3MzMzODc0fDA",
+      "score": 6
+    },
+    {
+      "id": "u-9Ziqf2Q66WQ",
+      "width": 3328,
+      "height": 4096,
+      "alt": "a white container filled with almonds next to broccoli",
+      "photographer": "Nidhin K S",
+      "photographer_url": "https://unsplash.com/@nidhin_k_s_?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-white-container-filled-with-almonds-next-to-broccoli-9Ziqf2Q66WQ?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1678781283118-e188f63df7ec?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8d2hpcHBlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMGhvbmV5JTIwYW5kJTIwYWxtb25kc3xlbnwxfDF8fHwxNzk3MzMzODc0fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1678781283118-e188f63df7ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8d2hpcHBlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMGhvbmV5JTIwYW5kJTIwYWxtb25kc3xlbnwxfDF8fHwxNzk3MzMzODc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/9Ziqf2Q66WQ/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8d2hpcHBlZCUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBib3dsJTIwd2l0aCUyMGhvbmV5JTIwYW5kJTIwYWxtb25kc3xlbnwxfDF8fHwxNzk3MzMzODc0fDA",
+      "score": 6
+    },
+    {
+      "id": "u-MtEXibOJiEE",
+      "width": 4000,
+      "height": 6000,
+      "alt": "Yellow dessert with crumble, sliced almonds, and fresh herbs",
+      "photographer": "R. G",
+      "photographer_url": "https://unsplash.com/@bored_mongoose?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/yellow-dessert-with-crumble-sliced-almonds-and-fresh-herbs-MtEXibOJiEE?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1782839757565-cdb2fbfd9e58?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fHdoaXBwZWQlMjBjb3R0YWdlJTIwY2hlZXNlJTIwYm93bCUyMHdpdGglMjBob25leSUyMGFuZCUyMGFsbW9uZHN8ZW58MXwxfHx8MTc5NzMzMzg3NHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1782839757565-cdb2fbfd9e58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fHdoaXBwZWQlMjBjb3R0YWdlJTIwY2hlZXNlJTIwYm93bCUyMHdpdGglMjBob25leSUyMGFuZCUyMGFsbW9uZHN8ZW58MXwxfHx8MTc5NzMzMzg3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/MtEXibOJiEE/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fHdoaXBwZWQlMjBjb3R0YWdlJTIwY2hlZXNlJTIwYm93bCUyMHdpdGglMjBob25leSUyMGFuZCUyMGFsbW9uZHN8ZW58MXwxfHx8MTc5NzMzMzg3NHww",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Whipped Cottage Cheese",
+            "url": "https://www.seriouseats.com/whipped-cottage-cheese"
+          },
+          {
+            "name": "EatingWell - Whipped Cottage Cheese Bowl",
+            "url": "https://www.eatingwell.com/recipe/8026569/whipped-cottage-cheese-with-fruit/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "created": "2026-12-15"
+}
