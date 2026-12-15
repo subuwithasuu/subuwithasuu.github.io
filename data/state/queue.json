@@ -3555,6 +3555,171 @@
         "palette": 4
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-18#00",
+      "due": "2026-12-18T12:17:23+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-savory-cottage-cheese-and-herb-dip-with-vegetable-crudite",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "single",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-18#01",
+      "due": "2026-12-18T13:07:04+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-crispy-air-fryer-tofu-bowls-with-peanut-sauce",
+        "board": "High Protein Vegetarian",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "band",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-18#02",
+      "due": "2026-12-18T14:04:49+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "slow-cooker-high-protein-chicken-and-creamy-mashed-potatoes",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-18#03",
+      "due": "2026-12-18T16:55:19+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-chicken-and-broccoli-stir-fry-with-brown-rice",
+        "board": "High Protein Chicken Recipes",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "band",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-18#04",
+      "due": "2026-12-18T17:57:30+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "sheet-pan-chicken-thighs-with-roasted-sweet-potatoes",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "speed",
+        "layout": "band",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-18#05",
+      "due": "2026-12-18T18:26:16+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "greek-lemon-herb-chicken-and-quinoa-meal-prep-bowls",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "band",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-18#06",
+      "due": "2026-12-18T22:59:27+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-cottage-cheese-pancakes",
+        "board": "High Protein Breakfast",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "outcome",
+        "layout": "band",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-18#07",
+      "due": "2026-12-18T23:49:41+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "vanilla-whey-cream-of-rice-berry-bowl",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-18#08",
+      "due": "2026-12-19T00:27:44+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "spicy-edamame-and-crispy-tempeh-buddha-bowl",
+        "board": "High Protein Vegetarian",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "band",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-18#09",
+      "due": "2026-12-19T01:04:47+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-mongolian-ground-beef-rice-bowls",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "band",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-18#10",
+      "due": "2026-12-19T02:20:30+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "30-minute-high-protein-turkey-and-bean-chili",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "outcome",
+        "layout": "band",
+        "palette": 4
+      },
+      "attempts": 0
     }
   ]
 }
