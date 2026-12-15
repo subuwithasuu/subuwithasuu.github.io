@@ -3112,7 +3112,7 @@
     {
       "slot": "2026-12-15#01",
       "due": "2026-12-15T13:09:52+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "high-protein-cottage-cheese-buffalo-chicken-dip",
         "board": "30 Minute High Protein Meals",
@@ -3122,7 +3122,8 @@
         "layout": "split",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-15#02",
