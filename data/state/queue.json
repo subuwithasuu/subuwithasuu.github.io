@@ -3162,7 +3162,7 @@
     {
       "slot": "2026-12-15#04",
       "due": "2026-12-15T17:53:35+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "high-protein-cottage-cheese-mac-and-cheese-with-grilled-chicken",
         "board": "High Protein Dinners",
@@ -3172,7 +3172,8 @@
         "layout": "split",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-15#05",
