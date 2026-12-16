@@ -4618,5 +4618,27 @@
     "layout": "roundup",
     "palette": 32,
     "protein_g": 20
+  },
+  {
+    "pin_id": "2026-12-16-01",
+    "via": "rss",
+    "slot": "2026-12-16#01",
+    "slug": "savory-cottage-cheese-and-herb-dip-with-crudites",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Snacks",
+    "title": "High-Protein Herb Dip Without Powder | Quick Snack",
+    "description": "Learn how to make a savory cottage cheese and herb dip with crudites without using any protein powder. This wholesome 10-minute snack provides 12g of protein using real dairy and fresh herbs. Save it for your next meal prep.",
+    "alt_text": "A rustic bowl of whipped cottage cheese dip topped with fresh dill and chives next to raw vegetables.",
+    "link": "https://easyproteinkitchen.online/recipes/savory-cottage-cheese-and-herb-dip-with-crudites/?pin=2026-12-16-01",
+    "image": "pins/2026-12-16-01.jpg",
+    "posted_at": "2026-12-16T14:02:45.830932+00:00",
+    "hook_type": "how_without",
+    "overlay": "High-Protein Dip Without Powder",
+    "layout": "single",
+    "palette": 1,
+    "category": "Snack",
+    "protein_g": 12,
+    "total_minutes": 10
   }
 ]
