@@ -5063,5 +5063,27 @@
     "layout": "roundup",
     "palette": 35,
     "protein_g": 30
+  },
+  {
+    "pin_id": "2026-12-16-06",
+    "via": "rss",
+    "slot": "2026-12-16#06",
+    "slug": "smashed-edamame-and-white-bean-toast-with-feta",
+    "kind": "image",
+    "variant": 1,
+    "board": "High Protein Vegetarian",
+    "title": "15-Minute Smashed Edamame White Bean Toast",
+    "description": "Need a fast high-protein vegetarian meal? This 15-minute smashed edamame and white bean toast is packed with feta, fresh mint, and 25g of protein per serving. Save it for your next quick lunch.",
+    "alt_text": "Two slices of toasted seed bread spread with crushed edamame and white beans, garnished with mint and feta.",
+    "link": "https://easyproteinkitchen.online/recipes/smashed-edamame-and-white-bean-toast-with-feta/?pin=2026-12-16-06",
+    "image": "pins/2026-12-16-06.jpg",
+    "posted_at": "2026-12-16T23:58:23.919381+00:00",
+    "hook_type": "speed",
+    "overlay": "15-Minute High-Protein Toast",
+    "layout": "split",
+    "palette": 2,
+    "category": "Lunch",
+    "protein_g": 25,
+    "total_minutes": 15
   }
 ]
