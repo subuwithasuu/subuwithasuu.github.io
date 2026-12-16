@@ -4937,5 +4937,27 @@
     "link": "https://easyproteinkitchen.online/recipes/high-protein-sweet-chili-shrimp-and-edamame-stir-fry/?pin=v-high-protein-sweet-chili-shrimp-and-edamame-stir-fry",
     "variant": 1,
     "posted_at": "2026-12-23T01:00:00+00:00"
+  },
+  {
+    "pin_id": "2026-12-16-02",
+    "via": "rss",
+    "slot": "2026-12-16#02",
+    "slug": "high-protein-shakshuka-with-eggs-and-white-beans",
+    "kind": "image",
+    "variant": 3,
+    "board": "Budget High Protein Meals",
+    "title": "Budget High-Protein White Bean Shakshuka Skillet",
+    "description": "Stretch your budget with canned white beans and eggs in this delicious high-protein shakshuka. Delivers 30g of protein per portion using simple pantry staples. Save it to your budget meal board.",
+    "alt_text": "Shakshuka with eggs, cannellini beans, tomato sauce, and feta cheese cooked in a black skillet.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-shakshuka-with-eggs-and-white-beans/?pin=2026-12-16-02",
+    "image": "pins/2026-12-16-02.jpg",
+    "posted_at": "2026-12-16T15:03:34.447139+00:00",
+    "hook_type": "budget",
+    "overlay": "Budget High-Protein Bean Shakshuka",
+    "layout": "single",
+    "palette": 2,
+    "category": "Breakfast",
+    "protein_g": 30,
+    "total_minutes": 30
   }
 ]
