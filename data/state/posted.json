@@ -4532,5 +4532,27 @@
     "category": "Dinner",
     "protein_g": 38,
     "total_minutes": 40
+  },
+  {
+    "pin_id": "2026-12-15-08",
+    "via": "rss",
+    "slot": "2026-12-15#08",
+    "slug": "blended-cottage-cheese-alfredo-pasta-with-shrimp",
+    "kind": "image",
+    "variant": 1,
+    "board": "30 Minute High Protein Meals",
+    "title": "25-Minute High Protein Cottage Cheese Alfredo Pasta with Shrimp",
+    "description": "Whip up a 25-minute high protein cottage cheese alfredo pasta with shrimp loaded with 38g protein. This quick weeknight dinner features a velvety blended cottage cheese sauce tossed with succulent shrimp and fettuccine. Save it for your next meal prep.",
+    "alt_text": "Close-up of shrimp and creamy pasta in a skillet.",
+    "link": "https://easyproteinkitchen.online/recipes/blended-cottage-cheese-alfredo-pasta-with-shrimp/?pin=2026-12-15-08",
+    "image": "pins/2026-12-15-08.jpg",
+    "posted_at": "2026-12-16T01:21:36.236152+00:00",
+    "hook_type": "speed",
+    "overlay": "25-Minute High Protein Shrimp Pasta",
+    "layout": "band",
+    "palette": 2,
+    "category": "Dinner",
+    "protein_g": 38,
+    "total_minutes": 25
   }
 ]

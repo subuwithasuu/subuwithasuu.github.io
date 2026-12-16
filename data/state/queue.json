@@ -3228,7 +3228,7 @@
     {
       "slot": "2026-12-15#08",
       "due": "2026-12-16T00:28:16+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "blended-cottage-cheese-alfredo-pasta-with-shrimp",
         "board": "30 Minute High Protein Meals",
@@ -3238,12 +3238,15 @@
         "layout": "band",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-15-08",
+      "posted_at": "2026-12-16T01:21:36.236152+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-15#09",
       "due": "2026-12-16T01:07:14+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "sheet-pan-lemon-herb-chicken-breast-and-asparagus-easy-meal-prep",
         "board": "High Protein Chicken Recipes",
@@ -3253,7 +3256,8 @@
         "layout": "single",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-15#10",
