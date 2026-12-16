@@ -3741,6 +3741,171 @@
         "palette": 4
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-19#00",
+      "due": "2026-12-19T12:35:32+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "cinnamon-apple-blended-cottage-cheese-bowl",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-19#01",
+      "due": "2026-12-19T13:12:21+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-creamy-tuscan-chicken-skillet",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "band",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-19#02",
+      "due": "2026-12-19T14:08:51+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "dark-chocolate-chip-cookie-dough-protein-balls",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-19#03",
+      "due": "2026-12-19T17:06:11+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "10-minute-cottage-cheese-scrambled-eggs",
+        "board": "High Protein Breakfast",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "teacher",
+        "layout": "split",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-19#04",
+      "due": "2026-12-19T17:23:38+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-cajun-chicken-and-quinoa-meal-prep-containers",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "split",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-19#05",
+      "due": "2026-12-19T22:16:19+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "air-fryer-buffalo-chicken-breast-tenders-with-greek-yogurt-ranch",
+        "board": "High Protein Chicken Recipes",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "outcome",
+        "layout": "band",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-19#06",
+      "due": "2026-12-19T22:55:02+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-smoky-tempeh-and-egg-breakfast-wrap",
+        "board": "High Protein Vegetarian",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "single",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-19#07",
+      "due": "2026-12-19T23:38:48+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-turkey-meatball-marinara-with-chickpea-pasta",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "split",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-19#08",
+      "due": "2026-12-20T00:31:00+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-huevos-rancheros-breakfast-skillet",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "budget",
+        "layout": "single",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-19#09",
+      "due": "2026-12-20T01:10:18+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "post-workout-chocolate-protein-cream-of-rice-bowl",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "budget",
+        "layout": "single",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-19#10",
+      "due": "2026-12-20T02:03:33+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "greek-yogurt-buffalo-chicken-dip-with-veggies",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 3
+      },
+      "attempts": 0
     }
   ]
 }
