@@ -4554,5 +4554,27 @@
     "category": "Dinner",
     "protein_g": 38,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-15-10",
+    "via": "rss",
+    "slot": "2026-12-15#10",
+    "slug": "high-protein-crispy-peanut-tofu-and-edamame-stir-fry",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Vegetarian",
+    "title": "Crispy Peanut Tofu Stir-Fry for Meal Prep",
+    "description": "Make this high-protein crispy peanut tofu and edamame stir-fry for quick weeknight dinners or high-protein meal prep. Packed with 26g of protein per serving, it stays crispy and flavorful all week. Save it for your next meal prep.",
+    "alt_text": "Meal prep containers loaded with crispy peanut tofu, edamame, broccoli, and red bell peppers.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-crispy-peanut-tofu-and-edamame-stir-fry/?pin=2026-12-15-10",
+    "image": "pins/2026-12-15-10.jpg",
+    "posted_at": "2026-12-16T02:21:51.714085+00:00",
+    "hook_type": "outcome",
+    "overlay": "High-Protein Vegetarian Meal Prep",
+    "layout": "single",
+    "palette": 3,
+    "category": "Dinner",
+    "protein_g": 26,
+    "total_minutes": 30
   }
 ]
