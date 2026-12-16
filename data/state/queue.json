@@ -3212,7 +3212,7 @@
     {
       "slot": "2026-12-15#07",
       "due": "2026-12-15T23:27:45+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "high-protein-blended-cottage-cheese-and-herb-dip-with-grilled-chicken",
         "board": "High Protein Meal Prep",
@@ -3222,7 +3222,8 @@
         "layout": "band",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-15#08",
