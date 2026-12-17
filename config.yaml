@@ -129,5 +129,9 @@ video_batch:                          # weekly video pins via Pinterest's bulk .
   keep_days: 21                       # delete hosted files this long after upload
   upload_every_days: 1                # Mac uploader waits at least this long between uploads (daily: Eclipse videos are made daily)
 
+news:                                 # daily research -> infographic posts for X / LinkedIn (src/news.py)
+  per_day: 2                          # 1-3 max
+  post_slots_local: ["16:30", "18:00"]  # Mac local time; the Mac job posts the next ready item after each slot
+
 report:
   weekday: "monday"

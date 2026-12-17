@@ -247,5 +247,22 @@ import mac_eclipse  # noqa: E402
 mac_eclipse.selftest()
 check("eclipse plan builds from a script", True)
 
+# ---- news (X / LinkedIn infographic posts)
+import news  # noqa: E402
+src = "Researchers tested 1,200 patients. The drug cut risk by 31% over 2 years."
+ok = {"headline": "New drug cuts risk by 31%", "facts": ["1,200 patients took part", "Risk fell 31% in 2 years", "Study ran 2 years"],
+      "why": "A large trial result", "x_text": "A trial of 1,200 patients found 31% lower risk.", "li_text": "x"}
+check("news: true numbers accepted", not news.check(ok, src, "MEDICAL"))
+check("news: invented number rejected", news.check({**ok, "x_text": "Cut risk by 45%."}, src, "MEDICAL"))
+check("news: hype rejected", news.check({**ok, "why": "This is a miracle cure"}, src, "MEDICAL"))
+check("news: advice rejected", news.check({**ok, "why": "You should buy now"}, src, "FINANCE"))
+item = {"field": "FINANCE", "source": "Test", "link": "https://example.com/a", "when": datetime.now(timezone.utc)}
+news.render({**ok, "stat": {"value": "31%", "label": "lower risk"}}, item, ROOT / "g.png")
+from PIL import Image  # noqa: E402
+im = Image.open(ROOT / "g.png")
+check("news: graphic is 1080x1350 and not blank", im.size == (1080, 1350) and len(set(im.resize((40, 50)).getdata())) > 8)
+import subprocess  # noqa: E402
+check("news: mac_social selftest", subprocess.run([sys.executable, str(ROOT / "scripts/mac_social.py"), "--selftest"]).returncode == 0)
+
 print("\nALL PASSED" if not fails else f"\n{fails} FAILED")
 sys.exit(1 if fails else 0)
