@@ -1,1426 +1,1426 @@
 [
-  {
-    "id": "n-2026-12-17-1",
-    "day": "2026-12-17",
-    "field": "TECH",
-    "headline": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-    "x_text": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-    "li_text": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation\n\n• PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine.\n• A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity.\n• Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment.",
-    "link": "https://huggingface.co/papers/2612.25958",
-    "source": "Hugging Face Papers",
-    "image": "data/news/n-2026-12-17-1.png",
-    "status": "skipped",
-    "page": {
-      "field": "TECH",
-      "accent": "#60A5FA",
-      "headline": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-      "stat": null,
-      "facts": [
-        "PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine.",
-        "A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity.",
-        "Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment."
-      ],
-      "why": "",
-      "source": "Hugging Face Papers",
-      "link": "https://huggingface.co/papers/2612.25958",
-      "date": "16 Dec 2026",
-      "disclaimer": ""
-    }
-  },
-  {
-    "id": "n-2026-12-17-2",
-    "day": "2026-12-17",
-    "field": "SCIENCE",
-    "headline": "Science in 2027: Key Discoveries and Developments to Watch",
-    "x_text": "The year 2027 brings major scientific milestones, from the potential FDA approval of the first in-body CRISPR-Cas9 therapy to the launch of new lunar missions designed to capture cosmic radio waves from the far side of the Moon.",
-    "li_text": "The scientific landscape of 2027 is defined by rapid advancements in artificial intelligence, biotechnology, and space exploration. Researchers are moving from theoretical breakthroughs to practical applications that could reshape medicine and physics.\n\n• The FDA is considering the first in-body CRISPR-Cas9 gene-editing therapy for hereditary angioedema.\n• AI companies are shifting focus toward recursive self-improvement and practical drug design applications.\n• New lunar missions, including the Lunar Pathfinder satellite, aim to improve communication and data collection on the Moon.\n\nThese developments highlight the increasing intersection of advanced computational models and physical infrastructure in modern research.\n\n#Science #Biotech #SpaceExploration",
-    "link": "https://www.nature.com/articles/d41586-026-03975-3",
-    "source": "Nature",
-    "image": "data/news/n-2026-12-17-2.png",
-    "status": "posted",
-    "page": {
-      "field": "SCIENCE",
-      "accent": "#FBBF24",
-      "headline": "Science in 2027: Key Discoveries and Developments to Watch",
-      "stat": {
-        "value": "$1.5T",
-        "label": "initial public offering valuation of Anthropic"
-      },
-      "facts": [
-        "The FDA will review the first personalized mRNA cancer vaccine for melanoma developed by Moderna and Merck.",
-        "NASA and the US Department of Energy are funding LuSEE-Night to measure cosmic radio waves from the Moon.",
-        "Commonwealth Fusion Systems plans to activate its SPARC prototype reactor to test fusion energy production."
-      ],
-      "why": "These developments represent significant shifts in AI, gene editing, space exploration, and clean energy technology.",
-      "source": "Nature",
-      "link": "https://www.nature.com/articles/d41586-026-03975-3",
-      "date": "17 Dec 2026",
-      "disclaimer": ""
-    },
-    "posted_local": "2026-12-17T21:25",
-    "posted_via": "chrome"
-  },
-  {
-    "id": "n-2026-12-18-1",
-    "day": "2026-12-18",
-    "field": "TECH",
-    "headline": "Global post-election report",
-    "x_text": "Global post-election report. OpenAI reviews how ChatGPT helped voters find reliable information in 2026.",
-    "li_text": "Global post-election report\n\n• OpenAI reviews how ChatGPT helped voters find reliable information in 2026.\n• The report covers efforts to curb AI misuse and protect election systems.",
-    "link": "https://openai.com/index/global-post-election-report",
-    "source": "OpenAI",
-    "image": "data/news/n-2026-12-18-1.png",
-    "status": "ready",
-    "bank": true,
-    "score": 1.49,
-    "page": {
-      "field": "TECH",
-      "accent": "#60A5FA",
-      "headline": "Global post-election report",
-      "stat": null,
-      "facts": [
-        "OpenAI reviews how ChatGPT helped voters find reliable information in 2026.",
-        "The report covers efforts to curb AI misuse and protect election systems."
-      ],
-      "why": "",
-      "kind": "stack",
-      "maker": "",
-      "parts": [],
-      "source": "OpenAI",
-      "link": "https://openai.com/index/global-post-election-report",
-      "date": "17 Dec 2026",
-      "disclaimer": ""
-    }
-  },
-  {
-    "id": "n-2026-12-18-2",
-    "day": "2026-12-18",
-    "field": "SCIENCE",
-    "headline": "New Peptide Reduces Weight and Appetite in Mice Without Common Side Effects",
-    "x_text": "Researchers have identified a naturally occurring peptide that reduces body weight and suppresses appetite in mice. Unlike current GLP-1 drugs, this molecule does not appear to trigger nausea-like behaviors in the subjects.",
-    "li_text": "A new study published in Cell suggests a potential shift in obesity treatment research. Scientists have identified a naturally occurring peptide that effectively reduces body weight and suppresses appetite in mice without the nausea side effects often associated with current GLP-1 blockbuster drugs. This discovery marks a significant step in understanding how to manage obesity while improving patient tolerance to therapy.\n\n• Researchers identified a natural peptide that lowers food intake and body fat.\n• The treatment did not induce behaviors typically associated with nausea in mice.\n• This molecule provides a distinct alternative to existing GLP-1 medication mechanisms.\n\nThis research is critical as it highlights a pathway to weight management that avoids the common side effects that often lead patients to discontinue current obesity treatments.\n\n#Science #ObesityResearch #BiomedicalInnovation",
-    "link": "https://www.nature.com/articles/d41586-026-04072-1",
-    "source": "Nature",
-    "image": "data/news/n-2026-12-18-2.png",
-    "status": "ready",
-    "bank": true,
-    "score": 1.35,
-    "page": {
-      "field": "SCIENCE",
-      "accent": "#FBBF24",
-      "headline": "New Peptide Reduces Weight and Appetite in Mice Without Common Side Effects",
-      "stat": {
-        "value": "1",
-        "label": "newly identified peptide for obesity treatment"
-      },
-      "facts": [
-        "Researchers identified a naturally occurring peptide that suppresses appetite in mice.",
-        "The molecule reduces body weight and fat without triggering nausea-like behaviors.",
-        "The findings offer a potential alternative to current GLP-1 obesity medications."
-      ],
-      "why": "This discovery could lead to weight-loss treatments that avoid the nausea side effects associated with current GLP-1 drugs.",
-      "kind": "injection",
-      "maker": "Lone et al.",
-      "parts": [
-        {
-          "name": "The Discovery",
-          "detail": "Researchers identified a naturally occurring peptide that suppresses appetite and reduces body weight."
-        },
-        {
-          "name": "Key Advantage",
-          "detail": "The peptide reduces weight without triggering the nausea-like behaviors often seen with GLP-1 drugs."
-        },
-        {
-          "name": "Study Subjects",
-          "detail": "The efficacy and side-effect profile of the peptide were tested on obese mice."
-        }
-      ],
-      "source": "Nature",
-      "link": "https://www.nature.com/articles/d41586-026-04072-1",
-      "date": "17 Dec 2026",
-      "disclaimer": ""
-    }
-  },
-  {
-    "id": "n-2026-12-19-1",
-    "day": "2026-12-19",
-    "field": "FINANCE",
-    "headline": "Federal Reserve Bans Former Heritage State Bank CEO and Issues $125,000 Fine",
-    "x_text": "The Federal Reserve has banned former Heritage State Bank CEO Kevin Kavanaugh from the banking industry and fined him $125,000 for his role in approving loans based on improper real estate appraisals.",
-    "li_text": "The Federal Reserve Board has taken decisive enforcement action against a former banking executive, highlighting the critical importance of oversight in financial institutions.\n\n• Kevin Kavanaugh, former President and CEO of Heritage State Bank, is now permanently banned from the banking industry.\n• The Federal Reserve issued a $125,000 fine following an investigation into improper loan practices.\n• Kavanaugh caused the bank to approve loans collateralized by real estate that was later reappraised at significantly lower values.\n\nThis action underscores the Federal Reserve's commitment to maintaining the integrity and stability of the nation's monetary and financial systems.\n\n#FederalReserve #BankingRegulation #FinancialCompliance",
-    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-    "source": "Federal Reserve",
-    "image": "data/news/n-2026-12-19-1.png",
-    "status": "ready",
-    "bank": true,
-    "score": 1.18,
-    "page": {
-      "field": "FINANCE",
-      "accent": "#34D399",
-      "headline": "Federal Reserve Bans Former Heritage State Bank CEO and Issues $125,000 Fine",
-      "stat": {
-        "value": "$125,000",
-        "label": "fine issued to former Heritage State Bank CEO"
-      },
-      "facts": [
-        "Kevin Kavanaugh is prohibited from future participation in the banking industry.",
-        "Kavanaugh served as the President, CEO, and a director of Heritage State Bank.",
-        "The enforcement action follows the approval of loans backed by improperly appraised real estate."
-      ],
-      "why": "The Federal Reserve enforces these actions to maintain a safe, flexible, and stable financial system for the United States.",
-      "kind": "stack",
-      "maker": "Federal Reserve",
-      "parts": [
-        {
-          "name": "Enforcement Action",
-          "detail": "The Federal Reserve Board announced a formal prohibition and fine against a former bank executive."
-        },
-        {
-          "name": "The Individual",
-          "detail": "Kevin Kavanaugh served as the President, CEO, and a director of Heritage State Bank."
-        },
-        {
-          "name": "The Violation",
-          "detail": "Kavanaugh approved loans and renewals collateralized by real estate subject to improper appraisals."
-        },
-        {
-          "name": "The Consequence",
-          "detail": "The real estate involved was subsequently reappraised at significantly lower values than originally reported."
-        }
-      ],
-      "source": "Federal Reserve",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-      "date": "17 Dec 2026",
-      "disclaimer": "For information only. Not financial advice."
-    }
-  },
-  {
-    "id": "n-2026-12-19-2",
-    "day": "2026-12-19",
-    "field": "MEDICAL",
-    "headline": "New Study Finds Tamiflu Ineffective for Critically Ill Flu Patients",
-    "x_text": "A new 18-country study published in the Lancet finds that Tamiflu does not improve survival for critically ill flu patients. While effective early in an infection, the drug showed no benefit for those already in the ICU.",
-    "li_text": "Medical practice often relies on established protocols, but new data suggests we need to rethink Tamiflu usage in critical care settings. A recent randomized trial across 18 countries has challenged the assumption that the antiviral helps patients once they reach the ICU.\n\n• The study found no improvement in survival rates for critically ill patients treated with Tamiflu.\n• Data showed a 20% death rate in the Tamiflu group compared to 14% in the no-antiviral group.\n• Experts maintain that the drug remains effective when administered during the first days of flu symptoms.\n\nThis research is a critical reminder that even widely used treatments require rigorous evidence to justify their application in severe cases.\n\n#Medicine #PublicHealth #ClinicalResearch",
-    "link": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
-    "source": "STAT",
-    "image": "data/news/n-2026-12-19-2.png",
-    "status": "ready",
-    "bank": true,
-    "score": 1.17,
-    "page": {
-      "field": "MEDICAL",
-      "accent": "#F472B6",
-      "headline": "New Study Finds Tamiflu Ineffective for Critically Ill Flu Patients",
-      "stat": {
-        "value": "20%",
-        "label": "Death rate in ICU patients treated with Tamiflu"
-      },
-      "facts": [
-        "A randomized trial across 18 countries found Tamiflu does not improve survival in critically ill patients.",
-        "The study showed a 20% death rate for those on Tamiflu versus 14% for those receiving no antiviral treatment.",
-        "Researchers emphasize that Tamiflu remains beneficial when used early in a flu infection."
-      ],
-      "why": "The findings challenge the common practice of using Tamiflu for patients severe enough to require intensive care.",
-      "kind": "injection",
-      "maker": "University Medical Center",
-      "parts": [
-        {
-          "name": "The New Finding",
-          "detail": "A randomized trial across 18 countries found Tamiflu does not improve survival in critically ill flu patients."
-        },
-        {
-          "name": "Clinical Context",
-          "detail": "Doctors sometimes deploy the drug in ICU patients despite a lack of evidence and conflicting professional endorsements."
-        },
-        {
-          "name": "Mechanism",
-          "detail": "Tamiflu works by slowing the spread of the virus from cell to cell, which provides benefits when used early in an infection."
-        },
-        {
-          "name": "Study Results",
-          "detail": "The study observed a 20% death rate in the Tamiflu group compared to 14% in the group that received no antiviral treatment."
-        }
-      ],
-      "source": "STAT",
-      "link": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
-      "date": "17 Dec 2026",
-      "disclaimer": "General information only. Not medical advice."
-    }
-  },
-  {
-    "id": "n-2026-12-20-1",
-    "day": "2026-12-20",
-    "field": "MEDICAL",
-    "headline": "Machine Learning Predicts Bone Screw Anchorage Strength",
-    "x_text": "Researchers are using machine learning to assess bone screw anchorage strength. The goal is to predict fixation stability using standard clinical CT scans, overcoming the resolution limitations of current hospital imaging equipment.",
-    "li_text": "Machine learning is being applied to improve the predictability of bone screw fixation in orthopedic surgery. Surgeons currently face challenges with screws loosening or tearing out of bone, which can compromise the repair process. This research focuses on utilizing standard clinical CT scans to assess anchorage strength, addressing the gap left by high-resolution micro-CT which is not available in routine clinical planning.\n\n• Machine learning assesses bone screw anchorage points.\n• The method aims to predict weak fixation before surgery begins.\n• Researchers are working to adapt the process for standard clinical CT scans.\n\nThis approach helps surgeons identify suitable screw positions to ensure better fracture stabilization.\n\n#Orthopedics #MedicalImaging #MachineLearning",
-    "link": "https://medicalxpress.com/news/2026-12-machine-anchorage-bone.html",
-    "source": "Medical Xpress",
-    "image": "data/news/n-2026-12-20-1.png",
-    "status": "ready",
-    "bank": true,
-    "score": 0.99,
-    "page": {
-      "field": "MEDICAL",
-      "accent": "#F472B6",
-      "headline": "Machine Learning Predicts Bone Screw Anchorage Strength",
-      "stat": null,
-      "facts": [
-        "Bone screws are vital for stabilizing fractures but can loosen or tear out of bone.",
-        "Predicting screw anchorage strength before surgery helps surgeons identify stable fixation points.",
-        "New methods aim to use standard clinical CT scans instead of high-resolution micro-CT."
-      ],
-      "why": "Predicting screw strength before surgery helps surgeons avoid weak fixation points that could compromise fracture healing.",
-      "kind": "stack",
-      "maker": "Medical Xpress",
-      "parts": [
-        {
-          "name": "The Challenge",
-          "detail": "Bone screws used to stabilize fractures can loosen or tear out of the surrounding bone."
-        },
-        {
-          "name": "The Obstacle",
-          "detail": "Previous prediction methods required high-resolution micro-CT, which is not available in routine clinical settings."
-        },
-        {
-          "name": "The Solution",
-          "detail": "Machine learning is being developed to assess anchorage strength using lower-resolution clinical CT scans."
-        }
-      ],
-      "source": "Medical Xpress",
-      "link": "https://medicalxpress.com/news/2026-12-machine-anchorage-bone.html",
-      "date": "17 Dec 2026",
-      "disclaimer": "General information only. Not medical advice."
-    }
-  },
-  {
-    "id": "n-2026-12-20-2",
-    "day": "2026-12-20",
-    "field": "MEDICAL",
-    "headline": "Blood Metabolites May Help Predict Dementia Risk",
-    "x_text": "An international study of 269,284 UK Biobank participants has identified blood metabolites that may help predict dementia risk and explain how certain risk factors contribute to the condition.",
-    "li_text": "New research is shedding light on the biological markers that may signal an increased risk for dementia. An international team has identified specific blood metabolites that could refine how we predict the condition and understand its development.\n\n• Researchers analyzed data from 269,284 UK Biobank participants to find links between metabolites and dementia.\n• The study explains how established risk factors interact with the body's metabolic processes.\n• These findings offer a new approach to understanding the underlying mechanisms of dementia development.\n\nThis research is significant because it provides a clearer picture of the metabolic pathways involved in dementia, potentially leading to better risk assessment tools.\n\n#DementiaResearch #MedicalScience #PublicHealth",
-    "link": "https://medicalxpress.com/news/2026-12-blood-metabolites-insights-dementia.html",
-    "source": "Medical Xpress",
-    "image": "data/news/n-2026-12-20-2.png",
-    "status": "ready",
-    "bank": true,
-    "score": 0.99,
-    "page": {
-      "field": "MEDICAL",
-      "accent": "#F472B6",
-      "headline": "Blood Metabolites May Help Predict Dementia Risk",
-      "stat": {
-        "value": "269,284",
-        "label": "UK Biobank participants analyzed"
-      },
-      "facts": [
-        "An international research team identified specific blood molecules linked to dementia development.",
-        "The study examined how established risk factors influence metabolic processes in the body.",
-        "Findings were published in the journal eBioMedicine to improve dementia risk prediction."
-      ],
-      "why": "Identifying these blood metabolites could clarify how risk factors contribute to dementia and improve early detection methods.",
-      "kind": "stack",
-      "maker": "International research team",
-      "parts": [
-        {
-          "name": "New Insight",
-          "detail": "Researchers identified blood molecules that could improve the prediction of dementia risk."
-        },
-        {
-          "name": "Mechanism",
-          "detail": "The study investigated small molecules involved in the body's metabolic processes."
-        },
-        {
-          "name": "Study Scope",
-          "detail": "The analysis included data from 269,284 participants from the UK Biobank."
-        },
-        {
-          "name": "Publication",
-          "detail": "The findings were published in the journal eBioMedicine."
-        }
-      ],
-      "source": "Medical Xpress",
-      "link": "https://medicalxpress.com/news/2026-12-blood-metabolites-insights-dementia.html",
-      "date": "17 Dec 2026",
-      "disclaimer": "General information only. Not medical advice."
-    }
-  },
-  {
-    "id": "n-2026-12-21-1",
-    "day": "2026-12-21",
-    "field": "MEDICAL",
-    "headline": "Immune cells treated with mRNA produce antibodies against TBE virus",
-    "x_text": "Immune cells treated with mRNA produce antibodies against TBE virus. The tick-borne encephalitis (TBE) virus can cause severe inflammation of the brain.",
-    "li_text": "Immune cells treated with mRNA produce antibodies against TBE virus\n\n• The tick-borne encephalitis (TBE) virus can cause severe inflammation of the brain.\n• There are currently no specific antiviral treatments available.\n• The monoclonal antibody T028 served as a model.",
-    "link": "https://medicalxpress.com/news/2026-12-immune-cells-mrna-antibodies-tbe.html",
-    "source": "Medical Xpress",
-    "image": "data/news/n-2026-12-21-1.png",
-    "status": "ready",
-    "bank": true,
-    "score": 0.99,
-    "page": {
-      "field": "MEDICAL",
-      "accent": "#F472B6",
-      "headline": "Immune cells treated with mRNA produce antibodies against TBE virus",
-      "stat": null,
-      "facts": [
-        "The tick-borne encephalitis (TBE) virus can cause severe inflammation of the brain.",
-        "There are currently no specific antiviral treatments available.",
-        "The monoclonal antibody T028 served as a model."
-      ],
-      "why": "",
-      "kind": "stack",
-      "maker": "",
-      "parts": [],
-      "source": "Medical Xpress",
-      "link": "https://medicalxpress.com/news/2026-12-immune-cells-mrna-antibodies-tbe.html",
-      "date": "17 Dec 2026",
-      "disclaimer": "General information only. Not medical advice."
-    }
-  },
-  {
-    "id": "n-2026-12-21-2",
-    "day": "2026-12-21",
-    "field": "TECH",
-    "headline": "StreamDuo: Balancing Past Memory and Real-Time Perception in Video AI",
-    "x_text": "Researchers from PolyU VCLab have introduced StreamDuo, a framework that improves streaming video understanding by balancing historical context with real-time perception through on-policy self-distillation.",
-    "li_text": "Streaming video models often struggle with a fundamental trade-off: the more they remember of the past, the less effectively they perceive the present. Researchers from PolyU VCLab have developed a new approach to harmonize these competing needs.\n\n• The method uses compact clip captions to distill past event semantics without diluting attention.\n• It maintains four recent frames to ensure the model retains fine-grained visual cues for immediate perception.\n• A unified student model is trained via evidence-based routing to integrate guidance from both past and real-time teachers.\n\nThis framework allows AI to maintain long-term recall without sacrificing the responsiveness required for real-time video analysis.\n\n#AI #ComputerVision #MachineLearning",
-    "link": "https://huggingface.co/papers/2612.26075",
-    "source": "Hugging Face Papers",
-    "image": "data/news/n-2026-12-21-2.png",
-    "status": "ready",
-    "bank": true,
-    "score": 1.38,
-    "page": {
-      "field": "TECH",
-      "accent": "#60A5FA",
-      "headline": "StreamDuo: Balancing Past Memory and Real-Time Perception in Video AI",
-      "stat": {
-        "value": "83.31%",
-        "label": "Performance score on StreamingBench"
-      },
-      "facts": [
-        "Retaining too much visual history can interfere with a model's ability to process real-time events.",
-        "StreamDuo uses compact captions to distill past semantics while keeping recent frames for visual detail.",
-        "The framework employs two specialized teachers for past recall and real-time perception via self-distillation."
-      ],
-      "why": "It solves the conflict between long-term memory and real-time responsiveness in multimodal large language models.",
-      "kind": "stack",
-      "maker": "PolyU VCLab",
-      "parts": [
-        {
-          "name": "The Conflict",
-          "detail": "Retaining historical visual tokens improves long-term recall but interferes with real-time perception."
-        },
-        {
-          "name": "Dual Representation",
-          "detail": "StreamDuo uses compact captions for past event semantics and raw recent frames for focused present perception."
-        },
-        {
-          "name": "Self-Distillation",
-          "detail": "Two specialized teachers provide guidance to a single student model through on-policy self-distillation."
-        },
-        {
-          "name": "Benchmarking",
-          "detail": "The model achieved 74.51% on OVO-Bench and 83.31% on StreamingBench."
-        }
-      ],
-      "source": "Hugging Face Papers",
-      "link": "https://huggingface.co/papers/2612.26075",
-      "date": "16 Dec 2026",
-      "disclaimer": ""
-    }
-  },
-  {
-    "id": "n-2026-12-22-1",
-    "day": "2026-12-22",
-    "field": "TECH",
-    "headline": "AuraWorld: Agents That Self-Evolve Code-Driven Virtual Worlds",
-    "x_text": "Researchers introduced AuraWorld, an agent harness that allows AI to build and evolve virtual worlds from a single image. By using coding and review capabilities, the system iteratively improves its rendering to match the agent vision.",
-    "li_text": "The challenge of creating consistent, code-driven virtual worlds is being met with a new self-evolving approach. AuraWorld places the AI agent at the center of the pipeline, allowing it to observe, revise, and refine its own generated environments.\n\n• Agents build executable worlds from a single reference image using validated task proxies.\n• A recursive learning process trains a world-specific adapter to improve rendering fidelity.\n• The system outperforms existing interactive video models in consistency and quality metrics.\n\nThis harness represents a shift toward agents that can autonomously curate their training data to realize complex, code-defined designs.\n\n#AI #MachineLearning #TechInnovation",
-    "link": "https://huggingface.co/papers/2612.26709",
-    "source": "Hugging Face Papers",
-    "image": "data/news/n-2026-12-22-1.png",
-    "status": "ready",
-    "bank": true,
-    "score": 1.32,
-    "page": {
-      "field": "TECH",
-      "accent": "#60A5FA",
-      "headline": "AuraWorld: Agents That Self-Evolve Code-Driven Virtual Worlds",
-      "stat": {
-        "value": "+14.55",
-        "label": "average increase in control fidelity vs. baselines"
-      },
-      "facts": [
-        "AuraWorld uses coding agents to build executable worlds starting from a single reference image.",
-        "The system trains a lightweight, world-specific adapter through iterative rounds of review and repair.",
-        "Agents act as both creators and reviewers, curating proxy-video training data to improve the renderer."
-      ],
-      "why": "It enables more realistic and consistent world generation by allowing agents to iteratively refine their own creative output.",
-      "kind": "stack",
-      "maker": "NoizAI",
-      "parts": [
-        {
-          "name": "The Concept",
-          "detail": "AuraWorld is an agent harness that enables self-evolving code-to-world models for realistic observations."
-        },
-        {
-          "name": "The Workflow",
-          "detail": "Agents build an executable world from one image and train a lightweight adapter through iterative rounds of review."
-        },
-        {
-          "name": "The Mechanism",
-          "detail": "A dedicated renderer is optimized for each world, adapting to the agent's imagination based on diagnosed weaknesses."
-        },
-        {
-          "name": "The Results",
-          "detail": "Evaluations show a 14.55 point increase in control fidelity compared to existing code-driven baselines."
-        }
-      ],
-      "source": "Hugging Face Papers",
-      "link": "https://huggingface.co/papers/2612.26709",
-      "date": "16 Dec 2026",
-      "disclaimer": ""
-    }
-  },
-  {
-    "id": "n-2026-12-22-2",
-    "day": "2026-12-22",
-    "field": "SCIENCE",
-    "headline": "Pain-Sensing Nerve Peptide Rejuvenates Aged Blood Stem Cells",
-    "x_text": "A study from the University of Wisconsin–Madison shows that a peptide called CGRP, typically linked to migraine pain, can restore youthful function to aged blood stem cells in mice by mimicking signals from bone marrow nerves.",
-    "li_text": "New research reveals a surprising link between pain-sensing nerves and the aging of our immune system. Scientists at the University of Wisconsin–Madison have discovered that a specific peptide, CGRP, can effectively rejuvenate aged blood stem cells in mice.\n\n• Pain-sensing nerve fibers in bone marrow naturally decline with age.\n• CGRP treatment restores youthful gene activity in blood stem cells.\n• The therapy increases production of white blood cells vital for immune memory.\n\nThis discovery highlights crucial crosstalk between the nervous system and blood production, offering a potential new pathway for improving gene therapies and immune health in older populations.\n\n#Science #StemCells #Immunology",
-    "link": "https://www.nature.com/articles/d41586-026-04074-z",
-    "source": "Nature",
-    "image": "data/news/n-2026-12-22-2.png",
-    "status": "ready",
-    "bank": true,
-    "score": 1.15,
-    "page": {
-      "field": "SCIENCE",
-      "accent": "#FBBF24",
-      "headline": "Pain-Sensing Nerve Peptide Rejuvenates Aged Blood Stem Cells",
-      "stat": null,
-      "facts": [
-        "Researchers found that pain-sensing nerves in bone marrow decline as mice age.",
-        "Treating aged mice with CGRP peptide restored blood stem cell gene activity to youthful levels.",
-        "CGRP-treated stem cells produced more white blood cells essential for immune memory."
-      ],
-      "why": "Restoring stem cell function could improve immune protection in older adults and enhance gene therapy efficacy.",
-      "kind": "injection",
-      "maker": "University of Wisconsin–Madiso",
-      "parts": [
-        {
-          "name": "The Discovery",
-          "detail": "Researchers found that a peptide called CGRP restores youthful function to aged blood stem cells."
-        },
-        {
-          "name": "The Mechanism",
-          "detail": "CGRP is released by pain-sensing nerves in the bone marrow, which decline in number and function as organisms age."
-        },
-        {
-          "name": "Study Subjects",
-          "detail": "The research team observed these rejuvenating effects after treating aged mice with the CGRP peptide."
-        },
-        {
-          "name": "Clinical Potential",
-          "detail": "The findings could help improve gene therapies that rely on the harvesting and function of blood stem cells."
-        }
-      ],
-      "source": "Nature",
-      "link": "https://www.nature.com/articles/d41586-026-04074-z",
-      "date": "16 Dec 2026",
-      "disclaimer": ""
-    }
-  },
-  {
-    "id": "n-2026-12-23-1",
-    "day": "2026-12-23",
-    "field": "FINANCE",
-    "headline": "Deloitte: Hong Kong Needs Listing Reforms to Attract Heavyweight IPOs",
-    "x_text": "Deloitte China says Hong Kong needs further listing reforms to attract heavyweight foreign IPOs. While the city expects 130 new listings next year, current overseas applicants are dominated by small- and mid-cap firms.",
-    "li_text": "Hong Kong's IPO market is at a crossroads as it seeks to evolve its appeal to global corporate giants. According to a report by Deloitte China, while the city is projected to see 130 new listings in the coming year, the current landscape remains heavily reliant on small- and mid-cap overseas applicants. To secure its position as a premier destination for heavyweight international companies, the firm suggests that continued listing reforms are essential.\n\n• Deloitte forecasts 130 new listings for the upcoming year.\n• Overseas listings are expected to rise to six, up from two this year.\n• Recent activity includes listings from Indonesian and Malaysian firms.\n\nStrategic regulatory adjustments are required to attract larger, high-profile foreign entities to the exchange.\n\n#HongKong #IPO #Finance",
-    "link": "https://www.scmp.com/business/companies/article/3378466/hong-kong-needs-further-listing-reforms-attract-heavyweight-foreign-ipos-deloitte-says",
-    "source": "SCMP",
-    "image": "data/news/n-2026-12-23-1.png",
-    "status": "ready",
-    "bank": true,
-    "score": 0.95,
-    "page": {
-      "field": "FINANCE",
-      "accent": "#34D399",
-      "headline": "Deloitte: Hong Kong Needs Listing Reforms to Attract Heavyweight IPOs",
-      "stat": {
-        "value": "130",
-        "label": "forecasted new IPO listings in Hong Kong for next year"
-      },
-      "facts": [
-        "Deloitte China reports that current overseas IPO applicants in Hong Kong are mostly small- and mid-cap firms.",
-        "The firm forecasts an increase to six overseas company listings next year, up from two this year.",
-        "Recent historical data includes one Indonesian firm and one Malaysian firm listing in 2026."
-      ],
-      "why": "Reforms are necessary to shift the market focus from smaller entities toward attracting heavyweight foreign corporations.",
-      "kind": "stack",
-      "maker": "Deloitte China",
-      "parts": [
-        {
-          "name": "Market Forecast",
-          "detail": "Deloitte China projects 130 new listings in the Hong Kong IPO market for the upcoming year."
-        },
-        {
-          "name": "Current Composition",
-          "detail": "Overseas applicants in the Hong Kong market have been dominated by small- and mid-cap firms to date."
-        },
-        {
-          "name": "Growth Targets",
-          "detail": "The firm expects the number of overseas company listings to increase to six next year, compared to two this year."
-        },
-        {
-          "name": "Reform Necessity",
-          "detail": "Deloitte states that Hong Kong needs to continue rolling out listing reforms to attract heavyweight foreign companies."
-        }
-      ],
-      "source": "SCMP",
-      "link": "https://www.scmp.com/business/companies/article/3378466/hong-kong-needs-further-listing-reforms-attract-heavyweight-foreign-ipos-deloitte-says",
-      "date": "17 Dec 2026",
-      "disclaimer": "For information only. Not financial advice."
-    }
-  },
-  {
-    "id": "n-2026-12-23-2",
-    "day": "2026-12-23",
-    "field": "FINANCE",
-    "headline": "India and EU Sign Landmark Trade Agreement",
-    "x_text": "India and the EU have signed a comprehensive trade deal covering 96% of EU exports to India and 99% of Indian exports to the EU. The agreement aims to strengthen cooperation in technology, clean energy, and pharmaceuticals.",
-    "li_text": "The geopolitical landscape of global trade is shifting as India and the EU finalize a landmark agreement. This deal marks a significant pivot for India, moving from a reluctant participant in free trade to a major economic partner for the 27-member bloc.\n\n• The agreement liberalizes trade for 96% of EU exports to India and 99% of Indian exports to the EU.\n• Cooperation will expand into semiconductors, artificial intelligence, and clean energy sectors.\n• European car import quotas will scale from 175,000 in the first year to 300,000 by the 14th year.\n\nThis partnership is designed to make supply chains more resilient against geopolitical disruption while fostering growth for both economies.\n\n#Trade #India #EU",
-    "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "image": "data/news/n-2026-12-23-2.png",
-    "status": "ready",
-    "bank": true,
-    "score": 0.93,
-    "page": {
-      "field": "FINANCE",
-      "accent": "#34D399",
-      "headline": "India and EU Sign Landmark Trade Agreement",
-      "stat": {
-        "value": "96%",
-        "label": "EU exports to India covered by trade liberalization"
-      },
-      "facts": [
-        "The deal covers a market of nearly two billion people, representing a quarter of global GDP.",
-        "Bilateral trade between India and the EU grew 84% over the past decade, reaching $220bn in FY2026.",
-        "Tariffs on premium European wines will drop from 150% to 20% under the new agreement."
-      ],
-      "why": "The deal creates a strategic economic bridge amid global tariff wars and supply chain uncertainty.",
-      "kind": "stack",
-      "maker": "India and European Union",
-      "parts": [
-        {
-          "name": "Market Scope",
-          "detail": "The agreement covers a combined market of nearly two billion people and represents a quarter of global GDP."
-        },
-        {
-          "name": "Tariff Reductions",
-          "detail": "The deal liberalizes trade for 96% of EU exports to India and 99% of Indian exports to the EU."
-        },
-        {
-          "name": "Sectoral Impact",
-          "detail": "India gains access to European machinery, while European manufacturers gain preferential access to the Indian auto market."
-        },
-        {
-          "name": "Regulatory Hurdles",
-          "detail": "Indian exporters must still navigate strict EU environmental standards, including carbon levies and pesticide limits."
-        }
-      ],
-      "source": "BBC Business",
-      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "date": "17 Dec 2026",
-      "disclaimer": "For information only. Not financial advice."
-    }
-  },
-  {
-    "id": "n-2026-12-24-1",
-    "day": "2026-12-24",
-    "field": "MEDICAL",
-    "headline": "Switching sides: How immune cells turn into drivers of inflammation in obesity",
-    "x_text": "Switching sides: How immune cells turn into drivers of inflammation in obesity. The fat tissue around our internal organs is not a passive storage site.",
-    "li_text": "Switching sides: How immune cells turn into drivers of inflammation in obesity\n\n• The fat tissue around our internal organs is not a passive storage site.\n• Fat cells are constantly filling up, dying and being replaced.\n• This steady rebuilding is supervised by immune cells living in the tissue.",
-    "link": "https://medicalxpress.com/news/2026-12-sides-immune-cells-drivers-inflammation.html",
-    "source": "Medical Xpress",
-    "image": "data/news/n-2026-12-24-1.png",
-    "status": "ready",
-    "bank": true,
-    "score": 1.0,
-    "page": {
-      "field": "MEDICAL",
-      "accent": "#F472B6",
-      "headline": "Switching sides: How immune cells turn into drivers of inflammation in obesity",
-      "stat": null,
-      "facts": [
-        "The fat tissue around our internal organs is not a passive storage site.",
-        "Fat cells are constantly filling up, dying and being replaced.",
-        "This steady rebuilding is supervised by immune cells living in the tissue."
-      ],
-      "why": "",
-      "kind": "stack",
-      "maker": "",
-      "parts": [],
-      "source": "Medical Xpress",
-      "link": "https://medicalxpress.com/news/2026-12-sides-immune-cells-drivers-inflammation.html",
-      "date": "17 Dec 2026",
-      "disclaimer": "General information only. Not medical advice."
-    }
-  },
-  {
-    "id": "n-2026-12-24-2",
-    "day": "2026-12-24",
-    "field": "MEDICAL",
-    "headline": "AI-Based Metric Tracks Position-Specific Fatigue in Football Players",
-    "x_text": "Researchers have developed an AI-based t-RPE metric to visualize position-specific fatigue in American football players. This tool aims to improve fatigue management and reduce the risk of training-related injuries in the sport.",
-    "li_text": "Managing player fatigue is a critical challenge in American football due to the sport's high-impact nature. A new AI-based metric, known as t-RPE, has been developed to visualize fatigue levels tailored to specific player positions.\n\n• The metric addresses the risks associated with rapid acceleration and deceleration.\n• It provides a way to monitor physical strain during frequent changes of direction.\n• The tool aims to support better fatigue management to lower training-related injury risks.\n\nThis approach is vital for maintaining player health amidst the intense physical demands of the game.\n\n#SportsMedicine #AI #Football",
-    "link": "https://medicalxpress.com/news/2026-12-ai-based-rpe-metric-visualizes.html",
-    "source": "Medical Xpress",
-    "image": "data/news/n-2026-12-24-2.png",
-    "status": "ready",
-    "bank": true,
-    "score": 0.99,
-    "page": {
-      "field": "MEDICAL",
-      "accent": "#F472B6",
-      "headline": "AI-Based Metric Tracks Position-Specific Fatigue in Football Players",
-      "stat": null,
-      "facts": [
-        "American football involves high-impact contact and frequent changes of direction.",
-        "Effective fatigue management is essential for reducing training-related injury risks.",
-        "A new AI-based t-RPE metric visualizes fatigue levels specific to player positions."
-      ],
-      "why": "Managing fatigue helps mitigate the high risk of injury inherent in the physical demands of American football.",
-      "kind": "stack",
-      "maker": "Medical Xpress",
-      "parts": [
-        {
-          "name": "New Metric",
-          "detail": "Researchers introduced an AI-based t-RPE metric to visualize fatigue in American football players."
-        },
-        {
-          "name": "Mechanism",
-          "detail": "The system tracks fatigue levels specific to the unique physical demands of different player positions."
-        },
-        {
-          "name": "Context",
-          "detail": "The tool addresses risks from high-impact contact, rapid acceleration, and frequent changes of direction."
-        }
-      ],
-      "source": "Medical Xpress",
-      "link": "https://medicalxpress.com/news/2026-12-ai-based-rpe-metric-visualizes.html",
-      "date": "17 Dec 2026",
-      "disclaimer": "General information only. Not medical advice."
-    }
-  },
-  {
-    "id": "n-2026-12-25-1",
-    "day": "2026-12-25",
-    "field": "TECH",
-    "headline": "OpenAI Uses GPT-6 Cyber to Automate Dynamic Weird Machine Programming",
-    "x_text": "OpenAI researchers have demonstrated dynamic weird machine programming, using GPT-6 Cyber to achieve reliable code execution against an NGINX HTTP/2 vulnerability where conventional exploits consistently failed.",
-    "li_text": "Security teams must re-evaluate how they assess vulnerability exploitability in the age of AI-driven automation. OpenAI has introduced a technique called dynamic weird machine programming, which allows a reasoning model to adapt its exploit payload in real-time based on the live state of a target system. This approach overcomes the traditional hurdles of heap corruption, where minor environmental differences often cause manual exploits to crash or fail.\n\n• AI models can now dynamically customize exploit techniques by reading disclosed heap memory.\n• The method successfully achieved code execution in every trial against an NGINX HTTP/2 vulnerability.\n• Defenders are encouraged to incorporate AI-assisted testing to better prioritize vulnerability fixes.\n\nThis shift suggests that vulnerabilities previously considered too complex to exploit may now be reliably weaponized, requiring a more rigorous approach to security assessments.\n\n#CyberSecurity #OpenAI #InfoSec",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming",
-    "source": "OpenAI",
-    "image": "data/news/n-2026-12-25-1.png",
-    "status": "ready",
-    "bank": true,
-    "score": 1.1,
-    "page": {
-      "field": "TECH",
-      "accent": "#60A5FA",
-      "headline": "OpenAI Uses GPT-6 Cyber to Automate Dynamic Weird Machine Programming",
-      "stat": {
-        "value": "100%",
-        "label": "Success rate of GPT-6 Cyber in NGINX code execution trials"
-      },
-      "facts": [
-        "Dynamic weird machine programming allows AI to customize exploit payloads based on live target memory.",
-        "The technique enables models to adapt to heap layout changes that previously caused exploits to fail.",
-        "OpenAI researchers successfully tested this approach against a specific NGINX HTTP/2 vulnerability."
-      ],
-      "why": "This method makes previously difficult-to-exploit vulnerabilities reliably exploitable, forcing a rethink of security triage.",
-      "kind": "stack",
-      "maker": "OpenAI",
-      "parts": [
-        {
-          "name": "New Technique",
-          "detail": "Dynamic weird machine programming allows a model to customize its payload and exploit techniques for a specific live target."
-        },
-        {
-          "name": "Operational Logic",
-          "detail": "The model takes different actions based on disclosed heap memory contents to adapt to the target's runtime state."
-        },
-        {
-          "name": "Testing Target",
-          "detail": "The technique was tested against an NGINX HTTP/2 vulnerability that had proven difficult for conventional exploits."
-        },
-        {
-          "name": "Defensive Impact",
-          "detail": "The company recommends that defenders incorporate AI-assisted testing into vulnerability triage and revise CVSS scores accordingly."
-        }
-      ],
-      "source": "OpenAI",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "date": "15 Dec 2026",
-      "disclaimer": ""
-    }
-  },
-  {
-    "id": "n-2026-12-25-2",
-    "day": "2026-12-25",
-    "field": "TECH",
-    "headline": "Cosmos-Latent-Policy: Efficient Robot Control via Latent Space",
-    "x_text": "Researchers have introduced Cosmos-Latent-Policy, a framework that learns robotic action policies by using latent states from a video foundation model, eliminating the need for costly video generation during inference.",
-    "li_text": "Robotic control often relies on large video models that are computationally expensive and slow to run. A new approach, Cosmos-Latent-Policy, changes this by extracting motion priors directly from latent states.\n\n• The system uses a lightweight 1M parameter gateway to interface with a frozen video generator.\n• It achieves up to 5x faster action prediction and 63% fewer post-training FLOPs.\n• The model demonstrates high robustness, achieving 91.5% success on LIBERO-Plus and 81% on real-world tasks.\n\nThis method proves that video foundation models can effectively drive robotic action without the overhead of generating actual video frames.\n\n#Robotics #AI #MachineLearning",
-    "link": "https://huggingface.co/papers/2612.23913",
-    "source": "Hugging Face Papers",
-    "image": "data/news/n-2026-12-25-2.png",
-    "status": "ready",
-    "bank": true,
-    "score": 1.08,
-    "page": {
-      "field": "TECH",
-      "accent": "#60A5FA",
-      "headline": "Cosmos-Latent-Policy: Efficient Robot Control via Latent Space",
-      "stat": {
-        "value": "99.1%",
-        "label": "Success rate on the LIBERO benchmark"
-      },
-      "facts": [
-        "The model achieves robotic control by exploiting latent states instead of generating full videos.",
-        "A lightweight gateway with 1M parameters replaces the need for large-scale video generation.",
-        "The framework reduces model size from 16B to 9B parameters while maintaining competitive performance."
-      ],
-      "why": "It enables faster, more efficient robotic control by bypassing the heavy computational cost of iterative video synthesis.",
-      "kind": "stack",
-      "maker": "NVIDIA",
-      "parts": [
-        {
-          "name": "The Innovation",
-          "detail": "Cosmos-Latent-Policy learns action policies by utilizing latent states from a video world model instead of generating videos."
-        },
-        {
-          "name": "The Mechanism",
-          "detail": "A lightweight latent gateway with 1M parameters is trained to extract motion priors from a frozen video generator."
-        },
-        {
-          "name": "Efficiency Gains",
-          "detail": "The model reduces parameter count from 16B to 9B and achieves 5x faster action prediction compared to traditional world-action models."
-        },
-        {
-          "name": "Performance",
-          "detail": "The system was tested on benchmarks including LIBERO, LIBERO-Plus, SimplerEnv, and RoboTwin 2.0 with high success rates."
-        }
-      ],
-      "source": "Hugging Face Papers",
-      "link": "https://huggingface.co/papers/2612.23913",
-      "date": "15 Dec 2026",
-      "disclaimer": ""
-    }
-  },
-  {
-    "id": "n-2026-12-26-1",
-    "day": "2026-12-26",
-    "field": "FINANCE",
-    "headline": "Asia's Unprecedented Intergenerational Wealth Transfer",
-    "x_text": "Asia is preparing for a massive intergenerational wealth transfer. McKinsey estimates that $5.8 trillion will pass between generations by 2030, prompting banks to rethink how they support the next generation of family leaders.",
-    "li_text": "The landscape of Asian wealth is undergoing a fundamental transformation as a massive handover approaches. With $5.8 trillion expected to transition between generations by 2030, the financial industry is recalibrating its approach to serve the next generation of family leaders.\n\n• McKinsey analysis identifies a historic shift in wealth for UHNW and HNW families.\n• Financial institutions are prioritizing the needs of the next generation to ensure a smooth transition.\n• The focus is moving beyond simple asset management toward supporting new leadership styles.\n\nUnderstanding how these families manage this transition is essential for the future of global finance.\n\n#WealthManagement #AsiaFinance #IntergenerationalWealth",
-    "link": "https://www.scmp.com/native/business/banking-finance/topics/enabling-generational-transfer/article/3378125/passing-baton-how-one-bank-bridging-wealth-handover-next-generation",
-    "source": "SCMP",
-    "image": "data/news/n-2026-12-26-1.png",
-    "status": "ready",
-    "bank": true,
-    "score": 0.92,
-    "page": {
-      "field": "FINANCE",
-      "accent": "#34D399",
-      "headline": "Asia's Unprecedented Intergenerational Wealth Transfer",
-      "stat": {
-        "value": "$5.8T",
-        "label": "Estimated wealth transfer in Asia by 2030"
-      },
-      "facts": [
-        "McKinsey analysis highlights a massive shift in wealth across Asian UHNW and HNW families.",
-        "The global financial industry is shifting its focus toward the next generation of leaders.",
-        "Banks are actively developing strategies to bridge the handover process for wealthy families."
-      ],
-      "why": "This massive wealth transfer requires financial institutions to adapt their services for a new generation of decision-makers.",
-      "kind": "stack",
-      "maker": "McKinsey",
-      "parts": [
-        {
-          "name": "The Wealth Shift",
-          "detail": "McKinsey analysis estimates that $5.8 trillion will pass between generations in Asia by 2030."
-        },
-        {
-          "name": "Target Audience",
-          "detail": "The transition involves ultra-high-net-worth and high-net-worth families across the region."
-        },
-        {
-          "name": "Industry Focus",
-          "detail": "Financial institutions are shifting their attention to how the next generation of leaders conducts business."
-        }
-      ],
-      "source": "SCMP",
-      "link": "https://www.scmp.com/native/business/banking-finance/topics/enabling-generational-transfer/article/3378125/passing-baton-how-one-bank-bridging-wealth-handover-next-generation",
-      "date": "17 Dec 2026",
-      "disclaimer": "For information only. Not financial advice."
-    }
-  },
-  {
-    "id": "n-2026-12-26-2",
-    "day": "2026-12-26",
-    "field": "FINANCE",
-    "headline": "Bridgewater’s Flagship China Fund Faces First Annual Loss",
-    "x_text": "Ray Dalio’s Bridgewater Associates flagship China fund is on track for its first annual loss since inception. The All Weather Plus No 3 fund saw a 1.9 percent decline in November, bringing its annual loss to more than 3 percent.",
-    "li_text": "The landscape for foreign money managers in China is proving increasingly difficult as market volatility impacts major portfolios. Bridgewater Associates, founded by Ray Dalio, is currently navigating a challenging period for its flagship China fund.\n\n• The All Weather Plus No 3 fund recorded a 1.9 per cent decline in November.\n• This follows three consecutive months of falling net asset values for the fund.\n• The fund is now facing its first annual loss since it was launched.\n\nThis performance underscores the complex environment for international firms attempting to capture demand from Chinese investors amid a broader stock market rout.\n\n#Finance #Bridgewater #ChinaMarkets",
-    "link": "https://www.scmp.com/business/china-business/article/3378398/bridgewaters-flagship-china-fund-may-post-first-annual-loss-amid-stock-rout",
-    "source": "SCMP",
-    "image": "data/news/n-2026-12-26-2.png",
-    "status": "ready",
-    "bank": true,
-    "score": 0.92,
-    "page": {
-      "field": "FINANCE",
-      "accent": "#34D399",
-      "headline": "Bridgewater’s Flagship China Fund Faces First Annual Loss",
-      "stat": {
-        "value": "-3%",
-        "label": "Annual loss for All Weather Plus No 3 fund"
-      },
-      "facts": [
-        "The fund reported a decline in net asset values for three consecutive months.",
-        "The fund's value fell 1.9 per cent in November before fee deductions.",
-        "This marks the first potential annual loss for the fund since its inception."
-      ],
-      "why": "The performance highlights the ongoing challenges foreign money managers face when tapping demand from Chinese investors.",
-      "kind": "stack",
-      "maker": "Bridgewater Associates",
-      "parts": [
-        {
-          "name": "The Fund",
-          "detail": "The All Weather Plus No 3 is the flagship China fund managed by Ray Dalio’s Bridgewater Associates."
-        },
-        {
-          "name": "Performance",
-          "detail": "The fund reported a 1.9 per cent decline in November, contributing to an annual loss of more than 3 per cent."
-        },
-        {
-          "name": "Market Context",
-          "detail": "The decline follows three consecutive months of falling net asset values amid a broader stock rout."
-        },
-        {
-          "name": "Historical Trend",
-          "detail": "The current figures indicate the fund may post its first annual loss since its inception."
-        }
-      ],
-      "source": "SCMP",
-      "link": "https://www.scmp.com/business/china-business/article/3378398/bridgewaters-flagship-china-fund-may-post-first-annual-loss-amid-stock-rout",
-      "date": "17 Dec 2026",
-      "disclaimer": "For information only. Not financial advice."
-    }
-  },
-  {
-    "id": "n-2026-12-27-1",
-    "day": "2026-12-27",
-    "field": "SCIENCE",
-    "headline": "Gene Therapy Shows Promise for SHANK3-Related Autism in Animal Models",
-    "x_text": "A new study published in Nature reports that a single-dose gene therapy improved brain function and behavior in mice and marmosets with SHANK3 mutations, a genetic form of autism that currently lacks effective treatment options.",
-    "li_text": "New research published in Nature offers a potential path forward for treating SHANK3-related autism, a condition characterized by severe intellectual disability and limited therapeutic options. Scientists have demonstrated that a single-dose gene therapy can improve brain function and behavioral outcomes in animal models.\n\n• The study focused on the SHANK3 gene, which is associated with severe forms of autism.\n• Researchers utilized both mouse and marmoset models to evaluate the efficacy of the intervention.\n• Results showed that a single dose was sufficient to improve neurological and behavioral phenotypes.\n\nThis work provides essential data to support the future clinical development of gene therapies for this neurodevelopmental disorder.\n\n#ScienceNews #Genetics #AutismResearch",
-    "link": "https://www.nature.com/articles/d41586-026-03955-7",
-    "source": "Nature",
-    "image": "data/news/n-2026-12-27-1.png",
-    "status": "ready",
-    "bank": true,
-    "score": 1.15,
-    "page": {
-      "field": "SCIENCE",
-      "accent": "#FBBF24",
-      "headline": "Gene Therapy Shows Promise for SHANK3-Related Autism in Animal Models",
-      "stat": {
-        "value": "1 dose",
-        "label": "dosage used in successful animal trials"
-      },
-      "facts": [
-        "Loss of the SHANK3 gene is linked to severe autism and intellectual disability in humans.",
-        "Researchers tested a single-dose gene therapy in both mice and marmoset models.",
-        "The treatment resulted in improved brain function and behavior in the animal subjects."
-      ],
-      "why": "This research provides a foundation for clinical development, addressing a condition that currently has no effective treatment.",
-      "kind": "injection",
-      "maker": "Nature",
-      "parts": [
-        {
-          "name": "The Target",
-          "detail": "The study focuses on the SHANK3 gene, the loss of which causes severe autism and intellectual disability."
-        },
-        {
-          "name": "The Intervention",
-          "detail": "Researchers administered a single dose of gene therapy to address the genetic mutation."
-        },
-        {
-          "name": "The Models",
-          "detail": "The therapy was tested on mice and marmosets to observe changes in brain function and behavior."
-        },
-        {
-          "name": "The Outcome",
-          "detail": "The study found that the gene therapy improved phenotypes, supporting further clinical development."
-        }
-      ],
-      "source": "Nature",
-      "link": "https://www.nature.com/articles/d41586-026-03955-7",
-      "date": "16 Dec 2026",
-      "disclaimer": ""
-    }
-  },
-  {
-    "id": "n-2026-12-27-2",
-    "day": "2026-12-27",
-    "field": "MEDICAL",
-    "headline": "How Your Heartbeat Influences Your Voice Amplitude",
-    "x_text": "A study from Tilburg and Radboud University shows that our heartbeats subtly influence our voice amplitude. Researchers recorded participants producing steady sounds to detect these small fluctuations linked to cardiac activity.",
-    "li_text": "New research highlights a fascinating connection between our cardiovascular system and our vocal production. Scientists from Tilburg University and Radboud University have confirmed that our heartbeats leave a subtle mark on the amplitude of our voices.\n\n• Researchers recorded participants producing a steady 'aaah' sound to isolate vocal fluctuations.\n• Data analysis confirmed that each heartbeat creates a detectable change in voice amplitude.\n• While this phenomenon was first noted in the 1980s, it has remained largely under-researched until now.\n\nThis study is significant because it reveals the involuntary, rhythmic ways our internal physiology shapes our external communication.\n\n#MedicalResearch #Physiology #VoiceScience",
-    "link": "https://medicalxpress.com/news/2026-12-heartbeat-echoes-voice.html",
-    "source": "Medical Xpress",
-    "image": "data/news/n-2026-12-27-2.png",
-    "status": "ready",
-    "bank": true,
-    "score": 1.0,
-    "page": {
-      "field": "MEDICAL",
-      "accent": "#F472B6",
-      "headline": "How Your Heartbeat Influences Your Voice Amplitude",
-      "stat": {
-        "value": "1980s",
-        "label": "decade the coupling was first discovered"
-      },
-      "facts": [
-        "Researchers from Tilburg and Radboud University studied the link between heart activity and vocal output.",
-        "Participants produced a steady 'aaah' sound while their heart activity and voice were recorded.",
-        "The analysis revealed that each heartbeat causes small but detectable fluctuations in voice amplitude."
-      ],
-      "why": "Understanding this physiological coupling provides insight into the subtle, involuntary ways our internal systems interact.",
-      "kind": "stack",
-      "maker": "Tilburg & Radboud University",
-      "parts": [
-        {
-          "name": "The Discovery",
-          "detail": "Researchers found that the amplitude of a human voice is subtly influenced by the beating of the heart."
-        },
-        {
-          "name": "The Methodology",
-          "detail": "Participants were asked to produce a steady vocal sound while their voices and heart activity were recorded."
-        },
-        {
-          "name": "The Mechanism",
-          "detail": "The analysis showed that each individual heartbeat causes small but detectable fluctuations in voice amplitude."
-        }
-      ],
-      "source": "Medical Xpress",
-      "link": "https://medicalxpress.com/news/2026-12-heartbeat-echoes-voice.html",
-      "date": "17 Dec 2026",
-      "disclaimer": "General information only. Not medical advice."
-    }
-  },
-  {
-    "id": "n-2026-12-28-1",
-    "day": "2026-12-28",
-    "field": "MEDICAL",
-    "headline": "Mouse Brain Study Identifies Neural Circuit Linked to Menopausal Hot Flashes",
-    "x_text": "Researchers have identified a specific neural circuit in the mouse brain that may be responsible for menopausal hot flashes. This finding helps clarify the biological pathways behind a common experience for millions of women.",
-    "li_text": "A new study in mice has uncovered a potential neural circuit responsible for menopausal hot flashes, offering a clearer look at the biology behind this common transition. While hot flashes affect millions, the specific neural pathways involved have remained poorly understood until now.\n\n• Researchers identified a specific circuit in the mouse brain linked to flushing and sweating.\n• The study aims to fill gaps in our understanding of how the brain regulates body temperature during menopause.\n• This discovery provides a foundation for further research into the neural mechanisms of the condition.\n\nUnderstanding these pathways is a critical step toward explaining the biological mechanisms behind menopausal hot flashes.\n\n#Neuroscience #MenopauseResearch #WomensHealth",
-    "link": "https://medicalxpress.com/news/2026-12-mouse-brain-reveals-potential-neural.html",
-    "source": "Medical Xpress",
-    "image": "data/news/n-2026-12-28-1.png",
-    "status": "ready",
-    "bank": true,
-    "score": 0.98,
-    "page": {
-      "field": "MEDICAL",
-      "accent": "#F472B6",
-      "headline": "Mouse Brain Study Identifies Neural Circuit Linked to Menopausal Hot Flashes",
-      "stat": {
-        "value": "50%",
-        "label": "Global population that could experience hot flashes"
-      },
-      "facts": [
-        "Researchers identified a specific neural circuit in mice that may drive menopausal hot flashes.",
-        "Millions of women experience flushing and sweating during the transition to menopause.",
-        "The study addresses missing information regarding the neural pathways involved in this phenomenon."
-      ],
-      "why": "Understanding these neural pathways is a critical step toward explaining the biological mechanisms behind menopausal hot flashes.",
-      "kind": "stack",
-      "maker": "Medical Xpress",
-      "parts": [
-        {
-          "name": "The Discovery",
-          "detail": "Researchers identified a potential neural circuit in the mouse brain that is linked to menopausal hot flashes."
-        },
-        {
-          "name": "The Mechanism",
-          "detail": "The study explores how specific neural pathways in the brain may trigger the flushing and sweating associated with menopause."
-        },
-        {
-          "name": "The Subjects",
-          "detail": "The findings regarding the neural circuit were observed in a study conducted on mice."
-        }
-      ],
-      "source": "Medical Xpress",
-      "link": "https://medicalxpress.com/news/2026-12-mouse-brain-reveals-potential-neural.html",
-      "date": "17 Dec 2026",
-      "disclaimer": "General information only. Not medical advice."
-    }
-  },
-  {
-    "id": "n-2026-12-28-2",
-    "day": "2026-12-28",
-    "field": "FINANCE",
-    "headline": "Bank of England Holds Interest Rates at 4% Amid Divided Vote",
-    "x_text": "The Bank of England has held interest rates at 4% following a 5-4 vote. While policymakers kept rates steady for now, they warned that a further increase could be possible as early as February depending on energy price trends.",
-    "li_text": "The Bank of England’s latest decision to hold interest rates at 4% highlights the delicate balancing act facing policymakers as they navigate persistent inflation and energy price shocks. While the decision was a surprise to many analysts, the narrow 5-4 vote reveals significant internal division regarding the path forward for the UK economy.\n\n• Policymakers signaled that a rate hike as soon as February remains a possibility.\n• Inflation remains at 3.6%, with the Bank targeting a return to 2% over the long term.\n• Mortgage holders face continued pressure, with average two-year fixed rates currently at 5.95%.\n\nUnderstanding these shifts is essential for businesses and households as they plan for potential changes in borrowing costs and the broader cost of living.\n\n#Finance #Economy #BankOfEngland",
-    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "image": "data/news/n-2026-12-28-2.png",
-    "status": "ready",
-    "bank": true,
-    "score": 0.99,
-    "page": {
-      "field": "FINANCE",
-      "accent": "#34D399",
-      "headline": "Bank of England Holds Interest Rates at 4% Amid Divided Vote",
-      "stat": {
-        "value": "5-4",
-        "label": "MPC vote split on keeping rates at 4%"
-      },
-      "facts": [
-        "Inflation was 3.6% in the year to November, unchanged from the previous month.",
-        "The Bank of England expects inflation to peak at 4% next year, lower than the 4.9% previously forecast.",
-        "Average two-year fixed mortgage rates currently sit at 5.95%."
-      ],
-      "why": "Interest rates influence borrowing costs for mortgages and credit cards, impacting consumer spending and broader economic growth.",
-      "kind": "stack",
-      "maker": "Bank of England",
-      "parts": [
-        {
-          "name": "The Decision",
-          "detail": "The Monetary Policy Committee voted 5-4 to maintain interest rates at 4% despite expectations of a rise to 4.25%."
-        },
-        {
-          "name": "Inflation Outlook",
-          "detail": "Inflation held steady at 3.6% in November, with the Bank now forecasting a peak of 4% for the coming year."
-        },
-        {
-          "name": "Economic Impact",
-          "detail": "Higher rates are used to curb inflation by increasing borrowing costs, though this can also slow business investment and hiring."
-        },
-        {
-          "name": "Mortgage Market",
-          "detail": "Homebuyers are currently navigating average two-year fixed rates of 5.95% and five-year deals at 5.94%."
-        }
-      ],
-      "source": "BBC Business",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "date": "17 Dec 2026",
-      "disclaimer": "For information only. Not financial advice."
-    }
-  },
-  {
-    "id": "n-2026-12-29-1",
-    "day": "2026-12-29",
-    "field": "FINANCE",
-    "headline": "EU Fines TikTok €1.9 Billion Over Addictive Design Features",
-    "x_text": "The European Commission has fined TikTok €1.91 billion for failing to mitigate risks related to addictive design. The platform is now required to disable features like infinite scroll and implement usage safeguards for all users.",
-    "li_text": "A landmark regulatory decision is forcing a major shift in how social media platforms approach product design. The European Commission has fined TikTok €1.91 billion, citing that its features function like a slot machine that encourages compulsive use. This move marks a significant pivot in digital policy, moving the burden of safety away from individual willpower and onto the platforms themselves.\n\n• The EU mandate requires the removal of infinite scroll and autoplay features.\n• TikTok must implement night-time curfews and mandatory screen-time breaks.\n• The company has until May 2027 to submit a comprehensive design action plan.\n\nThis ruling establishes a new precedent for holding tech companies accountable for the psychological impact of their interface design choices.\n\n#TechRegulation #DigitalPolicy #TikTok",
-    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "image": "data/news/n-2026-12-29-1.png",
-    "status": "ready",
-    "bank": true,
-    "score": 0.98,
-    "page": {
-      "field": "FINANCE",
-      "accent": "#34D399",
-      "headline": "EU Fines TikTok €1.9 Billion Over Addictive Design Features",
-      "stat": {
-        "value": "€1.91bn",
-        "label": "Fine imposed by the European Commission"
-      },
-      "facts": [
-        "The EU regulator ordered TikTok to remove addictive features like infinite scroll and autoplay.",
-        "TikTok serves 189 million users in the EU and must submit an action plan by May 2027.",
-        "The Commission stated TikTok's existing screen-time limits do not effectively manage user time."
-      ],
-      "why": "This ruling shifts responsibility for digital wellbeing from users and parents to the platform's product design team.",
-      "kind": "stack",
-      "maker": "TikTok",
-      "parts": [
-        {
-          "name": "The Regulatory Action",
-          "detail": "The European Commission fined TikTok €1.91 billion for failing to address risks related to addictive platform design."
-        },
-        {
-          "name": "Design Requirements",
-          "detail": "TikTok is ordered to disable infinite scroll and autoplay, and implement night-time curfews and screen-time breaks."
-        },
-        {
-          "name": "Platform Response",
-          "detail": "TikTok stated it strongly disagrees with the decision and intends to appeal the ruling."
-        },
-        {
-          "name": "Scope of Impact",
-          "detail": "The ruling affects 189 million EU users, though design changes could potentially roll out globally."
-        }
-      ],
-      "source": "BBC Business",
-      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "date": "17 Dec 2026",
-      "disclaimer": "For information only. Not financial advice."
-    }
-  },
-  {
-    "id": "n-2026-12-29-2",
-    "day": "2026-12-29",
-    "field": "TECH",
-    "headline": "CVE-2026-128988: PHP Shell Escaping Bypass Vulnerability",
-    "x_text": "A new PHP vulnerability, CVE-2026-128988, allows command injection by bypassing shell escaping. It exploits how PHP and shells handle multibyte character sets differently, potentially leading to unauthorized command execution.",
-    "li_text": "A critical security flaw in PHP's shell escaping mechanisms has been identified, posing a significant risk for command injection attacks.\n\n• The issue stems from how PHP and system shells interpret multibyte characters differently.\n• Attackers can use specific legacy charsets to bypass escaping and execute arbitrary commands.\n• The fix involves changing how PHP handles multibyte characters to ensure compatibility with shell syntax.\n\nThis vulnerability is significant because it allows attackers to execute commands as the web server user without requiring user interaction, potentially compromising the entire system.\n\n#PHP #CyberSecurity #InfoSec",
-    "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-    "source": "Hacker News",
-    "image": "data/news/n-2026-12-29-2.png",
-    "status": "ready",
-    "bank": true,
-    "score": 1.11,
-    "page": {
-      "field": "TECH",
-      "accent": "#60A5FA",
-      "headline": "CVE-2026-128988: PHP Shell Escaping Bypass Vulnerability",
-      "stat": {
-        "value": "2008",
-        "label": "year the original multibyte handling was introduced"
-      },
-      "facts": [
-        "PHP's shell escaping functions can be bypassed using legacy multibyte character sets.",
-        "Attackers can inject arbitrary shell commands by exploiting how PHP and shells interpret bytes.",
-        "The vulnerability affects both POSIX systems and Windows environments using specific code pages."
-      ],
-      "why": "This flaw allows attackers to execute arbitrary commands as the web server user, potentially leading to full system compromise.",
-      "kind": "stack",
-      "maker": "PHP Project",
-      "parts": [
-        {
-          "name": "The Vulnerability",
-          "detail": "PHP's escaping functions incorrectly handle multibyte characters, allowing shell metacharacters to pass through unescaped."
-        },
-        {
-          "name": "Mechanism",
-          "detail": "A multibyte character's trail byte can be misinterpreted by the shell as a standalone command operator."
-        },
-        {
-          "name": "The Fix",
-          "detail": "PHP now inserts separators between high-bit bytes and potential shell metacharacters to prevent misinterpretation."
-        },
-        {
-          "name": "Impact",
-          "detail": "Successful exploitation allows an attacker to run arbitrary shell commands as the PHP or web-server user."
-        }
-      ],
-      "source": "Hacker News",
-      "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-      "date": "17 Dec 2026",
-      "disclaimer": ""
-    }
-  },
-  {
-    "id": "n-2026-12-30-1",
-    "day": "2026-12-30",
-    "field": "TECH",
-    "headline": "Bots have taken over the internet. The data confirms it",
-    "x_text": "Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there.",
-    "li_text": "Bots have taken over the internet. The data confirms it\n\n• The internet has never been busier, but at the same time it feels awfully lonely out there.\n• That might be because bots now outnumber humans for the first time.",
-    "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-    "source": "MIT Technology Review",
-    "image": "data/news/n-2026-12-30-1.png",
-    "status": "ready",
-    "bank": true,
-    "score": 1.01,
-    "page": {
-      "field": "TECH",
-      "accent": "#60A5FA",
-      "headline": "Bots have taken over the internet. The data confirms it",
-      "stat": null,
-      "facts": [
-        "The internet has never been busier, but at the same time it feels awfully lonely out there.",
-        "That might be because bots now outnumber humans for the first time."
-      ],
-      "why": "",
-      "kind": "stack",
-      "maker": "",
-      "parts": [],
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "date": "16 Dec 2026",
-      "disclaimer": ""
-    }
-  },
-  {
-    "id": "n-2026-12-30-2",
-    "day": "2026-12-30",
-    "field": "SCIENCE",
-    "headline": "New Mathematical Model Explains Common Human DNA Mutational Signature",
-    "x_text": "A new mathematical model reveals that the common human mutational signature SBS5 is caused by collateral mutagenesis. The study shows how various types of DNA damage funnel into this specific signature during the repair process.",
-    "li_text": "A breakthrough in genomic research has uncovered the origin of one of the most common mutational signatures in human cells, known as SBS5. By developing a new mathematical model, researchers have successfully linked this signature to the process of collateral mutagenesis.\n\n• The study demonstrates that SBS5 is not caused by a single source, but by multiple types of DNA damage.\n• Collateral mutagenesis describes the phenomenon where new mutations form in the immediate vicinity of existing DNA damage sites.\n• The model's predictions were rigorously tested and validated using extensive genomic data.\n\nThis discovery provides a clearer picture of how human cells resolve DNA damage and how these repair processes shape our genomic landscape over time.\n\n#Genomics #DNA #Science",
-    "link": "https://www.nature.com/articles/d41586-026-03936-w",
-    "source": "Nature",
-    "image": "data/news/n-2026-12-30-2.png",
-    "status": "ready",
-    "bank": true,
-    "score": 1.15,
-    "page": {
-      "field": "SCIENCE",
-      "accent": "#FBBF24",
-      "headline": "New Mathematical Model Explains Common Human DNA Mutational Signature",
-      "stat": null,
-      "facts": [
-        "Researchers identified that the common mutational signature SBS5 arises from collateral mutagenesis.",
-        "Collateral mutagenesis occurs when mutations form near a site of existing DNA damage.",
-        "The study shows that SBS5 is triggered by multiple different sources of DNA damage in human cells."
-      ],
-      "why": "Understanding how DNA damage is resolved helps explain the origins of common mutational patterns found in human cells.",
-      "kind": "stack",
-      "maker": "Spisak, Sella, and Przeworski",
-      "parts": [
-        {
-          "name": "The Discovery",
-          "detail": "Researchers developed a mathematical model to explain the formation of the common human mutational signature SBS5."
-        },
-        {
-          "name": "The Mechanism",
-          "detail": "SBS5 results from collateral mutagenesis, where mutations form near existing sites of DNA damage."
-        },
-        {
-          "name": "The Source",
-          "detail": "The signature is triggered by multiple distinct sources of DNA damage within human cells."
-        },
-        {
-          "name": "Validation",
-          "detail": "The team tested the predictions of their mathematical model using genomic data."
-        }
-      ],
-      "source": "Nature",
-      "link": "https://www.nature.com/articles/d41586-026-03936-w",
-      "date": "16 Dec 2026",
-      "disclaimer": ""
-    }
-  },
-  {
-    "id": "n-2026-12-31-1",
-    "day": "2026-12-31",
-    "field": "MEDICAL",
-    "headline": "Green Tea Compound May Counter Inflammation-Linked Alzheimer's",
-    "x_text": "University of Queensland researchers have identified a link between body inflammation and Alzheimer's. Inflammation increases a protein fragment called SAA27, which accelerates the buildup of amyloid-beta plaques in the brain.",
-    "li_text": "New research from the University of Queensland is shedding light on the biological connection between systemic inflammation and Alzheimer's disease. The study identifies a specific mechanism that may explain how inflammation outside the brain contributes to the development of key Alzheimer's features.\n\n• Researchers found that inflammation triggers the production of a protein fragment known as SAA27.\n• This protein fragment accelerates the accumulation of amyloid-beta, a hallmark of Alzheimer's pathology.\n• A green tea compound is being investigated for its potential to help mitigate these inflammatory effects.\n\nUnderstanding this pathway is a critical step in mapping the progression of neurodegenerative conditions.\n\n#Alzheimers #Neuroscience #MedicalResearch",
-    "link": "https://medicalxpress.com/news/2026-12-inflammation-fuel-alzheimer-green-tea.html",
-    "source": "Medical Xpress",
-    "image": "data/news/n-2026-12-31-1.png",
-    "status": "ready",
-    "bank": true,
-    "score": 0.98,
-    "page": {
-      "field": "MEDICAL",
-      "accent": "#F472B6",
-      "headline": "Green Tea Compound May Counter Inflammation-Linked Alzheimer's",
-      "stat": null,
-      "facts": [
-        "University of Queensland researchers linked body inflammation to Alzheimer's onset.",
-        "Inflammation increases production of the protein fragment SAA27.",
-        "SAA27 accelerates the buildup of amyloid-beta plaques in the brain."
-      ],
-      "why": "Understanding how systemic inflammation drives brain plaque buildup could reveal new pathways for managing Alzheimer's disease.",
-      "kind": "stack",
-      "maker": "University of Queensland",
-      "parts": [
-        {
-          "name": "The Discovery",
-          "detail": "Researchers identified a link between systemic body inflammation and the onset of Alzheimer's disease."
-        },
-        {
-          "name": "Mechanism",
-          "detail": "Inflammation increases the production of a protein fragment called SAA27."
-        },
-        {
-          "name": "Brain Impact",
-          "detail": "The SAA27 fragment accelerates the buildup of amyloid-beta in the brain, a primary feature of Alzheimer's."
-        },
-        {
-          "name": "Potential Aid",
-          "detail": "A compound found in green tea may help address the inflammation identified in the study."
-        }
-      ],
-      "source": "Medical Xpress",
-      "link": "https://medicalxpress.com/news/2026-12-inflammation-fuel-alzheimer-green-tea.html",
-      "date": "17 Dec 2026",
-      "disclaimer": "General information only. Not medical advice."
-    }
-  },
-  {
-    "id": "n-2026-12-31-2",
-    "day": "2026-12-31",
-    "field": "FINANCE",
-    "headline": "Chicago Fed's Goolsbee Warns AI Buildout Risks Persistent Inflation",
-    "x_text": "Chicago Fed President Austan Goolsbee warns that AI data center buildouts are creating persistent, demand-driven inflation. He notes that price pressures are spreading beyond AI-adjacent sectors, making it harder for the Fed to manage.",
-    "li_text": "The narrative around AI's economic impact is shifting from innovation to inflation concerns.\n\n• Chicago Fed President Austan Goolsbee warns that AI data center buildouts are fueling overheating in the economy.\n• While energy and tariff-related price hikes are waning, demand-driven inflation from AI is proving more persistent.\n• Goolsbee is now tracking consumer electronics prices to gauge how far AI-related cost pressures have spread.\n\nThis transition to demand-driven inflation poses a significant challenge for the Federal Reserve as it works to return to its 2% target.\n\n#FederalReserve #Inflation #ArtificialIntelligence",
-    "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-    "source": "CNBC",
-    "image": "data/news/n-2026-12-31-2.png",
-    "status": "ready",
-    "bank": true,
-    "score": 0.89,
-    "page": {
-      "field": "FINANCE",
-      "accent": "#34D399",
-      "headline": "Chicago Fed's Goolsbee Warns AI Buildout Risks Persistent Inflation",
-      "stat": {
-        "value": "3.4%",
-        "label": "Expected core PCE inflation reading"
-      },
-      "facts": [
-        "Chicago Fed President Austan Goolsbee says AI data center demand is driving overheating inflation.",
-        "Unlike energy or tariff-related price hikes, demand-driven inflation is historically more persistent.",
-        "Goolsbee is monitoring consumer electronics prices as a key indicator of AI-related cost pressures."
-      ],
-      "why": "AI-driven demand is shifting inflation from specific sectors to the broader economy, complicating the Fed's 2% target goal.",
-      "kind": "stack",
-      "maker": "Chicago Federal Reserve",
-      "parts": [
-        {
-          "name": "The New Threat",
-          "detail": "Chicago Fed President Austan Goolsbee identified AI data center buildouts as a new source of persistent, demand-driven inflation."
-        },
-        {
-          "name": "Economic Shift",
-          "detail": "Goolsbee noted that inflationary pressure has jumped out of AI-focused sectors into the broader economy over the last six months."
-        },
-        {
-          "name": "Fed Mandate",
-          "detail": "The policymaker emphasized that the current economic challenge is centered on the inflation side of the Fed's mandate."
-        },
-        {
-          "name": "Monitoring Data",
-          "detail": "Officials are watching the core personal consumption expenditures price index, which could tick up to 3.4%."
-        }
-      ],
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "date": "17 Dec 2026",
-      "disclaimer": "For information only. Not financial advice."
-    }
+ {
+  "id": "n-2026-12-17-1",
+  "day": "2026-12-17",
+  "field": "TECH",
+  "headline": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+  "x_text": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+  "li_text": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation\n\n\u2022 PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine.\n\u2022 A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity.\n\u2022 Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment.",
+  "link": "https://huggingface.co/papers/2612.25958",
+  "source": "Hugging Face Papers",
+  "image": "data/news/n-2026-12-17-1.png",
+  "status": "skipped",
+  "page": {
+   "field": "TECH",
+   "accent": "#60A5FA",
+   "headline": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+   "stat": null,
+   "facts": [
+    "PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine.",
+    "A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity.",
+    "Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment."
+   ],
+   "why": "",
+   "source": "Hugging Face Papers",
+   "link": "https://huggingface.co/papers/2612.25958",
+   "date": "16 Dec 2026",
+   "disclaimer": ""
   }
+ },
+ {
+  "id": "n-2026-12-17-2",
+  "day": "2026-12-17",
+  "field": "SCIENCE",
+  "headline": "Science in 2027: Key Discoveries and Developments to Watch",
+  "x_text": "The year 2027 brings major scientific milestones, from the potential FDA approval of the first in-body CRISPR-Cas9 therapy to the launch of new lunar missions designed to capture cosmic radio waves from the far side of the Moon.",
+  "li_text": "The scientific landscape of 2027 is defined by rapid advancements in artificial intelligence, biotechnology, and space exploration. Researchers are moving from theoretical breakthroughs to practical applications that could reshape medicine and physics.\n\n\u2022 The FDA is considering the first in-body CRISPR-Cas9 gene-editing therapy for hereditary angioedema.\n\u2022 AI companies are shifting focus toward recursive self-improvement and practical drug design applications.\n\u2022 New lunar missions, including the Lunar Pathfinder satellite, aim to improve communication and data collection on the Moon.\n\nThese developments highlight the increasing intersection of advanced computational models and physical infrastructure in modern research.\n\n#Science #Biotech #SpaceExploration",
+  "link": "https://www.nature.com/articles/d41586-026-03975-3",
+  "source": "Nature",
+  "image": "data/news/n-2026-12-17-2.png",
+  "status": "posted",
+  "page": {
+   "field": "SCIENCE",
+   "accent": "#FBBF24",
+   "headline": "Science in 2027: Key Discoveries and Developments to Watch",
+   "stat": {
+    "value": "$1.5T",
+    "label": "initial public offering valuation of Anthropic"
+   },
+   "facts": [
+    "The FDA will review the first personalized mRNA cancer vaccine for melanoma developed by Moderna and Merck.",
+    "NASA and the US Department of Energy are funding LuSEE-Night to measure cosmic radio waves from the Moon.",
+    "Commonwealth Fusion Systems plans to activate its SPARC prototype reactor to test fusion energy production."
+   ],
+   "why": "These developments represent significant shifts in AI, gene editing, space exploration, and clean energy technology.",
+   "source": "Nature",
+   "link": "https://www.nature.com/articles/d41586-026-03975-3",
+   "date": "17 Dec 2026",
+   "disclaimer": ""
+  },
+  "posted_local": "2026-12-17T21:25",
+  "posted_via": "chrome"
+ },
+ {
+  "id": "n-2026-12-18-1",
+  "day": "2026-12-18",
+  "field": "TECH",
+  "headline": "Global post-election report",
+  "x_text": "Global post-election report. OpenAI reviews how ChatGPT helped voters find reliable information in 2026.",
+  "li_text": "Global post-election report\n\n\u2022 OpenAI reviews how ChatGPT helped voters find reliable information in 2026.\n\u2022 The report covers efforts to curb AI misuse and protect election systems.",
+  "link": "https://openai.com/index/global-post-election-report",
+  "source": "OpenAI",
+  "image": "data/news/n-2026-12-18-1.png",
+  "status": "skipped",
+  "bank": true,
+  "score": 1.49,
+  "page": {
+   "field": "TECH",
+   "accent": "#60A5FA",
+   "headline": "Global post-election report",
+   "stat": null,
+   "facts": [
+    "OpenAI reviews how ChatGPT helped voters find reliable information in 2026.",
+    "The report covers efforts to curb AI misuse and protect election systems."
+   ],
+   "why": "",
+   "kind": "stack",
+   "maker": "",
+   "parts": [],
+   "source": "OpenAI",
+   "link": "https://openai.com/index/global-post-election-report",
+   "date": "17 Dec 2026",
+   "disclaimer": ""
+  }
+ },
+ {
+  "id": "n-2026-12-18-2",
+  "day": "2026-12-18",
+  "field": "SCIENCE",
+  "headline": "New Peptide Reduces Weight and Appetite in Mice Without Common Side Effects",
+  "x_text": "Researchers have identified a naturally occurring peptide that reduces body weight and suppresses appetite in mice. Unlike current GLP-1 drugs, this molecule does not appear to trigger nausea-like behaviors in the subjects.",
+  "li_text": "A new study published in Cell suggests a potential shift in obesity treatment research. Scientists have identified a naturally occurring peptide that effectively reduces body weight and suppresses appetite in mice without the nausea side effects often associated with current GLP-1 blockbuster drugs. This discovery marks a significant step in understanding how to manage obesity while improving patient tolerance to therapy.\n\n\u2022 Researchers identified a natural peptide that lowers food intake and body fat.\n\u2022 The treatment did not induce behaviors typically associated with nausea in mice.\n\u2022 This molecule provides a distinct alternative to existing GLP-1 medication mechanisms.\n\nThis research is critical as it highlights a pathway to weight management that avoids the common side effects that often lead patients to discontinue current obesity treatments.\n\n#Science #ObesityResearch #BiomedicalInnovation",
+  "link": "https://www.nature.com/articles/d41586-026-04072-1",
+  "source": "Nature",
+  "image": "data/news/n-2026-12-18-2.png",
+  "status": "ready",
+  "bank": true,
+  "score": 1.35,
+  "page": {
+   "field": "SCIENCE",
+   "accent": "#FBBF24",
+   "headline": "New Peptide Reduces Weight and Appetite in Mice Without Common Side Effects",
+   "stat": {
+    "value": "1",
+    "label": "newly identified peptide for obesity treatment"
+   },
+   "facts": [
+    "Researchers identified a naturally occurring peptide that suppresses appetite in mice.",
+    "The molecule reduces body weight and fat without triggering nausea-like behaviors.",
+    "The findings offer a potential alternative to current GLP-1 obesity medications."
+   ],
+   "why": "This discovery could lead to weight-loss treatments that avoid the nausea side effects associated with current GLP-1 drugs.",
+   "kind": "injection",
+   "maker": "Lone et al.",
+   "parts": [
+    {
+     "name": "The Discovery",
+     "detail": "Researchers identified a naturally occurring peptide that suppresses appetite and reduces body weight."
+    },
+    {
+     "name": "Key Advantage",
+     "detail": "The peptide reduces weight without triggering the nausea-like behaviors often seen with GLP-1 drugs."
+    },
+    {
+     "name": "Study Subjects",
+     "detail": "The efficacy and side-effect profile of the peptide were tested on obese mice."
+    }
+   ],
+   "source": "Nature",
+   "link": "https://www.nature.com/articles/d41586-026-04072-1",
+   "date": "17 Dec 2026",
+   "disclaimer": ""
+  }
+ },
+ {
+  "id": "n-2026-12-19-1",
+  "day": "2026-12-19",
+  "field": "FINANCE",
+  "headline": "Federal Reserve Bans Former Heritage State Bank CEO and Issues $125,000 Fine",
+  "x_text": "The Federal Reserve has banned former Heritage State Bank CEO Kevin Kavanaugh from the banking industry and fined him $125,000 for his role in approving loans based on improper real estate appraisals.",
+  "li_text": "The Federal Reserve Board has taken decisive enforcement action against a former banking executive, highlighting the critical importance of oversight in financial institutions.\n\n\u2022 Kevin Kavanaugh, former President and CEO of Heritage State Bank, is now permanently banned from the banking industry.\n\u2022 The Federal Reserve issued a $125,000 fine following an investigation into improper loan practices.\n\u2022 Kavanaugh caused the bank to approve loans collateralized by real estate that was later reappraised at significantly lower values.\n\nThis action underscores the Federal Reserve's commitment to maintaining the integrity and stability of the nation's monetary and financial systems.\n\n#FederalReserve #BankingRegulation #FinancialCompliance",
+  "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+  "source": "Federal Reserve",
+  "image": "data/news/n-2026-12-19-1.png",
+  "status": "ready",
+  "bank": true,
+  "score": 1.18,
+  "page": {
+   "field": "FINANCE",
+   "accent": "#34D399",
+   "headline": "Federal Reserve Bans Former Heritage State Bank CEO and Issues $125,000 Fine",
+   "stat": {
+    "value": "$125,000",
+    "label": "fine issued to former Heritage State Bank CEO"
+   },
+   "facts": [
+    "Kevin Kavanaugh is prohibited from future participation in the banking industry.",
+    "Kavanaugh served as the President, CEO, and a director of Heritage State Bank.",
+    "The enforcement action follows the approval of loans backed by improperly appraised real estate."
+   ],
+   "why": "The Federal Reserve enforces these actions to maintain a safe, flexible, and stable financial system for the United States.",
+   "kind": "stack",
+   "maker": "Federal Reserve",
+   "parts": [
+    {
+     "name": "Enforcement Action",
+     "detail": "The Federal Reserve Board announced a formal prohibition and fine against a former bank executive."
+    },
+    {
+     "name": "The Individual",
+     "detail": "Kevin Kavanaugh served as the President, CEO, and a director of Heritage State Bank."
+    },
+    {
+     "name": "The Violation",
+     "detail": "Kavanaugh approved loans and renewals collateralized by real estate subject to improper appraisals."
+    },
+    {
+     "name": "The Consequence",
+     "detail": "The real estate involved was subsequently reappraised at significantly lower values than originally reported."
+    }
+   ],
+   "source": "Federal Reserve",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "date": "17 Dec 2026",
+   "disclaimer": "For information only. Not financial advice."
+  }
+ },
+ {
+  "id": "n-2026-12-19-2",
+  "day": "2026-12-19",
+  "field": "MEDICAL",
+  "headline": "New Study Finds Tamiflu Ineffective for Critically Ill Flu Patients",
+  "x_text": "A new 18-country study published in the Lancet finds that Tamiflu does not improve survival for critically ill flu patients. While effective early in an infection, the drug showed no benefit for those already in the ICU.",
+  "li_text": "Medical practice often relies on established protocols, but new data suggests we need to rethink Tamiflu usage in critical care settings. A recent randomized trial across 18 countries has challenged the assumption that the antiviral helps patients once they reach the ICU.\n\n\u2022 The study found no improvement in survival rates for critically ill patients treated with Tamiflu.\n\u2022 Data showed a 20% death rate in the Tamiflu group compared to 14% in the no-antiviral group.\n\u2022 Experts maintain that the drug remains effective when administered during the first days of flu symptoms.\n\nThis research is a critical reminder that even widely used treatments require rigorous evidence to justify their application in severe cases.\n\n#Medicine #PublicHealth #ClinicalResearch",
+  "link": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
+  "source": "STAT",
+  "image": "data/news/n-2026-12-19-2.png",
+  "status": "ready",
+  "bank": true,
+  "score": 1.17,
+  "page": {
+   "field": "MEDICAL",
+   "accent": "#F472B6",
+   "headline": "New Study Finds Tamiflu Ineffective for Critically Ill Flu Patients",
+   "stat": {
+    "value": "20%",
+    "label": "Death rate in ICU patients treated with Tamiflu"
+   },
+   "facts": [
+    "A randomized trial across 18 countries found Tamiflu does not improve survival in critically ill patients.",
+    "The study showed a 20% death rate for those on Tamiflu versus 14% for those receiving no antiviral treatment.",
+    "Researchers emphasize that Tamiflu remains beneficial when used early in a flu infection."
+   ],
+   "why": "The findings challenge the common practice of using Tamiflu for patients severe enough to require intensive care.",
+   "kind": "injection",
+   "maker": "University Medical Center",
+   "parts": [
+    {
+     "name": "The New Finding",
+     "detail": "A randomized trial across 18 countries found Tamiflu does not improve survival in critically ill flu patients."
+    },
+    {
+     "name": "Clinical Context",
+     "detail": "Doctors sometimes deploy the drug in ICU patients despite a lack of evidence and conflicting professional endorsements."
+    },
+    {
+     "name": "Mechanism",
+     "detail": "Tamiflu works by slowing the spread of the virus from cell to cell, which provides benefits when used early in an infection."
+    },
+    {
+     "name": "Study Results",
+     "detail": "The study observed a 20% death rate in the Tamiflu group compared to 14% in the group that received no antiviral treatment."
+    }
+   ],
+   "source": "STAT",
+   "link": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
+   "date": "17 Dec 2026",
+   "disclaimer": "General information only. Not medical advice."
+  }
+ },
+ {
+  "id": "n-2026-12-20-1",
+  "day": "2026-12-20",
+  "field": "MEDICAL",
+  "headline": "Machine Learning Predicts Bone Screw Anchorage Strength",
+  "x_text": "Researchers are using machine learning to assess bone screw anchorage strength. The goal is to predict fixation stability using standard clinical CT scans, overcoming the resolution limitations of current hospital imaging equipment.",
+  "li_text": "Machine learning is being applied to improve the predictability of bone screw fixation in orthopedic surgery. Surgeons currently face challenges with screws loosening or tearing out of bone, which can compromise the repair process. This research focuses on utilizing standard clinical CT scans to assess anchorage strength, addressing the gap left by high-resolution micro-CT which is not available in routine clinical planning.\n\n\u2022 Machine learning assesses bone screw anchorage points.\n\u2022 The method aims to predict weak fixation before surgery begins.\n\u2022 Researchers are working to adapt the process for standard clinical CT scans.\n\nThis approach helps surgeons identify suitable screw positions to ensure better fracture stabilization.\n\n#Orthopedics #MedicalImaging #MachineLearning",
+  "link": "https://medicalxpress.com/news/2026-12-machine-anchorage-bone.html",
+  "source": "Medical Xpress",
+  "image": "data/news/n-2026-12-20-1.png",
+  "status": "skipped",
+  "bank": true,
+  "score": 0.99,
+  "page": {
+   "field": "MEDICAL",
+   "accent": "#F472B6",
+   "headline": "Machine Learning Predicts Bone Screw Anchorage Strength",
+   "stat": null,
+   "facts": [
+    "Bone screws are vital for stabilizing fractures but can loosen or tear out of bone.",
+    "Predicting screw anchorage strength before surgery helps surgeons identify stable fixation points.",
+    "New methods aim to use standard clinical CT scans instead of high-resolution micro-CT."
+   ],
+   "why": "Predicting screw strength before surgery helps surgeons avoid weak fixation points that could compromise fracture healing.",
+   "kind": "stack",
+   "maker": "Medical Xpress",
+   "parts": [
+    {
+     "name": "The Challenge",
+     "detail": "Bone screws used to stabilize fractures can loosen or tear out of the surrounding bone."
+    },
+    {
+     "name": "The Obstacle",
+     "detail": "Previous prediction methods required high-resolution micro-CT, which is not available in routine clinical settings."
+    },
+    {
+     "name": "The Solution",
+     "detail": "Machine learning is being developed to assess anchorage strength using lower-resolution clinical CT scans."
+    }
+   ],
+   "source": "Medical Xpress",
+   "link": "https://medicalxpress.com/news/2026-12-machine-anchorage-bone.html",
+   "date": "17 Dec 2026",
+   "disclaimer": "General information only. Not medical advice."
+  }
+ },
+ {
+  "id": "n-2026-12-20-2",
+  "day": "2026-12-20",
+  "field": "MEDICAL",
+  "headline": "Blood Metabolites May Help Predict Dementia Risk",
+  "x_text": "An international study of 269,284 UK Biobank participants has identified blood metabolites that may help predict dementia risk and explain how certain risk factors contribute to the condition.",
+  "li_text": "New research is shedding light on the biological markers that may signal an increased risk for dementia. An international team has identified specific blood metabolites that could refine how we predict the condition and understand its development.\n\n\u2022 Researchers analyzed data from 269,284 UK Biobank participants to find links between metabolites and dementia.\n\u2022 The study explains how established risk factors interact with the body's metabolic processes.\n\u2022 These findings offer a new approach to understanding the underlying mechanisms of dementia development.\n\nThis research is significant because it provides a clearer picture of the metabolic pathways involved in dementia, potentially leading to better risk assessment tools.\n\n#DementiaResearch #MedicalScience #PublicHealth",
+  "link": "https://medicalxpress.com/news/2026-12-blood-metabolites-insights-dementia.html",
+  "source": "Medical Xpress",
+  "image": "data/news/n-2026-12-20-2.png",
+  "status": "ready",
+  "bank": true,
+  "score": 0.99,
+  "page": {
+   "field": "MEDICAL",
+   "accent": "#F472B6",
+   "headline": "Blood Metabolites May Help Predict Dementia Risk",
+   "stat": {
+    "value": "269,284",
+    "label": "UK Biobank participants analyzed"
+   },
+   "facts": [
+    "An international research team identified specific blood molecules linked to dementia development.",
+    "The study examined how established risk factors influence metabolic processes in the body.",
+    "Findings were published in the journal eBioMedicine to improve dementia risk prediction."
+   ],
+   "why": "Identifying these blood metabolites could clarify how risk factors contribute to dementia and improve early detection methods.",
+   "kind": "stack",
+   "maker": "International research team",
+   "parts": [
+    {
+     "name": "New Insight",
+     "detail": "Researchers identified blood molecules that could improve the prediction of dementia risk."
+    },
+    {
+     "name": "Mechanism",
+     "detail": "The study investigated small molecules involved in the body's metabolic processes."
+    },
+    {
+     "name": "Study Scope",
+     "detail": "The analysis included data from 269,284 participants from the UK Biobank."
+    },
+    {
+     "name": "Publication",
+     "detail": "The findings were published in the journal eBioMedicine."
+    }
+   ],
+   "source": "Medical Xpress",
+   "link": "https://medicalxpress.com/news/2026-12-blood-metabolites-insights-dementia.html",
+   "date": "17 Dec 2026",
+   "disclaimer": "General information only. Not medical advice."
+  }
+ },
+ {
+  "id": "n-2026-12-21-1",
+  "day": "2026-12-21",
+  "field": "MEDICAL",
+  "headline": "Immune cells treated with mRNA produce antibodies against TBE virus",
+  "x_text": "Immune cells treated with mRNA produce antibodies against TBE virus. The tick-borne encephalitis (TBE) virus can cause severe inflammation of the brain.",
+  "li_text": "Immune cells treated with mRNA produce antibodies against TBE virus\n\n\u2022 The tick-borne encephalitis (TBE) virus can cause severe inflammation of the brain.\n\u2022 There are currently no specific antiviral treatments available.\n\u2022 The monoclonal antibody T028 served as a model.",
+  "link": "https://medicalxpress.com/news/2026-12-immune-cells-mrna-antibodies-tbe.html",
+  "source": "Medical Xpress",
+  "image": "data/news/n-2026-12-21-1.png",
+  "status": "ready",
+  "bank": true,
+  "score": 0.99,
+  "page": {
+   "field": "MEDICAL",
+   "accent": "#F472B6",
+   "headline": "Immune cells treated with mRNA produce antibodies against TBE virus",
+   "stat": null,
+   "facts": [
+    "The tick-borne encephalitis (TBE) virus can cause severe inflammation of the brain.",
+    "There are currently no specific antiviral treatments available.",
+    "The monoclonal antibody T028 served as a model."
+   ],
+   "why": "",
+   "kind": "stack",
+   "maker": "",
+   "parts": [],
+   "source": "Medical Xpress",
+   "link": "https://medicalxpress.com/news/2026-12-immune-cells-mrna-antibodies-tbe.html",
+   "date": "17 Dec 2026",
+   "disclaimer": "General information only. Not medical advice."
+  }
+ },
+ {
+  "id": "n-2026-12-21-2",
+  "day": "2026-12-21",
+  "field": "TECH",
+  "headline": "StreamDuo: Balancing Past Memory and Real-Time Perception in Video AI",
+  "x_text": "Researchers from PolyU VCLab have introduced StreamDuo, a framework that improves streaming video understanding by balancing historical context with real-time perception through on-policy self-distillation.",
+  "li_text": "Streaming video models often struggle with a fundamental trade-off: the more they remember of the past, the less effectively they perceive the present. Researchers from PolyU VCLab have developed a new approach to harmonize these competing needs.\n\n\u2022 The method uses compact clip captions to distill past event semantics without diluting attention.\n\u2022 It maintains four recent frames to ensure the model retains fine-grained visual cues for immediate perception.\n\u2022 A unified student model is trained via evidence-based routing to integrate guidance from both past and real-time teachers.\n\nThis framework allows AI to maintain long-term recall without sacrificing the responsiveness required for real-time video analysis.\n\n#AI #ComputerVision #MachineLearning",
+  "link": "https://huggingface.co/papers/2612.26075",
+  "source": "Hugging Face Papers",
+  "image": "data/news/n-2026-12-21-2.png",
+  "status": "ready",
+  "bank": true,
+  "score": 1.38,
+  "page": {
+   "field": "TECH",
+   "accent": "#60A5FA",
+   "headline": "StreamDuo: Balancing Past Memory and Real-Time Perception in Video AI",
+   "stat": {
+    "value": "83.31%",
+    "label": "Performance score on StreamingBench"
+   },
+   "facts": [
+    "Retaining too much visual history can interfere with a model's ability to process real-time events.",
+    "StreamDuo uses compact captions to distill past semantics while keeping recent frames for visual detail.",
+    "The framework employs two specialized teachers for past recall and real-time perception via self-distillation."
+   ],
+   "why": "It solves the conflict between long-term memory and real-time responsiveness in multimodal large language models.",
+   "kind": "stack",
+   "maker": "PolyU VCLab",
+   "parts": [
+    {
+     "name": "The Conflict",
+     "detail": "Retaining historical visual tokens improves long-term recall but interferes with real-time perception."
+    },
+    {
+     "name": "Dual Representation",
+     "detail": "StreamDuo uses compact captions for past event semantics and raw recent frames for focused present perception."
+    },
+    {
+     "name": "Self-Distillation",
+     "detail": "Two specialized teachers provide guidance to a single student model through on-policy self-distillation."
+    },
+    {
+     "name": "Benchmarking",
+     "detail": "The model achieved 74.51% on OVO-Bench and 83.31% on StreamingBench."
+    }
+   ],
+   "source": "Hugging Face Papers",
+   "link": "https://huggingface.co/papers/2612.26075",
+   "date": "16 Dec 2026",
+   "disclaimer": ""
+  }
+ },
+ {
+  "id": "n-2026-12-22-1",
+  "day": "2026-12-22",
+  "field": "TECH",
+  "headline": "AuraWorld: Agents That Self-Evolve Code-Driven Virtual Worlds",
+  "x_text": "Researchers introduced AuraWorld, an agent harness that allows AI to build and evolve virtual worlds from a single image. By using coding and review capabilities, the system iteratively improves its rendering to match the agent vision.",
+  "li_text": "The challenge of creating consistent, code-driven virtual worlds is being met with a new self-evolving approach. AuraWorld places the AI agent at the center of the pipeline, allowing it to observe, revise, and refine its own generated environments.\n\n\u2022 Agents build executable worlds from a single reference image using validated task proxies.\n\u2022 A recursive learning process trains a world-specific adapter to improve rendering fidelity.\n\u2022 The system outperforms existing interactive video models in consistency and quality metrics.\n\nThis harness represents a shift toward agents that can autonomously curate their training data to realize complex, code-defined designs.\n\n#AI #MachineLearning #TechInnovation",
+  "link": "https://huggingface.co/papers/2612.26709",
+  "source": "Hugging Face Papers",
+  "image": "data/news/n-2026-12-22-1.png",
+  "status": "ready",
+  "bank": true,
+  "score": 1.32,
+  "page": {
+   "field": "TECH",
+   "accent": "#60A5FA",
+   "headline": "AuraWorld: Agents That Self-Evolve Code-Driven Virtual Worlds",
+   "stat": {
+    "value": "+14.55",
+    "label": "average increase in control fidelity vs. baselines"
+   },
+   "facts": [
+    "AuraWorld uses coding agents to build executable worlds starting from a single reference image.",
+    "The system trains a lightweight, world-specific adapter through iterative rounds of review and repair.",
+    "Agents act as both creators and reviewers, curating proxy-video training data to improve the renderer."
+   ],
+   "why": "It enables more realistic and consistent world generation by allowing agents to iteratively refine their own creative output.",
+   "kind": "stack",
+   "maker": "NoizAI",
+   "parts": [
+    {
+     "name": "The Concept",
+     "detail": "AuraWorld is an agent harness that enables self-evolving code-to-world models for realistic observations."
+    },
+    {
+     "name": "The Workflow",
+     "detail": "Agents build an executable world from one image and train a lightweight adapter through iterative rounds of review."
+    },
+    {
+     "name": "The Mechanism",
+     "detail": "A dedicated renderer is optimized for each world, adapting to the agent's imagination based on diagnosed weaknesses."
+    },
+    {
+     "name": "The Results",
+     "detail": "Evaluations show a 14.55 point increase in control fidelity compared to existing code-driven baselines."
+    }
+   ],
+   "source": "Hugging Face Papers",
+   "link": "https://huggingface.co/papers/2612.26709",
+   "date": "16 Dec 2026",
+   "disclaimer": ""
+  }
+ },
+ {
+  "id": "n-2026-12-22-2",
+  "day": "2026-12-22",
+  "field": "SCIENCE",
+  "headline": "Pain-Sensing Nerve Peptide Rejuvenates Aged Blood Stem Cells",
+  "x_text": "A study from the University of Wisconsin\u2013Madison shows that a peptide called CGRP, typically linked to migraine pain, can restore youthful function to aged blood stem cells in mice by mimicking signals from bone marrow nerves.",
+  "li_text": "New research reveals a surprising link between pain-sensing nerves and the aging of our immune system. Scientists at the University of Wisconsin\u2013Madison have discovered that a specific peptide, CGRP, can effectively rejuvenate aged blood stem cells in mice.\n\n\u2022 Pain-sensing nerve fibers in bone marrow naturally decline with age.\n\u2022 CGRP treatment restores youthful gene activity in blood stem cells.\n\u2022 The therapy increases production of white blood cells vital for immune memory.\n\nThis discovery highlights crucial crosstalk between the nervous system and blood production, offering a potential new pathway for improving gene therapies and immune health in older populations.\n\n#Science #StemCells #Immunology",
+  "link": "https://www.nature.com/articles/d41586-026-04074-z",
+  "source": "Nature",
+  "image": "data/news/n-2026-12-22-2.png",
+  "status": "ready",
+  "bank": true,
+  "score": 1.15,
+  "page": {
+   "field": "SCIENCE",
+   "accent": "#FBBF24",
+   "headline": "Pain-Sensing Nerve Peptide Rejuvenates Aged Blood Stem Cells",
+   "stat": null,
+   "facts": [
+    "Researchers found that pain-sensing nerves in bone marrow decline as mice age.",
+    "Treating aged mice with CGRP peptide restored blood stem cell gene activity to youthful levels.",
+    "CGRP-treated stem cells produced more white blood cells essential for immune memory."
+   ],
+   "why": "Restoring stem cell function could improve immune protection in older adults and enhance gene therapy efficacy.",
+   "kind": "injection",
+   "maker": "University of Wisconsin\u2013Madiso",
+   "parts": [
+    {
+     "name": "The Discovery",
+     "detail": "Researchers found that a peptide called CGRP restores youthful function to aged blood stem cells."
+    },
+    {
+     "name": "The Mechanism",
+     "detail": "CGRP is released by pain-sensing nerves in the bone marrow, which decline in number and function as organisms age."
+    },
+    {
+     "name": "Study Subjects",
+     "detail": "The research team observed these rejuvenating effects after treating aged mice with the CGRP peptide."
+    },
+    {
+     "name": "Clinical Potential",
+     "detail": "The findings could help improve gene therapies that rely on the harvesting and function of blood stem cells."
+    }
+   ],
+   "source": "Nature",
+   "link": "https://www.nature.com/articles/d41586-026-04074-z",
+   "date": "16 Dec 2026",
+   "disclaimer": ""
+  }
+ },
+ {
+  "id": "n-2026-12-23-1",
+  "day": "2026-12-23",
+  "field": "FINANCE",
+  "headline": "Deloitte: Hong Kong Needs Listing Reforms to Attract Heavyweight IPOs",
+  "x_text": "Deloitte China says Hong Kong needs further listing reforms to attract heavyweight foreign IPOs. While the city expects 130 new listings next year, current overseas applicants are dominated by small- and mid-cap firms.",
+  "li_text": "Hong Kong's IPO market is at a crossroads as it seeks to evolve its appeal to global corporate giants. According to a report by Deloitte China, while the city is projected to see 130 new listings in the coming year, the current landscape remains heavily reliant on small- and mid-cap overseas applicants. To secure its position as a premier destination for heavyweight international companies, the firm suggests that continued listing reforms are essential.\n\n\u2022 Deloitte forecasts 130 new listings for the upcoming year.\n\u2022 Overseas listings are expected to rise to six, up from two this year.\n\u2022 Recent activity includes listings from Indonesian and Malaysian firms.\n\nStrategic regulatory adjustments are required to attract larger, high-profile foreign entities to the exchange.\n\n#HongKong #IPO #Finance",
+  "link": "https://www.scmp.com/business/companies/article/3378466/hong-kong-needs-further-listing-reforms-attract-heavyweight-foreign-ipos-deloitte-says",
+  "source": "SCMP",
+  "image": "data/news/n-2026-12-23-1.png",
+  "status": "ready",
+  "bank": true,
+  "score": 0.95,
+  "page": {
+   "field": "FINANCE",
+   "accent": "#34D399",
+   "headline": "Deloitte: Hong Kong Needs Listing Reforms to Attract Heavyweight IPOs",
+   "stat": {
+    "value": "130",
+    "label": "forecasted new IPO listings in Hong Kong for next year"
+   },
+   "facts": [
+    "Deloitte China reports that current overseas IPO applicants in Hong Kong are mostly small- and mid-cap firms.",
+    "The firm forecasts an increase to six overseas company listings next year, up from two this year.",
+    "Recent historical data includes one Indonesian firm and one Malaysian firm listing in 2026."
+   ],
+   "why": "Reforms are necessary to shift the market focus from smaller entities toward attracting heavyweight foreign corporations.",
+   "kind": "stack",
+   "maker": "Deloitte China",
+   "parts": [
+    {
+     "name": "Market Forecast",
+     "detail": "Deloitte China projects 130 new listings in the Hong Kong IPO market for the upcoming year."
+    },
+    {
+     "name": "Current Composition",
+     "detail": "Overseas applicants in the Hong Kong market have been dominated by small- and mid-cap firms to date."
+    },
+    {
+     "name": "Growth Targets",
+     "detail": "The firm expects the number of overseas company listings to increase to six next year, compared to two this year."
+    },
+    {
+     "name": "Reform Necessity",
+     "detail": "Deloitte states that Hong Kong needs to continue rolling out listing reforms to attract heavyweight foreign companies."
+    }
+   ],
+   "source": "SCMP",
+   "link": "https://www.scmp.com/business/companies/article/3378466/hong-kong-needs-further-listing-reforms-attract-heavyweight-foreign-ipos-deloitte-says",
+   "date": "17 Dec 2026",
+   "disclaimer": "For information only. Not financial advice."
+  }
+ },
+ {
+  "id": "n-2026-12-23-2",
+  "day": "2026-12-23",
+  "field": "FINANCE",
+  "headline": "India and EU Sign Landmark Trade Agreement",
+  "x_text": "India and the EU have signed a comprehensive trade deal covering 96% of EU exports to India and 99% of Indian exports to the EU. The agreement aims to strengthen cooperation in technology, clean energy, and pharmaceuticals.",
+  "li_text": "The geopolitical landscape of global trade is shifting as India and the EU finalize a landmark agreement. This deal marks a significant pivot for India, moving from a reluctant participant in free trade to a major economic partner for the 27-member bloc.\n\n\u2022 The agreement liberalizes trade for 96% of EU exports to India and 99% of Indian exports to the EU.\n\u2022 Cooperation will expand into semiconductors, artificial intelligence, and clean energy sectors.\n\u2022 European car import quotas will scale from 175,000 in the first year to 300,000 by the 14th year.\n\nThis partnership is designed to make supply chains more resilient against geopolitical disruption while fostering growth for both economies.\n\n#Trade #India #EU",
+  "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "image": "data/news/n-2026-12-23-2.png",
+  "status": "ready",
+  "bank": true,
+  "score": 0.93,
+  "page": {
+   "field": "FINANCE",
+   "accent": "#34D399",
+   "headline": "India and EU Sign Landmark Trade Agreement",
+   "stat": {
+    "value": "96%",
+    "label": "EU exports to India covered by trade liberalization"
+   },
+   "facts": [
+    "The deal covers a market of nearly two billion people, representing a quarter of global GDP.",
+    "Bilateral trade between India and the EU grew 84% over the past decade, reaching $220bn in FY2026.",
+    "Tariffs on premium European wines will drop from 150% to 20% under the new agreement."
+   ],
+   "why": "The deal creates a strategic economic bridge amid global tariff wars and supply chain uncertainty.",
+   "kind": "stack",
+   "maker": "India and European Union",
+   "parts": [
+    {
+     "name": "Market Scope",
+     "detail": "The agreement covers a combined market of nearly two billion people and represents a quarter of global GDP."
+    },
+    {
+     "name": "Tariff Reductions",
+     "detail": "The deal liberalizes trade for 96% of EU exports to India and 99% of Indian exports to the EU."
+    },
+    {
+     "name": "Sectoral Impact",
+     "detail": "India gains access to European machinery, while European manufacturers gain preferential access to the Indian auto market."
+    },
+    {
+     "name": "Regulatory Hurdles",
+     "detail": "Indian exporters must still navigate strict EU environmental standards, including carbon levies and pesticide limits."
+    }
+   ],
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+   "date": "17 Dec 2026",
+   "disclaimer": "For information only. Not financial advice."
+  }
+ },
+ {
+  "id": "n-2026-12-24-1",
+  "day": "2026-12-24",
+  "field": "MEDICAL",
+  "headline": "Switching sides: How immune cells turn into drivers of inflammation in obesity",
+  "x_text": "Switching sides: How immune cells turn into drivers of inflammation in obesity. The fat tissue around our internal organs is not a passive storage site.",
+  "li_text": "Switching sides: How immune cells turn into drivers of inflammation in obesity\n\n\u2022 The fat tissue around our internal organs is not a passive storage site.\n\u2022 Fat cells are constantly filling up, dying and being replaced.\n\u2022 This steady rebuilding is supervised by immune cells living in the tissue.",
+  "link": "https://medicalxpress.com/news/2026-12-sides-immune-cells-drivers-inflammation.html",
+  "source": "Medical Xpress",
+  "image": "data/news/n-2026-12-24-1.png",
+  "status": "ready",
+  "bank": true,
+  "score": 1.0,
+  "page": {
+   "field": "MEDICAL",
+   "accent": "#F472B6",
+   "headline": "Switching sides: How immune cells turn into drivers of inflammation in obesity",
+   "stat": null,
+   "facts": [
+    "The fat tissue around our internal organs is not a passive storage site.",
+    "Fat cells are constantly filling up, dying and being replaced.",
+    "This steady rebuilding is supervised by immune cells living in the tissue."
+   ],
+   "why": "",
+   "kind": "stack",
+   "maker": "",
+   "parts": [],
+   "source": "Medical Xpress",
+   "link": "https://medicalxpress.com/news/2026-12-sides-immune-cells-drivers-inflammation.html",
+   "date": "17 Dec 2026",
+   "disclaimer": "General information only. Not medical advice."
+  }
+ },
+ {
+  "id": "n-2026-12-24-2",
+  "day": "2026-12-24",
+  "field": "MEDICAL",
+  "headline": "AI-Based Metric Tracks Position-Specific Fatigue in Football Players",
+  "x_text": "Researchers have developed an AI-based t-RPE metric to visualize position-specific fatigue in American football players. This tool aims to improve fatigue management and reduce the risk of training-related injuries in the sport.",
+  "li_text": "Managing player fatigue is a critical challenge in American football due to the sport's high-impact nature. A new AI-based metric, known as t-RPE, has been developed to visualize fatigue levels tailored to specific player positions.\n\n\u2022 The metric addresses the risks associated with rapid acceleration and deceleration.\n\u2022 It provides a way to monitor physical strain during frequent changes of direction.\n\u2022 The tool aims to support better fatigue management to lower training-related injury risks.\n\nThis approach is vital for maintaining player health amidst the intense physical demands of the game.\n\n#SportsMedicine #AI #Football",
+  "link": "https://medicalxpress.com/news/2026-12-ai-based-rpe-metric-visualizes.html",
+  "source": "Medical Xpress",
+  "image": "data/news/n-2026-12-24-2.png",
+  "status": "skipped",
+  "bank": true,
+  "score": 0.99,
+  "page": {
+   "field": "MEDICAL",
+   "accent": "#F472B6",
+   "headline": "AI-Based Metric Tracks Position-Specific Fatigue in Football Players",
+   "stat": null,
+   "facts": [
+    "American football involves high-impact contact and frequent changes of direction.",
+    "Effective fatigue management is essential for reducing training-related injury risks.",
+    "A new AI-based t-RPE metric visualizes fatigue levels specific to player positions."
+   ],
+   "why": "Managing fatigue helps mitigate the high risk of injury inherent in the physical demands of American football.",
+   "kind": "stack",
+   "maker": "Medical Xpress",
+   "parts": [
+    {
+     "name": "New Metric",
+     "detail": "Researchers introduced an AI-based t-RPE metric to visualize fatigue in American football players."
+    },
+    {
+     "name": "Mechanism",
+     "detail": "The system tracks fatigue levels specific to the unique physical demands of different player positions."
+    },
+    {
+     "name": "Context",
+     "detail": "The tool addresses risks from high-impact contact, rapid acceleration, and frequent changes of direction."
+    }
+   ],
+   "source": "Medical Xpress",
+   "link": "https://medicalxpress.com/news/2026-12-ai-based-rpe-metric-visualizes.html",
+   "date": "17 Dec 2026",
+   "disclaimer": "General information only. Not medical advice."
+  }
+ },
+ {
+  "id": "n-2026-12-25-1",
+  "day": "2026-12-25",
+  "field": "TECH",
+  "headline": "OpenAI Uses GPT-6 Cyber to Automate Dynamic Weird Machine Programming",
+  "x_text": "OpenAI researchers have demonstrated dynamic weird machine programming, using GPT-6 Cyber to achieve reliable code execution against an NGINX HTTP/2 vulnerability where conventional exploits consistently failed.",
+  "li_text": "Security teams must re-evaluate how they assess vulnerability exploitability in the age of AI-driven automation. OpenAI has introduced a technique called dynamic weird machine programming, which allows a reasoning model to adapt its exploit payload in real-time based on the live state of a target system. This approach overcomes the traditional hurdles of heap corruption, where minor environmental differences often cause manual exploits to crash or fail.\n\n\u2022 AI models can now dynamically customize exploit techniques by reading disclosed heap memory.\n\u2022 The method successfully achieved code execution in every trial against an NGINX HTTP/2 vulnerability.\n\u2022 Defenders are encouraged to incorporate AI-assisted testing to better prioritize vulnerability fixes.\n\nThis shift suggests that vulnerabilities previously considered too complex to exploit may now be reliably weaponized, requiring a more rigorous approach to security assessments.\n\n#CyberSecurity #OpenAI #InfoSec",
+  "link": "https://openai.com/index/dynamic-weird-machine-programming",
+  "source": "OpenAI",
+  "image": "data/news/n-2026-12-25-1.png",
+  "status": "ready",
+  "bank": true,
+  "score": 1.1,
+  "page": {
+   "field": "TECH",
+   "accent": "#60A5FA",
+   "headline": "OpenAI Uses GPT-6 Cyber to Automate Dynamic Weird Machine Programming",
+   "stat": {
+    "value": "100%",
+    "label": "Success rate of GPT-6 Cyber in NGINX code execution trials"
+   },
+   "facts": [
+    "Dynamic weird machine programming allows AI to customize exploit payloads based on live target memory.",
+    "The technique enables models to adapt to heap layout changes that previously caused exploits to fail.",
+    "OpenAI researchers successfully tested this approach against a specific NGINX HTTP/2 vulnerability."
+   ],
+   "why": "This method makes previously difficult-to-exploit vulnerabilities reliably exploitable, forcing a rethink of security triage.",
+   "kind": "stack",
+   "maker": "OpenAI",
+   "parts": [
+    {
+     "name": "New Technique",
+     "detail": "Dynamic weird machine programming allows a model to customize its payload and exploit techniques for a specific live target."
+    },
+    {
+     "name": "Operational Logic",
+     "detail": "The model takes different actions based on disclosed heap memory contents to adapt to the target's runtime state."
+    },
+    {
+     "name": "Testing Target",
+     "detail": "The technique was tested against an NGINX HTTP/2 vulnerability that had proven difficult for conventional exploits."
+    },
+    {
+     "name": "Defensive Impact",
+     "detail": "The company recommends that defenders incorporate AI-assisted testing into vulnerability triage and revise CVSS scores accordingly."
+    }
+   ],
+   "source": "OpenAI",
+   "link": "https://openai.com/index/dynamic-weird-machine-programming",
+   "date": "15 Dec 2026",
+   "disclaimer": ""
+  }
+ },
+ {
+  "id": "n-2026-12-25-2",
+  "day": "2026-12-25",
+  "field": "TECH",
+  "headline": "Cosmos-Latent-Policy: Efficient Robot Control via Latent Space",
+  "x_text": "Researchers have introduced Cosmos-Latent-Policy, a framework that learns robotic action policies by using latent states from a video foundation model, eliminating the need for costly video generation during inference.",
+  "li_text": "Robotic control often relies on large video models that are computationally expensive and slow to run. A new approach, Cosmos-Latent-Policy, changes this by extracting motion priors directly from latent states.\n\n\u2022 The system uses a lightweight 1M parameter gateway to interface with a frozen video generator.\n\u2022 It achieves up to 5x faster action prediction and 63% fewer post-training FLOPs.\n\u2022 The model demonstrates high robustness, achieving 91.5% success on LIBERO-Plus and 81% on real-world tasks.\n\nThis method proves that video foundation models can effectively drive robotic action without the overhead of generating actual video frames.\n\n#Robotics #AI #MachineLearning",
+  "link": "https://huggingface.co/papers/2612.23913",
+  "source": "Hugging Face Papers",
+  "image": "data/news/n-2026-12-25-2.png",
+  "status": "ready",
+  "bank": true,
+  "score": 1.08,
+  "page": {
+   "field": "TECH",
+   "accent": "#60A5FA",
+   "headline": "Cosmos-Latent-Policy: Efficient Robot Control via Latent Space",
+   "stat": {
+    "value": "99.1%",
+    "label": "Success rate on the LIBERO benchmark"
+   },
+   "facts": [
+    "The model achieves robotic control by exploiting latent states instead of generating full videos.",
+    "A lightweight gateway with 1M parameters replaces the need for large-scale video generation.",
+    "The framework reduces model size from 16B to 9B parameters while maintaining competitive performance."
+   ],
+   "why": "It enables faster, more efficient robotic control by bypassing the heavy computational cost of iterative video synthesis.",
+   "kind": "stack",
+   "maker": "NVIDIA",
+   "parts": [
+    {
+     "name": "The Innovation",
+     "detail": "Cosmos-Latent-Policy learns action policies by utilizing latent states from a video world model instead of generating videos."
+    },
+    {
+     "name": "The Mechanism",
+     "detail": "A lightweight latent gateway with 1M parameters is trained to extract motion priors from a frozen video generator."
+    },
+    {
+     "name": "Efficiency Gains",
+     "detail": "The model reduces parameter count from 16B to 9B and achieves 5x faster action prediction compared to traditional world-action models."
+    },
+    {
+     "name": "Performance",
+     "detail": "The system was tested on benchmarks including LIBERO, LIBERO-Plus, SimplerEnv, and RoboTwin 2.0 with high success rates."
+    }
+   ],
+   "source": "Hugging Face Papers",
+   "link": "https://huggingface.co/papers/2612.23913",
+   "date": "15 Dec 2026",
+   "disclaimer": ""
+  }
+ },
+ {
+  "id": "n-2026-12-26-1",
+  "day": "2026-12-26",
+  "field": "FINANCE",
+  "headline": "Asia's Unprecedented Intergenerational Wealth Transfer",
+  "x_text": "Asia is preparing for a massive intergenerational wealth transfer. McKinsey estimates that $5.8 trillion will pass between generations by 2030, prompting banks to rethink how they support the next generation of family leaders.",
+  "li_text": "The landscape of Asian wealth is undergoing a fundamental transformation as a massive handover approaches. With $5.8 trillion expected to transition between generations by 2030, the financial industry is recalibrating its approach to serve the next generation of family leaders.\n\n\u2022 McKinsey analysis identifies a historic shift in wealth for UHNW and HNW families.\n\u2022 Financial institutions are prioritizing the needs of the next generation to ensure a smooth transition.\n\u2022 The focus is moving beyond simple asset management toward supporting new leadership styles.\n\nUnderstanding how these families manage this transition is essential for the future of global finance.\n\n#WealthManagement #AsiaFinance #IntergenerationalWealth",
+  "link": "https://www.scmp.com/native/business/banking-finance/topics/enabling-generational-transfer/article/3378125/passing-baton-how-one-bank-bridging-wealth-handover-next-generation",
+  "source": "SCMP",
+  "image": "data/news/n-2026-12-26-1.png",
+  "status": "ready",
+  "bank": true,
+  "score": 0.92,
+  "page": {
+   "field": "FINANCE",
+   "accent": "#34D399",
+   "headline": "Asia's Unprecedented Intergenerational Wealth Transfer",
+   "stat": {
+    "value": "$5.8T",
+    "label": "Estimated wealth transfer in Asia by 2030"
+   },
+   "facts": [
+    "McKinsey analysis highlights a massive shift in wealth across Asian UHNW and HNW families.",
+    "The global financial industry is shifting its focus toward the next generation of leaders.",
+    "Banks are actively developing strategies to bridge the handover process for wealthy families."
+   ],
+   "why": "This massive wealth transfer requires financial institutions to adapt their services for a new generation of decision-makers.",
+   "kind": "stack",
+   "maker": "McKinsey",
+   "parts": [
+    {
+     "name": "The Wealth Shift",
+     "detail": "McKinsey analysis estimates that $5.8 trillion will pass between generations in Asia by 2030."
+    },
+    {
+     "name": "Target Audience",
+     "detail": "The transition involves ultra-high-net-worth and high-net-worth families across the region."
+    },
+    {
+     "name": "Industry Focus",
+     "detail": "Financial institutions are shifting their attention to how the next generation of leaders conducts business."
+    }
+   ],
+   "source": "SCMP",
+   "link": "https://www.scmp.com/native/business/banking-finance/topics/enabling-generational-transfer/article/3378125/passing-baton-how-one-bank-bridging-wealth-handover-next-generation",
+   "date": "17 Dec 2026",
+   "disclaimer": "For information only. Not financial advice."
+  }
+ },
+ {
+  "id": "n-2026-12-26-2",
+  "day": "2026-12-26",
+  "field": "FINANCE",
+  "headline": "Bridgewater\u2019s Flagship China Fund Faces First Annual Loss",
+  "x_text": "Ray Dalio\u2019s Bridgewater Associates flagship China fund is on track for its first annual loss since inception. The All Weather Plus No 3 fund saw a 1.9 percent decline in November, bringing its annual loss to more than 3 percent.",
+  "li_text": "The landscape for foreign money managers in China is proving increasingly difficult as market volatility impacts major portfolios. Bridgewater Associates, founded by Ray Dalio, is currently navigating a challenging period for its flagship China fund.\n\n\u2022 The All Weather Plus No 3 fund recorded a 1.9 per cent decline in November.\n\u2022 This follows three consecutive months of falling net asset values for the fund.\n\u2022 The fund is now facing its first annual loss since it was launched.\n\nThis performance underscores the complex environment for international firms attempting to capture demand from Chinese investors amid a broader stock market rout.\n\n#Finance #Bridgewater #ChinaMarkets",
+  "link": "https://www.scmp.com/business/china-business/article/3378398/bridgewaters-flagship-china-fund-may-post-first-annual-loss-amid-stock-rout",
+  "source": "SCMP",
+  "image": "data/news/n-2026-12-26-2.png",
+  "status": "ready",
+  "bank": true,
+  "score": 0.92,
+  "page": {
+   "field": "FINANCE",
+   "accent": "#34D399",
+   "headline": "Bridgewater\u2019s Flagship China Fund Faces First Annual Loss",
+   "stat": {
+    "value": "-3%",
+    "label": "Annual loss for All Weather Plus No 3 fund"
+   },
+   "facts": [
+    "The fund reported a decline in net asset values for three consecutive months.",
+    "The fund's value fell 1.9 per cent in November before fee deductions.",
+    "This marks the first potential annual loss for the fund since its inception."
+   ],
+   "why": "The performance highlights the ongoing challenges foreign money managers face when tapping demand from Chinese investors.",
+   "kind": "stack",
+   "maker": "Bridgewater Associates",
+   "parts": [
+    {
+     "name": "The Fund",
+     "detail": "The All Weather Plus No 3 is the flagship China fund managed by Ray Dalio\u2019s Bridgewater Associates."
+    },
+    {
+     "name": "Performance",
+     "detail": "The fund reported a 1.9 per cent decline in November, contributing to an annual loss of more than 3 per cent."
+    },
+    {
+     "name": "Market Context",
+     "detail": "The decline follows three consecutive months of falling net asset values amid a broader stock rout."
+    },
+    {
+     "name": "Historical Trend",
+     "detail": "The current figures indicate the fund may post its first annual loss since its inception."
+    }
+   ],
+   "source": "SCMP",
+   "link": "https://www.scmp.com/business/china-business/article/3378398/bridgewaters-flagship-china-fund-may-post-first-annual-loss-amid-stock-rout",
+   "date": "17 Dec 2026",
+   "disclaimer": "For information only. Not financial advice."
+  }
+ },
+ {
+  "id": "n-2026-12-27-1",
+  "day": "2026-12-27",
+  "field": "SCIENCE",
+  "headline": "Gene Therapy Shows Promise for SHANK3-Related Autism in Animal Models",
+  "x_text": "A new study published in Nature reports that a single-dose gene therapy improved brain function and behavior in mice and marmosets with SHANK3 mutations, a genetic form of autism that currently lacks effective treatment options.",
+  "li_text": "New research published in Nature offers a potential path forward for treating SHANK3-related autism, a condition characterized by severe intellectual disability and limited therapeutic options. Scientists have demonstrated that a single-dose gene therapy can improve brain function and behavioral outcomes in animal models.\n\n\u2022 The study focused on the SHANK3 gene, which is associated with severe forms of autism.\n\u2022 Researchers utilized both mouse and marmoset models to evaluate the efficacy of the intervention.\n\u2022 Results showed that a single dose was sufficient to improve neurological and behavioral phenotypes.\n\nThis work provides essential data to support the future clinical development of gene therapies for this neurodevelopmental disorder.\n\n#ScienceNews #Genetics #AutismResearch",
+  "link": "https://www.nature.com/articles/d41586-026-03955-7",
+  "source": "Nature",
+  "image": "data/news/n-2026-12-27-1.png",
+  "status": "ready",
+  "bank": true,
+  "score": 1.15,
+  "page": {
+   "field": "SCIENCE",
+   "accent": "#FBBF24",
+   "headline": "Gene Therapy Shows Promise for SHANK3-Related Autism in Animal Models",
+   "stat": {
+    "value": "1 dose",
+    "label": "dosage used in successful animal trials"
+   },
+   "facts": [
+    "Loss of the SHANK3 gene is linked to severe autism and intellectual disability in humans.",
+    "Researchers tested a single-dose gene therapy in both mice and marmoset models.",
+    "The treatment resulted in improved brain function and behavior in the animal subjects."
+   ],
+   "why": "This research provides a foundation for clinical development, addressing a condition that currently has no effective treatment.",
+   "kind": "injection",
+   "maker": "Nature",
+   "parts": [
+    {
+     "name": "The Target",
+     "detail": "The study focuses on the SHANK3 gene, the loss of which causes severe autism and intellectual disability."
+    },
+    {
+     "name": "The Intervention",
+     "detail": "Researchers administered a single dose of gene therapy to address the genetic mutation."
+    },
+    {
+     "name": "The Models",
+     "detail": "The therapy was tested on mice and marmosets to observe changes in brain function and behavior."
+    },
+    {
+     "name": "The Outcome",
+     "detail": "The study found that the gene therapy improved phenotypes, supporting further clinical development."
+    }
+   ],
+   "source": "Nature",
+   "link": "https://www.nature.com/articles/d41586-026-03955-7",
+   "date": "16 Dec 2026",
+   "disclaimer": ""
+  }
+ },
+ {
+  "id": "n-2026-12-27-2",
+  "day": "2026-12-27",
+  "field": "MEDICAL",
+  "headline": "How Your Heartbeat Influences Your Voice Amplitude",
+  "x_text": "A study from Tilburg and Radboud University shows that our heartbeats subtly influence our voice amplitude. Researchers recorded participants producing steady sounds to detect these small fluctuations linked to cardiac activity.",
+  "li_text": "New research highlights a fascinating connection between our cardiovascular system and our vocal production. Scientists from Tilburg University and Radboud University have confirmed that our heartbeats leave a subtle mark on the amplitude of our voices.\n\n\u2022 Researchers recorded participants producing a steady 'aaah' sound to isolate vocal fluctuations.\n\u2022 Data analysis confirmed that each heartbeat creates a detectable change in voice amplitude.\n\u2022 While this phenomenon was first noted in the 1980s, it has remained largely under-researched until now.\n\nThis study is significant because it reveals the involuntary, rhythmic ways our internal physiology shapes our external communication.\n\n#MedicalResearch #Physiology #VoiceScience",
+  "link": "https://medicalxpress.com/news/2026-12-heartbeat-echoes-voice.html",
+  "source": "Medical Xpress",
+  "image": "data/news/n-2026-12-27-2.png",
+  "status": "skipped",
+  "bank": true,
+  "score": 1.0,
+  "page": {
+   "field": "MEDICAL",
+   "accent": "#F472B6",
+   "headline": "How Your Heartbeat Influences Your Voice Amplitude",
+   "stat": {
+    "value": "1980s",
+    "label": "decade the coupling was first discovered"
+   },
+   "facts": [
+    "Researchers from Tilburg and Radboud University studied the link between heart activity and vocal output.",
+    "Participants produced a steady 'aaah' sound while their heart activity and voice were recorded.",
+    "The analysis revealed that each heartbeat causes small but detectable fluctuations in voice amplitude."
+   ],
+   "why": "Understanding this physiological coupling provides insight into the subtle, involuntary ways our internal systems interact.",
+   "kind": "stack",
+   "maker": "Tilburg & Radboud University",
+   "parts": [
+    {
+     "name": "The Discovery",
+     "detail": "Researchers found that the amplitude of a human voice is subtly influenced by the beating of the heart."
+    },
+    {
+     "name": "The Methodology",
+     "detail": "Participants were asked to produce a steady vocal sound while their voices and heart activity were recorded."
+    },
+    {
+     "name": "The Mechanism",
+     "detail": "The analysis showed that each individual heartbeat causes small but detectable fluctuations in voice amplitude."
+    }
+   ],
+   "source": "Medical Xpress",
+   "link": "https://medicalxpress.com/news/2026-12-heartbeat-echoes-voice.html",
+   "date": "17 Dec 2026",
+   "disclaimer": "General information only. Not medical advice."
+  }
+ },
+ {
+  "id": "n-2026-12-28-1",
+  "day": "2026-12-28",
+  "field": "MEDICAL",
+  "headline": "Mouse Brain Study Identifies Neural Circuit Linked to Menopausal Hot Flashes",
+  "x_text": "Researchers have identified a specific neural circuit in the mouse brain that may be responsible for menopausal hot flashes. This finding helps clarify the biological pathways behind a common experience for millions of women.",
+  "li_text": "A new study in mice has uncovered a potential neural circuit responsible for menopausal hot flashes, offering a clearer look at the biology behind this common transition. While hot flashes affect millions, the specific neural pathways involved have remained poorly understood until now.\n\n\u2022 Researchers identified a specific circuit in the mouse brain linked to flushing and sweating.\n\u2022 The study aims to fill gaps in our understanding of how the brain regulates body temperature during menopause.\n\u2022 This discovery provides a foundation for further research into the neural mechanisms of the condition.\n\nUnderstanding these pathways is a critical step toward explaining the biological mechanisms behind menopausal hot flashes.\n\n#Neuroscience #MenopauseResearch #WomensHealth",
+  "link": "https://medicalxpress.com/news/2026-12-mouse-brain-reveals-potential-neural.html",
+  "source": "Medical Xpress",
+  "image": "data/news/n-2026-12-28-1.png",
+  "status": "ready",
+  "bank": true,
+  "score": 0.98,
+  "page": {
+   "field": "MEDICAL",
+   "accent": "#F472B6",
+   "headline": "Mouse Brain Study Identifies Neural Circuit Linked to Menopausal Hot Flashes",
+   "stat": {
+    "value": "50%",
+    "label": "Global population that could experience hot flashes"
+   },
+   "facts": [
+    "Researchers identified a specific neural circuit in mice that may drive menopausal hot flashes.",
+    "Millions of women experience flushing and sweating during the transition to menopause.",
+    "The study addresses missing information regarding the neural pathways involved in this phenomenon."
+   ],
+   "why": "Understanding these neural pathways is a critical step toward explaining the biological mechanisms behind menopausal hot flashes.",
+   "kind": "stack",
+   "maker": "Medical Xpress",
+   "parts": [
+    {
+     "name": "The Discovery",
+     "detail": "Researchers identified a potential neural circuit in the mouse brain that is linked to menopausal hot flashes."
+    },
+    {
+     "name": "The Mechanism",
+     "detail": "The study explores how specific neural pathways in the brain may trigger the flushing and sweating associated with menopause."
+    },
+    {
+     "name": "The Subjects",
+     "detail": "The findings regarding the neural circuit were observed in a study conducted on mice."
+    }
+   ],
+   "source": "Medical Xpress",
+   "link": "https://medicalxpress.com/news/2026-12-mouse-brain-reveals-potential-neural.html",
+   "date": "17 Dec 2026",
+   "disclaimer": "General information only. Not medical advice."
+  }
+ },
+ {
+  "id": "n-2026-12-28-2",
+  "day": "2026-12-28",
+  "field": "FINANCE",
+  "headline": "Bank of England Holds Interest Rates at 4% Amid Divided Vote",
+  "x_text": "The Bank of England has held interest rates at 4% following a 5-4 vote. While policymakers kept rates steady for now, they warned that a further increase could be possible as early as February depending on energy price trends.",
+  "li_text": "The Bank of England\u2019s latest decision to hold interest rates at 4% highlights the delicate balancing act facing policymakers as they navigate persistent inflation and energy price shocks. While the decision was a surprise to many analysts, the narrow 5-4 vote reveals significant internal division regarding the path forward for the UK economy.\n\n\u2022 Policymakers signaled that a rate hike as soon as February remains a possibility.\n\u2022 Inflation remains at 3.6%, with the Bank targeting a return to 2% over the long term.\n\u2022 Mortgage holders face continued pressure, with average two-year fixed rates currently at 5.95%.\n\nUnderstanding these shifts is essential for businesses and households as they plan for potential changes in borrowing costs and the broader cost of living.\n\n#Finance #Economy #BankOfEngland",
+  "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "image": "data/news/n-2026-12-28-2.png",
+  "status": "ready",
+  "bank": true,
+  "score": 0.99,
+  "page": {
+   "field": "FINANCE",
+   "accent": "#34D399",
+   "headline": "Bank of England Holds Interest Rates at 4% Amid Divided Vote",
+   "stat": {
+    "value": "5-4",
+    "label": "MPC vote split on keeping rates at 4%"
+   },
+   "facts": [
+    "Inflation was 3.6% in the year to November, unchanged from the previous month.",
+    "The Bank of England expects inflation to peak at 4% next year, lower than the 4.9% previously forecast.",
+    "Average two-year fixed mortgage rates currently sit at 5.95%."
+   ],
+   "why": "Interest rates influence borrowing costs for mortgages and credit cards, impacting consumer spending and broader economic growth.",
+   "kind": "stack",
+   "maker": "Bank of England",
+   "parts": [
+    {
+     "name": "The Decision",
+     "detail": "The Monetary Policy Committee voted 5-4 to maintain interest rates at 4% despite expectations of a rise to 4.25%."
+    },
+    {
+     "name": "Inflation Outlook",
+     "detail": "Inflation held steady at 3.6% in November, with the Bank now forecasting a peak of 4% for the coming year."
+    },
+    {
+     "name": "Economic Impact",
+     "detail": "Higher rates are used to curb inflation by increasing borrowing costs, though this can also slow business investment and hiring."
+    },
+    {
+     "name": "Mortgage Market",
+     "detail": "Homebuyers are currently navigating average two-year fixed rates of 5.95% and five-year deals at 5.94%."
+    }
+   ],
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "date": "17 Dec 2026",
+   "disclaimer": "For information only. Not financial advice."
+  }
+ },
+ {
+  "id": "n-2026-12-29-1",
+  "day": "2026-12-29",
+  "field": "FINANCE",
+  "headline": "EU Fines TikTok \u20ac1.9 Billion Over Addictive Design Features",
+  "x_text": "The European Commission has fined TikTok \u20ac1.91 billion for failing to mitigate risks related to addictive design. The platform is now required to disable features like infinite scroll and implement usage safeguards for all users.",
+  "li_text": "A landmark regulatory decision is forcing a major shift in how social media platforms approach product design. The European Commission has fined TikTok \u20ac1.91 billion, citing that its features function like a slot machine that encourages compulsive use. This move marks a significant pivot in digital policy, moving the burden of safety away from individual willpower and onto the platforms themselves.\n\n\u2022 The EU mandate requires the removal of infinite scroll and autoplay features.\n\u2022 TikTok must implement night-time curfews and mandatory screen-time breaks.\n\u2022 The company has until May 2027 to submit a comprehensive design action plan.\n\nThis ruling establishes a new precedent for holding tech companies accountable for the psychological impact of their interface design choices.\n\n#TechRegulation #DigitalPolicy #TikTok",
+  "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "image": "data/news/n-2026-12-29-1.png",
+  "status": "ready",
+  "bank": true,
+  "score": 0.98,
+  "page": {
+   "field": "FINANCE",
+   "accent": "#34D399",
+   "headline": "EU Fines TikTok \u20ac1.9 Billion Over Addictive Design Features",
+   "stat": {
+    "value": "\u20ac1.91bn",
+    "label": "Fine imposed by the European Commission"
+   },
+   "facts": [
+    "The EU regulator ordered TikTok to remove addictive features like infinite scroll and autoplay.",
+    "TikTok serves 189 million users in the EU and must submit an action plan by May 2027.",
+    "The Commission stated TikTok's existing screen-time limits do not effectively manage user time."
+   ],
+   "why": "This ruling shifts responsibility for digital wellbeing from users and parents to the platform's product design team.",
+   "kind": "stack",
+   "maker": "TikTok",
+   "parts": [
+    {
+     "name": "The Regulatory Action",
+     "detail": "The European Commission fined TikTok \u20ac1.91 billion for failing to address risks related to addictive platform design."
+    },
+    {
+     "name": "Design Requirements",
+     "detail": "TikTok is ordered to disable infinite scroll and autoplay, and implement night-time curfews and screen-time breaks."
+    },
+    {
+     "name": "Platform Response",
+     "detail": "TikTok stated it strongly disagrees with the decision and intends to appeal the ruling."
+    },
+    {
+     "name": "Scope of Impact",
+     "detail": "The ruling affects 189 million EU users, though design changes could potentially roll out globally."
+    }
+   ],
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+   "date": "17 Dec 2026",
+   "disclaimer": "For information only. Not financial advice."
+  }
+ },
+ {
+  "id": "n-2026-12-29-2",
+  "day": "2026-12-29",
+  "field": "TECH",
+  "headline": "CVE-2026-128988: PHP Shell Escaping Bypass Vulnerability",
+  "x_text": "A new PHP vulnerability, CVE-2026-128988, allows command injection by bypassing shell escaping. It exploits how PHP and shells handle multibyte character sets differently, potentially leading to unauthorized command execution.",
+  "li_text": "A critical security flaw in PHP's shell escaping mechanisms has been identified, posing a significant risk for command injection attacks.\n\n\u2022 The issue stems from how PHP and system shells interpret multibyte characters differently.\n\u2022 Attackers can use specific legacy charsets to bypass escaping and execute arbitrary commands.\n\u2022 The fix involves changing how PHP handles multibyte characters to ensure compatibility with shell syntax.\n\nThis vulnerability is significant because it allows attackers to execute commands as the web server user without requiring user interaction, potentially compromising the entire system.\n\n#PHP #CyberSecurity #InfoSec",
+  "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+  "source": "Hacker News",
+  "image": "data/news/n-2026-12-29-2.png",
+  "status": "skipped",
+  "bank": true,
+  "score": 1.11,
+  "page": {
+   "field": "TECH",
+   "accent": "#60A5FA",
+   "headline": "CVE-2026-128988: PHP Shell Escaping Bypass Vulnerability",
+   "stat": {
+    "value": "2008",
+    "label": "year the original multibyte handling was introduced"
+   },
+   "facts": [
+    "PHP's shell escaping functions can be bypassed using legacy multibyte character sets.",
+    "Attackers can inject arbitrary shell commands by exploiting how PHP and shells interpret bytes.",
+    "The vulnerability affects both POSIX systems and Windows environments using specific code pages."
+   ],
+   "why": "This flaw allows attackers to execute arbitrary commands as the web server user, potentially leading to full system compromise.",
+   "kind": "stack",
+   "maker": "PHP Project",
+   "parts": [
+    {
+     "name": "The Vulnerability",
+     "detail": "PHP's escaping functions incorrectly handle multibyte characters, allowing shell metacharacters to pass through unescaped."
+    },
+    {
+     "name": "Mechanism",
+     "detail": "A multibyte character's trail byte can be misinterpreted by the shell as a standalone command operator."
+    },
+    {
+     "name": "The Fix",
+     "detail": "PHP now inserts separators between high-bit bytes and potential shell metacharacters to prevent misinterpretation."
+    },
+    {
+     "name": "Impact",
+     "detail": "Successful exploitation allows an attacker to run arbitrary shell commands as the PHP or web-server user."
+    }
+   ],
+   "source": "Hacker News",
+   "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+   "date": "17 Dec 2026",
+   "disclaimer": ""
+  }
+ },
+ {
+  "id": "n-2026-12-30-1",
+  "day": "2026-12-30",
+  "field": "TECH",
+  "headline": "Bots have taken over the internet. The data confirms it",
+  "x_text": "Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there.",
+  "li_text": "Bots have taken over the internet. The data confirms it\n\n\u2022 The internet has never been busier, but at the same time it feels awfully lonely out there.\n\u2022 That might be because bots now outnumber humans for the first time.",
+  "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+  "source": "MIT Technology Review",
+  "image": "data/news/n-2026-12-30-1.png",
+  "status": "skipped",
+  "bank": true,
+  "score": 1.01,
+  "page": {
+   "field": "TECH",
+   "accent": "#60A5FA",
+   "headline": "Bots have taken over the internet. The data confirms it",
+   "stat": null,
+   "facts": [
+    "The internet has never been busier, but at the same time it feels awfully lonely out there.",
+    "That might be because bots now outnumber humans for the first time."
+   ],
+   "why": "",
+   "kind": "stack",
+   "maker": "",
+   "parts": [],
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "date": "16 Dec 2026",
+   "disclaimer": ""
+  }
+ },
+ {
+  "id": "n-2026-12-30-2",
+  "day": "2026-12-30",
+  "field": "SCIENCE",
+  "headline": "New Mathematical Model Explains Common Human DNA Mutational Signature",
+  "x_text": "A new mathematical model reveals that the common human mutational signature SBS5 is caused by collateral mutagenesis. The study shows how various types of DNA damage funnel into this specific signature during the repair process.",
+  "li_text": "A breakthrough in genomic research has uncovered the origin of one of the most common mutational signatures in human cells, known as SBS5. By developing a new mathematical model, researchers have successfully linked this signature to the process of collateral mutagenesis.\n\n\u2022 The study demonstrates that SBS5 is not caused by a single source, but by multiple types of DNA damage.\n\u2022 Collateral mutagenesis describes the phenomenon where new mutations form in the immediate vicinity of existing DNA damage sites.\n\u2022 The model's predictions were rigorously tested and validated using extensive genomic data.\n\nThis discovery provides a clearer picture of how human cells resolve DNA damage and how these repair processes shape our genomic landscape over time.\n\n#Genomics #DNA #Science",
+  "link": "https://www.nature.com/articles/d41586-026-03936-w",
+  "source": "Nature",
+  "image": "data/news/n-2026-12-30-2.png",
+  "status": "ready",
+  "bank": true,
+  "score": 1.15,
+  "page": {
+   "field": "SCIENCE",
+   "accent": "#FBBF24",
+   "headline": "New Mathematical Model Explains Common Human DNA Mutational Signature",
+   "stat": null,
+   "facts": [
+    "Researchers identified that the common mutational signature SBS5 arises from collateral mutagenesis.",
+    "Collateral mutagenesis occurs when mutations form near a site of existing DNA damage.",
+    "The study shows that SBS5 is triggered by multiple different sources of DNA damage in human cells."
+   ],
+   "why": "Understanding how DNA damage is resolved helps explain the origins of common mutational patterns found in human cells.",
+   "kind": "stack",
+   "maker": "Spisak, Sella, and Przeworski",
+   "parts": [
+    {
+     "name": "The Discovery",
+     "detail": "Researchers developed a mathematical model to explain the formation of the common human mutational signature SBS5."
+    },
+    {
+     "name": "The Mechanism",
+     "detail": "SBS5 results from collateral mutagenesis, where mutations form near existing sites of DNA damage."
+    },
+    {
+     "name": "The Source",
+     "detail": "The signature is triggered by multiple distinct sources of DNA damage within human cells."
+    },
+    {
+     "name": "Validation",
+     "detail": "The team tested the predictions of their mathematical model using genomic data."
+    }
+   ],
+   "source": "Nature",
+   "link": "https://www.nature.com/articles/d41586-026-03936-w",
+   "date": "16 Dec 2026",
+   "disclaimer": ""
+  }
+ },
+ {
+  "id": "n-2026-12-31-1",
+  "day": "2026-12-31",
+  "field": "MEDICAL",
+  "headline": "Green Tea Compound May Counter Inflammation-Linked Alzheimer's",
+  "x_text": "University of Queensland researchers have identified a link between body inflammation and Alzheimer's. Inflammation increases a protein fragment called SAA27, which accelerates the buildup of amyloid-beta plaques in the brain.",
+  "li_text": "New research from the University of Queensland is shedding light on the biological connection between systemic inflammation and Alzheimer's disease. The study identifies a specific mechanism that may explain how inflammation outside the brain contributes to the development of key Alzheimer's features.\n\n\u2022 Researchers found that inflammation triggers the production of a protein fragment known as SAA27.\n\u2022 This protein fragment accelerates the accumulation of amyloid-beta, a hallmark of Alzheimer's pathology.\n\u2022 A green tea compound is being investigated for its potential to help mitigate these inflammatory effects.\n\nUnderstanding this pathway is a critical step in mapping the progression of neurodegenerative conditions.\n\n#Alzheimers #Neuroscience #MedicalResearch",
+  "link": "https://medicalxpress.com/news/2026-12-inflammation-fuel-alzheimer-green-tea.html",
+  "source": "Medical Xpress",
+  "image": "data/news/n-2026-12-31-1.png",
+  "status": "ready",
+  "bank": true,
+  "score": 0.98,
+  "page": {
+   "field": "MEDICAL",
+   "accent": "#F472B6",
+   "headline": "Green Tea Compound May Counter Inflammation-Linked Alzheimer's",
+   "stat": null,
+   "facts": [
+    "University of Queensland researchers linked body inflammation to Alzheimer's onset.",
+    "Inflammation increases production of the protein fragment SAA27.",
+    "SAA27 accelerates the buildup of amyloid-beta plaques in the brain."
+   ],
+   "why": "Understanding how systemic inflammation drives brain plaque buildup could reveal new pathways for managing Alzheimer's disease.",
+   "kind": "stack",
+   "maker": "University of Queensland",
+   "parts": [
+    {
+     "name": "The Discovery",
+     "detail": "Researchers identified a link between systemic body inflammation and the onset of Alzheimer's disease."
+    },
+    {
+     "name": "Mechanism",
+     "detail": "Inflammation increases the production of a protein fragment called SAA27."
+    },
+    {
+     "name": "Brain Impact",
+     "detail": "The SAA27 fragment accelerates the buildup of amyloid-beta in the brain, a primary feature of Alzheimer's."
+    },
+    {
+     "name": "Potential Aid",
+     "detail": "A compound found in green tea may help address the inflammation identified in the study."
+    }
+   ],
+   "source": "Medical Xpress",
+   "link": "https://medicalxpress.com/news/2026-12-inflammation-fuel-alzheimer-green-tea.html",
+   "date": "17 Dec 2026",
+   "disclaimer": "General information only. Not medical advice."
+  }
+ },
+ {
+  "id": "n-2026-12-31-2",
+  "day": "2026-12-31",
+  "field": "FINANCE",
+  "headline": "Chicago Fed's Goolsbee Warns AI Buildout Risks Persistent Inflation",
+  "x_text": "Chicago Fed President Austan Goolsbee warns that AI data center buildouts are creating persistent, demand-driven inflation. He notes that price pressures are spreading beyond AI-adjacent sectors, making it harder for the Fed to manage.",
+  "li_text": "The narrative around AI's economic impact is shifting from innovation to inflation concerns.\n\n\u2022 Chicago Fed President Austan Goolsbee warns that AI data center buildouts are fueling overheating in the economy.\n\u2022 While energy and tariff-related price hikes are waning, demand-driven inflation from AI is proving more persistent.\n\u2022 Goolsbee is now tracking consumer electronics prices to gauge how far AI-related cost pressures have spread.\n\nThis transition to demand-driven inflation poses a significant challenge for the Federal Reserve as it works to return to its 2% target.\n\n#FederalReserve #Inflation #ArtificialIntelligence",
+  "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+  "source": "CNBC",
+  "image": "data/news/n-2026-12-31-2.png",
+  "status": "ready",
+  "bank": true,
+  "score": 0.89,
+  "page": {
+   "field": "FINANCE",
+   "accent": "#34D399",
+   "headline": "Chicago Fed's Goolsbee Warns AI Buildout Risks Persistent Inflation",
+   "stat": {
+    "value": "3.4%",
+    "label": "Expected core PCE inflation reading"
+   },
+   "facts": [
+    "Chicago Fed President Austan Goolsbee says AI data center demand is driving overheating inflation.",
+    "Unlike energy or tariff-related price hikes, demand-driven inflation is historically more persistent.",
+    "Goolsbee is monitoring consumer electronics prices as a key indicator of AI-related cost pressures."
+   ],
+   "why": "AI-driven demand is shifting inflation from specific sectors to the broader economy, complicating the Fed's 2% target goal.",
+   "kind": "stack",
+   "maker": "Chicago Federal Reserve",
+   "parts": [
+    {
+     "name": "The New Threat",
+     "detail": "Chicago Fed President Austan Goolsbee identified AI data center buildouts as a new source of persistent, demand-driven inflation."
+    },
+    {
+     "name": "Economic Shift",
+     "detail": "Goolsbee noted that inflationary pressure has jumped out of AI-focused sectors into the broader economy over the last six months."
+    },
+    {
+     "name": "Fed Mandate",
+     "detail": "The policymaker emphasized that the current economic challenge is centered on the inflation side of the Fed's mandate."
+    },
+    {
+     "name": "Monitoring Data",
+     "detail": "Officials are watching the core personal consumption expenditures price index, which could tick up to 3.4%."
+    }
+   ],
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "date": "17 Dec 2026",
+   "disclaimer": "For information only. Not financial advice."
+  }
+ }
 ]
