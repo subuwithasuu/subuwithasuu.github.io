@@ -5151,5 +5151,27 @@
     "category": "Snack",
     "protein_g": 11,
     "total_minutes": 10
+  },
+  {
+    "pin_id": "2026-12-17-00",
+    "via": "rss",
+    "slot": "2026-12-17#00",
+    "slug": "jennifer-aniston-style-protein-egg-white-oatmeal-fluffy-creamy",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Breakfast",
+    "title": "High Protein Egg White Oatmeal: 20g Protein Morning Bowl",
+    "description": "Try this Jennifer Aniston-style high protein egg white oatmeal delivering 20g protein in just 15 minutes. This creamy breakfast uses real ingredients to keep your morning fueled. Save it for your next fast breakfast idea.",
+    "alt_text": "A warm bowl of fluffy oatmeal topped with fresh blueberries and chia seeds.",
+    "link": "https://easyproteinkitchen.online/recipes/jennifer-aniston-style-protein-egg-white-oatmeal-fluffy-creamy/?pin=2026-12-17-00",
+    "image": "pins/2026-12-17-00.jpg",
+    "posted_at": "2026-12-17T12:58:27.068576+00:00",
+    "hook_type": "number",
+    "overlay": "20g Protein Egg White Oatmeal",
+    "layout": "band",
+    "palette": 3,
+    "category": "Breakfast",
+    "protein_g": 20,
+    "total_minutes": 15
   }
 ]
