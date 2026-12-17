@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import html
 import re
+import time
 import sys
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
@@ -360,9 +361,10 @@ def run(per_day: int | None = None, gem=None, bank_days: int = 0) -> list[dict]:
     total = per_day * bank_days if bank_days else per_day
     cands = gather(120 if bank_days else MAX_AGE_H)
     made, tried = [], set()
+    t_end = time.time() + 40 * 60                # stop in time to save what is done
     first = now_utc().date() + timedelta(days=1)
     IMG_DIR.mkdir(parents=True, exist_ok=True)
-    while len(made) < total and len(tried) < total * 2 + 12:
+    while len(made) < total and time.time() < t_end and len(tried) < total * 2 + 12:
         pool = [c for c in cands if c["link"] not in tried]
         recent = {m["field"] for m in made[-3:]} if bank_days else {m["field"] for m in made}
         pool = [c for c in pool if c["field"] not in recent] or pool          # rotate fields
@@ -371,7 +373,7 @@ def run(per_day: int | None = None, gem=None, bank_days: int = 0) -> list[dict]:
             break
         for item in chosen:
             tried.add(item["link"])
-            if len(made) >= total:
+            if len(made) >= total or time.time() > t_end:
                 break
             story = write(gem, item, page_text(item))
             if not story:
