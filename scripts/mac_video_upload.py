@@ -267,8 +267,8 @@ def kick_workflows() -> None:
             runs = __import__("json").loads(out.stdout or "[]")
             last = datetime.fromisoformat(runs[0]["createdAt"].replace("Z", "+00:00")) if runs else None
             if last is None or datetime.now(timezone.utc) - last > max_age:
-                subprocess.run(["gh", "workflow", "run", wf, "--repo", repo], capture_output=True, timeout=60)
-                log(f"backup timer: started {wf}")
+                r = subprocess.run(["gh", "workflow", "run", wf, "--repo", repo], capture_output=True, text=True, timeout=60)
+                log(f"backup timer: started {wf}" if r.returncode == 0 else f"backup timer {wf} failed: {r.stderr.strip()[:200]}")
         except Exception as e:                         # never let this block the video upload
             log(f"backup timer {wf}: {e}")
 
@@ -338,6 +338,9 @@ def main() -> int:
         return 0 if login_flow() else 1
 
     if not a.dry_run:
+        if not wait_for_network():                     # just woke: Wi-Fi is often not up yet
+            log("no network")
+            return 1
         kick_workflows()
     cfg = load_config()
     vb = cfg["video_batch"]
