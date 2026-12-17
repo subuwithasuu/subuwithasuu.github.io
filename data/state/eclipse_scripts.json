@@ -1,0 +1,66 @@
+{
+  "cinnamon-apple-blended-cottage-cheese-bowl": {
+    "hook": "24g Protein Cinnamon Apple Snack Bowl",
+    "hook_type": "number",
+    "payoff": "Ready in just 5 minutes.",
+    "cta": "Save it for later.",
+    "source": "gemini",
+    "day": "2026-12-17"
+  },
+  "slow-cooker-cottage-cheese-beef-chili": {
+    "hook": "Cheap High Protein Beef Chili Prep",
+    "hook_type": "budget",
+    "payoff": "Provides 34 grams of protein.",
+    "cta": "Save it for meal prep.",
+    "source": "gemini",
+    "day": "2026-12-17"
+  },
+  "slow-cooker-high-protein-chicken-and-creamy-mashed-potatoes": {
+    "hook": "35g Protein Slow Cooker Chicken Potatoes",
+    "hook_type": "number",
+    "payoff": "Delivers 35 grams of protein.",
+    "cta": "Save it for dinner.",
+    "source": "gemini",
+    "day": "2026-12-17"
+  },
+  "vanilla-whey-cream-of-rice-berry-bowl": {
+    "hook": "10-Minute High Protein Cream of Rice",
+    "hook_type": "speed",
+    "payoff": "Ready in just 10 minutes.",
+    "cta": "Save it for breakfast.",
+    "source": "gemini",
+    "day": "2026-12-17"
+  },
+  "high-protein-spinach-and-feta-cottage-cheese-frittata": {
+    "hook": "21g Protein Spinach Feta Frittata",
+    "hook_type": "number",
+    "payoff": "Ready in just 25 minutes.",
+    "cta": "Save this easy recipe.",
+    "source": "gemini",
+    "day": "2026-12-17"
+  },
+  "high-protein-huevos-rancheros-breakfast-skillet": {
+    "hook": "Cheap High Protein Breakfast Skillet",
+    "hook_type": "budget",
+    "payoff": "Packs 38 grams of protein.",
+    "cta": "Save it for tomorrow.",
+    "source": "gemini",
+    "day": "2026-12-17"
+  },
+  "air-fryer-parmesan-crusted-chicken-breasts": {
+    "hook": "42g Protein Air Fryer Parmesan Chicken",
+    "hook_type": "number",
+    "payoff": "Provides 42 grams of protein.",
+    "cta": "Save this dinner idea.",
+    "source": "gemini",
+    "day": "2026-12-17"
+  },
+  "10-minute-cottage-cheese-scrambled-eggs": {
+    "hook": "10-Minute High Protein Scrambled Eggs",
+    "hook_type": "speed",
+    "payoff": "Ready in just 10 minutes.",
+    "cta": "Save it for breakfast.",
+    "source": "gemini",
+    "day": "2026-12-17"
+  }
+}
