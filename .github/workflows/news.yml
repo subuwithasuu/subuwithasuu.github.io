@@ -7,6 +7,10 @@ on:
     - cron: "30 3 * * *"
     - cron: "30 9 * * *"
   workflow_dispatch:
+    inputs:
+      bank_days:
+        description: "Days of posts to bank ahead (0 = just today)"
+        default: "0"
 
 concurrency:
   group: repo-write
@@ -19,7 +23,7 @@ permissions:
 jobs:
   news:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -31,7 +35,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-        run: python src/news.py
+        run: python src/news.py --bank ${{ inputs.bank_days || 0 }}
       - name: Save
         if: always()
         run: |

@@ -50,6 +50,13 @@ SOURCES = [
     ("Nature", "https://www.nature.com/nature.rss", "SCIENCE", 1.5),
     ("Hacker News", "hn", "TECH", 1.0),
     ("Hugging Face Papers", "hf", "TECH", 1.4),
+    ("OpenAI", "https://openai.com/news/rss.xml", "TECH", 1.5),
+    ("Google DeepMind", "https://deepmind.google/blog/rss.xml", "TECH", 1.5),
+    ("Hugging Face Blog", "https://huggingface.co/blog/feed.xml", "TECH", 1.3),
+    ("Yahoo Finance", "https://finance.yahoo.com/news/rssindex", "FINANCE", 0.9),
+    ("MarketWatch", "http://feeds.marketwatch.com/marketwatch/topstories/", "FINANCE", 0.9),
+    ("Fierce Biotech", "https://www.fiercebiotech.com/rss/xml", "MEDICAL", 1.3),
+    ("Medical Xpress", "https://medicalxpress.com/rss-feed/", "MEDICAL", 1.0),
     ("STAT", "https://www.statnews.com/feed/", "MEDICAL", 1.2),
     ("WHO", "https://www.who.int/rss-feeds/news-english.xml", "MEDICAL", 1.3),
     ("Nature Medicine", "https://www.nature.com/nm.rss", "MEDICAL", 1.5),
@@ -126,17 +133,17 @@ def _fetch(src) -> list[dict]:
         return []
 
 
-def gather() -> list[dict]:
+def gather(max_age_h: int = MAX_AGE_H) -> list[dict]:
     with ThreadPoolExecutor(8) as ex:
         items = [i for lst in ex.map(_fetch, SOURCES) for i in lst]
     seen = read_json(SEEN, {})
     now = now_utc()
-    fresh = [i for i in items if i["link"] not in seen and now - i["when"] <= timedelta(hours=MAX_AGE_H)
+    fresh = [i for i in items if i["link"] not in seen and now - i["when"] <= timedelta(hours=max_age_h)
              and (len(i["summary"]) >= 80 or i.get("rich")) and not SKIP.search(i["title"])]
     words = [{w for w in re.findall(r"[a-z0-9]{5,}", i["title"].lower())} for i in fresh]
     for k, i in enumerate(fresh):                # score: source quality + crowd votes, newer first, +buzz when other outlets cover it
         buzz = sum(1 for j, o in enumerate(fresh) if o["source"] != i["source"] and len(words[k] & words[j]) >= 3)
-        i["score"] = (i["weight"] + 0.3 * min(buzz, 3)) * (1 - (now - i["when"]).total_seconds() / 3600 / (MAX_AGE_H * 1.5))
+        i["score"] = (i["weight"] + 0.3 * min(buzz, 3)) * (1 - (now - i["when"]).total_seconds() / 3600 / (max_age_h * 1.5))
     fresh.sort(key=lambda i: -i["score"])
     log(f"news: {len(items)} items, {len(fresh)} fresh and new")
     return fresh
@@ -155,8 +162,8 @@ def page_text(item: dict) -> str:
 
 
 # ------------------------------------------------------------------ choosing and writing
-def pick(gem, cands: list[dict], n: int) -> list[dict]:
-    pool = [i for f in ACCENT for i in [c for c in cands if c['field'] == f][:12]]     # top of every field, not just the loudest
+def pick(gem, cands: list[dict], n: int, per_field: int = 12) -> list[dict]:
+    pool = [i for f in ACCENT for i in [c for c in cands if c['field'] == f][:per_field]]     # top of every field, not just the loudest
     fallback = []
     for i in pool:                               # plain choice: best story of each field first
         if i["field"] not in [f["field"] for f in fallback]:
@@ -169,7 +176,9 @@ def pick(gem, cands: list[dict], n: int) -> list[dict]:
     try:
         r = gem.generate_json(
             f"Pick the {n} best stories for readers who love finance, deep tech/AI research and medical "
-            "science, worldwide (most readers are outside the US).\nGOOD: a real new finding, dataset, "
+            "science, worldwide (most readers are outside the US). PRIORITY: new AI model releases and "
+            "benchmark comparisons, research papers and advances in biotech/medicine/health, deep tech, "
+            "finance companies, results and market returns.\nGOOD: a real new finding, dataset, "
             "result, launch or decision with concrete numbers; genuinely good news; research papers.\n"
             "BAD: politics, crime, celebrity, opinion, how-to, ads, rumours, US-only local stories, a company's paper or post about its own product, job ads, paywalled teasers.\n"
             f"Use different fields. Stories:\n{lines}\n\nReturn JSON: {{\"picks\": [story numbers]}}",
@@ -325,35 +334,44 @@ def render(story: dict, item: dict, path) -> None:
 
 
 # ------------------------------------------------------------------ main
-def run(per_day: int | None = None, gem=None) -> list[dict]:
+def run(per_day: int | None = None, gem=None, bank_days: int = 0) -> list[dict]:
+    """Daily: today's `per_day` fresh stories. bank_days>0: a bank of per_day*bank_days stories for the
+    coming days (older news allowed, 5 days), flagged bank=True, each with its planned day."""
     cfg = load_config()
     per_day = per_day or cfg.get("news", {}).get("per_day", 2)
     today = f"{now_utc():%F}"
     queue = read_json(QUEUE, [])
-    if any(q["day"] == today for q in queue):
+    if not bank_days and any(q["day"] == today and not q.get("bank") for q in queue):
         log("news: today already done")
         return []
-    cands = gather()
+    total = per_day * bank_days if bank_days else per_day
+    cands = gather(120 if bank_days else MAX_AGE_H)
     made, tried = [], set()
-    while len(made) < per_day and len(tried) < 12:
+    first = now_utc().date() + timedelta(days=1)
+    IMG_DIR.mkdir(parents=True, exist_ok=True)
+    while len(made) < total and len(tried) < total * 2 + 12:
         pool = [c for c in cands if c["link"] not in tried]
-        pool = [c for c in pool if c["field"] not in {m["field"] for m in made}] or pool     # one story per field first
-        chosen = pick(gem, pool, per_day - len(made))
+        recent = {m["field"] for m in made[-3:]} if bank_days else {m["field"] for m in made}
+        pool = [c for c in pool if c["field"] not in recent] or pool          # rotate fields
+        chosen = pick(gem, pool, min(6 if bank_days else per_day, total - len(made)), 20 if bank_days else 12)
         if not chosen:
             break
         for item in chosen:
             tried.add(item["link"])
-            src = page_text(item)
-            story = write(gem, item, src)
+            if len(made) >= total:
+                break
+            story = write(gem, item, page_text(item))
             if not story:
                 log(f"news: skipped {item['title'][:50]!r} (no checked story)")
                 continue
-            qid = f"n-{today}-{len(made) + 1}"
-            IMG_DIR.mkdir(parents=True, exist_ok=True)
+            k = len(made)
+            day = f"{first + timedelta(days=k // per_day):%F}" if bank_days else today
+            qid = f"n-{day}-{k % per_day + 1}"
             render(story, item, IMG_DIR / f"{qid}.png")
-            made.append({"id": qid, "day": today, "field": item["field"], "headline": story["headline"],
+            made.append({"id": qid, "day": day, "field": item["field"], "headline": story["headline"],
                          "x_text": story["x_text"], "li_text": story["li_text"], "link": item["link"],
                          "source": item["source"], "image": f"data/news/{qid}.png", "status": "ready",
+                         "bank": bool(bank_days), "score": round(item["score"], 2),
                          "page": {"field": item["field"], "accent": ACCENT[item["field"]], "headline": story["headline"],
                                   "stat": story.get("stat"), "facts": story["facts"], "why": story.get("why", ""),
                                   "source": item["source"], "link": item["link"],
@@ -364,7 +382,7 @@ def run(per_day: int | None = None, gem=None) -> list[dict]:
     seen.update({m["link"]: today for m in made})
     cutoff = f"{now_utc() - timedelta(days=30):%F}"
     write_json(SEEN, {k: v for k, v in seen.items() if v >= cutoff})
-    keep = [q for q in queue if q["day"] >= f"{now_utc() - timedelta(days=21):%F}"] + made
+    keep = [q for q in queue if q["day"] >= f"{now_utc() - timedelta(days=21):%F}" and q["id"] not in {m["id"] for m in made}] + made
     write_json(QUEUE, keep)
     for f in IMG_DIR.glob("*.png"):              # drop pictures nothing refers to any more
         if f"data/news/{f.name}" not in {q["image"] for q in keep}:
@@ -379,5 +397,6 @@ if __name__ == "__main__":
         gem = Gemini(load_config())
     except Exception as e:
         log(f"news: no Gemini ({str(e)[:60]}), plain choice")
-    out = run(gem=gem)
+    bank = int(sys.argv[sys.argv.index("--bank") + 1]) if "--bank" in sys.argv else 0
+    out = run(gem=gem, bank_days=bank)
     sys.exit(0 if out or any(q["day"] == f"{now_utc():%F}" for q in read_json(QUEUE, [])) else 1)
