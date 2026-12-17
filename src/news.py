@@ -48,7 +48,7 @@ SOURCES = [
     ("IEEE Spectrum", "https://spectrum.ieee.org/feeds/feed.rss", "TECH", 1.2),
     ("Quanta Magazine", "https://api.quantamagazine.org/feed/", "SCIENCE", 1.3),
     ("Nature", "https://www.nature.com/nature.rss", "SCIENCE", 1.5),
-    ("Hacker News", "https://hnrss.org/frontpage?points=200", "TECH", 1.0),
+    ("Hacker News", "hn", "TECH", 1.0),
     ("Hugging Face Papers", "hf", "TECH", 1.4),
     ("STAT", "https://www.statnews.com/feed/", "MEDICAL", 1.2),
     ("WHO", "https://www.who.int/rss-feeds/news-english.xml", "MEDICAL", 1.3),
@@ -110,7 +110,14 @@ def _fetch(src) -> list[dict]:
             return [{"title": p["paper"]["title"], "link": f"https://huggingface.co/papers/{p['paper']['id']}",
                      "when": _when(p["paper"].get("publishedAt")) or now_utc(), "source": name, "field": field,
                      "weight": weight + min(p["paper"].get("upvotes", 0), 100) / 100,
-                     "summary": _clean(p["paper"].get("summary"))[:1500]} for p in r.json()]
+                     "summary": _clean(p["paper"].get("summary"))[:1500]} for p in r.json() if p["paper"].get("upvotes", 0) >= 25]
+        if url == "hn":                          # front page with real vote counts = what the crowd finds interesting
+            r = requests.get("https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=60", headers=UA, timeout=20)
+            r.raise_for_status()
+            return [{"title": h["title"], "link": h["url"], "when": datetime.fromtimestamp(h["created_at_i"], timezone.utc),
+                     "source": name, "field": field, "weight": weight + min(h.get("points", 0), 600) / 1200,
+                     "summary": f"{h['title']} ({h.get('points', 0)} points, {h.get('num_comments', 0)} comments on Hacker News)",
+                     "rich": True} for h in r.json()["hits"] if h.get("url") and h.get("points", 0) >= 80]
         r = requests.get(url, headers=UA, timeout=20)
         r.raise_for_status()
         return parse_feed(r.content, name, field, weight)
@@ -125,9 +132,11 @@ def gather() -> list[dict]:
     seen = read_json(SEEN, {})
     now = now_utc()
     fresh = [i for i in items if i["link"] not in seen and now - i["when"] <= timedelta(hours=MAX_AGE_H)
-             and len(i["summary"]) >= 80 and not SKIP.search(i["title"])]
-    for i in fresh:                              # plain score: newer and better source first
-        i["score"] = i["weight"] * (1 - (now - i["when"]).total_seconds() / 3600 / (MAX_AGE_H * 1.5))
+             and (len(i["summary"]) >= 80 or i.get("rich")) and not SKIP.search(i["title"])]
+    words = [{w for w in re.findall(r"[a-z0-9]{5,}", i["title"].lower())} for i in fresh]
+    for k, i in enumerate(fresh):                # score: source quality + crowd votes, newer first, +buzz when other outlets cover it
+        buzz = sum(1 for j, o in enumerate(fresh) if o["source"] != i["source"] and len(words[k] & words[j]) >= 3)
+        i["score"] = (i["weight"] + 0.3 * min(buzz, 3)) * (1 - (now - i["when"]).total_seconds() / 3600 / (MAX_AGE_H * 1.5))
     fresh.sort(key=lambda i: -i["score"])
     log(f"news: {len(items)} items, {len(fresh)} fresh and new")
     return fresh
@@ -147,7 +156,7 @@ def page_text(item: dict) -> str:
 
 # ------------------------------------------------------------------ choosing and writing
 def pick(gem, cands: list[dict], n: int) -> list[dict]:
-    pool = cands[:45]
+    pool = [i for f in ACCENT for i in [c for c in cands if c['field'] == f][:12]]     # top of every field, not just the loudest
     fallback = []
     for i in pool:                               # plain choice: best story of each field first
         if i["field"] not in [f["field"] for f in fallback]:
@@ -162,7 +171,7 @@ def pick(gem, cands: list[dict], n: int) -> list[dict]:
             f"Pick the {n} best stories for readers who love finance, deep tech/AI research and medical "
             "science, worldwide (most readers are outside the US).\nGOOD: a real new finding, dataset, "
             "result, launch or decision with concrete numbers; genuinely good news; research papers.\n"
-            "BAD: politics, crime, celebrity, opinion, how-to, ads, rumours, US-only local stories.\n"
+            "BAD: politics, crime, celebrity, opinion, how-to, ads, rumours, US-only local stories, a company's paper or post about its own product, job ads, paywalled teasers.\n"
             f"Use different fields. Stories:\n{lines}\n\nReturn JSON: {{\"picks\": [story numbers]}}",
             temperature=0.2)
         ids = [int(x) for x in r["picks"]][:n]
@@ -209,7 +218,7 @@ def fallback_story(item: dict, source: str) -> dict | None:
         return None
     cut = lambda t, n: t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + "…"
     return {"headline": cut(item["title"], 85), "stat": None, "facts": sents[:3], "why": "",
-            "x_text": cut(item["title"], 230), "li_text": f"{item['title']}\n\n" + "\n".join("• " + x for x in sents[:3])}
+            "x_text": cut(item["title"] + ". " + sents[0], 230), "li_text": f"{item['title']}\n\n" + "\n".join("• " + x for x in sents[:3])}
 
 
 def write(gem, item: dict, source: str) -> dict | None:
