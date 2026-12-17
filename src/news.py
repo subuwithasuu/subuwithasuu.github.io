@@ -30,6 +30,7 @@ SEEN = STATE_DIR / "news_seen.json"
 IMG_DIR = DATA / "news"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ResearchDigest/1.0)"}
 MAX_AGE_H = 48
+SKIP = re.compile(r"STAT\+|pharmalittle|the download|newsletter|podcast|week in|roundup|live updates", re.I)
 JUNK = re.compile(r"browser|cookie|subscribe|javascript|sign in|newsletter|closing date|all rights reserved", re.I)
 ADVICE = re.compile(r"\b(buy|sell|short|you should|will (soar|crash|surge|plunge|skyrocket)|"
                     r"cures?|guaranteed|can'?t lose|to the moon)\b", re.I)
@@ -124,7 +125,7 @@ def gather() -> list[dict]:
     seen = read_json(SEEN, {})
     now = now_utc()
     fresh = [i for i in items if i["link"] not in seen and now - i["when"] <= timedelta(hours=MAX_AGE_H)
-             and len(i["summary"]) >= 80]
+             and len(i["summary"]) >= 80 and not SKIP.search(i["title"])]
     for i in fresh:                              # plain score: newer and better source first
         i["score"] = i["weight"] * (1 - (now - i["when"]).total_seconds() / 3600 / (MAX_AGE_H * 1.5))
     fresh.sort(key=lambda i: -i["score"])
@@ -327,6 +328,7 @@ def run(per_day: int | None = None, gem=None) -> list[dict]:
     made, tried = [], set()
     while len(made) < per_day and len(tried) < 12:
         pool = [c for c in cands if c["link"] not in tried]
+        pool = [c for c in pool if c["field"] not in {m["field"] for m in made}] or pool     # one story per field first
         chosen = pick(gem, pool, per_day - len(made))
         if not chosen:
             break
@@ -342,7 +344,12 @@ def run(per_day: int | None = None, gem=None) -> list[dict]:
             render(story, item, IMG_DIR / f"{qid}.png")
             made.append({"id": qid, "day": today, "field": item["field"], "headline": story["headline"],
                          "x_text": story["x_text"], "li_text": story["li_text"], "link": item["link"],
-                         "source": item["source"], "image": f"data/news/{qid}.png", "status": "ready"})
+                         "source": item["source"], "image": f"data/news/{qid}.png", "status": "ready",
+                         "page": {"field": item["field"], "accent": ACCENT[item["field"]], "headline": story["headline"],
+                                  "stat": story.get("stat"), "facts": story["facts"], "why": story.get("why", ""),
+                                  "source": item["source"], "link": item["link"],
+                                  "date": item["when"].strftime("%-d %b %Y"),
+                                  "disclaimer": DISCLAIMER.get(item["field"], "")}})
             log(f"news: {qid} [{item['field']}] {story['headline']}")
     seen = read_json(SEEN, {})
     seen.update({m["link"]: today for m in made})

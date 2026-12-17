@@ -13,7 +13,10 @@ from __future__ import annotations
 import argparse
 import fcntl
 import random
+import shutil
+import subprocess
 import sys
+import tempfile
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -27,6 +30,48 @@ HOME = Path.home() / "Library" / "Application Support" / "EasySocial"
 PROFILE = HOME / "chrome-profile"
 QUEUE = ROOT / "data" / "state" / "news_queue.json"
 MARK = HOME / "logged_in"
+VIDEOS = HOME / "video"
+
+
+def page_url(item: dict) -> str:
+    return f"{load_config()['site']['base_url']}/n/{item['id']}/"
+
+
+def render_video(item: dict) -> Path | None:
+    """Record the item's 3D page (src/news.py -> templates/news3d.html) as a 30 fps 4:5 mp4, or None."""
+    import requests
+    from playwright.sync_api import sync_playwright
+    url = page_url(item)
+    try:
+        if requests.head(url, timeout=20, allow_redirects=True).status_code != 200:
+            return None
+    except requests.RequestException:
+        return None
+    VIDEOS.mkdir(parents=True, exist_ok=True)
+    out = VIDEOS / f"{item['id']}.mp4"
+    if out.exists():
+        return out
+    tmp = Path(tempfile.mkdtemp(prefix="news3d-"))
+    try:
+        with sync_playwright() as p:
+            b = p.chromium.launch(channel="chrome", headless=False, args=["--window-position=-2000,0"])
+            pg = b.new_page(viewport={"width": 1080, "height": 1350})
+            pg.goto(url + "?video=1")
+            pg.wait_for_function("window.__ready === true", timeout=60000)
+            n = int(pg.evaluate("window.__dur") * 30)
+            for i in range(n):
+                pg.evaluate(f"window.__frame({i / 30})")
+                pg.screenshot(path=str(tmp / f"f{i:04d}.png"))
+            b.close()
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "30", "-i", str(tmp / "f%04d.png"),
+                        "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20", "-movflags", "+faststart", str(out)],
+                       check=True)
+        return out
+    except Exception as e:
+        mv.log(f"3D video failed, posting the picture instead: {str(e)[:150]}")
+        return None
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
 
 def due(queue: list[dict], slots: list[str], now: datetime) -> dict | None:
@@ -85,8 +130,9 @@ def login_flow() -> bool:
 
 def post_x(item: dict, dry: bool) -> bool:
     from playwright.sync_api import sync_playwright
-    text = f"{item['x_text']}\n\n{item['link']}"
-    img = ROOT / item["image"]
+    media = render_video(item)                 # the 3D motion graphic; the flat picture is only the fallback
+    text = f"{item['x_text']}\n\n" + (f"Explore it in 3D: {page_url(item)}" if media else item["link"])
+    media = media or ROOT / item["image"]
     with sync_playwright() as p:
         ctx = open_browser(p)
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
@@ -100,12 +146,12 @@ def post_x(item: dict, dry: bool) -> bool:
             box.wait_for(timeout=40000)
             box.click()
             page.keyboard.type(text, delay=random.randint(15, 45))
-            page.set_input_files('input[data-testid="fileInput"]', str(img))
+            page.set_input_files('input[data-testid="fileInput"]', str(media))
             page.locator('[data-testid="attachments"]').wait_for(timeout=40000)
             btn = page.locator('[data-testid="tweetButton"]')
             page.wait_for_function("() => { const b = document.querySelector('[data-testid=\"tweetButton\"]');"
                                    " return b && !b.disabled && b.getAttribute('aria-disabled') !== 'true'; }",
-                                   timeout=60000)
+                                   timeout=180000)
             if dry:
                 shot = HOME / f"dry-run-{datetime.now():%Y%m%d-%H%M}.png"
                 page.screenshot(path=str(shot))

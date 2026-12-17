@@ -14,7 +14,7 @@ from xml.sax.saxutils import escape as _escape
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from common import (DATA, POSTED_FILE, ROOT, SITE_OUT, board_slug, load_config, load_recipes, log,
+from common import (DATA, POSTED_FILE, ROOT, SITE_OUT, STATE_DIR, board_slug, load_config, load_recipes, log,
                     read_json, recipe_url)
 from nutrition import MEAT
 
@@ -179,6 +179,13 @@ def main() -> None:
         p = SITE_OUT / rel
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(html, encoding="utf-8")
+
+    tpl3d = (ROOT / "templates" / "news3d.html").read_text(encoding="utf-8")       # 3D news pages (src/news.py)
+    for q in read_json(STATE_DIR / "news_queue.json", []):
+        if q.get("page"):
+            data = json.dumps(q["page"], ensure_ascii=False).replace("</", "<\\/")
+            write(f"n/{q['id']}/index.html", tpl3d.replace("__DATA__", data)
+                  .replace("__TITLE__", _escape(q["page"]["headline"])))
 
     base = site["base_url"]
     for r in recipes:

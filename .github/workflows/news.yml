@@ -14,6 +14,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   news:
@@ -40,3 +41,8 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -q -m "news $(date -u +%F)"
           git pull -q --rebase && git push -q
+      - name: Publish the 3D pages
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml || true
