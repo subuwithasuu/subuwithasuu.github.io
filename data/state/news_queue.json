@@ -5,11 +5,11 @@
     "field": "TECH",
     "headline": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
     "x_text": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-    "li_text": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation\n\n• PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine.\n• A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity.\n• Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment.",
+    "li_text": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation\n\n\u2022 PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine.\n\u2022 A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity.\n\u2022 Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment.",
     "link": "https://huggingface.co/papers/2612.25958",
     "source": "Hugging Face Papers",
     "image": "data/news/n-2026-12-17-1.png",
-    "status": "ready",
+    "status": "skipped",
     "page": {
       "field": "TECH",
       "accent": "#60A5FA",
@@ -33,11 +33,11 @@
     "field": "SCIENCE",
     "headline": "Science in 2027: Key Discoveries and Developments to Watch",
     "x_text": "The year 2027 brings major scientific milestones, from the potential FDA approval of the first in-body CRISPR-Cas9 therapy to the launch of new lunar missions designed to capture cosmic radio waves from the far side of the Moon.",
-    "li_text": "The scientific landscape of 2027 is defined by rapid advancements in artificial intelligence, biotechnology, and space exploration. Researchers are moving from theoretical breakthroughs to practical applications that could reshape medicine and physics.\n\n• The FDA is considering the first in-body CRISPR-Cas9 gene-editing therapy for hereditary angioedema.\n• AI companies are shifting focus toward recursive self-improvement and practical drug design applications.\n• New lunar missions, including the Lunar Pathfinder satellite, aim to improve communication and data collection on the Moon.\n\nThese developments highlight the increasing intersection of advanced computational models and physical infrastructure in modern research.\n\n#Science #Biotech #SpaceExploration",
+    "li_text": "The scientific landscape of 2027 is defined by rapid advancements in artificial intelligence, biotechnology, and space exploration. Researchers are moving from theoretical breakthroughs to practical applications that could reshape medicine and physics.\n\n\u2022 The FDA is considering the first in-body CRISPR-Cas9 gene-editing therapy for hereditary angioedema.\n\u2022 AI companies are shifting focus toward recursive self-improvement and practical drug design applications.\n\u2022 New lunar missions, including the Lunar Pathfinder satellite, aim to improve communication and data collection on the Moon.\n\nThese developments highlight the increasing intersection of advanced computational models and physical infrastructure in modern research.\n\n#Science #Biotech #SpaceExploration",
     "link": "https://www.nature.com/articles/d41586-026-03975-3",
     "source": "Nature",
     "image": "data/news/n-2026-12-17-2.png",
-    "status": "ready",
+    "status": "posted",
     "page": {
       "field": "SCIENCE",
       "accent": "#FBBF24",
@@ -56,6 +56,8 @@
       "link": "https://www.nature.com/articles/d41586-026-03975-3",
       "date": "17 Dec 2026",
       "disclaimer": ""
-    }
+    },
+    "posted_local": "2026-12-17T21:25",
+    "posted_via": "chrome"
   }
 ]
