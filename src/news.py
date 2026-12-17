@@ -215,6 +215,15 @@ def check(story: dict, source: str, field: str, min_facts: int = 3) -> list[str]
         errs.append(f"need {min_facts}-4 facts of at most 110 chars")
     if len(story["headline"]) > 85 or len(story.get("why", "")) > 130 or len(story["x_text"]) > 235:
         errs.append("too long")
+    parts = story.get("parts") or []
+    if parts and (not isinstance(parts, list) or not 3 <= len(parts) <= 5 or any(
+            not isinstance(q, dict) or not q.get("name") or len(str(q.get("name"))) > 22 or len(str(q.get("detail", ""))) > 140
+            for q in parts)):
+        errs.append("parts: 3-5 items, name<=22, detail<=140")
+    text += " " + " ".join(str(q.get("detail", "")) for q in parts if isinstance(q, dict))
+    for n in set(_nums(text)):
+        if n not in src and not (len(n) == 4 and 2019 <= int(n[:4] or 0) <= 2030) and f"number {n} not in article" not in errs:
+            errs.append(f"number {n} not in article")
     if stat and (len(str(stat.get("value", ""))) > 9 or len(str(stat.get("label", ""))) > 60):
         errs.append("stat too long")
     return errs
@@ -240,7 +249,11 @@ def write(gem, item: dict, source: str) -> dict | None:
                   "each add something new, \"why\": why it matters in <=130 chars, \"x_text\": a post for X "
                   "<=235 chars (no link, no hashtags, no emoji), \"li_text\": a LinkedIn post of 400-700 "
                   "chars: a first line that makes a smart reader stop, 3 short bullet lines starting with "
-                  "'•', one why-it-matters line, then 3 hashtags}.\n"
+                  "'•', one why-it-matters line, then 3 hashtags, \"kind\": \"injection\" if the story is about a "
+                  "drug, injection, vaccine or medicine, otherwise \"stack\", \"maker\": the company or lab behind it "
+                  "(<=30 chars), \"parts\": 3-5 components that take the subject apart, front to back (what is new, "
+                  "how it works, the key mechanism or number, what it was tested on), each {\"name\": <=22 chars, "
+                  "\"detail\": one sentence <=140 chars from the article}}.\n"
                   "RULES: every number and claim must be in the article. State what was found and who "
                   "found it. No hype, no predictions, no investment advice, no 'cure' claims; say 'in a "
                   "study' or 'the company said' when that is what the article says. Neutral, precise tone.")
@@ -374,6 +387,8 @@ def run(per_day: int | None = None, gem=None, bank_days: int = 0) -> list[dict]:
                          "bank": bool(bank_days), "score": round(item["score"], 2),
                          "page": {"field": item["field"], "accent": ACCENT[item["field"]], "headline": story["headline"],
                                   "stat": story.get("stat"), "facts": story["facts"], "why": story.get("why", ""),
+                                  "kind": story.get("kind") if story.get("kind") in ("injection", "stack") else "stack",
+                                  "maker": str(story.get("maker") or "")[:30], "parts": story.get("parts") or [],
                                   "source": item["source"], "link": item["link"],
                                   "date": item["when"].strftime("%-d %b %Y"),
                                   "disclaimer": DISCLAIMER.get(item["field"], "")}})

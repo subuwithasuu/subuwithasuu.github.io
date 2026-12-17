@@ -23,3 +23,21 @@ best US times 10:30 AM ET and 6:30 PM ET. Check `data/state/news_queue.json` for
 5. **Verify** on `https://x.com/Shubk27065` (post at top, "5s"). Set the item `status: posted`, `posted_local`, `posted_via: chrome`,
    commit and push `data/state/news_queue.json`. Close any tab you opened.
 6. Tell the user what went out, the link, and when the next post is allowed.
+
+## Batch schedule (the normal way: X's own scheduler, posts go out with the Mac off)
+
+The user wants 2 posts a day, 8 h apart (21:00 and 05:00 Mac time = 10:30 AM / 6:30 PM ET), planned 2 weeks ahead, no daily session.
+1. `git pull`, then `.venv/bin/python scripts/prep_schedule.py --days 14` (renders + compresses each 3D video, writes
+   `data/state/news_schedule.json` rows with `slot`, `video`, `text`, status `planned`). It needs the pages deployed (it skips items
+   whose page is not live yet; run again later).
+2. For each `planned` row: on `https://x.com/home` click the "What's happening?" box, type `text`, `file_upload` the `video`,
+   click the calendar-clock icon (Schedule post), pick the date in the calendar, type the time in the time box (GMT+5:30),
+   click Schedule in the picker, then the Schedule button in the composer. Check "View Scheduled Posts" afterwards. Set the row
+   `scheduled`, commit + push `news_schedule.json` and the queue (`status: posted` for item when its time has passed).
+   Close the X Premium upsell popup with its X if it appears; never subscribe.
+3. **Replace weak posts every session.** Run `git pull`; look at fresh queue items (`bank` not true, `status: ready`, today's day)
+   and the trends page. If a fresh item is clearly stronger (new model release or comparison, big biotech/medical result, finance
+   company result) than a post scheduled in the next 3 days, delete that scheduled post in X (View Scheduled Posts), schedule the
+   fresh one in its slot, and put the replaced item back to `planned` at the end of the schedule. Never leave a gap in the 2-a-day rhythm.
+4. Priorities for what is worth posting: new AI model releases and benchmark comparisons, research papers and advances (biotech,
+   medicine, health, deep tech), finance companies, results and returns. Finance and medical posts keep the "not advice" line.

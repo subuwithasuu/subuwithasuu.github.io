@@ -3,118 +3,159 @@
 <meta name="robots" content="noindex"><title>__TITLE__</title>
 <meta property="og:title" content="__TITLE__"><meta property="og:type" content="article">
 <style>
-html,body{margin:0;background:#0E1624;color:#fff;font-family:Helvetica,Arial,sans-serif}
+:root{--a:#34D399}
+html,body{margin:0;background:#0A111C;color:#fff;font-family:Helvetica,Arial,sans-serif}
 #c{position:fixed;inset:0;width:100%;height:100%;touch-action:pan-y;display:block}
-#sp{height:520vh}
-.hint{position:fixed;left:0;right:0;bottom:calc(14px + env(safe-area-inset-bottom));text-align:center;font-size:13px;color:#8A97AB;letter-spacing:.04em;pointer-events:none;transition:opacity .6s}
-.src{position:fixed;top:14px;right:14px;font-size:13px;color:#0E1624;background:var(--a);padding:8px 14px;border-radius:99px;text-decoration:none;font-weight:700}
-.video .hint,.video .src{display:none}
+#sp{height:420vh}
+#top{position:fixed;left:18px;right:18px;top:16px;pointer-events:none}
+.pill{display:inline-block;background:var(--a);color:#0A111C;font-weight:900;font-size:13px;letter-spacing:.06em;padding:6px 12px;border-radius:99px}
+.date{float:right;color:#8A97AB;font-size:13px;margin-top:6px}
+h1{font-size:clamp(22px,5.4vw,40px);line-height:1.12;margin:12px 0 0;max-width:30ch;text-shadow:0 2px 14px #0A111C}
+.stat{font-size:clamp(40px,11vw,84px);font-weight:900;color:var(--a);line-height:1;margin-top:8px;text-shadow:0 2px 14px #0A111C}
+.statl{font-size:14px;color:#C5CEDB;margin-top:4px;max-width:30ch}
+svg#ln{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+svg#ln line{stroke:var(--a);stroke-width:1.2;opacity:.7}
+.lab{position:fixed;transform:translateY(-50%);font-size:13px;font-weight:800;padding:6px 10px;border:1px solid var(--a);border-radius:10px;background:#0A111Ccc;color:#fff;cursor:pointer;white-space:nowrap;max-width:44vw;overflow:hidden;text-overflow:ellipsis;transition:opacity .3s,background .2s}
+.lab.on{background:var(--a);color:#0A111C}
+#panel{position:fixed;left:14px;right:14px;bottom:calc(12px + env(safe-area-inset-bottom));background:#101B2Dee;border:1px solid var(--a);border-radius:18px;padding:14px 16px;transform:translateY(130%);transition:transform .35s}
+#panel.show{transform:none}
+#panel b{color:var(--a);font-size:13px;letter-spacing:.05em;text-transform:uppercase}
+#panel p{margin:6px 0 0;font-size:17px;line-height:1.35}
+.src{position:fixed;top:14px;right:14px;font-size:12px;color:#0A111C;background:var(--a);padding:7px 12px;border-radius:99px;text-decoration:none;font-weight:800;display:none}
+#hint{position:fixed;left:0;right:0;bottom:calc(14px + env(safe-area-inset-bottom));text-align:center;font-size:13px;color:#8A97AB;pointer-events:none;transition:opacity .5s}
+body.video #hint,body.video .src{display:none}
 </style></head><body>
 <canvas id="c"></canvas><div id="sp"></div>
-<a class="src" id="srcl" target="_blank" rel="noopener">Read the source →</a>
-<div class="hint" id="hint">move your finger or mouse · scroll to fly through</div>
+<div id="top"><span class="pill" id="kick"></span><span class="date" id="dt"></span><h1 id="hl"></h1><div class="stat" id="st"></div><div class="statl" id="sl"></div></div>
+<svg id="ln"></svg><div id="labs"></div>
+<div id="panel"><b id="pn"></b><p id="pd"></p></div>
+<div id="hint">scroll to pull it apart · tap a part · move to rotate</div>
 <script type="module">
 import * as THREE from '../../assets/vendor/three.module.min.js';
 const D = __DATA__;
 const VIDEO = new URLSearchParams(location.search).has('video');
 if (VIDEO) document.body.classList.add('video');
 document.documentElement.style.setProperty('--a', D.accent);
-document.getElementById('srcl').href = D.link;
-const cv = document.getElementById('c');
-const R = new THREE.WebGLRenderer({canvas: cv, antialias: true, preserveDrawingBuffer: VIDEO});
-R.setPixelRatio(Math.min(devicePixelRatio, 2));
-const S = new THREE.Scene(); S.background = new THREE.Color(0x0e1624); S.fog = new THREE.FogExp2(0x0e1624, 0.018);
-const cam = new THREE.PerspectiveCamera(50, 1, .1, 120);
-const ACC = new THREE.Color(D.accent);
-const FONT = 'Helvetica, Arial, sans-serif';
+const $ = id => document.getElementById(id);
+$('kick').textContent = D.field; $('dt').textContent = D.date; $('hl').textContent = D.headline;
+if (D.stat && D.stat.value) { $('st').textContent = D.stat.value; $('sl').textContent = D.stat.label; }
+const host = new URL(D.link).host.replace('www.', '');
 
-function wrap(x, text, px, py, maxW, lh, maxLines = 6) {
-  const words = String(text).split(' '); let line = '', n = 0;
-  for (const w of words) {
-    const t = line ? line + ' ' + w : w;
-    if (x.measureText(t).width > maxW && line) { if (++n >= maxLines) { return py; } x.fillText(line, px, py); py += lh; line = w; } else line = t;
-  }
-  x.fillText(line, px, py); return py + lh;
-}
-function rr(x, X, Y, W, H, r) { x.beginPath(); x.roundRect(X, Y, W, H, r); }
-function card(w, h, draw) {
-  const px = 1100, c = document.createElement('canvas'); c.width = px; c.height = Math.round(px * h / w);
-  const x = c.getContext('2d'); const k = px / 100;
-  rr(x, 6, 6, c.width - 12, c.height - 12, 46); x.fillStyle = '#172338'; x.fill();
-  x.lineWidth = 6; x.strokeStyle = D.accent; x.globalAlpha = .85; x.stroke(); x.globalAlpha = 1;
-  draw(x, c.width, c.height);
-  const t = new THREE.CanvasTexture(c); t.anisotropy = 8; t.colorSpace = THREE.SRGBColorSpace;
-  const g = new THREE.Group();
-  g.add(new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({map: t, transparent: true})));
-  const glow = new THREE.Mesh(new THREE.PlaneGeometry(w * 1.06, h * 1.06), new THREE.MeshBasicMaterial({color: ACC, transparent: true, opacity: .13}));
-  glow.position.z = -.05; g.add(glow); g.userData.m = [[g.children[0].material, 1], [glow.material, .13]];
+// parts: model-written parts, else the facts; the last layer is "who is behind it"
+let parts = (D.parts && D.parts.length ? D.parts : D.facts.map((f, i) => ({name: ['What is new', 'How it works', 'The detail', 'The numbers'][i] || 'Point ' + (i + 1), detail: f}))).slice(0, 5);
+if (D.why && !(D.parts && D.parts.length)) parts.push({name: 'Why it matters', detail: D.why});
+parts.push({name: D.maker || D.source, detail: 'Behind it: ' + (D.maker || D.source) + ' (' + host + '). Tap "Read the source" for the original.'});
+const N = parts.length, HORIZ = ['injection', 'drug'].includes(D.kind);
+const PAL = [D.accent, '#60A5FA', '#F472B6', '#FBBF24', '#A78BFA', '#34D399', '#FB923C'];
+
+const R = new THREE.WebGLRenderer({canvas: $('c'), antialias: true, preserveDrawingBuffer: VIDEO});
+R.setPixelRatio(Math.min(devicePixelRatio, 2));
+const S = new THREE.Scene(); S.fog = new THREE.FogExp2(0x0a111c, 0.028);
+S.background = new THREE.Color(0x0a111c);
+const cam = new THREE.PerspectiveCamera(42, 1, .1, 100);
+S.add(new THREE.AmbientLight(0xffffff, .75));
+const key = new THREE.DirectionalLight(0xffffff, 2.2); key.position.set(4, 7, 5); S.add(key);
+const rim = new THREE.PointLight(new THREE.Color(D.accent), 28, 22); rim.position.set(-4, 2, -3); S.add(rim);
+
+const mat = (c, o = 1, m = .35, r = .38) => new THREE.MeshStandardMaterial({color: c, metalness: m, roughness: r, transparent: true, opacity: o});
+const M = (g, m) => new THREE.Mesh(g, m);
+const root = new THREE.Group(); S.add(root);
+
+// platform under the subject
+const plat = new THREE.Group();
+for (let k = 0; k < 4; k++) { const r = M(new THREE.RingGeometry(2.2 + k * .55, 2.24 + k * .55, 96), new THREE.MeshBasicMaterial({color: new THREE.Color(D.accent), transparent: true, opacity: .32 - k * .06, side: THREE.DoubleSide})); r.rotation.x = -Math.PI / 2; plat.add(r); }
+S.add(plat);
+
+// each part = a group built from primitives
+function slab(i, c) {
+  const g = new THREE.Group(), col = new THREE.Color(c);
+  g.add(M(new THREE.BoxGeometry(3.3, .14, 3.3), mat(col)));
+  const e = M(new THREE.BoxGeometry(3.34, .04, 3.34), new THREE.MeshBasicMaterial({color: col, transparent: true, opacity: .9})); e.position.y = -.05; g.add(e);
+  const top = [() => M(new THREE.TorusKnotGeometry(.38, .11, 90, 10), mat('#ffffff', 1, .6, .25)),
+    () => M(new THREE.IcosahedronGeometry(.5, 1), mat('#ffffff', 1, .5, .3)),
+    () => { const s = new THREE.Group(); for (let k = 0; k < 4; k++) { const d = M(new THREE.CylinderGeometry(.62 - k * .1, .62 - k * .1, .12, 40), mat('#ffffff', 1, .6, .3)); d.position.y = k * .14; s.add(d); } return s; },
+    () => { const s = new THREE.Group(); for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) { const q = M(new THREE.BoxGeometry(.34, .1 + ((a + b + 2) % 3) * .14, .34), mat('#ffffff', 1, .5, .3)); q.position.set(a * .45, .05 + ((a + b + 2) % 3) * .07, b * .45); s.add(q); } return s; },
+    () => M(new THREE.OctahedronGeometry(.55), mat('#ffffff', 1, .6, .25)),
+    () => M(new THREE.SphereGeometry(.5, 32, 20), mat('#ffffff', 1, .6, .2))][i % 6]();
+  top.position.y = .42; g.add(top); g.userData.spin = top;
   return g;
 }
-const cards = [];
-cards.push(card(5.6, 5.8, (x, W, H) => {
-  x.fillStyle = D.accent; rr(x, 70, 70, 60 + D.field.length * 30, 80, 40); x.fill();
-  x.fillStyle = '#0E1624'; x.font = `900 44px ${FONT}`; x.fillText(D.field, 100, 126);
-  x.fillStyle = '#8A97AB'; x.font = `700 38px ${FONT}`; x.textAlign = 'right'; x.fillText(D.date, W - 70, 126); x.textAlign = 'left';
-  x.fillStyle = '#fff'; x.font = `900 82px ${FONT}`; let y = wrap(x, D.headline, 70, 270, W - 140, 98, 5);
-  if (D.stat && D.stat.value) {
-    x.fillStyle = D.accent; x.font = `900 230px ${FONT}`; x.fillText(D.stat.value, 70, Math.max(y + 230, H - 360));
-    x.fillStyle = '#C5CEDB'; x.font = `700 46px ${FONT}`; wrap(x, D.stat.label, 70, H - 190, W - 140, 56, 2);
-  }
-}));
-D.facts.forEach((f, i) => cards.push(card(5.6, 2.7, (x, W, H) => {
-  x.fillStyle = D.accent; x.beginPath(); x.arc(150, H / 2, 70, 0, 7); x.fill();
-  x.fillStyle = '#0E1624'; x.font = `900 80px ${FONT}`; x.textAlign = 'center'; x.fillText(i + 1, 150, H / 2 + 28); x.textAlign = 'left';
-  x.fillStyle = '#fff'; x.font = `800 58px ${FONT}`; wrap(x, f, 270, H / 2 - 60, W - 330, 74, 4);
-})));
-if (D.why) cards.push(card(5.6, 2.7, (x, W, H) => {
-  x.fillStyle = D.accent; x.font = `900 40px ${FONT}`; x.fillText('WHY IT MATTERS', 70, 100);
-  x.fillStyle = '#fff'; x.font = `800 62px ${FONT}`; wrap(x, D.why, 70, 190, W - 140, 78, 4);
-}));
-cards.push(card(5.6, 2.2, (x, W, H) => {
-  x.fillStyle = '#8A97AB'; x.font = `700 44px ${FONT}`; x.fillText('Source: ' + D.source, 70, 110);
-  x.fillStyle = D.accent; x.font = `900 46px ${FONT}`; wrap(x, new URL(D.link).host.replace('www.', ''), 70, 190, W - 140, 56, 1);
-  if (D.disclaimer) { x.fillStyle = '#66738A'; x.font = `700 34px ${FONT}`; wrap(x, D.disclaimer, 70, H - 70, W - 140, 42, 2); }
-}));
-const N = cards.length, GAP = 5;
-cards.forEach((c, i) => { c.position.set((i % 2 ? .2 : -.2) * (i ? 1 : 0), 0, -i * GAP); c.rotation.y = (i % 2 ? -.1 : .1) * (i ? 1 : 0); S.add(c); });
-
-// depth: particles, wire knot, rings
-const pg = new THREE.BufferGeometry(), pn = 700, pp = new Float32Array(pn * 3);
-for (let i = 0; i < pn; i++) { pp[i*3] = (Math.random()-.5)*26; pp[i*3+1] = (Math.random()-.5)*20; pp[i*3+2] = 8 - Math.random() * (GAP * N + 14); }
-pg.setAttribute('position', new THREE.BufferAttribute(pp, 3));
-S.add(new THREE.Points(pg, new THREE.PointsMaterial({color: ACC, size: .06, transparent: true, opacity: .7})));
-const knot = new THREE.Mesh(new THREE.TorusKnotGeometry(2.2, .5, 160, 18), new THREE.MeshBasicMaterial({color: ACC, wireframe: true, transparent: true, opacity: .16}));
-knot.position.set(0, 0, -GAP * (N - 1) / 2 - 4); knot.scale.setScalar(1.8); S.add(knot);
-const rings = [];
-for (let i = 0; i < 6; i++) { const m = new THREE.Mesh(new THREE.RingGeometry(1.4 + i * .3, 1.46 + i * .3, 64), new THREE.MeshBasicMaterial({color: ACC, transparent: true, opacity: .22, side: THREE.DoubleSide})); m.position.set((i % 2 ? 3.4 : -3.4), (i % 3 - 1) * 1.6, -2 - i * GAP * .8); S.add(m); rings.push(m); }
-
-let dist = 8, mx = 0, my = 0, tmx = 0, tmy = 0, p = 0, tp = 0;
-const ease = t => t < .5 ? 2*t*t : 1 - Math.pow(-2*t + 2, 2) / 2;
-function size() { const w = innerWidth, h = innerHeight; R.setSize(w, h, false); cam.aspect = w / h; cam.fov = w / h < .8 ? 62 : 50; cam.updateProjectionMatrix();
-  const tn = Math.tan(cam.fov * Math.PI / 360); dist = 1.15 * Math.max(3.2 / (tn * cam.aspect), 3.3 / tn); }
-function draw(t, intro) {
-  const q = p * (N - 1), k = Math.min(Math.floor(q), N - 2), f = Math.max(0, Math.min(1, (q - k - .3) / .4)), pe = (k + f * f * (3 - 2 * f)) / (N - 1);   // dwell on each card, fly between
-    cam.position.set(mx * .4, -my * .3 + Math.sin(t * .5) * .08, dist - pe * GAP * (N - 1) + intro);
-  cam.rotation.set(my * .07, -mx * .09, mx * .02);
-  knot.rotation.x = t * .15; knot.rotation.y = t * .22;
-  rings.forEach((r, i) => { r.rotation.z = t * (.1 + i * .03); r.rotation.x = Math.sin(t * .3 + i) * .4; });
-  cards.forEach((c, i) => { c.position.y = Math.sin(t * .8 + i * 1.3) * .08;
-    const o = Math.max(0, Math.min(1, (cam.position.z - c.position.z - dist * .5) / (dist * .3)));   // cards the camera has passed fade out
-    c.userData.m.forEach(([m, b]) => m.opacity = b * o); c.visible = o > .01; });
-  R.render(S, cam);
+function hshape(i, c) {                        // horizontal device parts, built along x
+  const g = new THREE.Group(), col = new THREE.Color(c), cyl = (r, l, m) => { const q = M(new THREE.CylinderGeometry(r, r, l, 40), m); q.rotation.z = Math.PI / 2; return q; };
+  const kinds = [
+    () => { const q = M(new THREE.ConeGeometry(.12, 1.3, 24), mat('#e8edf5', 1, .9, .2)); q.rotation.z = Math.PI / 2; return [q, 1.3]; },
+    () => [cyl(.5, 1.9, mat('#9bd7ff', .38, .1, .1)), 1.9],
+    () => [cyl(.38, 1.5, mat(col, .95, .2, .3)), 1.5],
+    () => { const s = new THREE.Group(), r = cyl(.12, 1.5, mat('#e8edf5', 1, .8, .25)), d = cyl(.46, .12, mat(col, 1, .3, .3)); d.position.x = -.7; s.add(r, d); return [s, 1.5]; },
+    () => [cyl(.78, .16, mat('#ffffff', 1, .4, .3)), .3],
+    () => [cyl(.55, .7, mat(col, 1, .3, .35)), .7]][i % 6]();
+  g.add(kinds[0]); g.userData.len = kinds[1]; return g;
 }
-window.__cam = cam; size(); addEventListener('resize', size);
+const items = parts.map((p, i) => {
+  const c = PAL[i % PAL.length], g = HORIZ ? hshape(i, c) : slab(i, c);
+  g.userData.i = i; root.add(g); return g;
+});
+const labs = parts.map((p, i) => { const d = document.createElement('div'); d.className = 'lab'; d.textContent = p.name; d.onclick = e => { e.stopPropagation(); pick(i); }; $('labs').appendChild(d);
+  const l = document.createElementNS('http://www.w3.org/2000/svg', 'line'); $('ln').appendChild(l); return {d, l}; });
+
+let mx = 0, my = 0, tmx = 0, tmy = 0, p = 0, tp = 0, sel = -1, selK = 0, ex = 0;
+const ss = (a, b, x) => { x = Math.max(0, Math.min(1, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
+function pick(i) { sel = (sel === i) ? -1 : i; $('pn').textContent = sel < 0 ? '' : parts[sel].name; $('pd').textContent = sel < 0 ? '' : parts[sel].detail; $('panel').classList.toggle('show', sel >= 0);
+  labs.forEach((l, k) => l.d.classList.toggle('on', k === sel)); }
+const ray = new THREE.Raycaster(), v2 = new THREE.Vector2();
+$('c').addEventListener('click', e => { v2.set(e.clientX / innerWidth * 2 - 1, -(e.clientY / innerHeight) * 2 + 1); ray.setFromCamera(v2, cam);
+  const h = ray.intersectObjects(items, true)[0]; if (h) { let o = h.object; while (o && o.userData.i === undefined) o = o.parent; if (o) pick(o.userData.i); } else if (sel >= 0) pick(sel); });
+const a = document.createElement('a'); a.className = 'src'; a.textContent = 'Read the source →'; a.href = D.link; a.target = '_blank'; a.rel = 'noopener'; a.style.display = 'block'; document.body.appendChild(a);
+
+let dist = 10;
+function size() { const w = innerWidth, h = innerHeight; R.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix();
+  const t = Math.tan(cam.fov * Math.PI / 360); dist = 1.0 * Math.max((HORIZ ? 4.6 : 3.1) / (t * cam.aspect), (HORIZ ? 3 : 4.2) / t); }
+const tmp = new THREE.Vector3();
+function draw(t) {
+  ex += ((VIDEO ? exTarget : ss(.02, .5, p)) - ex) * (VIDEO ? 1 : .12);
+  selK += ((sel >= 0 ? 1 : 0) - selK) * (VIDEO ? 1 : .12);
+  // layout: assembled -> exploded
+  if (HORIZ) {
+    let x0 = 0; const tot = items.reduce((s, g) => s + g.userData.len, 0), gap = .5 * ex;
+    items.forEach((g, i) => { g.position.set(-tot / 2 + x0 + g.userData.len / 2 - (N - 1) * gap / 2 + i * gap, 0, 0); x0 += g.userData.len; });
+  } else {
+    const gap = .3 + 1.45 * ex;
+    items.forEach((g, i) => { g.position.set(0, (i - (N - 1) / 2) * -gap, 0); if (g.userData.spin) g.userData.spin.rotation.y = t * .6 + i; });
+  }
+  items.forEach((g, i) => g.traverse(o => { if (o.material) { o.material.userData.b = o.material.userData.b ?? o.material.opacity; o.material.opacity = o.material.userData.b * (sel < 0 || sel === i ? 1 : .35); } }));
+  root.rotation.y = (HORIZ ? .35 : t * .12) + mx * .7; root.rotation.x = my * .22 + (HORIZ ? .15 : 0);
+  plat.position.y = HORIZ ? -1.3 : -(N - 1) / 2 * (.3 + 1.45 * ex) - .6;
+  // camera: pull back as it explodes, move to the selected part when one is open
+  let fx = 0, fy = 0;
+  if (sel >= 0) { items[sel].getWorldPosition(tmp); fx = tmp.x * .35; fy = tmp.y * .35; }
+  const zoom = HORIZ ? 1 + ex * .2 : 1 + ex * Math.min(N * .12, .8);
+  cam.position.set(fx * selK, fy * selK + (HORIZ ? .6 : .8), dist * zoom * (1 - .12 * selK));
+  cam.lookAt(fx * selK, fy * selK, 0);
+  R.render(S, cam);
+  // labels with leader lines
+  const W = innerWidth, H = innerHeight;
+  items.forEach((g, i) => { g.getWorldPosition(tmp); tmp.project(cam); const sx = (tmp.x * .5 + .5) * W, sy = (-tmp.y * .5 + .5) * H, side = i % 2 ? 1 : 0;
+    const lx = side ? W - 14 : 14, o = labs[i], vis = ex > .25 ? Math.min(1, (ex - .25) * 3) : 0;
+    o.d.style.opacity = vis; o.d.style.pointerEvents = vis > .5 ? 'auto' : 'none'; o.d.style.top = sy + 'px';
+    if (side) { o.d.style.right = '14px'; o.d.style.left = 'auto'; } else { o.d.style.left = '14px'; o.d.style.right = 'auto'; }
+    const bw = o.d.offsetWidth; o.l.setAttribute('x1', side ? lx - bw : lx + bw); o.l.setAttribute('y1', sy); o.l.setAttribute('x2', sx); o.l.setAttribute('y2', sy); o.l.style.opacity = vis * .8; });
+  $('top').style.opacity = 1 - .75 * ss(.04, .3, VIDEO ? ex : p);
+}
+let exTarget = 0;
+size(); addEventListener('resize', size);
+window.__cam = cam;
 const T0 = performance.now();
 if (!VIDEO) {
-  addEventListener('pointermove', e => { tmx = e.clientX / innerWidth * 2 - 1; tmy = e.clientY / innerHeight * 2 - 1; document.getElementById('hint').style.opacity = 0; });
+  addEventListener('pointermove', e => { tmx = e.clientX / innerWidth * 2 - 1; tmy = e.clientY / innerHeight * 2 - 1; $('hint').style.opacity = 0; });
   addEventListener('scroll', () => { tp = scrollY / (document.body.scrollHeight - innerHeight); });
   addEventListener('deviceorientation', e => { if (e.gamma != null) { tmx = Math.max(-1, Math.min(1, e.gamma / 30)); tmy = Math.max(-1, Math.min(1, (e.beta - 45) / 30)); } });
-  (function loop() { const t = (performance.now() - T0) / 1000; mx += (tmx - mx) * .08; my += (tmy - my) * .08; p += (tp - p) * .08;
-    draw(t, 3 * Math.pow(Math.max(0, 1 - t / 1.4), 3)); requestAnimationFrame(loop); })();
+  (function loop() { mx += (tmx - mx) * .08; my += (tmy - my) * .08; p += (tp - p) * .1; draw((performance.now() - T0) / 1000); requestAnimationFrame(loop); })();
 } else {
-  const DUR = 2.4 * N + 1; window.__dur = DUR;
-  window.__frame = async t => { await document.fonts.ready; p = ease(Math.min(1, t / DUR)); mx = .6 * Math.sin(t * 1.1); my = .4 * Math.cos(t * .9);
-    draw(t, 3 * Math.pow(Math.max(0, 1 - t / 1.2), 3)); return true; };
+  const DUR = 4.2 + 1.9 * N; window.__dur = DUR;
+  window.__frame = async t => { await document.fonts.ready;
+    exTarget = ss(1.2, 3.4, t); const k = Math.floor((t - 4.2) / 1.9), want = (t >= 4.2 && k < N) ? k : -1;
+    if (want !== sel) { sel = -2; pick(want); }
+    mx = .5 * Math.sin(t * .9); my = .3 * Math.cos(t * .7); draw(t); return true; };
   window.__ready = true;
 }
 </script></body></html>
