@@ -3404,7 +3404,7 @@
     {
       "slot": "2026-12-16#07",
       "due": "2026-12-17T00:08:43+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "pan-seared-salmon-with-lemon-herb-quinoa",
         "board": "High Protein Dinners",
@@ -3414,12 +3414,15 @@
         "layout": "split",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-16-07",
+      "posted_at": "2026-12-17T01:01:03.876789+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-16#08",
       "due": "2026-12-17T00:52:37+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "one-skillet-honey-soy-chicken-thighs-with-steamed-edamame",
         "board": "Budget High Protein Meals",
@@ -3429,7 +3432,10 @@
         "layout": "split",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-16-08",
+      "posted_at": "2026-12-17T01:01:04.585614+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-16#09",
