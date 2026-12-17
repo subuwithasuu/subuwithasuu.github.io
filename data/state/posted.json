@@ -5283,5 +5283,27 @@
     "layout": "roundup",
     "palette": 4,
     "protein_g": 30
+  },
+  {
+    "pin_id": "2026-12-17-04",
+    "via": "rss",
+    "slot": "2026-12-17#04",
+    "slug": "high-protein-chicken-burrito-bowl-with-greek-yogurt-crema",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Chicken Recipes",
+    "title": "High-Protein Chicken Burrito Bowls with Greek Yogurt Crema",
+    "description": "Learn how to build high-protein chicken burrito bowls featuring a light Greek yogurt crema instead of heavy sour cream. Delivers 42g protein in 25 minutes. Save it for your next meal prep.",
+    "alt_text": "Close up of a chicken burrito bowl being drizzled with Greek yogurt crema.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-chicken-burrito-bowl-with-greek-yogurt-crema/?pin=2026-12-17-04",
+    "image": "pins/2026-12-17-04.jpg",
+    "posted_at": "2026-12-17T18:08:56.203964+00:00",
+    "hook_type": "teacher",
+    "overlay": "Greek Yogurt Chicken Burrito Bowls",
+    "layout": "band",
+    "palette": 4,
+    "category": "Lunch",
+    "protein_g": 42,
+    "total_minutes": 25
   }
 ]

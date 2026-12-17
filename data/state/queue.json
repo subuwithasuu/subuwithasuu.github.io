@@ -3512,7 +3512,7 @@
     {
       "slot": "2026-12-17#03",
       "due": "2026-12-17T17:03:41+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "high-protein-spinach-and-feta-cottage-cheese-frittata",
         "board": "High Protein Vegetarian",
@@ -3522,12 +3522,13 @@
         "layout": "single",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-17#04",
       "due": "2026-12-17T18:03:15+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-chicken-burrito-bowl-with-greek-yogurt-crema",
         "board": "High Protein Chicken Recipes",
@@ -3537,7 +3538,10 @@
         "layout": "band",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-17-04",
+      "posted_at": "2026-12-17T18:08:56.203964+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-17#05",
