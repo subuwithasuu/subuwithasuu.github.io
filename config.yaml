@@ -127,7 +127,7 @@ video_batch:                          # weekly video pins via Pinterest's bulk .
   per_week: 28                        # 4 video pins a day (was 14, raised 2026-12-13)
   post_times_utc: ["01:00", "13:00", "19:00", "23:00"]  # US night, morning, afternoon, evening
   keep_days: 21                       # delete hosted files this long after upload
-  upload_every_days: 6                # Mac uploader waits at least this long between uploads
+  upload_every_days: 1                # Mac uploader waits at least this long between uploads (daily: Eclipse videos are made daily)
 
 report:
   weekday: "monday"
