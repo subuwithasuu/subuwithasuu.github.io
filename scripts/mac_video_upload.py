@@ -345,14 +345,19 @@ def main() -> int:
     now = datetime.now(timezone.utc)
     if not a.dry_run and (a.analytics or state.get("last_analytics") != f"{now:%F}"):
         try:
-            git("pull", "-q", "--rebase", "--autostash")
+            try:
+                git("pull", "-q", "--rebase", "--autostash")
+            except subprocess.CalledProcessError as e:   # first pull after wake often fails: log why, retry once
+                log(f"analytics pull retry: {e.stderr.strip()[:300]}")
+                time.sleep(60)
+                git("pull", "-q", "--rebase", "--autostash")
             info = read_analytics()
             log(f"analytics: {info}")
             if info != "LOGIN":
                 state["last_analytics"] = f"{now:%F}"
                 write_json(STATE, state)
         except Exception as e:                         # never block the video upload
-            log(f"analytics failed: {e}")
+            log(f"analytics failed: {e} {getattr(e, 'stderr', '') or ''}".strip())
         last_t = state.get("last_trends")
         if a.analytics or not last_t or now - datetime.fromisoformat(last_t) > timedelta(days=7):
             try:
