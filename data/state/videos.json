@@ -1044,8 +1044,10 @@
     "link": "https://easyproteinkitchen.online/c/high-protein-meal-prep/?pin=v-eclipse-no-protein-shake",
     "keywords": "high protein meals, high protein meal prep, protein without shakes, high protein foods",
     "file": "v-eclipse-no-protein-shake.mp4",
-    "status": "ready",
-    "created": "2026-12-17T12:19:44.746356+00:00"
+    "status": "uploaded",
+    "created": "2026-12-17T12:19:44.746356+00:00",
+    "uploaded_at": "2026-12-17T14:27:08.379822+00:00",
+    "publish_at": "2026-12-17T19:00:00+00:00"
   },
   {
     "id": "v-ecl-jennifer-aniston-style-protein-egg-white-oatmeal-flu",
@@ -1058,7 +1060,9 @@
     "link": "https://easyproteinkitchen.online/recipes/jennifer-aniston-style-protein-egg-white-oatmeal-fluffy-creamy/?pin=v-ecl-jennifer-aniston-style-protein-egg-white-oatmeal-flu",
     "keywords": "high protein egg white oatmeal, jennifer aniston oatmeal recipe, fluffy egg white oats, high protein breakfast ideas, oatmeal with egg whites, quick gym breakfast recipe",
     "file": "v-ecl-jennifer-aniston-style-protein-egg-white-oatmeal-flu.mp4",
-    "status": "ready",
-    "created": "2026-12-17T13:20:09.944298+00:00"
+    "status": "uploaded",
+    "created": "2026-12-17T13:20:09.944298+00:00",
+    "uploaded_at": "2026-12-17T14:27:08.379822+00:00",
+    "publish_at": "2026-12-17T23:00:00+00:00"
   }
 ]

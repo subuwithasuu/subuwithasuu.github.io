@@ -5237,5 +5237,31 @@
     "layout": "roundup",
     "palette": 0,
     "protein_g": 20
+  },
+  {
+    "pin_id": "v-eclipse-no-protein-shake",
+    "via": "csv",
+    "kind": "video",
+    "slug": "c/high-protein-meal-prep",
+    "board": "High Protein Meal Prep",
+    "title": "High Protein Meals Without Protein Shakes (Real Food Protein)",
+    "link": "https://easyproteinkitchen.online/c/high-protein-meal-prep/?pin=v-eclipse-no-protein-shake",
+    "variant": null,
+    "posted_at": "2026-12-17T19:00:00+00:00",
+    "style": "eclipse",
+    "hook_type": null
+  },
+  {
+    "pin_id": "v-ecl-jennifer-aniston-style-protein-egg-white-oatmeal-flu",
+    "via": "csv",
+    "kind": "video",
+    "slug": "jennifer-aniston-style-protein-egg-white-oatmeal-fluffy-creamy",
+    "board": "High Protein Breakfast",
+    "title": "High Protein Egg White Oatmeal: 20g Protein Morning Bowl",
+    "link": "https://easyproteinkitchen.online/recipes/jennifer-aniston-style-protein-egg-white-oatmeal-fluffy-creamy/?pin=v-ecl-jennifer-aniston-style-protein-egg-white-oatmeal-flu",
+    "variant": null,
+    "posted_at": "2026-12-17T23:00:00+00:00",
+    "style": "eclipse",
+    "hook_type": "number"
   }
 ]
