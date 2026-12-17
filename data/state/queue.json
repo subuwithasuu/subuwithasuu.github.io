@@ -3440,7 +3440,7 @@
     {
       "slot": "2026-12-16#09",
       "due": "2026-12-17T02:13:18+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-peanut-butter-protein-balls",
         "board": "High Protein Snacks",
@@ -3450,7 +3450,10 @@
         "layout": "split",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-16-09",
+      "posted_at": "2026-12-17T03:00:57.764166+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-17#00",

@@ -5129,5 +5129,27 @@
     "category": "Dinner",
     "protein_g": 38,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-16-09",
+    "via": "rss",
+    "slot": "2026-12-16#09",
+    "slug": "high-protein-peanut-butter-protein-balls",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Snacks",
+    "title": "Prep Once: High-Protein Peanut Butter Balls All Week",
+    "description": "Keep your fridge stocked with high-protein peanut butter balls designed for easy weekly meal prep. This recipe takes 10 minutes and delivers 11g of protein per serving. Save it for your next meal prep.",
+    "alt_text": "A glass container filled with protein energy balls sitting on a kitchen counter.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-peanut-butter-protein-balls/?pin=2026-12-16-09",
+    "image": "pins/2026-12-16-09.jpg",
+    "posted_at": "2026-12-17T03:00:57.764166+00:00",
+    "hook_type": "outcome",
+    "overlay": "Easy Peanut Butter Snack Prep",
+    "layout": "split",
+    "palette": 2,
+    "category": "Snack",
+    "protein_g": 11,
+    "total_minutes": 10
   }
 ]
