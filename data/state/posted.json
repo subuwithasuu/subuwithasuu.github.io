@@ -5325,5 +5325,25 @@
     "layout": "roundup",
     "palette": 2,
     "protein_g": 35
+  },
+  {
+    "pin_id": "roundup-20261217-22",
+    "via": "rss",
+    "slot": "roundup-20261217-22",
+    "slug": "c/high-protein-meal-prep",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Meal Prep",
+    "title": "High Protein Meal Plan: Full Day of Eating (116g Protein)",
+    "description": "A full day of high protein eating with 116g protein from real food: Savory Cottage Cheese and Avocado Toast, Meal Prep Turkey Sausage and Spinach Egg Muffins, Whipped Cottage Cheese and Honey Bowl with Almonds, Air Fryer Buffalo Chicken Breast Tenders with Greek Yogurt Ranch. Easy recipes with exact amounts. Save this meal plan for next week.",
+    "alt_text": "High protein meal plan collage: Savory Cottage Cheese and Avocado Toast, Meal Prep Turkey Sausage and Spinach Egg Muffins, Whipped Cottage Cheese and Honey Bowl with Almonds, Air Fryer Buffalo Chicken Breast Tenders with Greek Yogurt Ranch",
+    "link": "https://easyproteinkitchen.online/c/high-protein-meal-prep/?pin=roundup-20261217-22",
+    "image": "pins/roundup-20261217-22.jpg",
+    "posted_at": "2026-12-17T22:40:19.632089+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "Full Day of Eating",
+    "layout": "roundup",
+    "palette": 0,
+    "protein_g": 116
   }
 ]
