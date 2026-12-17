@@ -22,13 +22,13 @@ from common import POSTED_FILE, STATE_DIR, load_config, now_utc, read_json, writ
 
 METRICS_FILE = STATE_DIR / "metrics.json"
 LEARNINGS_FILE = STATE_DIR / "learnings.json"
-ATTRS = ["hook_type", "layout", "palette", "board", "kind", "protein_band", "time_band"]
+ATTRS = ["hook_type", "layout", "palette", "board", "kind", "protein_band", "time_band", "style"]
 MIN_PINS = 20          # need at least top 10 + bottom 10
 MATURE_DAYS = 7
 PRIOR_N = 5            # smoothing: each value starts as if it had 5 average pins
 CLIP = (0.5, 2.0)
 LABEL = {"hook_type": "Hook type", "layout": "Layout", "palette": "Colour palette", "board": "Board / recipe type",
-         "kind": "Pin type", "protein_band": "Protein", "time_band": "Total time"}
+         "kind": "Pin type", "protein_band": "Protein", "time_band": "Total time", "style": "Video style"}
 
 
 def score(m: dict) -> int:
@@ -56,6 +56,7 @@ def analyze(posted: list[dict], metrics: dict, now: datetime) -> dict:
                "clicks": int(m.get("OUTBOUND_CLICK", 0) or 0)}
         if row.get("kind") == "video":
             row["layout"] = "video"
+            row["style"] = row.get("style") or "plain"        # plain recipe video vs "eclipse" poster video
         row["palette"] = str(row["palette"]) if row.get("palette") is not None else None
         rows.append(row)
     res = {"updated": now.isoformat(), "n_scored": len(rows), "enough_data": len(rows) >= MIN_PINS,

@@ -216,5 +216,36 @@ check("queue: posts more of the winning layout", win_layout > base_layout + 0.05
 check("queue: posts more of the winning hook type", win_hook > base_hook + 0.03)
 check("queue: still explores other layouts", win_layout < 0.9)
 
+# --- eclipse scripts: real hooks, checked, daily fallback ---------------------
+import eclipse_scripts  # noqa: E402
+rec = read_json(RECIPES_DIR / "test-recipe-00.json", None)
+rec["photos"] = rec.get("photos") or [{"id": "x"}]
+tn = rec["protein_g"]
+
+
+class FakeGem:
+    def __init__(self, out):
+        self.out = out
+
+    def generate_json(self, prompt, **kw):
+        assert "RECIPES" in prompt and "hook types" in prompt.lower() or "hook_type" in prompt
+        return self.out
+
+
+good = {"slug": rec["slug"], "hook_type": "number", "hook": f"{tn}g Protein Test Bowl",
+        "payoff": f"Ready in {rec['total_minutes']} minutes", "cta": "Save it for later"}
+bad_num = {**good, "hook": "99g Protein Test Bowl"}
+bad_hype = {**good, "hook": "Insane Protein Bowl"}
+check("eclipse script: a true-number hook is accepted",
+      eclipse_scripts.write_scripts(FakeGem([good]), [rec]).get(rec["slug"], {}).get("hook") == good["hook"])
+check("eclipse script: a false number is rejected", not eclipse_scripts.write_scripts(FakeGem([bad_num]), [rec]))
+check("eclipse script: hype words are rejected", not eclipse_scripts.write_scripts(FakeGem([bad_hype]), [rec]))
+fb = eclipse_scripts.fallback(rec)
+check("eclipse script: fallback passes the same checks", not eclipse_scripts.valid(rec, fb))
+sys.path.insert(0, str(ROOT / "scripts"))
+import mac_eclipse  # noqa: E402
+mac_eclipse.selftest()
+check("eclipse plan builds from a script", True)
+
 print("\nALL PASSED" if not fails else f"\n{fails} FAILED")
 sys.exit(1 if fails else 0)

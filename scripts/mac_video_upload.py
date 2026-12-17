@@ -145,8 +145,12 @@ def commit_push(f: Path, msg: str) -> None:
     if git("diff", "--cached", "--name-only").strip():
         git("-c", "user.name=subuwithasuu", "-c", "user.email=subuwithasuu@users.noreply.github.com",
             "commit", "-q", "-m", msg)
-        git("pull", "-q", "--rebase", "--autostash")
-        git("push", "-q")
+        try:
+            git("pull", "-q", "--rebase", "--autostash")
+            git("push", "-q")
+        except subprocess.CalledProcessError:
+            subprocess.run(["git", "-C", str(ROOT), "rebase", "--abort"], capture_output=True)
+            raise                                       # the commit stays local; the next pull retries it
 
 
 def pct(v: str) -> int | None:
@@ -320,19 +324,59 @@ def login_flow() -> bool:
     return ok
 
 
-def main() -> int:
+def eclipse_count() -> int:
+    """Eclipse videos per day: 2, more when the learning step says they beat plain videos, fewer when not."""
+    from learn import load, weight
+    w = weight(load(), "style", "eclipse")
+    return 4 if w > 1.15 else 1 if w < 0.85 else 2
+
+
+def make_eclipse(cfg: dict, state: dict, now: datetime, force: bool = False) -> None:
+    """Once a day: render Eclipse-style videos (scripts/mac_eclipse.py), host them, queue them as ready."""
+    today = f"{now:%F}"
+    if state.get("last_eclipse") == today and not force:
+        return
+    import mac_eclipse
+    git("pull", "-q", "--rebase", "--autostash")
+    made = mac_eclipse.run(cfg, eclipse_count(), now.date())
+    state["last_eclipse"] = today                      # one try a day, even if a render failed
+    write_json(STATE, state)
+    if not made:
+        return
+    repo = "subuwithasuu/subuwithasuu.github.io"
+    files = [m.pop("path") for m in made]
+    subprocess.run(["gh", "release", "upload", "videos", *files, "--clobber", "--repo", repo],
+                   check=True, capture_output=True, text=True, timeout=1200)
+    pool = read_json(VIDEOS_FILE, [])
+    pool.extend(made)
+    write_json(VIDEOS_FILE, pool)
+    commit_push(VIDEOS_FILE, f"eclipse videos {today}: {len(made)}")
+    subprocess.run(["gh", "workflow", "run", "pages.yml", "--repo", repo], capture_output=True, timeout=60)
+    for f in files:
+        Path(f).unlink(missing_ok=True)
+    log(f"eclipse: {len(made)} videos hosted: " + ", ".join(m["id"] for m in made))
+
+
+LOCK = None
+ARGS = None
+
+
+def _main() -> int:
+    global LOCK, ARGS
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--login", action="store_true")
     ap.add_argument("--analytics", action="store_true")
     a = ap.parse_args()
+    ARGS = a
     HOME.mkdir(parents=True, exist_ok=True)
     lock = open(HOME / "lock", "w")
     try:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except OSError:
         return 0                                        # another run is busy
+    LOCK = lock                                         # global: held until the process ends
 
     if a.login:
         return 0 if login_flow() else 1
@@ -445,7 +489,8 @@ def main() -> int:
             v.update(status="uploaded", uploaded_at=stamp, publish_at=ids[v["id"]].isoformat())
             posted.append({"pin_id": v["id"], "via": "csv", "kind": "video", "slug": v["slug"],
                            "board": v["board"], "title": v["title"], "link": v["link"],
-                           "variant": v.get("variant"), "posted_at": ids[v["id"]].isoformat()})
+                           "variant": v.get("variant"), "posted_at": ids[v["id"]].isoformat(),
+                           "style": v.get("style"), "hook_type": v.get("hook_type")})
     write_json(VIDEOS_FILE, pool)
     write_json(POSTED_FILE, posted)
     state["last_upload"] = stamp
@@ -460,6 +505,19 @@ def main() -> int:
         log(f"git push failed (will retry next run): {e.stderr}")
     notify(f"{len(ready)} video pins scheduled on Pinterest for the coming week.")
     return 0
+
+
+def main() -> int:
+    """The weekly upload first (that is what must happen inside the Mac's on-hours), then once a day
+    the Eclipse videos (slow: renders and cut-outs), so a long render never delays the upload."""
+    rc = _main()
+    a = ARGS
+    if LOCK is not None and a and rc in (0, None) and not (a.dry_run or a.analytics or a.login):
+        try:
+            make_eclipse(load_config(), read_json(STATE, {}), datetime.now(timezone.utc), force=a.force)
+        except Exception as e:                         # never fail the run because of this
+            log(f"eclipse failed: {e}")
+    return rc
 
 
 if __name__ == "__main__" and sys.argv[1:] == ["--selftest"]:
