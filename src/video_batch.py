@@ -49,6 +49,64 @@ def pick(cfg: dict, pool: list[dict], n: int) -> list[dict]:
     return chosen
 
 
+LIST_EVERY = 4                                    # every 4th video is a trending list video
+
+
+def make_lists(cfg: dict, pool: list[dict], n: int) -> int:
+    """'6 High Protein Breakfast Ideas' videos: dishes with checked photos, ending on the grid pin."""
+    import random
+    import make_pin
+    import make_video
+    import pexels
+    import roundups
+    from common import STATE_DIR, board_slug
+    OUT.mkdir(parents=True, exist_ok=True)
+    checks = read_json(STATE_DIR / "photo_checks.json", {})
+    recipes = load_recipes()
+    used = Counter(v.get("list_kw") for v in pool if v.get("list_kw"))
+    made = 0
+    for kw, boards in sorted(roundups.KEYWORDS, key=lambda k: used[k[0]]):
+        if made >= n:
+            break
+        rng = random.Random(f"{kw}{now_utc():%Y%m%d}")
+        rs = [r for r in recipes if r["board"] in boards and r.get("protein_g")]
+        rng.shuffle(rs)
+        items = []
+        for r in rs:                                # only photos the photo check already approved
+            ph = next((p for p in r.get("photos", [])[:4] if checks.get(str(p["id"])) is True), None)
+            if ph and len(items) < 6:
+                items.append((roundups.short_name(r["title"]), r["protein_g"], pexels.download(ph, width=1400)))
+        if len(items) < 4:
+            continue
+        items = items[:6] if len(items) >= 6 else items[:4]
+        title = f"{len(items)} {kw}"
+        vid = f"v-list-{board_slug(kw)}-{used[kw] + 1}"
+        try:
+            grid = make_pin.render_roundup(cfg, title, f"{min(g for _, g, _ in items)}g+ protein each",
+                                           items, BUILD / "video" / f"{vid}-grid.jpg",
+                                           palette=roundups.LIGHT[used[kw] % len(roundups.LIGHT)])
+            src = make_video.render_list(cfg, title, items, grid, BUILD / "videos" / f"{vid}.mp4", vid)
+        except Exception as e:
+            log(f"ERROR list {kw}: {e}")
+            continue
+        dest = OUT / f"{vid}.mp4"
+        src.replace(dest)
+        names = ", ".join(nm for nm, _, _ in items)
+        slug = board_slug(boards[0])
+        pool.append({
+            "id": vid, "slug": f"c/{slug}", "board": boards[0], "list_kw": kw,
+            "title": f"{title} (High Protein Recipes)"[:100],
+            "description": f"{title}: {names}. Real recipes with protein per serving. Save this list for your next meal plan."[:500],
+            "link": f"{cfg['site']['base_url']}/c/{slug}/?pin={vid}",
+            "keywords": f"{kw.lower()}, high protein recipes, high protein meals",
+            "file": dest.name, "status": "ready", "created": now_utc().isoformat(),
+        })
+        used[kw] += 1
+        made += 1
+        log(f"VIDEO {dest.name} ({dest.stat().st_size / 1e6:.1f} MB) list -> {boards[0]}")
+    return made
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--prune", action="store_true")
@@ -74,8 +132,8 @@ def main() -> int:
         return 0
     import make_video
     OUT.mkdir(parents=True, exist_ok=True)
-    made = 0
-    for r in pick(cfg, pool, need):
+    made = make_lists(cfg, pool, need // LIST_EVERY)
+    for r in pick(cfg, pool, need - made):
         k = sum(v["slug"] == r["slug"] for v in pool if v["status"] != "failed")
         vid = f"v-{r['slug'][:60]}" + (f"-{k + 1}" if k else "")
         variant = len([v for v in pool if v["board"] == r["board"]]) % len(r["pin_variants"])

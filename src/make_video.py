@@ -99,7 +99,7 @@ def render_video(cfg: dict, recipe: dict, photo_paths: list[Path], out: Path,
     pal = pals[zlib.crc32(seed.encode()) % len(pals)]
     vs = recipe["video_script"]
     steps = vs["steps_short"][: v["max_steps_shown"]]
-    spoken = [vs["hook"], *steps, vs["outro"]]
+    spoken = vs.get("spoken") or [vs["hook"], *steps, vs["outro"]]
     work = BUILD / "video" / recipe["slug"]
     work.mkdir(parents=True, exist_ok=True)
     import beat
@@ -113,19 +113,37 @@ def render_video(cfg: dict, recipe: dict, photo_paths: list[Path], out: Path,
 
     label = site_label(cfg)
     overlays = [caption_overlay(W, H, recipe["pin_variants"][variant % len(recipe["pin_variants"])]["overlay"], pal, big=True,
-                                badge=(f"{recipe['protein_g']}G PROTEIN • {recipe['total_minutes']} MIN"
+                                badge=vs.get("hook_badge") or (f"{recipe['protein_g']}G PROTEIN • {recipe['total_minutes']} MIN"
                                        if recipe.get("protein_g") else f"{recipe['total_minutes']} MIN RECIPE"))]
     for i, s in enumerate(steps, 1):
-        overlays.append(caption_overlay(W, H, s, pal, badge=f"STEP {i}"))
-    overlays.append(caption_overlay(W, H, "Full recipe + tips", pal, big=True, badge="SAVE THIS PIN",
-                                    footer=label.upper()))
+        overlays.append(caption_overlay(W, H, s, pal, badge=vs["badges"][i - 1] if vs.get("badges") else f"STEP {i}"))
+    if vs.get("end_image"):                      # list video: end on the clean grid, only a pill on top
+        end = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ed, ef = ImageDraw.Draw(end), font("caps", 44)
+        t = f"SAVE THIS LIST  •  {label.upper()}"
+        tw = ed.textlength(t, font=ef)
+        ed.rounded_rectangle((W / 2 - tw / 2 - 36, H - 200, W / 2 + tw / 2 + 36, H - 120), 40,
+                             fill=hex2rgb(pal["accent"]) + (255,))
+        ed.text((W / 2 - tw / 2, H - 186), t, font=ef, fill=(255, 255, 255))
+        overlays.append(end)
+        photo_paths = [*photo_paths[:len(overlays) - 1], Path(vs["end_image"])]
+    else:
+        overlays.append(caption_overlay(W, H, "Full recipe + tips", pal, big=True, badge="SAVE THIS PIN",
+                                        footer=label.upper()))
 
     # oversize each photo once; motion = cropping a moving window out of it
     zoom = 1.18
     bases = []
     for i in range(len(overlays)):
-        im = Image.open(photo_paths[i % len(photo_paths)])
-        bases.append(ImageOps.fit(im.convert("RGB"), (int(W * zoom), int(H * zoom)), Image.LANCZOS))
+        im = Image.open(photo_paths[i % len(photo_paths)]).convert("RGB")
+        if vs.get("end_image") and i == len(overlays) - 1:   # whole grid visible, padded with its own bg
+            cw, ch = int(W * zoom), int(H * zoom)
+            canvas = Image.new("RGB", (cw, ch), im.getpixel((5, 5)))
+            g = im.resize((int(cw * 0.8), int(cw * 0.8 * im.height / im.width)), Image.LANCZOS)
+            canvas.paste(g, ((cw - g.width) // 2, int(ch * 0.07)))   # top-aligned: the pill sits below it
+            bases.append(canvas)
+        else:
+            bases.append(ImageOps.fit(im, (int(W * zoom), int(H * zoom)), Image.LANCZOS))
 
     out.parent.mkdir(parents=True, exist_ok=True)
     cmd = ["ffmpeg", "-y", "-loglevel", "error",
@@ -196,6 +214,22 @@ def render_for_recipe(cfg: dict, recipe: dict, seed: str | None = None, variant:
         photos = photos[k:] + photos[:k]
     paths = [pexels.download(p, width=1400) for p in photos[:6]]
     return render_video(cfg, recipe, paths, BUILD / "videos" / f"{seed or recipe['slug']}.mp4", seed, variant)
+
+
+def render_list(cfg: dict, title: str, items: list[tuple[str, int, Path]], grid: Path, out: Path,
+                seed: str) -> Path:
+    """Trending list video: hook, one dish per beat-cut (#n + grams), ends on the roundup grid."""
+    words = ["one", "two", "three", "four", "five", "six"]
+    items = items[:6]
+    floor = min(g for _, g, _ in items)
+    fake = {"slug": seed, "pin_variants": [{"overlay": title}], "video_script": {
+        "hook": title, "steps_short": [n for n, _, _ in items], "outro": "Save this list.",
+        "hook_badge": f"{len(items)} RECIPES • {floor}G+ PROTEIN EACH",
+        "badges": [f"#{i} • {g}G PROTEIN" for i, (_, g, _) in enumerate(items, 1)],
+        "spoken": [f"{title}.", *[f"Number {words[i]}. {n}. {g} grams of protein."
+                                  for i, (n, g, _) in enumerate(items)], "Save this list for later."],
+        "end_image": str(grid)}}
+    return render_video(cfg, fake, [items[0][2], *[p for _, _, p in items]], out, seed)
 
 
 if __name__ == "__main__":
