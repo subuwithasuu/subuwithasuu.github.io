@@ -33,7 +33,7 @@ BANNED = re.compile(
 
 PROMPT_RULES = """PIN TEXT RULES (Pinterest is a visual SEARCH engine):
 - title: keyword-first, the phrase people actually type (e.g. "High Protein Chicken Burrito Bowls"),
-  then a short benefit. <=100 chars. No clickbait.
+  then a short benefit. <=100 chars. No clickbait.{searches}
 - overlay: the HOOK shown big on the image. 3-7 words. Concrete food noun + a TRUE number when possible.
 - Each variant uses a DIFFERENT hook_type from: {types}.
   Prefer these hook types this week (they performed best): {winners}.
@@ -56,7 +56,11 @@ def winners(max_n: int = 3) -> list[str]:
 
 def prompt_rules() -> str:
     win = winners()
-    return PROMPT_RULES.format(types=", ".join(f"{k} ({v})" for k, v in HOOK_TYPES.items()),
+    st = sorted(read_json(STATE_DIR / "search_trends.json", {}).get("pinterest", []),
+                key=lambda t: -(t.get("volume") or 0))[:12]
+    searches = ("\n  Real Pinterest searches this month, biggest first: " + "; ".join(t["kw"] for t in st) +
+                ".\n  Start each title with the one of these that truly fits the dish, then the dish name.") if st else ""
+    return PROMPT_RULES.format(searches=searches, types=", ".join(f"{k} ({v})" for k, v in HOOK_TYPES.items()),
                                winners=", ".join(win) if win else "no data yet - spread across types")
 
 

@@ -100,6 +100,12 @@ def wrap_fit(draw, text: str, fname: str, max_w: int, max_h: int, start: int, mi
         if len(lines) <= max_lines and all(draw.textlength(l, font=f) <= max_w for l in lines) \
                 and line_h * len(lines) <= max_h:
             return f, lines, line_h
+    while len(words) > 1:                      # too long even at min size: drop words, end with "…"
+        words = words[:-1]
+        f, lines, lh = wrap_fit(draw, " ".join(words).rstrip(",:-") + "…", fname, max_w, max_h,
+                                min_size, min_size, max_lines, spacing)
+        if len(lines) <= max_lines and all(draw.textlength(l, font=f) <= max_w for l in lines):
+            return f, lines, lh
     f = font(fname, min_size)
     return f, [text], int(min_size * spacing)
 

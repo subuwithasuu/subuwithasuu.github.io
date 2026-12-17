@@ -80,6 +80,12 @@ KEYWORDS = [
     ("Easy High Protein Meals", ["High Protein Dinners", "30 Minute High Protein Meals",
                                  "Budget High Protein Meals"]),
 ]
+LIGHT = [0, 4, 2]             # config palettes with light backgrounds: they get more saves
+DAY_PLAN_EVERY = 4            # every 4th roundup is a 'full day of eating' plan
+DAY_MEALS = [("Breakfast", ["High Protein Breakfast"]),
+             ("Lunch", ["High Protein Meal Prep", "30 Minute High Protein Meals"]),
+             ("Snack", ["High Protein Snacks"]),
+             ("Dinner", ["High Protein Dinners", "High Protein Chicken Recipes"])]
 SLOT_HOURS = [13, 16, 19, 22]  # UTC: 4 a day across the US day (was 2)
 
 
@@ -111,6 +117,10 @@ def make(cfg: dict, recipes: list[dict], posted: list[dict], now: datetime,
                                                        -hot.get(KEYWORDS[i][0].lower(), 0),
                                                        -max([j for j, k in enumerate(used_kw) if k == KEYWORDS[i][0]] or [-1])))
     rng = random.Random(now.strftime("%Y%m%d%H"))
+    if len(used_kw) % DAY_PLAN_EVERY == DAY_PLAN_EVERY - 1:
+        plan = day_plan(cfg, gem, cache, recipes, posted, now, rng, len(used_kw))
+        if plan:
+            return plan
     for i in order:
         kw, boards = KEYWORDS[i]
         pool = [r for r in recipes if r["board"] in boards and r.get("photos") and r.get("protein_g")]
@@ -119,7 +129,7 @@ def make(cfg: dict, recipes: list[dict], posted: list[dict], now: datetime,
         rng.shuffle(pool)
         items = []
         for r in pool:                                   # walk the shuffled pool until 6 good photos
-            if len(items) >= 6:
+            if len(items) >= 8:                          # top protein pins show 6-12 dishes
                 break
             ok = good_photos(gem, r, cache, need=1)
             if not ok:
@@ -132,13 +142,13 @@ def make(cfg: dict, recipes: list[dict], posted: list[dict], now: datetime,
         write_json(CHECKS_FILE, cache)
         if len(items) < 4:
             continue
-        items = items[:6] if len(items) >= 6 else items[:4]
+        items = items[:8] if len(items) >= 8 else items[:6] if len(items) >= 6 else items[:4]
         n, minp = len(items), min(g for _, g, _ in items)
         floor = max(10, minp // 5 * 5)
         guid = f"roundup-{now:%Y%m%d-%H}"
         out = DATA / "pins" / f"{guid}.jpg"
         make_pin.render_roundup(cfg, f"{n} {kw}", f"{floor}g+ protein each  •  easy recipes",
-                                items, out, palette=len(used_kw))
+                                items, out, palette=LIGHT[len(used_kw) % len(LIGHT)])
         names = ", ".join(nm for nm, _, _ in items)
         slug = board_slug(boards[0])
         log(f"ROUNDUP {guid}: {n} {kw}")
@@ -152,7 +162,54 @@ def make(cfg: dict, recipes: list[dict], posted: list[dict], now: datetime,
             "alt_text": f"Collage of {n} high-protein dishes: {names}"[:500],
             "link": f"{cfg['site']['base_url']}/c/{slug}/?pin={guid}", "image": f"pins/{guid}.jpg",
             "posted_at": now.isoformat(), "hook_type": "roundup", "hook_type_kw": kw,
-            "layout": "roundup", "palette": len(used_kw), "protein_g": floor,
+            "layout": "roundup", "palette": LIGHT[len(used_kw) % len(LIGHT)], "protein_g": floor,
         }
     log("roundup: not enough recipes with photos yet")
     return None
+
+
+def day_plan(cfg, gem, cache, recipes, posted, now, rng, k) -> dict | None:
+    """'Full Day of Eating: 150g Protein' pin: one recipe per meal, protein summed (trending format)."""
+    import make_pin
+    import pexels
+    recent = {p.get("slug") for p in posted[-60:]}
+    items, picked = [], []
+    for meal, boards in DAY_MEALS:
+        pool = [r for r in recipes if r["board"] in boards and r.get("photos") and r.get("protein_g")]
+        rng.shuffle(pool)
+        pool.sort(key=lambda r: r["slug"] in recent)      # fresh recipes first
+        for r in pool:
+            ok = good_photos(gem, r, cache, need=1)
+            if not ok:
+                continue
+            try:
+                items.append((f"{meal}: {short_name(r['title'])}", r["protein_g"], pexels.download(ok[0], width=800)))
+            except Exception as e:
+                log(f"day plan: photo failed for {r['slug']}: {e}")
+                continue
+            picked.append(r)
+            break
+    write_json(CHECKS_FILE, cache)
+    if len(items) < len(DAY_MEALS):
+        log("day plan: missing a meal, doing a normal roundup")
+        return None
+    total = sum(g for _, g, _ in items)
+    guid = f"roundup-{now:%Y%m%d-%H}"
+    out = DATA / "pins" / f"{guid}.jpg"
+    pal = LIGHT[k % len(LIGHT)]
+    make_pin.render_roundup(cfg, f"Full Day of Eating: {total}g Protein",
+                            "4 easy meals  •  no protein shakes", items, out, palette=pal)
+    names = ", ".join(short_name(r["title"]) for r in picked)
+    slug = board_slug("High Protein Meal Prep")
+    log(f"DAY PLAN {guid}: {total}g")
+    return {
+        "pin_id": guid, "via": "rss", "slot": guid, "slug": f"c/{slug}", "kind": "image",
+        "variant": 0, "board": "High Protein Meal Prep",
+        "title": f"High Protein Meal Plan: Full Day of Eating ({total}g Protein)"[:100],
+        "description": (f"A full day of high protein eating with {total}g protein from real food: {names}. "
+                        f"Easy recipes with exact amounts. Save this meal plan for next week.")[:500],
+        "alt_text": f"High protein meal plan collage: {names}"[:500],
+        "link": f"{cfg['site']['base_url']}/c/{slug}/?pin={guid}", "image": f"pins/{guid}.jpg",
+        "posted_at": now.isoformat(), "hook_type": "roundup", "hook_type_kw": "Full Day of Eating",
+        "layout": "roundup", "palette": pal, "protein_g": total,
+    }
