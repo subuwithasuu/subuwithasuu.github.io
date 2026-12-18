@@ -24,6 +24,7 @@ from PIL import Image, ImageDraw
 
 from common import DATA, STATE_DIR, load_config, log, now_utc, read_json, write_json
 from hooks import BANNED
+import photos
 from make_pin import font
 
 QUEUE = STATE_DIR / "news_queue.json"
@@ -254,7 +255,9 @@ def write(gem, item: dict, source: str) -> dict | None:
                   "drug, injection, vaccine or medicine, otherwise \"stack\", \"maker\": the company or lab behind it "
                   "(<=30 chars), \"parts\": 3-5 components that take the subject apart, front to back (what is new, "
                   "how it works, the key mechanism or number, what it was tested on), each {\"name\": <=22 chars, "
-                  "\"detail\": one sentence <=140 chars from the article}}.\n"
+                  "\"detail\": one sentence <=140 chars from the article, \"photo\": 1-2 English words naming a concrete "
+                  "physical thing a stock photo could show for this part (e.g. syringe, microchip, laboratory, tomato), "
+                  "or \"\" if none}}.\n"
                   "RULES: every number and claim must be in the article. State what was found and who "
                   "found it. No hype, no predictions, no investment advice, no 'cure' claims; say 'in a "
                   "study' or 'the company said' when that is what the article says. Neutral, precise tone.")
@@ -386,6 +389,10 @@ def run(per_day: int | None = None, gem=None, bank_days: int = 0) -> list[dict]:
             while qid in taken:                  # never overwrite a banked/scheduled story (its page is already linked)
                 qid += "x"
             render(story, item, IMG_DIR / f"{qid}.png")
+            for j, part in enumerate(story.get("parts") or []):       # free CC0/PD picture per part (src/photos.py); none = shape
+                q = str(part.pop("photo", "") or "")[:24].strip()
+                if q and photos.fetch(q, IMG_DIR / f"{qid}-{j}.jpg"):
+                    part["img"] = f"p{j}.jpg"
             made.append({"id": qid, "day": day, "field": item["field"], "headline": story["headline"],
                          "x_text": story["x_text"], "li_text": story["li_text"], "link": item["link"],
                          "source": item["source"], "image": f"data/news/{qid}.png", "status": "ready",
@@ -404,6 +411,9 @@ def run(per_day: int | None = None, gem=None, bank_days: int = 0) -> list[dict]:
     write_json(SEEN, {k: v for k, v in seen.items() if v >= cutoff})
     keep = [q for q in queue if q["day"] >= f"{now_utc() - timedelta(days=21):%F}" and q["id"] not in {m["id"] for m in made}] + made
     write_json(QUEUE, keep)
+    for f in IMG_DIR.glob("*.jpg"):
+        if f.stem.rsplit("-", 1)[0] not in {q["id"] for q in keep}:
+            f.unlink()
     for f in IMG_DIR.glob("*.png"):              # drop pictures nothing refers to any more
         if f"data/news/{f.name}" not in {q["image"] for q in keep}:
             f.unlink()

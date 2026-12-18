@@ -78,6 +78,13 @@ function slab(i, c) {
     () => M(new THREE.OctahedronGeometry(.55), mat('#ffffff', 1, .6, .25)),
     () => M(new THREE.SphereGeometry(.5, 32, 20), mat('#ffffff', 1, .6, .2))][i % 6]();
   top.position.y = .42; g.add(top); g.userData.spin = top;
+  if (parts[i].img) {                                      // real CC0/public-domain photo stands on the slab
+    const card = M(new THREE.PlaneGeometry(1.9, 1.4), new THREE.MeshBasicMaterial({color: 0x222222, side: THREE.DoubleSide}));
+    card.position.y = 1.15; g.add(card); g.userData.card = card; g.remove(top); g.userData.spin = null;
+    new THREE.TextureLoader().load(parts[i].img, tx => { tx.colorSpace = THREE.SRGBColorSpace; card.material = new THREE.MeshBasicMaterial({map: tx, side: THREE.DoubleSide}); window.__tex = (window.__tex || 0) + 1; }, undefined, () => { window.__tex = (window.__tex || 0) + 1; });
+    window.__want = (window.__want || 0) + 1;
+    const fr = M(new THREE.PlaneGeometry(2, 1.5), new THREE.MeshBasicMaterial({color: col, side: THREE.DoubleSide})); fr.position.set(0, 0, -.01); card.add(fr);
+  }
   return g;
 }
 function hshape(i, c) {                        // horizontal device parts, built along x
@@ -120,7 +127,7 @@ function draw(t) {
     items.forEach((g, i) => { g.position.set(-tot / 2 + x0 + g.userData.len / 2 - (N - 1) * gap / 2 + i * gap, 0, 0); x0 += g.userData.len; });
   } else {
     const gap = .3 + 1.45 * ex;
-    items.forEach((g, i) => { g.position.set(0, (i - (N - 1) / 2) * -gap, 0); if (g.userData.spin) g.userData.spin.rotation.y = t * .6 + i; });
+    items.forEach((g, i) => { g.position.set(0, (i - (N - 1) / 2) * -gap, 0); if (g.userData.spin) g.userData.spin.rotation.y = t * .6 + i; if (g.userData.card) g.userData.card.rotation.y = .3 * Math.sin(t * .8 + i); });
   }
   items.forEach((g, i) => g.traverse(o => { if (o.material) { o.material.userData.b = o.material.userData.b ?? o.material.opacity; o.material.opacity = o.material.userData.b * (sel < 0 || sel === i ? 1 : .35); } }));
   root.rotation.y = (HORIZ ? .35 : t * .12) + mx * .7; root.rotation.x = my * .22 + (HORIZ ? .15 : 0);
@@ -156,6 +163,6 @@ if (!VIDEO) {
     exTarget = ss(1.2, 3.4, t); const k = Math.floor((t - 4.2) / 1.9), want = (t >= 4.2 && k < N) ? k : -1;
     if (want !== sel) { sel = -2; pick(want); }
     mx = .5 * Math.sin(t * .9); my = .3 * Math.cos(t * .7); draw(t); return true; };
-  window.__ready = true;
+  const wait = () => (window.__tex || 0) >= (window.__want || 0) ? (window.__ready = true) : setTimeout(wait, 100); wait();
 }
 </script></body></html>

@@ -186,6 +186,8 @@ def main() -> None:
             data = json.dumps(q["page"], ensure_ascii=False).replace("</", "<\\/")
             write(f"n/{q['id']}/index.html", tpl3d.replace("__DATA__", data)
                   .replace("__TITLE__", _escape(q["page"]["headline"])))
+            for img in (ROOT / "data" / "news").glob(f"{q['id']}-*.jpg"):        # CC0/PD part pictures (src/photos.py)
+                shutil.copy(img, SITE_OUT / "n" / q["id"] / f"p{img.stem.rsplit('-', 1)[1]}.jpg")
 
     base = site["base_url"]
     for r in recipes:
