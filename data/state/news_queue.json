@@ -124,15 +124,18 @@
       "parts": [
         {
           "name": "The Discovery",
-          "detail": "Researchers identified a naturally occurring peptide that suppresses appetite and reduces body weight."
+          "detail": "Researchers identified a naturally occurring peptide that suppresses appetite and reduces body weight.",
+          "art": "<g stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"><path d=\"M100 290 Q300 260 500 290 T900 290\" stroke-dasharray=\"12 8\"></path><path d=\"M100 330 Q300 300 500 330 T900 330\" stroke-dasharray=\"12 8\"></path><path d=\"M430 230 C430 330 460 370 500 370 C540 370 570 330 570 230 C535 250 515 220 500 240 C485 220 465 250 430 230 Z\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><path d=\"M460 140 C480 120 520 120 540 140 C555 155 535 180 500 195 C465 180 445 155 460 140 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"></path><circle cx=\"475\" cy=\"145\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><circle cx=\"500\" cy=\"160\" r=\"12\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><circle cx=\"525\" cy=\"145\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><circle cx=\"380\" cy=\"160\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"620\" cy=\"170\" r=\"7\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"660\" cy=\"220\" r=\"5\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><path d=\"M470 390 L470 470 M470 470 L455 450 M470 470 L485 450\"></path><path d=\"M530 390 L530 470 M530 470 L515 450 M530 470 L545 450\"></path><ellipse cx=\"270\" cy=\"430\" rx=\"130\" ry=\"35\" fill=\"currentColor\" fill-opacity=\"0.15\"></ellipse><ellipse cx=\"730\" cy=\"430\" rx=\"130\" ry=\"35\" fill=\"currentColor\" fill-opacity=\"0.15\"></ellipse></g><text x=\"500\" y=\"80\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">peptide</text>"
         },
         {
           "name": "Key Advantage",
-          "detail": "The peptide reduces weight without triggering the nausea-like behaviors often seen with GLP-1 drugs."
+          "detail": "The peptide reduces weight without triggering the nausea-like behaviors often seen with GLP-1 drugs.",
+          "art": "<g stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"><circle cx=\"500\" cy=\"130\" r=\"42\" fill=\"currentColor\" fill-opacity=\"0.25\"></circle><circle cx=\"500\" cy=\"130\" r=\"22\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><path d=\"M465 155 C370 220 260 270 260 350\"></path><path d=\"M260 350 L260 410 M245 395 L260 410 L275 395\"></path><circle cx=\"260\" cy=\"350\" r=\"45\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><path d=\"M240 350 L255 365 L285 335\" stroke-width=\"5\"></path><path d=\"M535 155 C630 220 740 270 740 350\" stroke-dasharray=\"8 8\"></path><circle cx=\"740\" cy=\"350\" r=\"45\" fill=\"currentColor\" fill-opacity=\"0.15\"></circle><circle cx=\"740\" cy=\"350\" r=\"32\"></circle><line x1=\"718\" y1=\"328\" x2=\"762\" y2=\"372\" stroke-width=\"5\"></line><line x1=\"762\" y1=\"328\" x2=\"718\" y2=\"372\" stroke-width=\"5\"></line><path d=\"M160 470 L360 470\" stroke-width=\"3\" stroke-dasharray=\"4 6\"></path><path d=\"M610 470 L870 470\" stroke-width=\"3\" stroke-dasharray=\"4 6\"></path></g><text x=\"500\" y=\"65\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">peptide</text><text x=\"260\" y=\"505\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">reduces weight</text>"
         },
         {
           "name": "Study Subjects",
-          "detail": "The efficacy and side-effect profile of the peptide were tested on obese mice."
+          "detail": "The efficacy and side-effect profile of the peptide were tested on obese mice.",
+          "art": "<g stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"><path d=\"M260 350 C230 350 200 330 190 300 C170 250 220 200 290 190 C340 160 420 150 510 160 C640 170 720 220 750 280 C780 340 750 390 680 410 C590 435 340 430 280 390 C265 380 260 360 260 350 Z\" fill=\"currentColor\" fill-opacity=\"0.15\"></path><path d=\"M230 230 C210 200 230 170 255 185 C270 195 260 225 240 230\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><circle cx=\"215\" cy=\"280\" r=\"6\" fill=\"currentColor\"></circle><path d=\"M190 305 Q170 310 150 305\"></path><path d=\"M745 315 Q820 330 870 280\" stroke-linecap=\"round\"></path><ellipse cx=\"500\" cy=\"295\" rx=\"140\" ry=\"75\" stroke-dasharray=\"8 6\" fill=\"currentColor\" fill-opacity=\"0.18\"></ellipse><circle cx=\"500\" cy=\"295\" r=\"35\" fill=\"currentColor\" fill-opacity=\"0.25\"></circle><line x1=\"500\" y1=\"200\" x2=\"500\" y2=\"390\" stroke-dasharray=\"4 4\" stroke-width=\"3\"></line><line x1=\"340\" y1=\"295\" x2=\"660\" y2=\"295\" stroke-dasharray=\"4 4\" stroke-width=\"3\"></line><circle cx=\"420\" cy=\"270\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><circle cx=\"580\" cy=\"320\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><path d=\"M500 440 L500 480\" stroke-width=\"3\"></path><path d=\"M480 480 L520 480\" stroke-width=\"3\"></path></g><text x=\"500\" y=\"90\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">obese mice</text><text x=\"500\" y=\"520\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">efficacy</text>"
         }
       ],
       "source": "Nature",
@@ -174,19 +177,23 @@
       "parts": [
         {
           "name": "Enforcement Action",
-          "detail": "The Federal Reserve Board announced a formal prohibition and fine against a former bank executive."
+          "detail": "The Federal Reserve Board announced a formal prohibition and fine against a former bank executive.",
+          "art": "<path d=\"M260,140 L740,140 L740,430 L260,430 Z\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 6\" fill=\"none\"></path><path d=\"M320,170 L680,170 L680,400 L320,400 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></path><path d=\"M380,240 C380,190 620,190 620,240 L620,320 C620,380 500,420 500,420 C500,420 380,380 380,320 Z\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><circle cx=\"500\" cy=\"290\" r=\"55\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></circle><path d=\"M460,250 L540,330\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M500,70 L500,160\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M488,140 L500,165 L512,140\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"220\" cy=\"285\" r=\"24\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><circle cx=\"780\" cy=\"285\" r=\"24\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><path d=\"M245,285 L320,285\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"4 4\"></path><path d=\"M680,285 L755,285\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"4 4\"></path><circle cx=\"420\" cy=\"460\" r=\"16\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.25\"></circle><circle cx=\"580\" cy=\"460\" r=\"16\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.25\"></circle><text x=\"500\" y=\"500\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">formal prohibition</text>"
         },
         {
           "name": "The Individual",
-          "detail": "Kevin Kavanaugh served as the President, CEO, and a director of Heritage State Bank."
+          "detail": "Kevin Kavanaugh served as the President, CEO, and a director of Heritage State Bank.",
+          "art": "<polygon points=\"260,220 500,130 740,220\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></polygon><line x1=\"280\" y1=\"220\" x2=\"280\" y2=\"410\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"380\" y1=\"220\" x2=\"380\" y2=\"410\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"620\" y1=\"220\" x2=\"620\" y2=\"410\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"720\" y1=\"220\" x2=\"720\" y2=\"410\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"240\" y1=\"410\" x2=\"760\" y2=\"410\" stroke=\"currentColor\" stroke-width=\"4\"></line><circle cx=\"500\" cy=\"270\" r=\"42\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><path d=\"M440,380 C440,325 560,325 560,380\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><circle cx=\"500\" cy=\"295\" r=\"85\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"5 5\" fill=\"none\"></circle><circle cx=\"500\" cy=\"295\" r=\"115\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"8 8\" fill=\"none\"></circle><circle cx=\"380\" cy=\"295\" r=\"8\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\"></circle><circle cx=\"620\" cy=\"295\" r=\"8\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\"></circle><text x=\"500\" y=\"80\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Kevin Kavanaugh</text>"
         },
         {
           "name": "The Violation",
-          "detail": "Kavanaugh approved loans and renewals collateralized by real estate subject to improper appraisals."
+          "detail": "Kavanaugh approved loans and renewals collateralized by real estate subject to improper appraisals.",
+          "art": "<path d=\"M140,230 L310,230\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M290,218 L315,230 L290,242\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><rect x=\"130\" y=\"180\" width=\"170\" height=\"80\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"4 4\" fill=\"currentColor\" fill-opacity=\"0.12\"></rect><polygon points=\"500,150 400,240 430,240 430,350 570,350 570,240 600,240\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></polygon><rect x=\"475\" y=\"270\" width=\"50\" height=\"80\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></rect><line x1=\"360\" y1=\"350\" x2=\"640\" y2=\"350\" stroke=\"currentColor\" stroke-width=\"4\"></line><path d=\"M360,350 L390,430 L610,430 L640,350 Z\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 6\" fill=\"currentColor\" fill-opacity=\"0.15\"></path><path d=\"M480,350 L520,390 L490,410 L530,430\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><rect x=\"660\" y=\"210\" width=\"190\" height=\"150\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><line x1=\"690\" y1=\"250\" x2=\"820\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"690\" y1=\"285\" x2=\"780\" y2=\"285\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"690\" y1=\"320\" x2=\"800\" y2=\"320\" stroke=\"currentColor\" stroke-width=\"3\"></line><path d=\"M670,220 L840,350\" stroke=\"currentColor\" stroke-width=\"4\"></path><text x=\"215\" y=\"145\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">approved loans</text><text x=\"500\" y=\"490\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">real estate</text>"
         },
         {
           "name": "The Consequence",
-          "detail": "The real estate involved was subsequently reappraised at significantly lower values than originally reported."
+          "detail": "The real estate involved was subsequently reappraised at significantly lower values than originally reported.",
+          "art": "<polygon points=\"260,150 180,220 205,220 205,300 315,300 315,220 340,220\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 6\" fill=\"none\"></polygon><line x1=\"150\" y1=\"300\" x2=\"370\" y2=\"300\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 6\"></line><path d=\"M340,240 C430,240 440,380 540,380\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"4 4\" fill=\"none\"></path><polygon points=\"700,310 630,370 650,370 650,430 750,430 750,370 770,370\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></polygon><line x1=\"580\" y1=\"430\" x2=\"820\" y2=\"430\" stroke=\"currentColor\" stroke-width=\"4\"></line><path d=\"M580,430 L600,480 L800,480 L820,430 Z\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.15\"></path><path d=\"M480,240 L480,360\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M465,335 L480,365 L495,335\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><circle cx=\"480\" cy=\"220\" r=\"7\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\"></circle><text x=\"700\" y=\"270\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">lower values</text><text x=\"700\" y=\"530\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">real estate</text>"
         }
       ],
       "source": "Federal Reserve",
@@ -232,11 +239,13 @@
         },
         {
           "name": "Clinical Context",
-          "detail": "Doctors sometimes deploy the drug in ICU patients despite a lack of evidence and conflicting professional endorsements."
+          "detail": "Doctors sometimes deploy the drug in ICU patients despite a lack of evidence and conflicting professional endorsements.",
+          "art": "<rect x=\"300\" y=\"180\" width=\"400\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><path d=\"M400 280 l-50 -50\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M600 280 l50 -50\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"450\" cy=\"230\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"330\" r=\"10\" fill=\"currentColor\"></circle><text x=\"500\" y=\"420\" font-size=\"30\" fill=\"#ffffff\">Clinical Context</text>"
         },
         {
           "name": "Mechanism",
-          "detail": "Tamiflu works by slowing the spread of the virus from cell to cell, which provides benefits when used early in an infection."
+          "detail": "Tamiflu works by slowing the spread of the virus from cell to cell, which provides benefits when used early in an infection.",
+          "art": "<circle cx=\"350\" cy=\"280\" r=\"60\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"650\" cy=\"280\" r=\"60\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><path d=\"M420 280 l180 0\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M580 260 l20 20 l-20 20\" stroke=\"currentColor\" stroke-width=\"5\"></path><circle cx=\"480\" cy=\"250\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"520\" cy=\"310\" r=\"8\" fill=\"currentColor\"></circle><text x=\"500\" y=\"400\" font-size=\"30\" fill=\"#ffffff\">Virus Spread</text>"
         },
         {
           "name": "Study Results",
@@ -328,19 +337,23 @@
       "parts": [
         {
           "name": "New Insight",
-          "detail": "Researchers identified blood molecules that could improve the prediction of dementia risk."
+          "detail": "Researchers identified blood molecules that could improve the prediction of dementia risk.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"150\" stroke-width=\"4\" stroke=\"currentColor\" fill=\"currentColor\" fill-opacity=\"0.15\"></circle><path d=\"M400 280 Q 500 200 600 280 T 800 280\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><circle cx=\"450\" cy=\"250\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"320\" r=\"10\" fill=\"currentColor\"></circle><text x=\"500\" y=\"500\" font-size=\"30\" fill=\"#ffffff\">DEMENTIA RISK</text>"
         },
         {
           "name": "Mechanism",
-          "detail": "The study investigated small molecules involved in the body's metabolic processes."
+          "detail": "The study investigated small molecules involved in the body's metabolic processes.",
+          "art": "<path d=\"M300 200 L 700 200 L 700 400 L 300 400 Z\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.1\"></path><path d=\"M350 250 L 450 250\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M550 350 L 650 350\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"500\" cy=\"300\" r=\"20\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></circle><path d=\"M500 280 L 500 240\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"150\" font-size=\"30\" fill=\"#ffffff\">SMALL MOLECULES</text>"
         },
         {
           "name": "Study Scope",
-          "detail": "The analysis included data from 269,284 participants from the UK Biobank."
+          "detail": "The analysis included data from 269,284 participants from the UK Biobank.",
+          "art": "<rect x=\"200\" y=\"180\" width=\"600\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><path d=\"M250 220 L 750 220\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"10 10\"></path><path d=\"M250 340 L 750 340\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"10 10\"></path><circle cx=\"350\" cy=\"280\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"280\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"650\" cy=\"280\" r=\"8\" fill=\"currentColor\"></circle><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\">PARTICIPANTS</text>"
         },
         {
           "name": "Publication",
-          "detail": "The findings were published in the journal eBioMedicine."
+          "detail": "The findings were published in the journal eBioMedicine.",
+          "art": "<rect x=\"350\" y=\"150\" width=\"300\" height=\"260\" rx=\"10\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></rect><path d=\"M380 200 L 620 200\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M380 250 L 550 250\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M380 300 L 500 300\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M380 350 L 580 350\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\">FINDINGS</text>"
         }
       ],
       "source": "Medical Xpress",
@@ -416,7 +429,8 @@
       "parts": [
         {
           "name": "The Conflict",
-          "detail": "Retaining historical visual tokens improves long-term recall but interferes with real-time perception."
+          "detail": "Retaining historical visual tokens improves long-term recall but interferes with real-time perception.",
+          "art": "<path d=\"M200 280 L800 280\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"300\" cy=\"280\" r=\"20\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><circle cx=\"700\" cy=\"280\" r=\"20\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><path d=\"M500 200 L500 360\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"10,10\"></path><text x=\"300\" y=\"220\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Historical Tokens</text>"
         },
         {
           "name": "Dual Representation",
@@ -424,11 +438,13 @@
         },
         {
           "name": "Self-Distillation",
-          "detail": "Two specialized teachers provide guidance to a single student model through on-policy self-distillation."
+          "detail": "Two specialized teachers provide guidance to a single student model through on-policy self-distillation.",
+          "art": "<circle cx=\"500\" cy=\"200\" r=\"60\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></circle><circle cx=\"350\" cy=\"400\" r=\"50\" stroke=\"currentColor\" stroke-width=\"4\"></circle><circle cx=\"650\" cy=\"400\" r=\"50\" stroke=\"currentColor\" stroke-width=\"4\"></circle><path d=\"M350 350 L470 240\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M650 350 L530 240\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"180\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Student Model</text><text x=\"350\" y=\"480\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Teachers</text>"
         },
         {
           "name": "Benchmarking",
-          "detail": "The model achieved 74.51% on OVO-Bench and 83.31% on StreamingBench."
+          "detail": "The model achieved 74.51% on OVO-Bench and 83.31% on StreamingBench.",
+          "art": "<rect x=\"200\" y=\"200\" width=\"250\" height=\"160\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></rect><rect x=\"550\" y=\"200\" width=\"250\" height=\"160\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></rect><path d=\"M220 330 L430 230\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M570 330 L780 230\" stroke=\"currentColor\" stroke-width=\"5\"></path><text x=\"325\" y=\"180\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Benchmarking</text><text x=\"675\" y=\"180\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Model</text>"
         }
       ],
       "source": "Hugging Face Papers",
@@ -521,19 +537,23 @@
       "parts": [
         {
           "name": "The Discovery",
-          "detail": "Researchers found that a peptide called CGRP restores youthful function to aged blood stem cells."
+          "detail": "Researchers found that a peptide called CGRP restores youthful function to aged blood stem cells.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"120\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></circle><path d=\"M420 280 h160 M500 200 v160\" stroke=\"currentColor\" stroke-width=\"3\"></path><circle cx=\"460\" cy=\"240\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"540\" cy=\"320\" r=\"10\" fill=\"currentColor\"></circle><path d=\"M450 200 q50 -50 100 0\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path>"
         },
         {
           "name": "The Mechanism",
-          "detail": "CGRP is released by pain-sensing nerves in the bone marrow, which decline in number and function as organisms age."
+          "detail": "CGRP is released by pain-sensing nerves in the bone marrow, which decline in number and function as organisms age.",
+          "art": "<path d=\"M300 280 l400 0\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M500 280 v-100\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"500\" cy=\"180\" r=\"25\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><path d=\"M480 180 l40 0 M500 160 l0 40\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M350 350 q150 -100 300 0\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-dasharray=\"10,10\"></path>"
         },
         {
           "name": "Study Subjects",
-          "detail": "The research team observed these rejuvenating effects after treating aged mice with the CGRP peptide."
+          "detail": "The research team observed these rejuvenating effects after treating aged mice with the CGRP peptide.",
+          "art": "<rect x=\"350\" y=\"200\" width=\"300\" height=\"160\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><circle cx=\"420\" cy=\"280\" r=\"40\" stroke=\"currentColor\" stroke-width=\"3\"></circle><path d=\"M520 280 l60 0\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M580 280 l-20 -20 M580 280 l-20 20\" stroke=\"currentColor\" stroke-width=\"5\"></path><text x=\"500\" y=\"420\" font-size=\"30\" fill=\"#ffffff\">TREATING AGED MICE</text>"
         },
         {
           "name": "Clinical Potential",
-          "detail": "The findings could help improve gene therapies that rely on the harvesting and function of blood stem cells."
+          "detail": "The findings could help improve gene therapies that rely on the harvesting and function of blood stem cells.",
+          "art": "<path d=\"M300 350 l400 0\" stroke=\"currentColor\" stroke-width=\"6\"></path><path d=\"M350 350 v-100 l100 -50 l100 50 v100\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><circle cx=\"450\" cy=\"250\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"250\" r=\"15\" fill=\"currentColor\"></circle><path d=\"M450 250 l100 0\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"420\" font-size=\"30\" fill=\"#ffffff\">BLOOD STEM CELLS</text>"
         }
       ],
       "source": "Nature",
@@ -575,19 +595,23 @@
       "parts": [
         {
           "name": "Market Forecast",
-          "detail": "Deloitte China projects 130 new listings in the Hong Kong IPO market for the upcoming year."
+          "detail": "Deloitte China projects 130 new listings in the Hong Kong IPO market for the upcoming year.",
+          "art": "<path d=\"M200 400 Q 500 100 800 400\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M200 400 L 800 400\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"10 10\"></path><circle cx=\"300\" cy=\"350\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><circle cx=\"500\" cy=\"250\" r=\"20\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><circle cx=\"700\" cy=\"150\" r=\"25\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><path d=\"M700 150 L 750 100\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"500\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Market Forecast</text>"
         },
         {
           "name": "Current Composition",
-          "detail": "Overseas applicants in the Hong Kong market have been dominated by small- and mid-cap firms to date."
+          "detail": "Overseas applicants in the Hong Kong market have been dominated by small- and mid-cap firms to date.",
+          "art": "<rect x=\"200\" y=\"200\" width=\"600\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></rect><rect x=\"250\" y=\"250\" width=\"80\" height=\"80\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><rect x=\"400\" y=\"250\" width=\"80\" height=\"80\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><rect x=\"550\" y=\"250\" width=\"80\" height=\"80\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><rect x=\"700\" y=\"250\" width=\"50\" height=\"50\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><path d=\"M250 450 L 750 450\" stroke=\"currentColor\" stroke-width=\"3\"></path>"
         },
         {
           "name": "Growth Targets",
-          "detail": "The firm expects the number of overseas company listings to increase to six next year, compared to two this year."
+          "detail": "The firm expects the number of overseas company listings to increase to six next year, compared to two this year.",
+          "art": "<path d=\"M300 400 L 450 200 L 600 400 Z\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M450 350 L 450 150\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"450\" cy=\"150\" r=\"15\" fill=\"currentColor\"></circle><path d=\"M450 150 L 480 180\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M450 150 L 420 180\" stroke=\"currentColor\" stroke-width=\"4\"></path><text x=\"500\" y=\"500\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Growth Targets</text>"
         },
         {
           "name": "Reform Necessity",
-          "detail": "Deloitte states that Hong Kong needs to continue rolling out listing reforms to attract heavyweight foreign companies."
+          "detail": "Deloitte states that Hong Kong needs to continue rolling out listing reforms to attract heavyweight foreign companies.",
+          "art": "<path d=\"M200 100 L 800 100 L 800 400 L 200 400 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M300 350 L 700 350\" stroke=\"currentColor\" stroke-width=\"6\"></path><path d=\"M300 250 L 700 250\" stroke=\"currentColor\" stroke-width=\"6\"></path><path d=\"M300 150 L 700 150\" stroke=\"currentColor\" stroke-width=\"6\"></path><circle cx=\"500\" cy=\"250\" r=\"40\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"4\"></circle><text x=\"500\" y=\"500\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Reform Necessity</text>"
         }
       ],
       "source": "SCMP",
@@ -629,7 +653,8 @@
       "parts": [
         {
           "name": "Market Scope",
-          "detail": "The agreement covers a combined market of nearly two billion people and represents a quarter of global GDP."
+          "detail": "The agreement covers a combined market of nearly two billion people and represents a quarter of global GDP.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"150\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></circle><path d=\"M350 280 h300\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M500 130 v300\" stroke=\"currentColor\" stroke-width=\"3\"></path><circle cx=\"420\" cy=\"200\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"580\" cy=\"360\" r=\"10\" fill=\"currentColor\"></circle><text x=\"500\" y=\"100\" font-size=\"30\" fill=\"#ffffff\">MARKET SCOPE</text>"
         },
         {
           "name": "Tariff Reductions",
@@ -637,11 +662,13 @@
         },
         {
           "name": "Sectoral Impact",
-          "detail": "India gains access to European machinery, while European manufacturers gain preferential access to the Indian auto market."
+          "detail": "India gains access to European machinery, while European manufacturers gain preferential access to the Indian auto market.",
+          "art": "<rect x=\"250\" y=\"180\" width=\"200\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><rect x=\"550\" y=\"180\" width=\"200\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><path d=\"M450 250 L550 250\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M550 310 L450 310\" stroke=\"currentColor\" stroke-width=\"5\"></path><text x=\"350\" y=\"150\" font-size=\"30\" fill=\"#ffffff\">MACHINERY</text><text x=\"650\" y=\"150\" font-size=\"30\" fill=\"#ffffff\">AUTO MARKET</text>"
         },
         {
           "name": "Regulatory Hurdles",
-          "detail": "Indian exporters must still navigate strict EU environmental standards, including carbon levies and pesticide limits."
+          "detail": "Indian exporters must still navigate strict EU environmental standards, including carbon levies and pesticide limits.",
+          "art": "<path d=\"M300 400 L500 100 L700 400 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.1\"></path><circle cx=\"500\" cy=\"250\" r=\"50\" stroke=\"currentColor\" stroke-width=\"3\"></circle><path d=\"M450 250 h100\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M500 200 v100\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\">REGULATORY HURDLES</text>"
         }
       ],
       "source": "BBC Business",
@@ -763,19 +790,23 @@
       "parts": [
         {
           "name": "New Technique",
-          "detail": "Dynamic weird machine programming allows a model to customize its payload and exploit techniques for a specific live target."
+          "detail": "Dynamic weird machine programming allows a model to customize its payload and exploit techniques for a specific live target.",
+          "art": "<path d=\"M300 280 h400\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M500 280 v-100 a50 50 0 0 1 50 50\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"550\" cy=\"230\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><path d=\"M350 230 l40 40\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M350 330 l40 -40\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\">Dynamic Machine</text>"
         },
         {
           "name": "Operational Logic",
-          "detail": "The model takes different actions based on disclosed heap memory contents to adapt to the target's runtime state."
+          "detail": "The model takes different actions based on disclosed heap memory contents to adapt to the target's runtime state.",
+          "art": "<rect x=\"200\" y=\"180\" width=\"600\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.12\"></rect><path d=\"M250 280 h500\" stroke=\"currentColor\" stroke-dasharray=\"10 10\"></path><circle cx=\"400\" cy=\"280\" r=\"20\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><circle cx=\"600\" cy=\"280\" r=\"20\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><path d=\"M420 260 l160 -40\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M580 300 l-160 40\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\">Operational Logic</text>"
         },
         {
           "name": "Testing Target",
-          "detail": "The technique was tested against an NGINX HTTP/2 vulnerability that had proven difficult for conventional exploits."
+          "detail": "The technique was tested against an NGINX HTTP/2 vulnerability that had proven difficult for conventional exploits.",
+          "art": "<path d=\"M200 280 h600\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M300 200 v160\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M500 200 v160\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M700 200 v160\" stroke=\"currentColor\" stroke-width=\"3\"></path><rect x=\"350\" y=\"230\" width=\"100\" height=\"100\" rx=\"10\" stroke=\"currentColor\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\">Testing Target</text>"
         },
         {
           "name": "Defensive Impact",
-          "detail": "The company recommends that defenders incorporate AI-assisted testing into vulnerability triage and revise CVSS scores accordingly."
+          "detail": "The company recommends that defenders incorporate AI-assisted testing into vulnerability triage and revise CVSS scores accordingly.",
+          "art": "<path d=\"M250 350 l100 -100 l100 50 l100 -150\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"250\" cy=\"350\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"350\" cy=\"250\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"450\" cy=\"300\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"150\" r=\"10\" fill=\"currentColor\"></circle><rect x=\"600\" y=\"100\" width=\"150\" height=\"300\" rx=\"20\" stroke=\"currentColor\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><text x=\"675\" y=\"280\" font-size=\"30\" fill=\"#ffffff\">Defensive Impact</text>"
         }
       ],
       "source": "OpenAI",
@@ -817,11 +848,13 @@
       "parts": [
         {
           "name": "The Innovation",
-          "detail": "Cosmos-Latent-Policy learns action policies by utilizing latent states from a video world model instead of generating videos."
+          "detail": "Cosmos-Latent-Policy learns action policies by utilizing latent states from a video world model instead of generating videos.",
+          "art": "<rect x=\"300\" y=\"180\" width=\"400\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><circle cx=\"500\" cy=\"280\" r=\"40\" stroke=\"currentColor\" stroke-width=\"4\"></circle><path d=\"M400 280 L600 280\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M500 200 L500 360\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"430\" font-size=\"30\" fill=\"#ffffff\">Latent Policy</text>"
         },
         {
           "name": "The Mechanism",
-          "detail": "A lightweight latent gateway with 1M parameters is trained to extract motion priors from a frozen video generator."
+          "detail": "A lightweight latent gateway with 1M parameters is trained to extract motion priors from a frozen video generator.",
+          "art": "<rect x=\"250\" y=\"130\" width=\"500\" height=\"300\" rx=\"10\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></rect><path d=\"M350 200 L650 200\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M350 300 L650 300\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"400\" cy=\"250\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"250\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"600\" cy=\"250\" r=\"15\" fill=\"currentColor\"></circle><path d=\"M500 250 L500 150\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"470\" font-size=\"30\" fill=\"#ffffff\">Latent Gateway</text>"
         },
         {
           "name": "Efficiency Gains",
@@ -829,7 +862,8 @@
         },
         {
           "name": "Performance",
-          "detail": "The system was tested on benchmarks including LIBERO, LIBERO-Plus, SimplerEnv, and RoboTwin 2.0 with high success rates."
+          "detail": "The system was tested on benchmarks including LIBERO, LIBERO-Plus, SimplerEnv, and RoboTwin 2.0 with high success rates.",
+          "art": "<circle cx=\"250\" cy=\"280\" r=\"60\" stroke=\"currentColor\" stroke-width=\"4\"></circle><circle cx=\"450\" cy=\"280\" r=\"60\" stroke=\"currentColor\" stroke-width=\"4\"></circle><circle cx=\"650\" cy=\"280\" r=\"60\" stroke=\"currentColor\" stroke-width=\"4\"></circle><circle cx=\"850\" cy=\"280\" r=\"60\" stroke=\"currentColor\" stroke-width=\"4\"></circle><path d=\"M250 220 L250 150\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M450 220 L450 150\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M650 220 L650 150\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M850 220 L850 150\" stroke=\"currentColor\" stroke-width=\"4\"></path><text x=\"550\" y=\"450\" font-size=\"30\" fill=\"#ffffff\">High Success Rates</text>"
         }
       ],
       "source": "Hugging Face Papers",
@@ -871,15 +905,18 @@
       "parts": [
         {
           "name": "The Wealth Shift",
-          "detail": "McKinsey analysis estimates that $5.8 trillion will pass between generations in Asia by 2030."
+          "detail": "McKinsey analysis estimates that $5.8 trillion will pass between generations in Asia by 2030.",
+          "art": "<path d=\"M200 450 L500 150 L800 450\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><path d=\"M200 450 Q500 350 800 450\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"10 10\" fill=\"none\"></path><circle cx=\"200\" cy=\"450\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><circle cx=\"800\" cy=\"450\" r=\"40\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><text x=\"500\" y=\"100\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">WEALTH SHIFT</text>"
         },
         {
           "name": "Target Audience",
-          "detail": "The transition involves ultra-high-net-worth and high-net-worth families across the region."
+          "detail": "The transition involves ultra-high-net-worth and high-net-worth families across the region.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"120\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></circle><circle cx=\"500\" cy=\"280\" r=\"80\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"5 5\" fill=\"none\"></circle><circle cx=\"500\" cy=\"280\" r=\"40\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"420\" cy=\"200\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"580\" cy=\"200\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"380\" r=\"15\" fill=\"currentColor\"></circle><text x=\"500\" y=\"480\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">TARGET AUDIENCE</text>"
         },
         {
           "name": "Industry Focus",
-          "detail": "Financial institutions are shifting their attention to how the next generation of leaders conducts business."
+          "detail": "Financial institutions are shifting their attention to how the next generation of leaders conducts business.",
+          "art": "<rect x=\"300\" y=\"150\" width=\"400\" height=\"260\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.12\"></rect><path d=\"M350 200 L650 200 M350 280 L650 280 M350 360 L650 360\" stroke=\"currentColor\" stroke-width=\"3\"></path><circle cx=\"400\" cy=\"200\" r=\"20\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></circle><circle cx=\"600\" cy=\"280\" r=\"20\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></circle><path d=\"M420 200 L580 280\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"460\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">INDUSTRY FOCUS</text>"
         }
       ],
       "source": "SCMP",
@@ -933,7 +970,8 @@
         },
         {
           "name": "Historical Trend",
-          "detail": "The current figures indicate the fund may post its first annual loss since its inception."
+          "detail": "The current figures indicate the fund may post its first annual loss since its inception.",
+          "art": "<path d=\"M300 400 Q500 100 700 400\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"300\" cy=\"400\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"700\" cy=\"400\" r=\"8\" fill=\"currentColor\"></circle><path d=\"M300 400 L700 400\" stroke=\"currentColor\" stroke-dasharray=\"10 10\"></path><text x=\"500\" y=\"480\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">FIRST ANNUAL LOSS</text>"
         }
       ],
       "source": "SCMP",
@@ -979,7 +1017,8 @@
         },
         {
           "name": "The Intervention",
-          "detail": "Researchers administered a single dose of gene therapy to address the genetic mutation."
+          "detail": "Researchers administered a single dose of gene therapy to address the genetic mutation.",
+          "art": "<path d=\"M300 280 c50 -50 150 -50 200 0\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M400 280 l-20 20 m20 -20 l20 20\" stroke=\"currentColor\" stroke-width=\"5\"></path><circle cx=\"400\" cy=\"200\" r=\"10\" fill=\"currentColor\"></circle><path d=\"M400 200 l0 60\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"400\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">GENE THERAPY</text>"
         },
         {
           "name": "The Models",
@@ -1078,15 +1117,18 @@
       "parts": [
         {
           "name": "The Discovery",
-          "detail": "Researchers identified a potential neural circuit in the mouse brain that is linked to menopausal hot flashes."
+          "detail": "Researchers identified a potential neural circuit in the mouse brain that is linked to menopausal hot flashes.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"150\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></circle><path d=\"M400 280 Q500 200 600 280 T700 280\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"450\" cy=\"250\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"310\" r=\"10\" fill=\"currentColor\"></circle><text x=\"500\" y=\"100\" font-size=\"30\" fill=\"#ffffff\">NEURAL CIRCUIT</text>"
         },
         {
           "name": "The Mechanism",
-          "detail": "The study explores how specific neural pathways in the brain may trigger the flushing and sweating associated with menopause."
+          "detail": "The study explores how specific neural pathways in the brain may trigger the flushing and sweating associated with menopause.",
+          "art": "<path d=\"M300 200 L700 200 L700 400 L300 400 Z\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><path d=\"M350 350 C450 350 450 250 550 250\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><path d=\"M550 250 L530 230 M550 250 L530 270\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><circle cx=\"600\" cy=\"300\" r=\"20\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><text x=\"500\" y=\"150\" font-size=\"30\" fill=\"#ffffff\">NEURAL PATHWAYS</text><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\">FLUSHING SWEATING</text>"
         },
         {
           "name": "The Subjects",
-          "detail": "The findings regarding the neural circuit were observed in a study conducted on mice."
+          "detail": "The findings regarding the neural circuit were observed in a study conducted on mice.",
+          "art": "<ellipse cx=\"500\" cy=\"280\" rx=\"120\" ry=\"80\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.12\"></ellipse><path d=\"M420 250 L460 250 M540 250 L580 250\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M440 320 Q500 350 560 320\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><circle cx=\"440\" cy=\"250\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"560\" cy=\"250\" r=\"8\" fill=\"currentColor\"></circle><text x=\"500\" y=\"420\" font-size=\"30\" fill=\"#ffffff\">STUDY MICE</text>"
         }
       ],
       "source": "Medical Xpress",
@@ -1127,19 +1169,23 @@
       "parts": [
         {
           "name": "The Decision",
-          "detail": "The Monetary Policy Committee voted 5-4 to maintain interest rates at 4% despite expectations of a rise to 4.25%."
+          "detail": "The Monetary Policy Committee voted 5-4 to maintain interest rates at 4% despite expectations of a rise to 4.25%.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"120\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></circle><path d=\"M380 280 L620 280\" stroke=\"currentColor\" stroke-width=\"5\"></path><circle cx=\"440\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"560\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><path d=\"M500 160 L500 200\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M500 400 L500 360\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"140\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">The Decision</text>"
         },
         {
           "name": "Inflation Outlook",
-          "detail": "Inflation held steady at 3.6% in November, with the Bank now forecasting a peak of 4% for the coming year."
+          "detail": "Inflation held steady at 3.6% in November, with the Bank now forecasting a peak of 4% for the coming year.",
+          "art": "<path d=\"M300 400 Q500 100 700 400\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.12\"></path><circle cx=\"700\" cy=\"400\" r=\"15\" fill=\"currentColor\"></circle><path d=\"M650 350 L750 350\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M750 350 L720 320\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M750 350 L720 380\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"80\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Inflation Outlook</text>"
         },
         {
           "name": "Economic Impact",
-          "detail": "Higher rates are used to curb inflation by increasing borrowing costs, though this can also slow business investment and hiring."
+          "detail": "Higher rates are used to curb inflation by increasing borrowing costs, though this can also slow business investment and hiring.",
+          "art": "<rect x=\"350\" y=\"200\" width=\"300\" height=\"160\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><path d=\"M400 250 L600 250\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M400 300 L600 300\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M500 250 L500 300\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"180\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Economic Impact</text>"
         },
         {
           "name": "Mortgage Market",
-          "detail": "Homebuyers are currently navigating average two-year fixed rates of 5.95% and five-year deals at 5.94%."
+          "detail": "Homebuyers are currently navigating average two-year fixed rates of 5.95% and five-year deals at 5.94%.",
+          "art": "<rect x=\"300\" y=\"200\" width=\"180\" height=\"150\" rx=\"10\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></rect><rect x=\"520\" y=\"200\" width=\"180\" height=\"150\" rx=\"10\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></rect><path d=\"M390 350 L390 420\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M610 350 L610 420\" stroke=\"currentColor\" stroke-width=\"5\"></path><text x=\"500\" y=\"150\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Mortgage Market</text>"
         }
       ],
       "source": "BBC Business",
@@ -1321,15 +1367,18 @@
         },
         {
           "name": "The Mechanism",
-          "detail": "SBS5 results from collateral mutagenesis, where mutations form near existing sites of DNA damage."
+          "detail": "SBS5 results from collateral mutagenesis, where mutations form near existing sites of DNA damage.",
+          "art": "<path d=\"M200 280 L800 280\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"350\" cy=\"280\" r=\"20\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><circle cx=\"650\" cy=\"280\" r=\"20\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><path d=\"M350 280 L350 200\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M350 200 L400 200\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M650 280 L650 200\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M650 200 L700 200\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">DNA Damage</text>"
         },
         {
           "name": "The Source",
-          "detail": "The signature is triggered by multiple distinct sources of DNA damage within human cells."
+          "detail": "The signature is triggered by multiple distinct sources of DNA damage within human cells.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"150\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></circle><circle cx=\"400\" cy=\"200\" r=\"30\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"600\" cy=\"250\" r=\"30\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"450\" cy=\"350\" r=\"30\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><path d=\"M380 180 L420 220\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M580 230 L620 270\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M430 330 L470 370\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"500\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Human Cells</text>"
         },
         {
           "name": "Validation",
-          "detail": "The team tested the predictions of their mathematical model using genomic data."
+          "detail": "The team tested the predictions of their mathematical model using genomic data.",
+          "art": "<rect x=\"200\" y=\"150\" width=\"600\" height=\"260\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></rect><path d=\"M250 350 L400 200 L550 300 L750 180\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><circle cx=\"250\" cy=\"350\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"400\" cy=\"200\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"300\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"750\" cy=\"180\" r=\"10\" fill=\"currentColor\"></circle><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Genomic Data</text>"
         }
       ],
       "source": "Nature",
@@ -1368,7 +1417,8 @@
       "parts": [
         {
           "name": "The Discovery",
-          "detail": "Researchers identified a link between systemic body inflammation and the onset of Alzheimer's disease."
+          "detail": "Researchers identified a link between systemic body inflammation and the onset of Alzheimer's disease.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"120\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></circle><path d=\"M380 280 Q500 150 620 280\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M380 280 Q500 410 620 280\" stroke=\"currentColor\" stroke-width=\"3\"></path><circle cx=\"450\" cy=\"250\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"310\" r=\"8\" fill=\"currentColor\"></circle>"
         },
         {
           "name": "Mechanism",
@@ -1422,11 +1472,13 @@
       "parts": [
         {
           "name": "The New Threat",
-          "detail": "Chicago Fed President Austan Goolsbee identified AI data center buildouts as a new source of persistent, demand-driven inflation."
+          "detail": "Chicago Fed President Austan Goolsbee identified AI data center buildouts as a new source of persistent, demand-driven inflation.",
+          "art": "<rect x=\"300\" y=\"150\" width=\"400\" height=\"260\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><path d=\"M350 200 h300 M350 260 h300 M350 320 h300 M350 380 h300\" stroke=\"currentColor\" stroke-width=\"3\"></path><circle cx=\"400\" cy=\"230\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><circle cx=\"600\" cy=\"350\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><text x=\"500\" y=\"120\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">AI DATA CENTER</text>"
         },
         {
           "name": "Economic Shift",
-          "detail": "Goolsbee noted that inflationary pressure has jumped out of AI-focused sectors into the broader economy over the last six months."
+          "detail": "Goolsbee noted that inflationary pressure has jumped out of AI-focused sectors into the broader economy over the last six months.",
+          "art": "<path d=\"M200 400 L500 160 L800 400\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><path d=\"M250 350 L500 110 L750 350\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"10 10\"></path><circle cx=\"500\" cy=\"280\" r=\"40\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><path d=\"M500 320 v100\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"480\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">ECONOMIC SHIFT</text>"
         },
         {
           "name": "Fed Mandate",
@@ -1434,7 +1486,8 @@
         },
         {
           "name": "Monitoring Data",
-          "detail": "Officials are watching the core personal consumption expenditures price index, which could tick up to 3.4%."
+          "detail": "Officials are watching the core personal consumption expenditures price index, which could tick up to 3.4%.",
+          "art": "<path d=\"M200 400 Q 500 100 800 400\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><path d=\"M200 400 L800 400\" stroke=\"currentColor\" stroke-width=\"2\"></path><circle cx=\"500\" cy=\"250\" r=\"20\" fill=\"currentColor\"></circle><path d=\"M500 250 L500 400\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"5 5\"></path><text x=\"500\" y=\"480\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">MONITORING DATA</text>"
         }
       ],
       "source": "CNBC",
@@ -1473,19 +1526,23 @@
       "parts": [
         {
           "name": "The Discovery",
-          "detail": "Researchers found that newborn naked mole rats can breathe through their skin."
+          "detail": "Researchers found that newborn naked mole rats can breathe through their skin.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"120\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></circle><path d=\"M420 280 q80 -50 160 0\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M430 320 q70 30 140 0\" stroke=\"currentColor\" stroke-width=\"3\"></path><circle cx=\"450\" cy=\"250\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"250\" r=\"8\" fill=\"currentColor\"></circle><text x=\"500\" y=\"120\" font-size=\"30\" fill=\"#ffffff\">Newborn Discovery</text>"
         },
         {
           "name": "The Mechanism",
-          "detail": "A substantial amount of oxygen flows through the nearly hairless skin of the newborns."
+          "detail": "A substantial amount of oxygen flows through the nearly hairless skin of the newborns.",
+          "art": "<rect x=\"300\" y=\"150\" width=\"400\" height=\"260\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><path d=\"M200 280 L300 280\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M350 150 L350 410\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"10 10\"></path><circle cx=\"400\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"450\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><path d=\"M500 280 L600 280\" stroke=\"currentColor\" stroke-width=\"5\"></path><text x=\"500\" y=\"460\" font-size=\"30\" fill=\"#ffffff\">Oxygen Flows</text>"
         },
         {
           "name": "The Environment",
-          "detail": "This adaptation is vital for survival in deep burrows where fresh air is scarce."
+          "detail": "This adaptation is vital for survival in deep burrows where fresh air is scarce.",
+          "art": "<path d=\"M100 400 Q500 100 900 400\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><rect x=\"150\" y=\"350\" width=\"700\" height=\"150\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><circle cx=\"300\" cy=\"300\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"350\" cy=\"320\" r=\"15\" fill=\"currentColor\"></circle><path d=\"M500 200 L500 350\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"150\" font-size=\"30\" fill=\"#ffffff\">Deep Burrows</text>"
         },
         {
           "name": "Species Traits",
-          "detail": "The species is known for independent front-tooth movement and a social structure similar to honeybees."
+          "detail": "The species is known for independent front-tooth movement and a social structure similar to honeybees.",
+          "art": "<path d=\"M400 200 L450 250 L400 300\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M400 210 L350 210\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M400 290 L350 290\" stroke=\"currentColor\" stroke-width=\"4\"></path><rect x=\"550\" y=\"150\" width=\"100\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><circle cx=\"600\" cy=\"200\" r=\"10\"></circle><circle cx=\"600\" cy=\"250\" r=\"10\"></circle><circle cx=\"600\" cy=\"300\" r=\"10\"></circle><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\">Species Traits</text>"
         }
       ],
       "source": "Nature",
@@ -1526,19 +1583,23 @@
       "parts": [
         {
           "name": "The Problem",
-          "detail": "Existing models are evaluated with fragmented tasks and metrics, making it difficult to compare performance across paradigms."
+          "detail": "Existing models are evaluated with fragmented tasks and metrics, making it difficult to compare performance across paradigms.",
+          "art": "<path d=\"M200 150h600v260H200z\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M300 200h100v40H300z\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><path d=\"M500 200h100v40H500z\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><path d=\"M300 300h100v40H300z\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><path d=\"M500 300h100v40H500z\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><path d=\"M420 220h60M420 320h60\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"120\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Fragmented Tasks</text>"
         },
         {
           "name": "The Framework",
-          "detail": "WorldAtlas uses a shared next-state protocol to map specifications to native interfaces and evaluate all outputs as videos."
+          "detail": "WorldAtlas uses a shared next-state protocol to map specifications to native interfaces and evaluate all outputs as videos.",
+          "art": "<path d=\"M200 280h600\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M250 200h100v160H250z\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><path d=\"M450 200h100v160H450z\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><path d=\"M650 200h100v160H650z\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><path d=\"M350 280l80 0\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M550 280l80 0\" stroke=\"currentColor\" stroke-width=\"5\"></path><circle cx=\"300\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"700\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle>"
         },
         {
           "name": "Key Metrics",
-          "detail": "The system measures generative quality, spatiotemporal consistency, physical plausibility, and controllability."
+          "detail": "The system measures generative quality, spatiotemporal consistency, physical plausibility, and controllability.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"150\" stroke=\"currentColor\" stroke-width=\"3\"></circle><path d=\"M500 130v300M350 280h300\" stroke=\"currentColor\" stroke-width=\"2\"></path><circle cx=\"500\" cy=\"280\" r=\"80\" fill=\"currentColor\" fill-opacity=\"0.15\"></circle><circle cx=\"420\" cy=\"200\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"580\" cy=\"200\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"420\" cy=\"360\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"580\" cy=\"360\" r=\"15\" fill=\"currentColor\"></circle><text x=\"500\" y=\"500\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Generative Quality</text>"
         },
         {
           "name": "Testing Scope",
-          "detail": "The researchers audited 44 models and variants across 113 leaderboard runs to identify performance gaps."
+          "detail": "The researchers audited 44 models and variants across 113 leaderboard runs to identify performance gaps.",
+          "art": "<path d=\"M150 150h700v260H150z\" stroke=\"currentColor\" stroke-width=\"3\"></path><rect x=\"200\" y=\"200\" width=\"40\" height=\"160\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><rect x=\"260\" y=\"200\" width=\"40\" height=\"160\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><rect x=\"320\" y=\"200\" width=\"40\" height=\"160\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><rect x=\"380\" y=\"200\" width=\"40\" height=\"160\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><rect x=\"440\" y=\"200\" width=\"40\" height=\"160\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><rect x=\"500\" y=\"200\" width=\"40\" height=\"160\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><rect x=\"560\" y=\"200\" width=\"40\" height=\"160\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><rect x=\"620\" y=\"200\" width=\"40\" height=\"160\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><rect x=\"680\" y=\"200\" width=\"40\" height=\"160\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><rect x=\"740\" y=\"200\" width=\"40\" height=\"160\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Testing Scope</text>"
         }
       ],
       "source": "Hugging Face Papers",
@@ -1583,15 +1644,18 @@
         },
         {
           "name": "Inflation Pressures",
-          "detail": "Japan's core inflation index hit 2.6 percent in November, above the central bank's 2 percent target."
+          "detail": "Japan's core inflation index hit 2.6 percent in November, above the central bank's 2 percent target.",
+          "art": "<rect x=\"200\" y=\"200\" width=\"600\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><path d=\"M250 350 Q400 250 550 350 T800 250\" stroke=\"currentColor\" stroke-width=\"5\"></path><circle cx=\"300\" cy=\"300\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"600\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle>"
         },
         {
           "name": "Economic Growth",
-          "detail": "Gross domestic product contracted an annualised 0.8 percent in the July-September quarter."
+          "detail": "Gross domestic product contracted an annualised 0.8 percent in the July-September quarter.",
+          "art": "<path d=\"M200 400 L500 200 L800 400\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M200 400 L800 400\" stroke-dasharray=\"10,10\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M500 200 V400\" stroke=\"currentColor\" stroke-width=\"5\"></path><circle cx=\"500\" cy=\"200\" r=\"15\" fill=\"currentColor\"></circle><text x=\"500\" y=\"480\" font-size=\"30\" fill=\"#ffffff\">Economic Growth</text>"
         },
         {
           "name": "Policy Shift History",
-          "detail": "The BOJ began a shift towards policy normalisation in 2024, scrapping its negative 0.1 percent rate."
+          "detail": "The BOJ began a shift towards policy normalisation in 2024, scrapping its negative 0.1 percent rate.",
+          "art": "<path d=\"M200 300 H400 V200 H600 V300 H800\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M300 300 V400\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M700 300 V400\" stroke=\"currentColor\" stroke-width=\"5\"></path><rect x=\"280\" y=\"400\" width=\"40\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"680\" y=\"400\" width=\"40\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><text x=\"500\" y=\"150\" font-size=\"30\" fill=\"#ffffff\">Policy Shift</text>"
         }
       ],
       "source": "Al Jazeera",
@@ -1636,15 +1700,18 @@
         },
         {
           "name": "Retail Demand",
-          "detail": "The company's retail offering was 713 times oversubscribed, attracting 46,398 applicants."
+          "detail": "The company's retail offering was 713 times oversubscribed, attracting 46,398 applicants.",
+          "art": "<path d=\"M200 100 l600 0 l-50 360 l-500 0 z\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.15\"></path><circle cx=\"300\" cy=\"150\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"450\" cy=\"200\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"600\" cy=\"150\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"350\" cy=\"300\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"350\" r=\"8\" fill=\"currentColor\"></circle><path d=\"M400 400 l100 80 l100 -80\" stroke=\"currentColor\" stroke-width=\"4\"></path><text x=\"500\" y=\"50\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Retail Demand</text>"
         },
         {
           "name": "International Tranche",
-          "detail": "The international tranche of the initial public offering was 1.71 times oversubscribed."
+          "detail": "The international tranche of the initial public offering was 1.71 times oversubscribed.",
+          "art": "<rect x=\"250\" y=\"150\" width=\"500\" height=\"260\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><path d=\"M300 200 h400 M300 280 h400 M300 360 h400\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M750 280 l50 0\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M780 260 l20 20 l-20 20\" stroke=\"currentColor\" stroke-width=\"4\"></path>"
         },
         {
           "name": "Debut Price Action",
-          "detail": "Shares opened at HK$279.80, climbed as high as HK$334, and closed at HK$313, up 43.6 per cent."
+          "detail": "Shares opened at HK$279.80, climbed as high as HK$334, and closed at HK$313, up 43.6 per cent.",
+          "art": "<path d=\"M100 400 q150 -100 300 -50 q150 50 300 -200\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><circle cx=\"100\" cy=\"400\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"700\" cy=\"150\" r=\"10\" fill=\"currentColor\"></circle><path d=\"M400 250 v100\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"10 10\"></path><text x=\"400\" y=\"100\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Debut Price Action</text>"
         }
       ],
       "source": "SCMP",
@@ -1685,19 +1752,23 @@
       "parts": [
         {
           "name": "Mistral 5 Nano",
-          "detail": "A 95B total parameter model with 7B active parameters that runs on a single NVIDIA Hopper GPU over 15x faster than Mistral Large 4."
+          "detail": "A 95B total parameter model with 7B active parameters that runs on a single NVIDIA Hopper GPU over 15x faster than Mistral Large 4.",
+          "art": "<rect x=\"300\" y=\"180\" width=\"400\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><path d=\"M350 230 h300 M350 280 h300 M350 330 h300\" stroke=\"currentColor\" stroke-width=\"3\"></path><circle cx=\"400\" cy=\"230\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"600\" cy=\"330\" r=\"8\" fill=\"currentColor\"></circle><path d=\"M500 150 v-50\" stroke=\"currentColor\" stroke-width=\"4\"></path><text x=\"500\" y=\"420\" font-size=\"30\" fill=\"#ffffff\">Mistral Nano</text>"
         },
         {
           "name": "Mistral 5 Flash",
-          "detail": "A 422B total parameter model with 24B active parameters scoring 40.4 on the Artificial Analysis Intelligence Index."
+          "detail": "A 422B total parameter model with 24B active parameters scoring 40.4 on the Artificial Analysis Intelligence Index.",
+          "art": "<rect x=\"250\" y=\"150\" width=\"500\" height=\"260\" rx=\"10\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></rect><path d=\"M300 200 h400 v160 h-400 z\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><path d=\"M350 250 h300 M350 300 h300\" stroke=\"currentColor\" stroke-width=\"3\"></path><circle cx=\"450\" cy=\"220\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"330\" r=\"10\" fill=\"currentColor\"></circle><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\">Mistral Flash</text>"
         },
         {
           "name": "Monorepo Coding Test",
-          "detail": "An internal benchmark of 200 merged pull requests where Mistral 5 Flash successfully solved 77% of coding tasks."
+          "detail": "An internal benchmark of 200 merged pull requests where Mistral 5 Flash successfully solved 77% of coding tasks.",
+          "art": "<path d=\"M200 150 h600 v260 h-600 z\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><path d=\"M250 200 h500 M250 250 h500 M250 300 h500 M250 350 h500\" stroke=\"currentColor\" stroke-width=\"2\"></path><path d=\"M300 200 l50 50 l-50 50\" stroke=\"currentColor\" stroke-width=\"6\"></path><path d=\"M600 200 l50 50 l-50 50\" stroke=\"currentColor\" stroke-width=\"6\"></path><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\">Coding Test</text>"
         },
         {
           "name": "Open Licensing",
-          "detail": "Released under a modified MIT open-weight license permitting free usage unless high revenue is generated from model hosting."
+          "detail": "Released under a modified MIT open-weight license permitting free usage unless high revenue is generated from model hosting.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"120\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></circle><path d=\"M500 160 v240 M380 280 h240\" stroke=\"currentColor\" stroke-width=\"2\"></path><path d=\"M400 200 l200 160\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M600 200 l-200 160\" stroke=\"currentColor\" stroke-width=\"4\"></path><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\">Open Licensing</text>"
         }
       ],
       "source": "Hacker News",
@@ -1738,11 +1809,13 @@
       "parts": [
         {
           "name": "Cell-Free Assembly",
-          "detail": "Researchers assembled standard bacterial lysates in normal laboratory air right up until protein generation."
+          "detail": "Researchers assembled standard bacterial lysates in normal laboratory air right up until protein generation.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"180\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></circle><path d=\"M350 280 h300 M400 350 h200 M400 210 h200\" stroke=\"currentColor\" stroke-width=\"3\"></path><circle cx=\"450\" cy=\"240\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><circle cx=\"550\" cy=\"320\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><text x=\"500\" y=\"500\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Cell Free Assembly</text>"
         },
         {
           "name": "Oxygen Removal",
-          "detail": "Dissolved oxygen was removed by bubbling nitrogen gas through liquid or freeze-drying extracts with a lyophilizer."
+          "detail": "Dissolved oxygen was removed by bubbling nitrogen gas through liquid or freeze-drying extracts with a lyophilizer.",
+          "art": "<path d=\"M200 280 q150 -100 300 0 t300 0\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M800 280 l-50 50 l-50 -50\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"300\" cy=\"200\" r=\"20\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"350\" cy=\"180\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><text x=\"500\" y=\"500\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Oxygen Removal</text>"
         },
         {
           "name": "Reconstitution",
@@ -1791,19 +1864,23 @@
       "parts": [
         {
           "name": "Claude AI Agents",
-          "detail": "Thousands of agents scoured public genomic databases to find unexpected biological patterns."
+          "detail": "Thousands of agents scoured public genomic databases to find unexpected biological patterns.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"180\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></circle><path d=\"M350 280 Q425 200 500 280 T650 280\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><circle cx=\"420\" cy=\"350\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"580\" cy=\"220\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"480\" cy=\"250\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"520\" cy=\"310\" r=\"10\" fill=\"currentColor\"></circle><text x=\"500\" y=\"500\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Genomic Patterns</text>"
         },
         {
           "name": "Filtering Process",
-          "detail": "Agents screened millions of leads down to tens of thousands, which Anthropic scientists narrowed to several hundred."
+          "detail": "Agents screened millions of leads down to tens of thousands, which Anthropic scientists narrowed to several hundred.",
+          "art": "<path d=\"M200 100 L800 100 L800 460 L200 460 Z\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.12\"></path><path d=\"M300 280 L700 280\" stroke=\"currentColor\" stroke-width=\"5\" stroke-dasharray=\"10,10\"></path><circle cx=\"350\" cy=\"200\" r=\"20\" fill=\"currentColor\"></circle><circle cx=\"450\" cy=\"200\" r=\"20\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"200\" r=\"20\" fill=\"currentColor\"></circle><circle cx=\"650\" cy=\"200\" r=\"20\" fill=\"currentColor\"></circle><path d=\"M500 350 L500 420\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M480 400 L500 420 L520 400\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><text x=\"500\" y=\"50\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Filtering Process</text>"
         },
         {
           "name": "Laboratory Validation",
-          "detail": "Researchers are conducting biochemical experiments, such as testing candidate shark smell receptors in olfactory tissue."
+          "detail": "Researchers are conducting biochemical experiments, such as testing candidate shark smell receptors in olfactory tissue.",
+          "art": "<rect x=\"300\" y=\"150\" width=\"400\" height=\"260\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><path d=\"M350 200 L650 200\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M350 280 L650 280\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M350 360 L650 360\" stroke=\"currentColor\" stroke-width=\"3\"></path><circle cx=\"400\" cy=\"200\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"600\" cy=\"280\" r=\"15\" fill=\"currentColor\"></circle>"
         },
         {
           "name": "Grant Program",
-          "detail": "Anthropic offers up to $100 million to outside labs, who retain ownership and are encouraged to publish all results."
+          "detail": "Anthropic offers up to $100 million to outside labs, who retain ownership and are encouraged to publish all results.",
+          "art": "<rect x=\"250\" y=\"180\" width=\"500\" height=\"200\" rx=\"10\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></rect><path d=\"M300 250 L700 250\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M300 300 L700 300\" stroke=\"currentColor\" stroke-width=\"3\"></path><circle cx=\"350\" cy=\"220\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"450\" cy=\"220\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"220\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"650\" cy=\"220\" r=\"15\" fill=\"currentColor\"></circle><text x=\"500\" y=\"450\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Grant Program</text>"
         }
       ],
       "source": "Nature",
@@ -1844,19 +1921,23 @@
       "parts": [
         {
           "name": "Hydrogen Compounds",
-          "detail": "Researchers tested ternary compounds composed of lanthanum, scandium, and hydrogen."
+          "detail": "Researchers tested ternary compounds composed of lanthanum, scandium, and hydrogen.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"60\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"440\" cy=\"280\" r=\"15\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><circle cx=\"560\" cy=\"280\" r=\"15\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><circle cx=\"500\" cy=\"220\" r=\"15\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><path d=\"M440 280 L500 280 L500 220\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M500 280 L560 280\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"400\" font-size=\"30\" fill=\"#ffffff\">Hydrogen Compounds</text>"
         },
         {
           "name": "Ultra-High Pressure",
-          "detail": "The materials were subjected to extreme compression exceeding two million atmospheres."
+          "detail": "The materials were subjected to extreme compression exceeding two million atmospheres.",
+          "art": "<rect x=\"300\" y=\"180\" width=\"400\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><path d=\"M250 280 L300 280\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M750 280 L700 280\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M500 130 L500 180\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M500 430 L500 380\" stroke=\"currentColor\" stroke-width=\"5\"></path>"
         },
         {
           "name": "Melting Point Temp",
-          "detail": "Superconductivity was measured near 0 °C, equivalent to the melting point of water."
+          "detail": "Superconductivity was measured near 0 °C, equivalent to the melting point of water.",
+          "art": "<path d=\"M300 400 Q500 100 700 400\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><circle cx=\"500\" cy=\"250\" r=\"40\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></circle><path d=\"M470 220 L530 280\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M470 280 L530 220\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\">Melting Point Temp</text>"
         },
         {
           "name": "Zero Resistance",
-          "detail": "Electric currents flow through the material without electrical resistance, eliminating energy losses."
+          "detail": "Electric currents flow through the material without electrical resistance, eliminating energy losses.",
+          "art": "<path d=\"M200 280 L800 280\" stroke=\"currentColor\" stroke-width=\"5\"></path><circle cx=\"300\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"700\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><path d=\"M300 280 L350 280\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M500 280 L550 280\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M700 280 L750 280\" stroke=\"currentColor\" stroke-width=\"5\"></path><text x=\"500\" y=\"400\" font-size=\"30\" fill=\"#ffffff\">Zero Resistance</text>"
         }
       ],
       "source": "Nature",
@@ -1909,7 +1990,8 @@
         },
         {
           "name": "Economic Risks",
-          "detail": "The central bank highlighted risks from Middle East instability, global AI demand, and energy and semiconductor prices."
+          "detail": "The central bank highlighted risks from Middle East instability, global AI demand, and energy and semiconductor prices.",
+          "art": "<rect x=\"350\" y=\"150\" width=\"300\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><path d=\"M400 200 L600 200\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M400 250 L600 250\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M400 300 L600 300\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"450\" cy=\"200\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"250\" r=\"10\" fill=\"currentColor\"></circle><text x=\"500\" y=\"400\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">ECONOMIC RISKS</text>"
         }
       ],
       "source": "BBC Business",
@@ -1950,11 +2032,13 @@
       "parts": [
         {
           "name": "Emerging Market Demand",
-          "detail": "Emerging markets remained net buyers of gold this year despite tightening US monetary policy."
+          "detail": "Emerging markets remained net buyers of gold this year despite tightening US monetary policy.",
+          "art": "<path d=\"M200 450 L500 250 L800 450\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"500\" cy=\"250\" r=\"30\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><circle cx=\"350\" cy=\"350\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"650\" cy=\"350\" r=\"15\" fill=\"currentColor\"></circle><path d=\"M480 230 L450 180\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M460 180 L450 180 L455 190\" stroke=\"currentColor\" fill=\"none\"></path>"
         },
         {
           "name": "Top Gold Buyers",
-          "detail": "Poland emerged as the largest gold purchaser, while China was the second-largest purchaser."
+          "detail": "Poland emerged as the largest gold purchaser, while China was the second-largest purchaser.",
+          "art": "<rect x=\"250\" y=\"200\" width=\"200\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><rect x=\"550\" y=\"200\" width=\"200\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><text x=\"350\" y=\"310\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Poland</text><text x=\"650\" y=\"310\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">China</text><path d=\"M450 300 L550 300\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M540 290 L550 300 L540 310\" stroke=\"currentColor\" fill=\"none\"></path>"
         },
         {
           "name": "China's Purchases",
@@ -2036,11 +2120,13 @@
         },
         {
           "name": "Key Finding",
-          "detail": "Hyperactivity in one region of the brain may contribute to age-related muscle weakness."
+          "detail": "Hyperactivity in one region of the brain may contribute to age-related muscle weakness.",
+          "art": "<path d=\"M300 200 Q500 50 700 200 T 700 400 T 300 400 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><circle cx=\"450\" cy=\"250\" r=\"20\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><circle cx=\"550\" cy=\"280\" r=\"20\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><path d=\"M500 300 L550 350\" stroke=\"currentColor\" stroke-width=\"4\"></path>"
         },
         {
           "name": "Mechanism",
-          "detail": "Motor cortex hyperexcitability is coupled to neuromuscular dysfunction."
+          "detail": "Motor cortex hyperexcitability is coupled to neuromuscular dysfunction.",
+          "art": "<path d=\"M200 200 L400 200 L400 400 L200 400 Z\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M600 200 L800 200 L800 400 L600 400 Z\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M400 300 L600 300\" stroke=\"currentColor\" stroke-width=\"5\" stroke-dasharray=\"10,10\"></path><path d=\"M500 250 L500 350\" stroke=\"currentColor\" stroke-width=\"5\" stroke-dasharray=\"10,10\"></path>"
         },
         {
           "name": "Test Subject",
@@ -2086,11 +2172,13 @@
         },
         {
           "name": "Drug Use",
-          "detail": "Acetaminophen is used to treat pain and fever during pregnancy."
+          "detail": "Acetaminophen is used to treat pain and fever during pregnancy.",
+          "art": "<path d=\"M200 300 Q500 100 800 300\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"400\" cy=\"250\" r=\"20\" fill=\"currentColor\"></circle><circle cx=\"600\" cy=\"250\" r=\"20\" fill=\"currentColor\"></circle><path d=\"M400 250 L600 250\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"10 10\"></path><text x=\"500\" y=\"400\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Acetaminophen Pain</text>"
         },
         {
           "name": "Study Findings",
-          "detail": "The findings of a Danish study on ovarian development do not warrant changing current guidance."
+          "detail": "The findings of a Danish study on ovarian development do not warrant changing current guidance.",
+          "art": "<rect x=\"300\" y=\"150\" width=\"400\" height=\"260\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.12\"></rect><path d=\"M350 350 L450 250 L550 300 L650 200\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"450\" cy=\"250\" r=\"15\"></circle><circle cx=\"550\" cy=\"300\" r=\"15\"></circle>"
         }
       ],
       "source": "Medical Xpress",
@@ -2131,19 +2219,23 @@
       "parts": [
         {
           "name": "The Discovery",
-          "detail": "Researchers created a ternary material of hydrogen, lanthanum, and scandium that superconducts at 0 °C."
+          "detail": "Researchers created a ternary material of hydrogen, lanthanum, and scandium that superconducts at 0 °C.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"100\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></circle><circle cx=\"450\" cy=\"250\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"250\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"330\" r=\"15\" fill=\"currentColor\"></circle><path d=\"M450 250 L500 330 L550 250 Z\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\">Ternary Material</text>"
         },
         {
           "name": "Experimental Method",
-          "detail": "The material is squeezed between the tips of two diamonds in an anvil cell to reach extreme pressures."
+          "detail": "The material is squeezed between the tips of two diamonds in an anvil cell to reach extreme pressures.",
+          "art": "<path d=\"M300 280 L450 280\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M700 280 L550 280\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M450 280 L480 200 L520 200 L550 280\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><path d=\"M450 280 L480 360 L520 360 L550 280\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><path d=\"M400 150 L480 230\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"10,10\"></path><path d=\"M600 150 L520 230\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"10,10\"></path><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\">Extreme Pressures</text>"
         },
         {
           "name": "Validation",
-          "detail": "Two other laboratories confirmed the results, ensuring high experimental rigour following previous controversies."
+          "detail": "Two other laboratories confirmed the results, ensuring high experimental rigour following previous controversies.",
+          "art": "<circle cx=\"300\" cy=\"280\" r=\"60\" stroke=\"currentColor\" stroke-width=\"4\"></circle><circle cx=\"500\" cy=\"280\" r=\"60\" stroke=\"currentColor\" stroke-width=\"4\"></circle><circle cx=\"700\" cy=\"280\" r=\"60\" stroke=\"currentColor\" stroke-width=\"4\"></circle><path d=\"M360 280 L440 280\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M560 280 L640 280\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M480 250 L520 250 L500 220 Z\" fill=\"currentColor\" fill-opacity=\"0.3\"></path><text x=\"500\" y=\"400\" font-size=\"30\" fill=\"#ffffff\">Validation</text>"
         },
         {
           "name": "Practicality",
-          "detail": "The material is unlikely to have practical applications due to the extreme pressure requirements."
+          "detail": "The material is unlikely to have practical applications due to the extreme pressure requirements.",
+          "art": "<rect x=\"350\" y=\"200\" width=\"300\" height=\"160\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\"></rect><path d=\"M400 250 L600 250\" stroke=\"currentColor\" stroke-width=\"6\"></path><path d=\"M400 300 L550 300\" stroke=\"currentColor\" stroke-width=\"6\"></path><path d=\"M650 280 L680 280 L665 250 Z\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\"></path><text x=\"500\" y=\"420\" font-size=\"30\" fill=\"#ffffff\">Practicality</text>"
         }
       ],
       "source": "Nature",
@@ -2216,15 +2308,18 @@
       "parts": [
         {
           "name": "Fund Growth",
-          "detail": "The number of Hong Kong-domiciled funds increased by 4.2% quarter on quarter to reach 1,127 by the end of September."
+          "detail": "The number of Hong Kong-domiciled funds increased by 4.2% quarter on quarter to reach 1,127 by the end of September.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"180\" stroke-width=\"4\" stroke=\"currentColor\" fill=\"currentColor\" fill-opacity=\"0.15\"></circle><path d=\"M350 280 L650 280 M500 130 L500 430\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"10,10\"></path><circle cx=\"500\" cy=\"280\" r=\"120\" stroke=\"currentColor\" stroke-width=\"3\"></circle><circle cx=\"500\" cy=\"280\" r=\"60\" stroke=\"currentColor\" stroke-width=\"3\"></circle><text x=\"500\" y=\"500\" font-size=\"30\" fill=\"#ffffff\">Fund Growth</text>"
         },
         {
           "name": "Capital Inflows",
-          "detail": "The sector attracted US$4.7 billion in net capital inflows during the third quarter."
+          "detail": "The sector attracted US$4.7 billion in net capital inflows during the third quarter.",
+          "art": "<path d=\"M200 400 Q500 100 800 400\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><circle cx=\"200\" cy=\"400\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"250\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"800\" cy=\"400\" r=\"15\" fill=\"currentColor\"></circle><path d=\"M300 350 L450 250\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M550 250 L700 350\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"500\" font-size=\"30\" fill=\"#ffffff\">Capital Inflows</text>"
         },
         {
           "name": "Market Impact",
-          "detail": "Rising bond yields and mixed equity market performance weighed on valuations, causing total AUM to fall by 2.3%."
+          "detail": "Rising bond yields and mixed equity market performance weighed on valuations, causing total AUM to fall by 2.3%.",
+          "art": "<rect x=\"300\" y=\"200\" width=\"400\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><path d=\"M350 350 L450 250 L550 300 L650 200\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><path d=\"M350 350 L650 350\" stroke=\"currentColor\" stroke-width=\"3\"></path><circle cx=\"650\" cy=\"200\" r=\"10\" fill=\"currentColor\"></circle><text x=\"500\" y=\"500\" font-size=\"30\" fill=\"#ffffff\">Market Impact</text>"
         }
       ],
       "source": "SCMP",
@@ -2303,7 +2398,8 @@
         },
         {
           "name": "The Supplements",
-          "detail": "The study examined multiple micronutrient supplements containing iron and folic acid."
+          "detail": "The study examined multiple micronutrient supplements containing iron and folic acid.",
+          "art": "<path d=\"M350 200 a150 150 0 1 0 300 0 a150 150 0 1 0 -300 0\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.1\"></path><circle cx=\"420\" cy=\"200\" r=\"20\" fill=\"currentColor\"></circle><circle cx=\"580\" cy=\"200\" r=\"20\" fill=\"currentColor\"></circle><path d=\"M440 200 h120\" stroke=\"currentColor\" stroke-width=\"3\"></path>"
         },
         {
           "name": "Key Finding",
@@ -2313,7 +2409,8 @@
         {
           "name": "Target Population",
           "detail": "The research focused on outcomes for pregnant individuals in low- and middle-income countries.",
-          "img": "p3.jpg"
+          "img": "p3.jpg",
+          "art": "<rect x=\"250\" y=\"150\" width=\"500\" height=\"260\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><path d=\"M300 250 h400 M300 300 h400\" stroke=\"currentColor\" stroke-width=\"2\"></path><circle cx=\"400\" cy=\"220\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"600\" cy=\"330\" r=\"15\" fill=\"currentColor\"></circle>"
         }
       ],
       "source": "Medical Xpress",
@@ -2360,16 +2457,19 @@
         {
           "name": "Spectroscopy Analysis",
           "detail": "Scientists used a camera and spectroscopy on the lander to study the composition of ten sizeable Moon rocks.",
-          "img": "p1.jpg"
+          "img": "p1.jpg",
+          "art": "<rect x=\"300\" y=\"180\" width=\"400\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></rect><path d=\"M 350 230 L 650 230 M 350 280 L 650 280 M 350 330 L 650 330\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"10 10\"></path><circle cx=\"450\" cy=\"280\" r=\"30\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><path d=\"M 550 280 L 620 280\" stroke=\"currentColor\" stroke-width=\"4\"></path>"
         },
         {
           "name": "Mineral Composition",
           "detail": "The rock contains large fragments of olivine, which suggests it cooled slowly deep inside the Moon.",
-          "img": "p2.jpg"
+          "img": "p2.jpg",
+          "art": "<rect x=\"350\" y=\"150\" width=\"300\" height=\"260\" rx=\"40\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><circle cx=\"420\" cy=\"220\" r=\"40\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></circle><circle cx=\"580\" cy=\"250\" r=\"50\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></circle><circle cx=\"480\" cy=\"340\" r=\"45\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></circle>"
         },
         {
           "name": "Verification",
-          "detail": "While the high magnesium content suggests a mantle origin, researchers note that returning samples to Earth is needed for proof."
+          "detail": "While the high magnesium content suggests a mantle origin, researchers note that returning samples to Earth is needed for proof.",
+          "art": "<rect x=\"250\" y=\"150\" width=\"200\" height=\"260\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></rect><rect x=\"550\" y=\"150\" width=\"200\" height=\"260\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></rect><path d=\"M 460 280 L 540 280\" stroke=\"currentColor\" stroke-width=\"6\"></path><path d=\"M 500 240 L 500 320\" stroke=\"currentColor\" stroke-width=\"6\"></path><text x=\"350\" y=\"120\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Verification</text>"
         }
       ],
       "source": "Nature",
