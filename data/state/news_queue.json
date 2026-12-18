@@ -2430,5 +2430,223 @@
       "date": "16 Dec 2026",
       "disclaimer": ""
     }
+  },
+  {
+    "id": "n-2026-12-19-1xxx",
+    "day": "2026-12-19",
+    "field": "FINANCE",
+    "headline": "AIIB Plans Record US$15 Billion Borrowing in 2027",
+    "x_text": "The Asian Infrastructure Investment Bank plans to raise about US$15 billion in 2027, up from a record US$11 billion this year, as demand for its loans grows amid tighter external financing for emerging markets.",
+    "li_text": "The Asian Infrastructure Investment Bank plans a record borrowing surge as loan demand rises.\n\n• The Beijing-based multilateral lender plans to raise about US$15 billion in 2027.\n• This is up from a record US$11 billion raised this year.\n• The roughly 36 per cent increase reflects stronger demand from borrowers.\n\nIt matters because the expansion comes as the lender grows its crisis-response lending and multicurrency issuance amid tighter external financing for emerging markets and mounting geopolitical risks.\n\n#AIIB #Finance #Infrastructure",
+    "link": "https://www.scmp.com/business/banking-finance/article/3378620/aiib-plans-record-us15-billion-borrowing-2027-demand-loans-grows",
+    "source": "SCMP",
+    "image": "data/news/n-2026-12-19-1xxx.png",
+    "status": "ready",
+    "bank": true,
+    "score": 0.99,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "AIIB Plans Record US$15 Billion Borrowing in 2027",
+      "stat": {
+        "value": "$15B",
+        "label": "Planned borrowing for 2027 by AIIB"
+      },
+      "facts": [
+        "The Asian Infrastructure Investment Bank plans to raise about US$15 billion in 2027.",
+        "The 2027 plan is up from a record US$11 billion raised this year.",
+        "The increase reflects stronger demand for loans from borrowers."
+      ],
+      "why": "It shows growing loan demand as the Beijing-based lender expands crisis-response lending amid mounting geopolitical risks.",
+      "kind": "stack",
+      "maker": "AIIB",
+      "parts": [
+        {
+          "name": "2027 Plan",
+          "detail": "The Asian Infrastructure Investment Bank plans to raise about US$15 billion in 2027.",
+          "art": "<rect x=\"150\" y=\"160\" width=\"700\" height=\"240\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><line x1=\"250\" y1=\"220\" x2=\"750\" y2=\"220\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"250\" y1=\"280\" x2=\"650\" y2=\"280\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"250\" y1=\"340\" x2=\"550\" y2=\"340\" stroke=\"currentColor\" stroke-width=\"4\"></line><circle cx=\"750\" cy=\"220\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"650\" cy=\"280\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"340\" r=\"8\" fill=\"currentColor\"></circle><path d=\"M800 200 L870 200 L870 360 L800 360\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"10 10\"></path>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Current Level",
+          "detail": "The planned borrowing is up from a record US$11 billion this year.",
+          "art": "<rect x=\"200\" y=\"320\" width=\"150\" height=\"120\" rx=\"10\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><rect x=\"425\" y=\"220\" width=\"150\" height=\"220\" rx=\"10\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.25\"></rect><rect x=\"650\" y=\"120\" width=\"150\" height=\"320\" rx=\"10\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.35\"></rect><path d=\"M 350 350 Q 380 300 425 300\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M 575 250 Q 610 200 650 200\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"350\" cy=\"350\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"575\" cy=\"250\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"725\" cy=\"120\" r=\"8\" fill=\"currentColor\"></circle><text x=\"500\" y=\"70\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Current Level</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Growth Driver",
+          "detail": "The AIIB said the roughly 36 per cent increase reflected stronger demand from borrowers.",
+          "art": "<path d=\"M 200 400 Q 400 380 500 280 T 800 120\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M 720 120 L 800 120 L 800 200\" stroke=\"currentColor\" stroke-width=\"5\"></path><circle cx=\"350\" cy=\"350\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"680\" cy=\"160\" r=\"10\" fill=\"currentColor\"></circle><path d=\"M 400 220 L 480 180 L 440 260 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></path><text x=\"500\" y=\"80\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Growth Driver</text>",
+          "img": "p2.jpg"
+        },
+        {
+          "name": "Context",
+          "detail": "The increase comes as the Beijing-based multilateral lender expands its crisis-response lending.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"180\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.12\"></circle><circle cx=\"500\" cy=\"280\" r=\"120\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"15 15\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><circle cx=\"500\" cy=\"280\" r=\"60\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.25\"></circle><line x1=\"500\" y1=\"60\" x2=\"500\" y2=\"500\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"260\" y1=\"280\" x2=\"740\" y2=\"280\" stroke=\"currentColor\" stroke-width=\"4\"></line><circle cx=\"500\" cy=\"280\" r=\"12\" fill=\"currentColor\"></circle><text x=\"500\" y=\"530\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Context</text>",
+          "img": "p3.jpg"
+        }
+      ],
+      "source": "SCMP",
+      "link": "https://www.scmp.com/business/banking-finance/article/3378620/aiib-plans-record-us15-billion-borrowing-2027-demand-loans-grows",
+      "date": "18 Dec 2026",
+      "disclaimer": "For information only. Not financial advice."
+    }
+  },
+  {
+    "id": "n-2026-12-19-2xxx",
+    "day": "2026-12-19",
+    "field": "SCIENCE",
+    "headline": "Powerful antibiotic found in 20-year-old soil sample",
+    "x_text": "Researchers found a powerful antibiotic in a soil sample from Saskatchewan collected over 20 years ago. The compound targets tuberculosis-causing bacteria by jamming their protein-building machinery.",
+    "li_text": "A rare antibiotic compound has been discovered in a decades-old soil sample.\n• Discovered in a soil sample collected in Saskatchewan, Canada over 20 years ago\n• Targets the bacterium causing tuberculosis by jamming its protein-building machinery\n• Tweaking its chemical structure affects several drug-resistant bacterial species\nThis discovery highlights hidden antimicrobial potential in historical environmental samples.\n#Science #Antibiotics #Research",
+    "link": "https://www.nature.com/articles/d41586-026-04168-8",
+    "source": "Nature",
+    "image": "data/news/n-2026-12-19-2xxx.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.2,
+    "page": {
+      "field": "SCIENCE",
+      "accent": "#FBBF24",
+      "headline": "Powerful antibiotic found in 20-year-old soil sample",
+      "stat": {
+        "value": "20",
+        "label": "years old soil sample containing antibiotic"
+      },
+      "facts": [
+        "A powerful antibiotic was found in a soil sample collected in Saskatchewan, Canada.",
+        "The compound targets the bacterium that causes tuberculosis by jamming protein-building machinery.",
+        "Tweaking the compound's structure unleashed effects on several drug-resistant species."
+      ],
+      "why": "The discovery provides a rare 'unicorn' compound targeting drug-resistant bacterial species.",
+      "kind": "injection",
+      "maker": "Nature",
+      "parts": [
+        {
+          "name": "Soil Sample",
+          "detail": "Researchers have discovered a powerful antibiotic in a soil sample that had been collected from a field in Saskatchewan, Canada.",
+          "art": "<rect x=\"300\" y=\"100\" width=\"400\" height=\"360\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><path d=\"M300 250 Q400 200 500 250 T700 250\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><circle cx=\"400\" cy=\"350\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"300\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"620\" cy=\"400\" r=\"20\" fill=\"currentColor\"></circle><text x=\"500\" y=\"500\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Soil Sample</text>"
+        },
+        {
+          "name": "Target Mechanism",
+          "detail": "The compound targets the bacterium that causes tuberculosis by jamming the microorganisms’ protein-building machinery.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"120\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.12\"></circle><rect x=\"450\" y=\"230\" width=\"100\" height=\"100\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></rect><path d=\"M470 250 L530 250 M470 280 L530 280 M470 310 L530 310\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M400 280 L440 280\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M560 280 L600 280\" stroke=\"currentColor\" stroke-width=\"5\"></path><circle cx=\"420\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><text x=\"500\" y=\"450\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Target Mechanism</text>"
+        },
+        {
+          "name": "Chemical Tweak",
+          "detail": "When the team tweaked the compound’s chemical structure, it unleashed its antibiotic effects on several other bacterial species.",
+          "art": "<path d=\"M350 200 L450 200 L450 300 L350 300 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M550 200 L650 200 L650 300 L550 300 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><path d=\"M470 250 L530 250\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M510 230 L530 250 L510 270\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"380\" cy=\"230\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"620\" cy=\"230\" r=\"15\" fill=\"currentColor\"></circle><text x=\"500\" y=\"400\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Chemical Tweak</text>"
+        }
+      ],
+      "source": "Nature",
+      "link": "https://www.nature.com/articles/d41586-026-04168-8",
+      "date": "17 Dec 2026",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2026-12-20-1xxx",
+    "day": "2026-12-20",
+    "field": "TECH",
+    "headline": "Geomys Launches Magnolia: A Free Post-Quantum Certification Authority in Europe",
+    "x_text": "Geomys is building Magnolia, a free post-quantum certification authority based in Europe. By using Merkle Tree Certificates, it aims to make the transition to post-quantum signatures practical for the global web infrastructure.",
+    "li_text": "The transition to post-quantum cryptography is no longer a theoretical exercise but an urgent infrastructure requirement. Geomys is addressing this with the launch of Magnolia, a public post-quantum certification authority operating out of Europe.\n\n• Magnolia issues free Merkle Tree Certificates (MTCs) accessible globally through ACME protocols.\n• The system utilizes advanced FIPS 140-3 Level 3 validated hardware security modules for key protection.\n• It aims to reduce the massive data overhead of traditional post-quantum certificate chains from 13.3kB to 2,300 bytes.\n\nThis initiative provides the necessary independent infrastructure to secure the web against future quantum threats while promoting geographic diversity in the Web PKI ecosystem.\n\n#Cryptography #CyberSecurity #PostQuantum",
+    "link": "https://blog.magnolia-ca.eu/hello/",
+    "source": "Hacker News",
+    "image": "data/news/n-2026-12-20-1xxx.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.21,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "Geomys Launches Magnolia: A Free Post-Quantum Certification Authority in Europe",
+      "stat": {
+        "value": "2,300B",
+        "label": "bytes in an MTC compared to 13.3kB for traditional ML-DSA-44"
+      },
+      "facts": [
+        "Magnolia provides Merkle Tree Certificates (MTCs) globally via ACME without requiring sign-up.",
+        "The project uses Crypto4A Hardware Security Modules with FIPS 140-3 Level 3 validation.",
+        "Geomys operates Magnolia from Europe to support digital sovereignty and Web PKI resilience."
+      ],
+      "why": "It enables a practical transition to post-quantum cryptography by drastically reducing certificate sizes for the modern web.",
+      "kind": "stack",
+      "maker": "Geomys",
+      "parts": [
+        {
+          "name": "Post-Quantum CA",
+          "detail": "Geomys is building a public post-quantum certification authority called Magnolia operated from Europe."
+        },
+        {
+          "name": "Merkle Tree Certs",
+          "detail": "MTCs are a new generation of X.509 certificates designed to make it practical to migrate authentication to post-quantum signatures.",
+          "art": "<path d=\"M300 450 L500 150 L700 450 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><path d=\"M400 300 L600 300 M450 375 L550 375\" stroke=\"currentColor\" stroke-width=\"3\"></path><circle cx=\"500\" cy=\"225\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"450\" cy=\"375\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"375\" r=\"10\" fill=\"currentColor\"></circle><text x=\"500\" y=\"500\" font-size=\"30\" fill=\"#ffffff\">Merkle Tree Certs</text>"
+        },
+        {
+          "name": "Hardware Security",
+          "detail": "The project uses Crypto4A Hardware Security Modules with FIPS 140-3 Level 3 validation for secure key generation."
+        },
+        {
+          "name": "Testing",
+          "detail": "Developers can currently test experimental services and certificates with Google Chrome Canary."
+        }
+      ],
+      "source": "Hacker News",
+      "link": "https://blog.magnolia-ca.eu/hello/",
+      "date": "17 Dec 2026",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2026-12-20-2xxx",
+    "day": "2026-12-20",
+    "field": "MEDICAL",
+    "headline": "Growth of Alternative Health Care Payment Models Plateaus in the U.S.",
+    "x_text": "A new survey from West Health and Catalyst for Payment Reform finds that 43.7 percent of U.S. health care payments now flow through alternative payment models, marking a slight decline from 2024 and a plateau in recent growth trends.",
+    "li_text": "The shift toward value-based care in the United States has hit a notable plateau according to new industry data. While alternative payment models (APMs) were designed to drive cost and quality accountability, their adoption rate has stalled after years of steady gains.\n\n• APMs accounted for 43.7% of all U.S. health care payments in 2025.\n• This represents a minor decrease from the 44.9% observed in 2024.\n• Current adoption levels are only modestly higher than the 41% recorded in 2020.\n\nUnderstanding these trends is essential for stakeholders evaluating the effectiveness of current health care financial structures in achieving long-term accountability goals.\n\n#Healthcare #PaymentReform #HealthPolicy",
+    "link": "https://medicalxpress.com/news/2026-12-survey-alternative-payment-account-health.html",
+    "source": "Medical Xpress",
+    "image": "data/news/n-2026-12-20-2xxx.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.0,
+    "page": {
+      "field": "MEDICAL",
+      "accent": "#F472B6",
+      "headline": "Growth of Alternative Health Care Payment Models Plateaus in the U.S.",
+      "stat": {
+        "value": "43.7%",
+        "label": "U.S. health care payments via alternative models in 2025"
+      },
+      "facts": [
+        "The 2025 figure of 43.7% represents a slight decrease from the 44.9% recorded in 2024.",
+        "Growth in alternative payment models has remained modest since 2020, when the rate was 41%.",
+        "The annual APM Measurement Effort survey was conducted by West Health and Catalyst for Payment Reform."
+      ],
+      "why": "Alternative payment models aim to introduce real cost and quality accountability into the U.S. health care payment system.",
+      "kind": "stack",
+      "maker": "West Health and CPR",
+      "parts": [
+        {
+          "name": "The Measurement",
+          "detail": "The APM Measurement Effort survey tracks the percentage of U.S. health care payments tied to real cost and quality accountability.",
+          "art": "<rect x=\"200\" y=\"150\" width=\"600\" height=\"260\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><path d=\"M250 350 L350 250 L450 300 L550 200 L650 280 L750 220\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><circle cx=\"350\" cy=\"250\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"200\" r=\"8\" fill=\"currentColor\"></circle><text x=\"500\" y=\"430\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Measurement Effort</text>"
+        },
+        {
+          "name": "Current Status",
+          "detail": "Growth has plateaued with 43.7% of payments flowing through these models across all lines of business in 2025."
+        },
+        {
+          "name": "Historical Context",
+          "detail": "The current figure is down slightly from 44.9% in 2024 and only modestly above the 41% reported in 2020.",
+          "art": "<path d=\"M200 350 L350 350 L350 250 M350 250 L500 250 L500 300 M500 300 L650 300 L650 220 M650 220 L800 220\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"350\" cy=\"350\" r=\"6\"></circle><circle cx=\"500\" cy=\"250\" r=\"6\"></circle><circle cx=\"650\" cy=\"300\" r=\"6\"></circle><circle cx=\"800\" cy=\"220\" r=\"6\"></circle><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Historical Context</text>"
+        }
+      ],
+      "source": "Medical Xpress",
+      "link": "https://medicalxpress.com/news/2026-12-survey-alternative-payment-account-health.html",
+      "date": "18 Dec 2026",
+      "disclaimer": "General information only. Not medical advice."
+    }
   }
 ]
