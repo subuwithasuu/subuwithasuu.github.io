@@ -382,6 +382,9 @@ def run(per_day: int | None = None, gem=None, bank_days: int = 0) -> list[dict]:
             k = len(made)
             day = f"{first + timedelta(days=k // per_day):%F}" if bank_days else today
             qid = f"n-{day}-{k % per_day + 1}"
+            taken = {q["id"] for q in queue} | {m["id"] for m in made}
+            while qid in taken:                  # never overwrite a banked/scheduled story (its page is already linked)
+                qid += "x"
             render(story, item, IMG_DIR / f"{qid}.png")
             made.append({"id": qid, "day": day, "field": item["field"], "headline": story["headline"],
                          "x_text": story["x_text"], "li_text": story["li_text"], "link": item["link"],
