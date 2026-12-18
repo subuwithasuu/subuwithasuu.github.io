@@ -5345,5 +5345,27 @@
     "layout": "roundup",
     "palette": 0,
     "protein_g": 116
+  },
+  {
+    "pin_id": "2026-12-17-07",
+    "via": "rss",
+    "slot": "2026-12-17#07",
+    "slug": "meal-prep-turkey-sausage-and-spinach-egg-muffins",
+    "kind": "image",
+    "variant": 1,
+    "board": "High Protein Meal Prep",
+    "title": "40-Minute Turkey Sausage and Spinach Egg Muffins",
+    "description": "These turkey sausage and spinach egg muffins take 40 minutes total and offer 31g of protein per serving. Perfect for busy weekday mornings. Save it for your next meal prep.",
+    "alt_text": "Golden baked egg muffins stuffed with turkey sausage, spinach, and red bell peppers.",
+    "link": "https://easyproteinkitchen.online/recipes/meal-prep-turkey-sausage-and-spinach-egg-muffins/?pin=2026-12-17-07",
+    "image": "pins/2026-12-17-07.jpg",
+    "posted_at": "2026-12-18T00:29:04.969051+00:00",
+    "hook_type": "speed",
+    "overlay": "40-Minute Breakfast Prep Egg Muffins",
+    "layout": "single",
+    "palette": 4,
+    "category": "Breakfast",
+    "protein_g": 31,
+    "total_minutes": 40
   }
 ]
