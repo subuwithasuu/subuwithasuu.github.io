@@ -1,0 +1,100 @@
+[
+ {
+  "id": "n-2026-12-18-2",
+  "slot": "2026-12-18T18:00",
+  "status": "scheduled",
+  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-18-2.mp4",
+  "text": "A new study published in Cell suggests a potential shift in obesity treatment research. Scientists have identified a naturally occurring peptide that effectively reduces body weight and suppresses appetite in mice without the nausea side effects often associated with current GLP-1 blockbuster drugs. This discovery marks a significant step in understanding how to manage obesity while improving patient tolerance to therapy.\n\n\u2022 Researchers identified a natural peptide that lowers food intake and body fat.\n\u2022 The treatment did not induce behaviors typically associated with nausea in mice.\n\u2022 This molecule provides a distinct alternative to existing GLP-1 medication mechanisms.\n\nThis research is critical as it highlights a pathway to weight management that avoids the common side effects that often lead patients to discontinue current obesity treatments.\n\n3D version: https://easyproteinkitchen.online/n/n-2026-12-18-2/\n\n#Science #ObesityResearch #BiomedicalInnovation"
+ },
+ {
+  "id": "n-2026-12-19-1",
+  "slot": "2026-12-19T18:00",
+  "status": "scheduled",
+  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-19-1.mp4",
+  "text": "The Federal Reserve Board has taken decisive enforcement action against a former banking executive, highlighting the critical importance of oversight in financial institutions.\n\n\u2022 Kevin Kavanaugh, former President and CEO of Heritage State Bank, is now permanently banned from the banking industry.\n\u2022 The Federal Reserve issued a $125,000 fine following an investigation into improper loan practices.\n\u2022 Kavanaugh caused the bank to approve loans collateralized by real estate that was later reappraised at significantly lower values.\n\nThis action underscores the Federal Reserve's commitment to maintaining the integrity and stability of the nation's monetary and financial systems.\n\n3D version: https://easyproteinkitchen.online/n/n-2026-12-19-1/\n\n#FederalReserve #BankingRegulation #FinancialCompliance"
+ },
+ {
+  "id": "n-2026-12-19-2",
+  "slot": "2026-12-20T18:00",
+  "status": "scheduled",
+  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-19-2.mp4",
+  "text": "Medical practice often relies on established protocols, but new data suggests we need to rethink Tamiflu usage in critical care settings. A recent randomized trial across 18 countries has challenged the assumption that the antiviral helps patients once they reach the ICU.\n\n\u2022 The study found no improvement in survival rates for critically ill patients treated with Tamiflu.\n\u2022 Data showed a 20% death rate in the Tamiflu group compared to 14% in the no-antiviral group.\n\u2022 Experts maintain that the drug remains effective when administered during the first days of flu symptoms.\n\nThis research is a critical reminder that even widely used treatments require rigorous evidence to justify their application in severe cases.\n\n3D version: https://easyproteinkitchen.online/n/n-2026-12-19-2/\n\n#Medicine #PublicHealth #ClinicalResearch"
+ },
+ {
+  "id": "n-2026-12-20-2",
+  "slot": "2026-12-21T18:00",
+  "status": "scheduled",
+  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-20-2.mp4",
+  "text": "New research is shedding light on the biological markers that may signal an increased risk for dementia. An international team has identified specific blood metabolites that could refine how we predict the condition and understand its development.\n\n\u2022 Researchers analyzed data from 269,284 UK Biobank participants to find links between metabolites and dementia.\n\u2022 The study explains how established risk factors interact with the body's metabolic processes.\n\u2022 These findings offer a new approach to understanding the underlying mechanisms of dementia development.\n\nThis research is significant because it provides a clearer picture of the metabolic pathways involved in dementia, potentially leading to better risk assessment tools.\n\n3D version: https://easyproteinkitchen.online/n/n-2026-12-20-2/\n\n#DementiaResearch #MedicalScience #PublicHealth"
+ },
+ {
+  "id": "n-2026-12-21-1",
+  "slot": "2026-12-22T18:00",
+  "status": "scheduled",
+  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-21-1.mp4",
+  "text": "Immune cells treated with mRNA produce antibodies against TBE virus\n\n\u2022 The tick-borne encephalitis (TBE) virus can cause severe inflammation of the brain.\n\u2022 There are currently no specific antiviral treatments available.\n\u2022 The monoclonal antibody T028 served as a model.\n\n3D version: https://easyproteinkitchen.online/n/n-2026-12-21-1/"
+ },
+ {
+  "id": "n-2026-12-21-2",
+  "slot": "2026-12-23T18:00",
+  "status": "planned",
+  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-21-2.mp4",
+  "text": "Streaming video models often struggle with a fundamental trade-off: the more they remember of the past, the less effectively they perceive the present. Researchers from PolyU VCLab have developed a new approach to harmonize these competing needs.\n\n\u2022 The method uses compact clip captions to distill past event semantics without diluting attention.\n\u2022 It maintains four recent frames to ensure the model retains fine-grained visual cues for immediate perception.\n\u2022 A unified student model is trained via evidence-based routing to integrate guidance from both past and real-time teachers.\n\nThis framework allows AI to maintain long-term recall without sacrificing the responsiveness required for real-time video analysis.\n\n3D version: https://easyproteinkitchen.online/n/n-2026-12-21-2/\n\n#AI #ComputerVision #MachineLearning"
+ },
+ {
+  "id": "n-2026-12-22-1",
+  "slot": "2026-12-24T18:00",
+  "status": "planned",
+  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-22-1.mp4",
+  "text": "The challenge of creating consistent, code-driven virtual worlds is being met with a new self-evolving approach. AuraWorld places the AI agent at the center of the pipeline, allowing it to observe, revise, and refine its own generated environments.\n\n\u2022 Agents build executable worlds from a single reference image using validated task proxies.\n\u2022 A recursive learning process trains a world-specific adapter to improve rendering fidelity.\n\u2022 The system outperforms existing interactive video models in consistency and quality metrics.\n\nThis harness represents a shift toward agents that can autonomously curate their training data to realize complex, code-defined designs.\n\n3D version: https://easyproteinkitchen.online/n/n-2026-12-22-1/\n\n#AI #MachineLearning #TechInnovation"
+ },
+ {
+  "id": "n-2026-12-22-2",
+  "slot": "2026-12-25T18:00",
+  "status": "planned",
+  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-22-2.mp4",
+  "text": "New research reveals a surprising link between pain-sensing nerves and the aging of our immune system. Scientists at the University of Wisconsin\u2013Madison have discovered that a specific peptide, CGRP, can effectively rejuvenate aged blood stem cells in mice.\n\n\u2022 Pain-sensing nerve fibers in bone marrow naturally decline with age.\n\u2022 CGRP treatment restores youthful gene activity in blood stem cells.\n\u2022 The therapy increases production of white blood cells vital for immune memory.\n\nThis discovery highlights crucial crosstalk between the nervous system and blood production, offering a potential new pathway for improving gene therapies and immune health in older populations.\n\n3D version: https://easyproteinkitchen.online/n/n-2026-12-22-2/\n\n#Science #StemCells #Immunology"
+ },
+ {
+  "id": "n-2026-12-23-1",
+  "slot": "2026-12-26T18:00",
+  "status": "planned",
+  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-23-1.mp4",
+  "text": "Hong Kong's IPO market is at a crossroads as it seeks to evolve its appeal to global corporate giants. According to a report by Deloitte China, while the city is projected to see 130 new listings in the coming year, the current landscape remains heavily reliant on small- and mid-cap overseas applicants. To secure its position as a premier destination for heavyweight international companies, the firm suggests that continued listing reforms are essential.\n\n\u2022 Deloitte forecasts 130 new listings for the upcoming year.\n\u2022 Overseas listings are expected to rise to six, up from two this year.\n\u2022 Recent activity includes listings from Indonesian and Malaysian firms.\n\nStrategic regulatory adjustments are required to attract larger, high-profile foreign entities to the exchange.\n\n3D version: https://easyproteinkitchen.online/n/n-2026-12-23-1/\n\n#HongKong #IPO #Finance"
+ },
+ {
+  "id": "n-2026-12-23-2",
+  "slot": "2026-12-27T18:00",
+  "status": "planned",
+  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-23-2.mp4",
+  "text": "The geopolitical landscape of global trade is shifting as India and the EU finalize a landmark agreement. This deal marks a significant pivot for India, moving from a reluctant participant in free trade to a major economic partner for the 27-member bloc.\n\n\u2022 The agreement liberalizes trade for 96% of EU exports to India and 99% of Indian exports to the EU.\n\u2022 Cooperation will expand into semiconductors, artificial intelligence, and clean energy sectors.\n\u2022 European car import quotas will scale from 175,000 in the first year to 300,000 by the 14th year.\n\nThis partnership is designed to make supply chains more resilient against geopolitical disruption while fostering growth for both economies.\n\n3D version: https://easyproteinkitchen.online/n/n-2026-12-23-2/\n\n#Trade #India #EU"
+ },
+ {
+  "id": "n-2026-12-24-1",
+  "slot": "2026-12-28T18:00",
+  "status": "planned",
+  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-24-1.mp4",
+  "text": "Switching sides: How immune cells turn into drivers of inflammation in obesity\n\n\u2022 The fat tissue around our internal organs is not a passive storage site.\n\u2022 Fat cells are constantly filling up, dying and being replaced.\n\u2022 This steady rebuilding is supervised by immune cells living in the tissue.\n\n3D version: https://easyproteinkitchen.online/n/n-2026-12-24-1/"
+ },
+ {
+  "id": "n-2026-12-25-1",
+  "slot": "2026-12-29T18:00",
+  "status": "planned",
+  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-25-1.mp4",
+  "text": "Security teams must re-evaluate how they assess vulnerability exploitability in the age of AI-driven automation. OpenAI has introduced a technique called dynamic weird machine programming, which allows a reasoning model to adapt its exploit payload in real-time based on the live state of a target system. This approach overcomes the traditional hurdles of heap corruption, where minor environmental differences often cause manual exploits to crash or fail.\n\n\u2022 AI models can now dynamically customize exploit techniques by reading disclosed heap memory.\n\u2022 The method successfully achieved code execution in every trial against an NGINX HTTP/2 vulnerability.\n\u2022 Defenders are encouraged to incorporate AI-assisted testing to better prioritize vulnerability fixes.\n\nThis shift suggests that vulnerabilities previously considered too complex to exploit may now be reliably weaponized, requiring a more rigorous approach to security assessments.\n\n3D version: https://easyproteinkitchen.online/n/n-2026-12-25-1/\n\n#CyberSecurity #OpenAI #InfoSec"
+ },
+ {
+  "id": "n-2026-12-25-2",
+  "slot": "2026-12-30T18:00",
+  "status": "planned",
+  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-25-2.mp4",
+  "text": "Robotic control often relies on large video models that are computationally expensive and slow to run. A new approach, Cosmos-Latent-Policy, changes this by extracting motion priors directly from latent states.\n\n\u2022 The system uses a lightweight 1M parameter gateway to interface with a frozen video generator.\n\u2022 It achieves up to 5x faster action prediction and 63% fewer post-training FLOPs.\n\u2022 The model demonstrates high robustness, achieving 91.5% success on LIBERO-Plus and 81% on real-world tasks.\n\nThis method proves that video foundation models can effectively drive robotic action without the overhead of generating actual video frames.\n\n3D version: https://easyproteinkitchen.online/n/n-2026-12-25-2/\n\n#Robotics #AI #MachineLearning"
+ },
+ {
+  "id": "n-2026-12-26-1",
+  "slot": "2026-12-31T18:00",
+  "status": "planned",
+  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-26-1.mp4",
+  "text": "The landscape of Asian wealth is undergoing a fundamental transformation as a massive handover approaches. With $5.8 trillion expected to transition between generations by 2030, the financial industry is recalibrating its approach to serve the next generation of family leaders.\n\n\u2022 McKinsey analysis identifies a historic shift in wealth for UHNW and HNW families.\n\u2022 Financial institutions are prioritizing the needs of the next generation to ensure a smooth transition.\n\u2022 The focus is moving beyond simple asset management toward supporting new leadership styles.\n\nUnderstanding how these families manage this transition is essential for the future of global finance.\n\n3D version: https://easyproteinkitchen.online/n/n-2026-12-26-1/\n\n#WealthManagement #AsiaFinance #IntergenerationalWealth"
+ }
+]
