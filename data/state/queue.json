@@ -3704,7 +3704,7 @@
     {
       "slot": "2026-12-18#04",
       "due": "2026-12-18T17:57:30+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "sheet-pan-chicken-thighs-with-roasted-sweet-potatoes",
         "board": "Budget High Protein Meals",
@@ -3714,12 +3714,15 @@
         "layout": "band",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-18-04",
+      "posted_at": "2026-12-18T19:01:33.327131+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-18#05",
       "due": "2026-12-18T18:26:16+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "greek-lemon-herb-chicken-and-quinoa-meal-prep-bowls",
         "board": "High Protein Meal Prep",
@@ -3729,7 +3732,10 @@
         "layout": "band",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-18-05",
+      "posted_at": "2026-12-18T19:01:33.974905+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-18#06",
