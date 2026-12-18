@@ -125,7 +125,7 @@ function size() { const w = innerWidth, h = innerHeight; R.setSize(w, h, false);
 const tmp = new THREE.Vector3();
 function artFrame(t) {
   const A = $('art'), pt = sel >= 0 ? parts[sel] : null;
-  if (artNew) { artNew = false; artT = t; A.innerHTML = (pt && pt.art) || ''; A.querySelectorAll('path,circle,ellipse,rect,line,polyline,polygon').forEach(e => e.setAttribute('pathLength', '1')); }
+  if (artNew) { artNew = false; artT = t; A.innerHTML = (pt && pt.art) || ''; A.querySelectorAll('path,circle,ellipse,rect,line,polyline,polygon').forEach(e => { e.setAttribute('pathLength', '1'); if (!e.hasAttribute('fill')) e.setAttribute('fill', 'none'); }); }
   const on = !!(pt && pt.art); A.classList.toggle('on', on); $('c').style.opacity = on ? .1 : 1; $('labs').style.opacity = $('ln').style.opacity = on ? 0 : 1; if (!on) return;
   const els = [...A.children].flatMap(e => e.tagName === 'g' ? [...e.children] : [e]), n = els.length, u = t - artT;
   els.forEach((e, j) => { const r = ss(.15 + j / n * 1.1, .55 + j / n * 1.1, u), isT = e.tagName === 'text';
