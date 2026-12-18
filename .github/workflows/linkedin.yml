@@ -1,0 +1,41 @@
+name: LinkedIn post
+# Every 30 min: post the stories whose X slot just passed (same story, same time). Idle until the
+# LINKEDIN_TOKEN secret exists (scripts/linkedin_auth.py sets it).
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Post
+        env:
+          LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
+          LINKEDIN_AUTHOR: ${{ secrets.LINKEDIN_AUTHOR }}
+          LINKEDIN_EXPIRES: ${{ vars.LINKEDIN_EXPIRES }}
+        run: python src/linkedin_post.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "pin-bot"
+          git config user.email "pin-bot@users.noreply.github.com"
+          git add data/state/news_schedule.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "linkedin: posted"
+          git pull -q --rebase && git push -q
