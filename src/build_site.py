@@ -189,6 +189,12 @@ def main() -> None:
             for img in (ROOT / "data" / "news").glob(f"{q['id']}-*.jpg"):        # CC0/PD part pictures (src/photos.py)
                 shutil.copy(img, SITE_OUT / "n" / q["id"] / f"p{img.stem.rsplit('-', 1)[1]}.jpg")
 
+    import recipe3d                                                              # 3D recipe pages for video pins (n/r-<slug>/)
+    for r in recipes:
+        pg = recipe3d.page(r, recipe_url(cfg, r), (r.get("created") or "")[:10] or "2026")
+        write(f"n/r-{r['slug']}/index.html", tpl3d.replace("__DATA__", json.dumps(pg, ensure_ascii=False).replace("</", "<\\/"))
+              .replace("__TITLE__", _escape(pg["headline"])))
+
     base = site["base_url"]
     for r in recipes:
         url = recipe_url(cfg, r)
