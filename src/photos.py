@@ -27,12 +27,37 @@ def pick(results: list[dict], query: str = "") -> dict | None:
     return None
 
 
+COMMONS = "https://commons.wikimedia.org/w/api.php"
+
+
+def commons(query: str) -> dict | None:
+    """Fallback with no key and no tight rate limit: Wikimedia Commons, CC0 / public domain files only."""
+    r = requests.get(COMMONS, headers=HEAD, timeout=25, params={
+        "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 20,
+        "gsrsearch": f"{query} filetype:bitmap", "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 640})
+    for pg in (r.json().get("query", {}).get("pages", {})).values():
+        ii = (pg.get("imageinfo") or [{}])[0]
+        lic = ((ii.get("extmetadata") or {}).get("LicenseShortName") or {}).get("value", "")
+        text = pg.get("title", "").lower()
+        if re.search(r"logo|icon|flag|coat of arms|map|diagram|chart|screenshot|poster|signature", text):
+            continue
+        if re.fullmatch(r"(cc0.*|public domain.*|pd[ -].*)", lic.strip(), re.I) and (ii.get("width") or 0) >= 500 \
+                and all(w in text for w in query.lower().split()) and str(ii.get("thumburl", "")).startswith("https"):
+            return {"url": ii["thumburl"], "title": pg["title"][5:85], "license": "pdm", "source": "wikimedia"}
+    return None
+
+
 def fetch(query: str, out: Path) -> dict | None:
     """Save a <=640 px JPEG for `query` to `out`; returns {title, license, source} or None."""
     try:
-        r = requests.get(API, headers=HEAD, timeout=25, params={
-            "q": query, "license": "cc0,pdm", "page_size": 20, "mature": "false", "category": "photograph"})
-        hit = pick(r.json().get("results", []), query)
+        hit = None
+        try:
+            r = requests.get(API, headers=HEAD, timeout=25, params={
+                "q": query, "license": "cc0,pdm", "page_size": 20, "mature": "false", "category": "photograph"})
+            hit = pick(r.json().get("results", []), query)
+        except Exception as e:
+            print(f"photos: openverse {query!r} failed: {str(e)[:80]}", file=sys.stderr)
+        hit = hit or commons(query)
         if not hit:
             return None
         im = Image.open(io.BytesIO(requests.get(hit["url"], headers=HEAD, timeout=40).content)).convert("RGB")

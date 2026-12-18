@@ -325,10 +325,9 @@ def login_flow() -> bool:
 
 
 def eclipse_count() -> int:
-    """Eclipse videos per day: 2, more when the learning step says they beat plain videos, fewer when not."""
+    """Eclipse videos per day: every new video pin is Eclipse now (owner's order 2026-12-18): 2, or 4 when they beat the old plain ones."""
     from learn import load, weight
-    w = weight(load(), "style", "eclipse")
-    return 4 if w > 1.15 else 1 if w < 0.85 else 2
+    return 4 if weight(load(), "style", "eclipse") > 1.15 else 2
 
 
 def make_eclipse(cfg: dict, state: dict, now: datetime, force: bool = False) -> None:

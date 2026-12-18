@@ -3,8 +3,7 @@ name: Weekly video pins
 # files of the GitHub release "videos" (served on the site under /videos/), and drop
 # old ones. The Mac uploader sends them to Pinterest as a bulk .csv.
 on:
-  schedule:
-    - cron: "0 3 * * 0"
+  # weekly schedule removed 2026-12-18: all new video pins are Eclipse (scripts/mac_eclipse.py); run by hand only
   workflow_dispatch:
 
 concurrency:
