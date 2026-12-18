@@ -7,6 +7,8 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 
+from common import log
+
 TAGS = {"g", "path", "circle", "ellipse", "rect", "line", "polyline", "polygon", "text"}
 ATTRS = {"d", "cx", "cy", "r", "rx", "ry", "x", "y", "x1", "y1", "x2", "y2", "width", "height", "points", "fill",
          "stroke", "stroke-width", "opacity", "fill-opacity", "stroke-opacity", "transform", "text-anchor",
@@ -25,43 +27,35 @@ def sanitize(svg: str, allowed_words: set[str], max_len: int = 3200) -> str:
         return ""
     out, shapes, texts = [], 0, 0
 
-    def walk(el) -> str | None:
+    def walk(el) -> str:
+        """Keep what is safe, drop the rest (a whole-drawing reject threw away almost every Gemini answer)."""
         nonlocal shapes, texts
         tag = el.tag.split("}")[-1]
         if tag not in TAGS:
-            return None
+            return ""
         attrs = []
         for k, v in el.attrib.items():
             k = k.split("}")[-1]
             if k not in ATTRS or len(v) > 400:
-                return None
-            if k in ("fill", "stroke") and not COLOR.match(v):
-                return None
-            if k not in ("fill", "stroke") and not NUM.match(v):
-                return None
-            attrs.append(f'{k}="{v}"')
+                continue
+            if k in ("fill", "stroke"):
+                attrs.append(f'{k}="{v if COLOR.match(v) else "currentColor"}"')
+            elif NUM.match(v):
+                attrs.append(f'{k}="{v}"')
         if tag == "text":
             txt = (el.text or "").strip()[:18]
             ws = re.findall(r"[a-z]+", txt.lower())
             if not txt or re.search(r"\d", txt) or any(w not in allowed_words for w in ws) or len(el) or texts >= 4:
-                return None
+                return ""
             texts += 1
             return f"<text {' '.join(attrs)}>{txt.replace('&', '&amp;').replace('<', '&lt;')}</text>"
-        inner = ""
-        for c in el:
-            r = walk(c)
-            if r is None:
-                return None
-            inner += r
+        inner = "".join(walk(c) for c in el)
         if tag != "g":
             shapes += 1
         return f"<{tag} {' '.join(attrs)}>{inner}</{tag}>"
 
     for c in root:
-        r = walk(c)
-        if r is None:
-            return ""
-        out.append(r)
+        out.append(walk(c))
     return "".join(out) if 4 <= shapes <= 60 else ""
 
 
@@ -92,6 +86,8 @@ def draw(gem, parts: list[dict], field: str) -> None:
         good = sanitize(svg, words)
         if good:
             p["art"] = good
+        else:
+            log(f"art: dropped drawing for {p['name']!r} ({len(svg) if isinstance(svg, str) else type(svg).__name__} chars)")
 
 
 if __name__ == "__main__":
@@ -101,9 +97,9 @@ if __name__ == "__main__":
           '<text x="500" y="500" font-size="30" text-anchor="middle" fill="#ffffff">Cell skin</text>')
     w = {"cell", "skin", "mole"}
     assert sanitize(ok, w) and "<text" in sanitize(ok, w)
-    assert sanitize(ok.replace("Cell skin", "Cell 42 skin"), w) == ""            # invented label word/number
-    assert sanitize(ok + '<script>x()</script>', w) == ""
-    assert sanitize(ok.replace('stroke="currentColor"', 'stroke="url(#a)"', 1), w) == ""
-    assert sanitize(ok.replace("<g ", '<g onclick="x()" ', 1), w) == ""
+    assert "42" not in sanitize(ok.replace("Cell skin", "Cell 42 skin"), w)      # invented label word/number dropped
+    assert "script" not in sanitize(ok + '<script>x()</script>', w)
+    assert "url(" not in sanitize(ok.replace('stroke="currentColor"', 'stroke="url(#a)"', 1), w)
+    assert "onclick" not in sanitize(ok.replace("<g ", '<g onclick="x()" ', 1), w)
     assert sanitize("<g><circle cx='1' cy='1' r='1'/></g>", w) == ""              # too little drawing
     print("art selftest ok" if "--selftest" in sys.argv else "art ok")
