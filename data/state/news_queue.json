@@ -1546,5 +1546,691 @@
       "date": "17 Dec 2026",
       "disclaimer": ""
     }
+  },
+  {
+    "id": "n-2026-12-19-1x",
+    "day": "2026-12-19",
+    "field": "FINANCE",
+    "headline": "Japan Central Bank Raises Key Interest Rate to 1.5 Percent",
+    "x_text": "The Bank of Japan raised its key interest rate to 1.5 percent, the highest since 1995. Policymakers voted 7-2 to curb inflation driven by AI demand, elevated oil prices, and a weak yen.",
+    "li_text": "The Bank of Japan has raised its benchmark rate to 1.5 percent, pushing key borrowing costs to their highest point since 1995.\n\n• Policy board members voted 7-2 to implement a 0.25 percentage-point increase from 1.25 percent.\n• Core inflation hit 2.6 percent in November, staying above the central bank's 2 percent target.\n• Economic growth remains fragile, with GDP contracting an annualised 0.8 percent in the third quarter.\n\nWhy it matters: The central bank is continuing policy normalisation despite fragile domestic consumption and imported energy cost pressures.\n\n#Japan #CentralBank #Economy",
+    "link": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
+    "source": "Al Jazeera",
+    "image": "data/news/n-2026-12-19-1x.png",
+    "status": "ready",
+    "bank": true,
+    "score": 0.99,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "Japan Central Bank Raises Key Interest Rate to 1.5 Percent",
+      "stat": {
+        "value": "1.5%",
+        "label": "Japan's benchmark interest rate, highest level since 1995"
+      },
+      "facts": [
+        "The Bank of Japan voted 7-2 to raise its key interest rate by 0.25 percentage points to 1.5 percent.",
+        "Japan's core inflation hit 2.6 percent in November, remaining above the central bank's 2 percent target.",
+        "Japan's GDP contracted an annualised 0.8 percent in the third quarter following 1.4 percent growth in Q2."
+      ],
+      "why": "The rate hike aims to manage inflation driven by AI demand, energy costs, and a weak yen despite fragile economic growth.",
+      "kind": "stack",
+      "maker": "Bank of Japan",
+      "parts": [
+        {
+          "name": "Rate Hike Decision",
+          "detail": "The Bank of Japan voted 7-2 in favour of lifting its benchmark rate to 1.5 percent from 1.25 percent."
+        },
+        {
+          "name": "Inflation Pressures",
+          "detail": "Japan's core inflation index hit 2.6 percent in November, above the central bank's 2 percent target."
+        },
+        {
+          "name": "Economic Growth",
+          "detail": "Gross domestic product contracted an annualised 0.8 percent in the July-September quarter."
+        },
+        {
+          "name": "Policy Shift History",
+          "detail": "The BOJ began a shift towards policy normalisation in 2024, scrapping its negative 0.1 percent rate."
+        }
+      ],
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
+      "date": "18 Dec 2026",
+      "disclaimer": "For information only. Not financial advice."
+    }
+  },
+  {
+    "id": "n-2026-12-19-2x",
+    "day": "2026-12-19",
+    "field": "FINANCE",
+    "headline": "Rayson Hi-Tech Surges Up to 53% in Hong Kong Stock Debut",
+    "x_text": "Chinese embedded memory maker Rayson Hi-Tech raised US$129M in its Hong Kong IPO. Shares surged up to 53% on debut before closing at HK$313, up 43.6% from the HK$218 offer price, amid retail oversubscription of 713 times.",
+    "li_text": "Chinese memory chipmaker Rayson Hi-Tech saw strong demand during its Hong Kong market debut after raising US$129 million.\n\n• The company's HK$1.01 billion IPO saw its retail tranche oversubscribed by 713 times with 46,398 applicants.\n• Shares opened at HK$279.80, hit a peak of HK$334, and closed 43.6% higher at HK$313.\n• The international offering tranche recorded a 1.71 times oversubscription rate.\n\nWhy it matters: Massive retail investor enthusiasm drove a peak 53% surge during the independent embedded memory maker's trading debut.\n\n#Semiconductors #IPO #HongKongStockExchange",
+    "link": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
+    "source": "SCMP",
+    "image": "data/news/n-2026-12-19-2x.png",
+    "status": "ready",
+    "bank": true,
+    "score": 0.96,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "Rayson Hi-Tech Surges Up to 53% in Hong Kong Stock Debut",
+      "stat": {
+        "value": "53%",
+        "label": "Maximum surge during Rayson Hi-Tech's Hong Kong debut"
+      },
+      "facts": [
+        "Rayson raised HK$1.01 billion (US$129 million) in its initial public offering.",
+        "The retail offering was 713 times oversubscribed, attracting 46,398 applicants.",
+        "Shares closed at HK$313, up 43.6 per cent from the offering price of HK$218."
+      ],
+      "why": "Strong retail investor demand pushed oversubscription to 713 times for the independent embedded memory maker.",
+      "kind": "stack",
+      "maker": "Rayson Hi-Tech",
+      "parts": [
+        {
+          "name": "Offer Price & Capital",
+          "detail": "Rayson Hi-Tech raised HK$1.01 billion (US$129 million) at an initial offering price of HK$218 per share."
+        },
+        {
+          "name": "Retail Demand",
+          "detail": "The company's retail offering was 713 times oversubscribed, attracting 46,398 applicants."
+        },
+        {
+          "name": "International Tranche",
+          "detail": "The international tranche of the initial public offering was 1.71 times oversubscribed."
+        },
+        {
+          "name": "Debut Price Action",
+          "detail": "Shares opened at HK$279.80, climbed as high as HK$334, and closed at HK$313, up 43.6 per cent."
+        }
+      ],
+      "source": "SCMP",
+      "link": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
+      "date": "18 Dec 2026",
+      "disclaimer": "For information only. Not financial advice."
+    }
+  },
+  {
+    "id": "n-2026-12-20-1x",
+    "day": "2026-12-20",
+    "field": "TECH",
+    "headline": "Mistral AI Unveils Ultra-Efficient Mistral 5 Nano and Flash Open Models",
+    "x_text": "Mistral AI and NVIDIA introduced Mistral 5 Nano and Flash. Nano runs on a single Hopper GPU over 15x faster than Mistral Large 4, while Flash matches frontier model performance at a lower cost and parameter footprint.",
+    "li_text": "Mistral AI and NVIDIA have unveiled two ultra-efficient open AI models that challenge traditional parameter scaling.\n\n• Mistral 5 Nano packs 95B total parameters (7B active) to run on a single Hopper GPU over 15x faster than Mistral Large 4.\n• Mistral 5 Flash scores 40.4 on the Artificial Analysis Intelligence Index, matching leading frontier models at 422B total parameters.\n• In internal monorepo testing, Flash solved 77% of real-world coding tasks compared to 6% achieved a year ago.\n\nThis shift allows enterprises to deploy frontier-class intelligence efficiently inside their own data centers at lower costs.\n\n#ArtificialIntelligence #MistralAI #TechInnovation",
+    "link": "https://mistral.ai/news/mistral-5/",
+    "source": "Hacker News",
+    "image": "data/news/n-2026-12-20-1x.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.36,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "Mistral AI Unveils Ultra-Efficient Mistral 5 Nano and Flash Open Models",
+      "stat": {
+        "value": "77%",
+        "label": "Monorepo coding tasks solved by Mistral 5 Flash"
+      },
+      "facts": [
+        "Mistral AI and NVIDIA released Mistral 5 Nano (95B) and Flash (422B) under an open-weight license.",
+        "Mistral 5 Nano runs on a single NVIDIA Hopper GPU and operates over 15x faster than Mistral Large 4.",
+        "Mistral 5 Flash scored 40.4 on the Artificial Analysis Intelligence Index at a smaller size."
+      ],
+      "why": "The models deliver high-level AI intelligence at significantly reduced model sizes, hardware requirements, and running costs.",
+      "kind": "stack",
+      "maker": "Mistral AI",
+      "parts": [
+        {
+          "name": "Mistral 5 Nano",
+          "detail": "A 95B total parameter model with 7B active parameters that runs on a single NVIDIA Hopper GPU over 15x faster than Mistral Large 4."
+        },
+        {
+          "name": "Mistral 5 Flash",
+          "detail": "A 422B total parameter model with 24B active parameters scoring 40.4 on the Artificial Analysis Intelligence Index."
+        },
+        {
+          "name": "Monorepo Coding Test",
+          "detail": "An internal benchmark of 200 merged pull requests where Mistral 5 Flash successfully solved 77% of coding tasks."
+        },
+        {
+          "name": "Open Licensing",
+          "detail": "Released under a modified MIT open-weight license permitting free usage unless high revenue is generated from model hosting."
+        }
+      ],
+      "source": "Hacker News",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "date": "17 Dec 2026",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2026-12-20-2x",
+    "day": "2026-12-20",
+    "field": "SCIENCE",
+    "headline": "Cell-Free Methods Simplify Synthesis of Oxygen-Sensitive Anaerobic Proteins",
+    "x_text": "UC Santa Barbara researchers developed cell-free methods to synthesize oxygen-sensitive proteins, cutting required time inside anaerobic chambers from two weeks to under a day. The process successfully produced a key bacterial enzyme.",
+    "li_text": "Studying oxygen-sensitive proteins from anaerobic microbes usually requires weeks spent inside cramped, oxygen-free chambers.\n\nResearchers at UC Santa Barbara have developed cell-free methods to streamline this process:\n• Cell-free bacterial lysates are assembled in standard lab air before oxygen is removed.\n• Methods like gas sparging or freeze-drying remove dissolved oxygen from the bacterial extracts.\n• Lysates successfully produced pyruvate:ferredoxin oxidoreductase from Prevotella brevis GA33.\n\nThis approach slashes the time researchers need to spend inside anaerobic chambers from two weeks to under a day, accelerating research into unique microbial enzymes.\n\n#Biochemistry #Proteomics #Bioengineering",
+    "link": "https://www.nature.com/articles/d41586-026-04022-x",
+    "source": "Nature",
+    "image": "data/news/n-2026-12-20-2x.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.21,
+    "page": {
+      "field": "SCIENCE",
+      "accent": "#FBBF24",
+      "headline": "Cell-Free Methods Simplify Synthesis of Oxygen-Sensitive Anaerobic Proteins",
+      "stat": {
+        "value": "<1 day",
+        "label": "Time spent in an anaerobic chamber, down from ~2 weeks"
+      },
+      "facts": [
+        "UC Santa Barbara researchers used cell-free bacterial lysates to generate oxygen-sensitive proteins.",
+        "Scientists assembled lysates in normal lab air and removed oxygen right before generating proteins.",
+        "One method freeze-dries lysates to remove oxygen, reconstituting them in boiled and sparged water."
+      ],
+      "why": "It simplifies studying anaerobic enzymes that are key targets for antibiotic development and bioengineering.",
+      "kind": "stack",
+      "maker": "UC Santa Barbara",
+      "parts": [
+        {
+          "name": "Cell-Free Assembly",
+          "detail": "Researchers assembled standard bacterial lysates in normal laboratory air right up until protein generation."
+        },
+        {
+          "name": "Oxygen Removal",
+          "detail": "Dissolved oxygen was removed by bubbling nitrogen gas through liquid or freeze-drying extracts with a lyophilizer."
+        },
+        {
+          "name": "Reconstitution",
+          "detail": "Freeze-dried extracts were reconstituted using water freed of dissolved oxygen by boiling and sparging."
+        },
+        {
+          "name": "Target Protein Output",
+          "detail": "The systems successfully generated pyruvate:ferredoxin oxidoreductase, a metabolic enzyme from Prevotella brevis GA33."
+        }
+      ],
+      "source": "Nature",
+      "link": "https://www.nature.com/articles/d41586-026-04022-x",
+      "date": "17 Dec 2026",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2026-12-21-1x",
+    "day": "2026-12-21",
+    "field": "SCIENCE",
+    "headline": "Anthropic Unveils AI Biological Conjectures and $100M Grant Fund",
+    "x_text": "Anthropic released hundreds of AI-generated biology conjectures and offered up to $100 million in grants to test them. Claude AI agents scoured public genomic data to spot unexpected biological patterns.",
+    "li_text": "AI agents are now scanning public genomic data to formulate their own scientific hypotheses.\n\n• Anthropic deployed thousands of Claude agents to generate hundreds of unproven biological conjectures.\n• The company is offering up to $100 million in grant funding for outside researchers to validate the leads.\n• Predictions include novel CRISPR-like gene editors and candidate smell receptors in sharks.\n\nThis allows AI models to surface neglected corners of biology rather than only answering human queries.\n\n#ArtificialIntelligence #Genomics #Biotechnology",
+    "link": "https://www.nature.com/articles/d41586-026-04156-y",
+    "source": "Nature",
+    "image": "data/news/n-2026-12-21-1x.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.21,
+    "page": {
+      "field": "SCIENCE",
+      "accent": "#FBBF24",
+      "headline": "Anthropic Unveils AI Biological Conjectures and $100M Grant Fund",
+      "stat": {
+        "value": "$100M",
+        "label": "offered by Anthropic in grants to validate AI conjectures"
+      },
+      "facts": [
+        "Thousands of Claude AI agents scoured public genomic data to generate hundreds of scientific conjectures.",
+        "The predictions include novel CRISPR-like gene editors and an overlooked smell receptor family in sharks.",
+        "Some predictions were verified in biochemical tests, but none have been confirmed in living organisms."
+      ],
+      "why": "AI agents can now scour vast biological data to uncover neglected research paths instead of waiting for human questions.",
+      "kind": "stack",
+      "maker": "Anthropic",
+      "parts": [
+        {
+          "name": "Claude AI Agents",
+          "detail": "Thousands of agents scoured public genomic databases to find unexpected biological patterns."
+        },
+        {
+          "name": "Filtering Process",
+          "detail": "Agents screened millions of leads down to tens of thousands, which Anthropic scientists narrowed to several hundred."
+        },
+        {
+          "name": "Laboratory Validation",
+          "detail": "Researchers are conducting biochemical experiments, such as testing candidate shark smell receptors in olfactory tissue."
+        },
+        {
+          "name": "Grant Program",
+          "detail": "Anthropic offers up to $100 million to outside labs, who retain ownership and are encouraged to publish all results."
+        }
+      ],
+      "source": "Nature",
+      "link": "https://www.nature.com/articles/d41586-026-04156-y",
+      "date": "17 Dec 2026",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2026-12-21-2x",
+    "day": "2026-12-21",
+    "field": "SCIENCE",
+    "headline": "Record Superconductivity Observed Near 0 °C Under Ultra-High Pressure",
+    "x_text": "Three Nature papers report superconductivity near 0 °C in lanthanum, scandium, and hydrogen compounds. However, achieving this record transition temperature requires pressures above two million atmospheres.",
+    "li_text": "Superconductivity near the freezing point of water has been observed in high-pressure hydride experiments.\n\n• Three independent research teams synthesized compounds of lanthanum, scandium, and hydrogen.\n• Electrical resistance dropped to zero at temperatures around 0 °C (above 270 K).\n• The record performance required extreme pressures exceeding two million atmospheres.\n\nCurrent superconducting technologies require expensive cryogenic cooling, so raising transition temperatures is a major goal in physics.\n\n#Physics #Superconductivity #ScienceNews",
+    "link": "https://www.nature.com/articles/d41586-026-03861-y",
+    "source": "Nature",
+    "image": "data/news/n-2026-12-21-2x.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.01,
+    "page": {
+      "field": "SCIENCE",
+      "accent": "#FBBF24",
+      "headline": "Record Superconductivity Observed Near 0 °C Under Ultra-High Pressure",
+      "stat": {
+        "value": "0 °C",
+        "label": "Superconductivity temperature reached under high pressure"
+      },
+      "facts": [
+        "Three independent papers reported record-high superconductivity temperatures in Nature.",
+        "The experiments used ternary compounds composed of lanthanum, scandium, and hydrogen.",
+        "The zero-resistance state required extreme pressures exceeding two million atmospheres."
+      ],
+      "why": "Superconductors carry electricity without resistance but typically require cryogenic cooling to operate.",
+      "kind": "stack",
+      "maker": "Independent research teams",
+      "parts": [
+        {
+          "name": "Hydrogen Compounds",
+          "detail": "Researchers tested ternary compounds composed of lanthanum, scandium, and hydrogen."
+        },
+        {
+          "name": "Ultra-High Pressure",
+          "detail": "The materials were subjected to extreme compression exceeding two million atmospheres."
+        },
+        {
+          "name": "Melting Point Temp",
+          "detail": "Superconductivity was measured near 0 °C, equivalent to the melting point of water."
+        },
+        {
+          "name": "Zero Resistance",
+          "detail": "Electric currents flow through the material without electrical resistance, eliminating energy losses."
+        }
+      ],
+      "source": "Nature",
+      "link": "https://www.nature.com/articles/d41586-026-03861-y",
+      "date": "16 Dec 2026",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2026-12-22-1x",
+    "day": "2026-12-22",
+    "field": "FINANCE",
+    "headline": "Bank of Japan Raises Key Interest Rate to 1.5% in Third Hike of 2026",
+    "x_text": "The Bank of Japan raised its interest rate to 1.5% from 1.25% in a 7-2 vote, marking its third hike of 2026. It is the first time since 1989 the central bank has increased borrowing costs three times in a single year.",
+    "li_text": "The Bank of Japan has raised interest rates for the third time this year, capstone to its most aggressive tightening since 1989.\n\n• Policy rate increased from 1.25% to 1.5% following a 7-2 vote by the central bank board.\n• Represents the seventh rate hike since 2024, when Japan's key interest rate stood at minus 0.1%.\n• Inflation consistently remains above the Bank of Japan's 2% target, driven partly by global energy prices.\n\nWhy it matters: Japan is unwinding decades of ultra-low borrowing costs to manage persistent inflation while balancing domestic economic growth.\n\n#Japan #Economy #CentralBank",
+    "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "image": "data/news/n-2026-12-22-1x.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.28,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "Bank of Japan Raises Key Interest Rate to 1.5% in Third Hike of 2026",
+      "stat": {
+        "value": "1.5%",
+        "label": "Japan's new policy interest rate after its latest hike"
+      },
+      "facts": [
+        "The Bank of Japan raised its policy rate from 1.25% to 1.5% in a 7-2 vote by board members.",
+        "This marks the third rate hike in 2026, the most in a single year for Japan since 1989.",
+        "The BoJ has hiked rates seven times since 2024, when the rate was minus 0.1%."
+      ],
+      "why": "Japan is ending decades of ultra-low rates to curb persistent inflation hovering above its 2% target.",
+      "kind": "stack",
+      "maker": "Bank of Japan",
+      "parts": [
+        {
+          "name": "Rate Adjustment",
+          "detail": "The Bank of Japan raised its policy rate to 1.5% from 1.25% in a 7-2 board vote."
+        },
+        {
+          "name": "Inflation Target",
+          "detail": "Inflation reached the 2% target in October and now consistently hovers above it, prompting central bank action."
+        },
+        {
+          "name": "Historical Context",
+          "detail": "Japan has raised rates seven times since 2024, ending an era of ultra-low rates maintained since the 1990s."
+        },
+        {
+          "name": "Economic Risks",
+          "detail": "The central bank highlighted risks from Middle East instability, global AI demand, and energy and semiconductor prices."
+        }
+      ],
+      "source": "BBC Business",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "date": "18 Dec 2026",
+      "disclaimer": "For information only. Not financial advice."
+    }
+  },
+  {
+    "id": "n-2026-12-22-2x",
+    "day": "2026-12-22",
+    "field": "FINANCE",
+    "headline": "Central Banks Lead Gold Buying as China Adds 103 Tonnes of Reserves",
+    "x_text": "Emerging market central banks remain net buyers of gold. Poland led purchases, while China added 103 tonnes between January and September, bringing its total gold reserves to 2,410 tonnes, or 8.5% of total official reserves.",
+    "li_text": "Central banks in emerging markets are continuing to accumulate gold amid tightening US monetary policy.\n\n• Poland and China led global central bank gold purchases this year.\n• China added 103 tonnes of gold from January through September, reaching 2,410 tonnes total.\n• Gold currently makes up 8.5% of China's official reserves, well below the 27% global share.\n\nThis allocation gap leaves ample room for further central bank gold purchases.\n\n#Gold #CentralBanks #Finance",
+    "link": "https://www.scmp.com/business/commodities/article/3378504/china-poland-central-banks-lead-purchases-gold-even-some-nations-offload-reserves",
+    "source": "SCMP",
+    "image": "data/news/n-2026-12-22-2x.png",
+    "status": "ready",
+    "bank": true,
+    "score": 0.94,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "Central Banks Lead Gold Buying as China Adds 103 Tonnes of Reserves",
+      "stat": {
+        "value": "103 t",
+        "label": "Gold added to China's official reserves from Jan to Sep"
+      },
+      "facts": [
+        "Emerging markets remained net buyers of gold this year amid US monetary policy tightening.",
+        "Poland was the top gold purchaser, followed by China as the second-largest buyer.",
+        "China lifted its official gold reserves to 2,410 tonnes, accounting for 8.5% of total reserves."
+      ],
+      "why": "Gold makes up 8.5% of China's reserves, leaving room for growth compared to the 27% global official reserve share.",
+      "kind": "stack",
+      "maker": "China & Poland Central Banks",
+      "parts": [
+        {
+          "name": "Emerging Market Demand",
+          "detail": "Emerging markets remained net buyers of gold this year despite tightening US monetary policy."
+        },
+        {
+          "name": "Top Gold Buyers",
+          "detail": "Poland emerged as the largest gold purchaser, while China was the second-largest purchaser."
+        },
+        {
+          "name": "China's Purchases",
+          "detail": "China added 103 tonnes (3.63 million ounces) of gold to its reserves between January and September."
+        },
+        {
+          "name": "Reserve Share Gap",
+          "detail": "China's reserves stand at 2,410 tonnes (8.5% of total reserves), below gold's 27% global reserve share."
+        }
+      ],
+      "source": "SCMP",
+      "link": "https://www.scmp.com/business/commodities/article/3378504/china-poland-central-banks-lead-purchases-gold-even-some-nations-offload-reserves",
+      "date": "18 Dec 2026",
+      "disclaimer": "For information only. Not financial advice."
+    }
+  },
+  {
+    "id": "n-2026-12-23-1x",
+    "day": "2026-12-23",
+    "field": "TECH",
+    "headline": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter…",
+    "x_text": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices. Personal AI assistants boost productivity, but cloud inference raises privacy concerns.",
+    "li_text": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices\n\n• Personal AI assistants boost productivity, but cloud inference raises privacy concerns.\n• Running frontier models locally on consumer laptops and phones remains challenging.",
+    "link": "https://huggingface.co/papers/2612.29160",
+    "source": "Hugging Face Papers",
+    "image": "data/news/n-2026-12-23-1x.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.55,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter…",
+      "stat": null,
+      "facts": [
+        "Personal AI assistants boost productivity, but cloud inference raises privacy concerns.",
+        "Running frontier models locally on consumer laptops and phones remains challenging."
+      ],
+      "why": "",
+      "kind": "stack",
+      "maker": "",
+      "parts": [],
+      "source": "Hugging Face Papers",
+      "link": "https://huggingface.co/papers/2612.29160",
+      "date": "17 Dec 2026",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2026-12-23-2x",
+    "day": "2026-12-23",
+    "field": "MEDICAL",
+    "headline": "Brain region hyperactivity may contribute to age-related muscle weakness",
+    "x_text": "A new study from the University of Missouri School of Medicine found that hyperactivity in one brain region may contribute to age-related muscle weakness, suggesting a potential target for future therapies.",
+    "li_text": "Researchers at the University of Missouri School of Medicine have linked brain hyperactivity to age-related muscle weakness.\n\n• A new study examined motor cortex hyperexcitability in aged mice\n• Findings show brain hyperactivity is coupled to neuromuscular dysfunction\n• The discovery highlights a potential target for future aging therapies\n\nThis research provides new insight into the neurological factors behind physical decline in older age.\n\n#AgingResearch #Neurology #MuscleWeakness",
+    "link": "https://medicalxpress.com/news/2026-12-neuron-hyperactivity-contribute-muscle-weakness.html",
+    "source": "Medical Xpress",
+    "image": "data/news/n-2026-12-23-2x.png",
+    "status": "ready",
+    "bank": true,
+    "score": 0.95,
+    "page": {
+      "field": "MEDICAL",
+      "accent": "#F472B6",
+      "headline": "Brain region hyperactivity may contribute to age-related muscle weakness",
+      "stat": null,
+      "facts": [
+        "University of Missouri researchers studied aging mice.",
+        "Motor cortex hyperexcitability is coupled to neuromuscular dysfunction.",
+        "Hyperactive brain regions could be targets for future aging therapies."
+      ],
+      "why": "Understanding how brain hyperactivity relates to aging muscle weakness could help guide future treatments for age-related decline.",
+      "kind": "stack",
+      "maker": "University of Missouri",
+      "parts": [
+        {
+          "name": "New Study",
+          "detail": "Researchers at the University of Missouri School of Medicine published findings in Aging Cell."
+        },
+        {
+          "name": "Key Finding",
+          "detail": "Hyperactivity in one region of the brain may contribute to age-related muscle weakness."
+        },
+        {
+          "name": "Mechanism",
+          "detail": "Motor cortex hyperexcitability is coupled to neuromuscular dysfunction."
+        },
+        {
+          "name": "Test Subject",
+          "detail": "The study examined aged mice to understand neuromuscular dysfunction."
+        }
+      ],
+      "source": "Medical Xpress",
+      "link": "https://medicalxpress.com/news/2026-12-neuron-hyperactivity-contribute-muscle-weakness.html",
+      "date": "17 Dec 2026",
+      "disclaimer": "General information only. Not medical advice."
+    }
+  },
+  {
+    "id": "n-2026-12-24-1x",
+    "day": "2026-12-24",
+    "field": "MEDICAL",
+    "headline": "Analysis challenges link between acetaminophen and daughters' fertility",
+    "x_text": "An analysis by researchers at University Medical Center Groningen concludes that findings from a Danish study on ovarian development do not warrant changing current guidance on acetaminophen use during pregnancy.",
+    "li_text": "New analysis questions the evidence linking a common pregnancy pain reliever to daughters' fertility.\n• Researchers reviewed a Danish study on ovarian development and drug use\n• Authors concluded current pregnancy guidance does not need to change\n• Acetaminophen remains a standard treatment for pain and fever\nThis matters because it provides clarity on the safety and guidance of common medications used during pregnancy.\n#MedicalResearch #PregnancySafety #Healthcare",
+    "link": "https://medicalxpress.com/news/2026-12-analysis-evidence-linking-common-pregnancy.html",
+    "source": "Medical Xpress",
+    "image": "data/news/n-2026-12-24-1x.png",
+    "status": "ready",
+    "bank": true,
+    "score": 0.95,
+    "page": {
+      "field": "MEDICAL",
+      "accent": "#F472B6",
+      "headline": "Analysis challenges link between acetaminophen and daughters' fertility",
+      "stat": null,
+      "facts": [
+        "Analysis concludes a Danish study does not warrant changing guidance on the drug's use.",
+        "Acetaminophen is commonly used during pregnancy to treat pain and fever.",
+        "Researchers Paola Mian and Sanne Gordijn published their findings in Human Reproduction Open."
+      ],
+      "why": "It shows current medical guidance on pregnancy pain relievers does not need to change based on the ovarian development study.",
+      "kind": "injection",
+      "maker": "UMCG",
+      "parts": [
+        {
+          "name": "New Analysis",
+          "detail": "Hospital pharmacist Paola Mian and perinatologist Sanne Gordijn published their writing in Human Reproduction Open."
+        },
+        {
+          "name": "Drug Use",
+          "detail": "Acetaminophen is used to treat pain and fever during pregnancy."
+        },
+        {
+          "name": "Study Findings",
+          "detail": "The findings of a Danish study on ovarian development do not warrant changing current guidance."
+        }
+      ],
+      "source": "Medical Xpress",
+      "link": "https://medicalxpress.com/news/2026-12-analysis-evidence-linking-common-pregnancy.html",
+      "date": "17 Dec 2026",
+      "disclaimer": "General information only. Not medical advice."
+    }
+  },
+  {
+    "id": "n-2026-12-24-2x",
+    "day": "2026-12-24",
+    "field": "SCIENCE",
+    "headline": "Physicists Achieve Superconductivity at Water’s Freezing Point",
+    "x_text": "Physicists at Jilin University have achieved superconductivity at 0 °C using a hydrogen, lanthanum, and scandium material. The results, confirmed by two other labs, represent a significant milestone in high-pressure physics research.",
+    "li_text": "A major breakthrough in condensed matter physics has been confirmed: researchers have achieved superconductivity at the freezing point of water. After years of intense scrutiny and the need for rigorous experimental validation in the field, three independent groups have successfully demonstrated resistance-free electrical currents at 0 °C.\n\n• The material is a ternary compound consisting of hydrogen, lanthanum, and scandium.\n• Superconductivity is achieved only under extreme pressures within a diamond anvil cell.\n• The findings were published in Nature following successful replication by multiple laboratories.\n\nThis development is a critical proof of concept for high-temperature superconductivity, demonstrating that materials can operate at near-room-temperature conditions under specific physical constraints.\n\n#Physics #Superconductivity #ScienceNews",
+    "link": "https://www.nature.com/articles/d41586-026-04102-y",
+    "source": "Nature",
+    "image": "data/news/n-2026-12-24-2x.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.01,
+    "page": {
+      "field": "SCIENCE",
+      "accent": "#FBBF24",
+      "headline": "Physicists Achieve Superconductivity at Water’s Freezing Point",
+      "stat": {
+        "value": "0 °C",
+        "label": "Temperature milestone for resistance-free electrical current"
+      },
+      "facts": [
+        "A team at Jilin University created a material of hydrogen, lanthanum, and scandium that superconducts at 0 °C.",
+        "The results were confirmed by two independent laboratories and published in Nature on 16 December 2026.",
+        "The material requires extreme pressures, millions of times higher than sea-level air, to function."
+      ],
+      "why": "It marks a major scientific milestone in reaching near-room-temperature superconductivity, following years of field-wide scrutiny.",
+      "kind": "stack",
+      "maker": "Jilin University",
+      "parts": [
+        {
+          "name": "The Discovery",
+          "detail": "Researchers created a ternary material of hydrogen, lanthanum, and scandium that superconducts at 0 °C."
+        },
+        {
+          "name": "Experimental Method",
+          "detail": "The material is squeezed between the tips of two diamonds in an anvil cell to reach extreme pressures."
+        },
+        {
+          "name": "Validation",
+          "detail": "Two other laboratories confirmed the results, ensuring high experimental rigour following previous controversies."
+        },
+        {
+          "name": "Practicality",
+          "detail": "The material is unlikely to have practical applications due to the extreme pressure requirements."
+        }
+      ],
+      "source": "Nature",
+      "link": "https://www.nature.com/articles/d41586-026-04102-y",
+      "date": "16 Dec 2026",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2026-12-25-1x",
+    "day": "2026-12-25",
+    "field": "TECH",
+    "headline": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen…",
+    "x_text": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks. Are current embodied policies ready to collaborate with real humans?",
+    "li_text": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks\n\n• Are current embodied policies ready to collaborate with real humans?\n• Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear.",
+    "link": "https://huggingface.co/papers/2612.27404",
+    "source": "Hugging Face Papers",
+    "image": "data/news/n-2026-12-25-1x.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.43,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen…",
+      "stat": null,
+      "facts": [
+        "Are current embodied policies ready to collaborate with real humans?",
+        "Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear."
+      ],
+      "why": "",
+      "kind": "stack",
+      "maker": "",
+      "parts": [],
+      "source": "Hugging Face Papers",
+      "link": "https://huggingface.co/papers/2612.27404",
+      "date": "16 Dec 2026",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2026-12-25-2x",
+    "day": "2026-12-25",
+    "field": "FINANCE",
+    "headline": "Hong Kong Fund Assets Decline Despite Net Inflows",
+    "x_text": "Hong Kong saw a 2.3% decline in total fund assets during the third quarter despite recording US$4.7 billion in net inflows. According to the SFC, rising bond yields and mixed equity performance weighed down overall valuations.",
+    "li_text": "Market volatility continues to challenge asset valuations in Hong Kong despite a rise in fund subscriptions. While the number of locally domiciled funds grew, the total assets under management fell by 2.3% in the third quarter.\n\n• The number of Hong Kong-domiciled funds rose 4.2% to 1,127 by the end of September.\n• Investors contributed US$4.7 billion in net capital inflows during the same period.\n• Rising bond yields and mixed equity market performance offset the gains from new subscriptions.\n\nThis trend underscores the complex interplay between investor sentiment and broader macroeconomic factors like interest rates and equity market performance.\n\n#Finance #HongKong #AssetManagement",
+    "link": "https://www.scmp.com/business/banking-finance/article/3378590/hong-kong-fund-assets-fall-23-despite-us47-billion-net-inflows",
+    "source": "SCMP",
+    "image": "data/news/n-2026-12-25-2x.png",
+    "status": "ready",
+    "bank": true,
+    "score": 0.98,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "Hong Kong Fund Assets Decline Despite Net Inflows",
+      "stat": {
+        "value": "-2.3%",
+        "label": "Quarterly drop in combined assets under management"
+      },
+      "facts": [
+        "Hong Kong-domiciled funds increased by 4.2% to 1,127 total funds by the end of September.",
+        "The sector recorded US$4.7 billion in net capital inflows during the third quarter.",
+        "Rising bond yields and mixed equity performance negatively impacted overall asset valuations."
+      ],
+      "why": "The data highlights how market volatility and interest rate shifts can offset investor confidence and new capital subscriptions.",
+      "kind": "stack",
+      "maker": "Securities and Futures Commiss",
+      "parts": [
+        {
+          "name": "Fund Growth",
+          "detail": "The number of Hong Kong-domiciled funds increased by 4.2% quarter on quarter to reach 1,127 by the end of September."
+        },
+        {
+          "name": "Capital Inflows",
+          "detail": "The sector attracted US$4.7 billion in net capital inflows during the third quarter."
+        },
+        {
+          "name": "Market Impact",
+          "detail": "Rising bond yields and mixed equity market performance weighed on valuations, causing total AUM to fall by 2.3%."
+        }
+      ],
+      "source": "SCMP",
+      "link": "https://www.scmp.com/business/banking-finance/article/3378590/hong-kong-fund-assets-fall-23-despite-us47-billion-net-inflows",
+      "date": "18 Dec 2026",
+      "disclaimer": "For information only. Not financial advice."
+    }
   }
 ]
