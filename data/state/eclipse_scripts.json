@@ -16,51 +16,67 @@
     "day": "2026-12-17"
   },
   "slow-cooker-high-protein-chicken-and-creamy-mashed-potatoes": {
-    "hook": "35g Protein Slow Cooker Chicken Potatoes",
+    "hook": "35g Protein Chicken Mashed Potatoes",
     "hook_type": "number",
-    "payoff": "Delivers 35 grams of protein.",
-    "cta": "Save it for dinner.",
+    "payoff": "Packed with 35 grams protein.",
+    "cta": "Save it for later.",
     "source": "gemini",
-    "day": "2026-12-17"
+    "day": "2026-12-18"
   },
   "vanilla-whey-cream-of-rice-berry-bowl": {
-    "hook": "10-Minute High Protein Cream of Rice",
+    "hook": "10-Minute High Protein Berry Bowl",
     "hook_type": "speed",
-    "payoff": "Ready in just 10 minutes.",
-    "cta": "Save it for breakfast.",
+    "payoff": "Provides 28 grams of protein.",
+    "cta": "Save this easy breakfast.",
     "source": "gemini",
-    "day": "2026-12-17"
+    "day": "2026-12-18"
   },
   "high-protein-spinach-and-feta-cottage-cheese-frittata": {
-    "hook": "21g Protein Spinach Feta Frittata",
-    "hook_type": "number",
-    "payoff": "Ready in just 25 minutes.",
-    "cta": "Save this easy recipe.",
+    "hook": "Cheap High Protein Spinach Frittata",
+    "hook_type": "budget",
+    "payoff": "Contains 21 grams of protein.",
+    "cta": "Save this for meal prep.",
     "source": "gemini",
-    "day": "2026-12-17"
+    "day": "2026-12-18"
   },
   "high-protein-huevos-rancheros-breakfast-skillet": {
-    "hook": "Cheap High Protein Breakfast Skillet",
-    "hook_type": "budget",
-    "payoff": "Packs 38 grams of protein.",
-    "cta": "Save it for tomorrow.",
+    "hook": "38g Protein Breakfast Skillet Recipe",
+    "hook_type": "number",
+    "payoff": "Ready in 25 total minutes.",
+    "cta": "Save it for morning.",
     "source": "gemini",
-    "day": "2026-12-17"
+    "day": "2026-12-18"
   },
   "air-fryer-parmesan-crusted-chicken-breasts": {
-    "hook": "42g Protein Air Fryer Parmesan Chicken",
+    "hook": "42g Protein Air Fryer Chicken",
     "hook_type": "number",
-    "payoff": "Provides 42 grams of protein.",
-    "cta": "Save this dinner idea.",
+    "payoff": "Ready in 22 minutes.",
+    "cta": "Save this easy dinner.",
     "source": "gemini",
-    "day": "2026-12-17"
+    "day": "2026-12-18"
   },
   "10-minute-cottage-cheese-scrambled-eggs": {
-    "hook": "10-Minute High Protein Scrambled Eggs",
+    "hook": "10-Minute Cottage Cheese Eggs",
     "hook_type": "speed",
-    "payoff": "Ready in just 10 minutes.",
-    "cta": "Save it for breakfast.",
+    "payoff": "Delivers 24 grams of protein.",
+    "cta": "Save this breakfast idea.",
     "source": "gemini",
-    "day": "2026-12-17"
+    "day": "2026-12-18"
+  },
+  "dark-chocolate-chip-cookie-dough-protein-balls": {
+    "hook": "11g Protein Cookie Dough Balls",
+    "hook_type": "number",
+    "payoff": "Ready in 15 minutes.",
+    "cta": "Save this simple recipe.",
+    "source": "gemini",
+    "day": "2026-12-18"
+  },
+  "high-protein-peanut-butter-chocolate-whey-oatmeal": {
+    "hook": "High Protein Oatmeal Meal Prep",
+    "hook_type": "outcome",
+    "payoff": "32 grams protein per serving.",
+    "cta": "Save it for tomorrow.",
+    "source": "gemini",
+    "day": "2026-12-18"
   }
 }
