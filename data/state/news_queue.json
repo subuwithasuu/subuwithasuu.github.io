@@ -102,7 +102,7 @@
   "link": "https://www.nature.com/articles/d41586-026-04072-1",
   "source": "Nature",
   "image": "data/news/n-2026-12-18-2.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 1.35,
   "page": {
@@ -139,7 +139,8 @@
    "link": "https://www.nature.com/articles/d41586-026-04072-1",
    "date": "17 Dec 2026",
    "disclaimer": ""
-  }
+  },
+  "scheduled_for": "2026-12-18T21:00"
  },
  {
   "id": "n-2026-12-19-1",
@@ -151,7 +152,7 @@
   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
   "source": "Federal Reserve",
   "image": "data/news/n-2026-12-19-1.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 1.18,
   "page": {
@@ -192,7 +193,8 @@
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
    "date": "17 Dec 2026",
    "disclaimer": "For information only. Not financial advice."
-  }
+  },
+  "scheduled_for": "2026-12-19T05:00"
  },
  {
   "id": "n-2026-12-19-2",
@@ -204,7 +206,7 @@
   "link": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
   "source": "STAT",
   "image": "data/news/n-2026-12-19-2.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 1.17,
   "page": {
@@ -245,7 +247,8 @@
    "link": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
    "date": "17 Dec 2026",
    "disclaimer": "General information only. Not medical advice."
-  }
+  },
+  "scheduled_for": "2026-12-19T21:00"
  },
  {
   "id": "n-2026-12-20-1",
@@ -303,7 +306,7 @@
   "link": "https://medicalxpress.com/news/2026-12-blood-metabolites-insights-dementia.html",
   "source": "Medical Xpress",
   "image": "data/news/n-2026-12-20-2.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 0.99,
   "page": {
@@ -344,7 +347,8 @@
    "link": "https://medicalxpress.com/news/2026-12-blood-metabolites-insights-dementia.html",
    "date": "17 Dec 2026",
    "disclaimer": "General information only. Not medical advice."
-  }
+  },
+  "scheduled_for": "2026-12-20T05:00"
  },
  {
   "id": "n-2026-12-21-1",
@@ -356,7 +360,7 @@
   "link": "https://medicalxpress.com/news/2026-12-immune-cells-mrna-antibodies-tbe.html",
   "source": "Medical Xpress",
   "image": "data/news/n-2026-12-21-1.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 0.99,
   "page": {
@@ -377,7 +381,8 @@
    "link": "https://medicalxpress.com/news/2026-12-immune-cells-mrna-antibodies-tbe.html",
    "date": "17 Dec 2026",
    "disclaimer": "General information only. Not medical advice."
-  }
+  },
+  "scheduled_for": "2026-12-20T21:00"
  },
  {
   "id": "n-2026-12-21-2",
@@ -389,7 +394,7 @@
   "link": "https://huggingface.co/papers/2612.26075",
   "source": "Hugging Face Papers",
   "image": "data/news/n-2026-12-21-2.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 1.38,
   "page": {
@@ -430,7 +435,8 @@
    "link": "https://huggingface.co/papers/2612.26075",
    "date": "16 Dec 2026",
    "disclaimer": ""
-  }
+  },
+  "scheduled_for": "2026-12-21T05:00"
  },
  {
   "id": "n-2026-12-22-1",
@@ -442,7 +448,7 @@
   "link": "https://huggingface.co/papers/2612.26709",
   "source": "Hugging Face Papers",
   "image": "data/news/n-2026-12-22-1.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 1.32,
   "page": {
@@ -483,7 +489,8 @@
    "link": "https://huggingface.co/papers/2612.26709",
    "date": "16 Dec 2026",
    "disclaimer": ""
-  }
+  },
+  "scheduled_for": "2026-12-21T21:00"
  },
  {
   "id": "n-2026-12-22-2",
@@ -495,7 +502,7 @@
   "link": "https://www.nature.com/articles/d41586-026-04074-z",
   "source": "Nature",
   "image": "data/news/n-2026-12-22-2.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 1.15,
   "page": {
@@ -533,7 +540,8 @@
    "link": "https://www.nature.com/articles/d41586-026-04074-z",
    "date": "16 Dec 2026",
    "disclaimer": ""
-  }
+  },
+  "scheduled_for": "2026-12-22T05:00"
  },
  {
   "id": "n-2026-12-23-1",
@@ -545,7 +553,7 @@
   "link": "https://www.scmp.com/business/companies/article/3378466/hong-kong-needs-further-listing-reforms-attract-heavyweight-foreign-ipos-deloitte-says",
   "source": "SCMP",
   "image": "data/news/n-2026-12-23-1.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 0.95,
   "page": {
@@ -586,7 +594,8 @@
    "link": "https://www.scmp.com/business/companies/article/3378466/hong-kong-needs-further-listing-reforms-attract-heavyweight-foreign-ipos-deloitte-says",
    "date": "17 Dec 2026",
    "disclaimer": "For information only. Not financial advice."
-  }
+  },
+  "scheduled_for": "2026-12-22T21:00"
  },
  {
   "id": "n-2026-12-23-2",
@@ -598,7 +607,7 @@
   "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
   "source": "BBC Business",
   "image": "data/news/n-2026-12-23-2.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 0.93,
   "page": {
@@ -639,7 +648,8 @@
    "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
    "date": "17 Dec 2026",
    "disclaimer": "For information only. Not financial advice."
-  }
+  },
+  "scheduled_for": "2026-12-23T05:00"
  },
  {
   "id": "n-2026-12-24-1",
@@ -651,7 +661,7 @@
   "link": "https://medicalxpress.com/news/2026-12-sides-immune-cells-drivers-inflammation.html",
   "source": "Medical Xpress",
   "image": "data/news/n-2026-12-24-1.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 1.0,
   "page": {
@@ -672,7 +682,8 @@
    "link": "https://medicalxpress.com/news/2026-12-sides-immune-cells-drivers-inflammation.html",
    "date": "17 Dec 2026",
    "disclaimer": "General information only. Not medical advice."
-  }
+  },
+  "scheduled_for": "2026-12-23T21:00"
  },
  {
   "id": "n-2026-12-24-2",
@@ -730,7 +741,7 @@
   "link": "https://openai.com/index/dynamic-weird-machine-programming",
   "source": "OpenAI",
   "image": "data/news/n-2026-12-25-1.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 1.1,
   "page": {
@@ -771,7 +782,8 @@
    "link": "https://openai.com/index/dynamic-weird-machine-programming",
    "date": "15 Dec 2026",
    "disclaimer": ""
-  }
+  },
+  "scheduled_for": "2026-12-24T05:00"
  },
  {
   "id": "n-2026-12-25-2",
@@ -783,7 +795,7 @@
   "link": "https://huggingface.co/papers/2612.23913",
   "source": "Hugging Face Papers",
   "image": "data/news/n-2026-12-25-2.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 1.08,
   "page": {
@@ -824,7 +836,8 @@
    "link": "https://huggingface.co/papers/2612.23913",
    "date": "15 Dec 2026",
    "disclaimer": ""
-  }
+  },
+  "scheduled_for": "2026-12-24T21:00"
  },
  {
   "id": "n-2026-12-26-1",
@@ -836,7 +849,7 @@
   "link": "https://www.scmp.com/native/business/banking-finance/topics/enabling-generational-transfer/article/3378125/passing-baton-how-one-bank-bridging-wealth-handover-next-generation",
   "source": "SCMP",
   "image": "data/news/n-2026-12-26-1.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 0.92,
   "page": {
@@ -873,7 +886,8 @@
    "link": "https://www.scmp.com/native/business/banking-finance/topics/enabling-generational-transfer/article/3378125/passing-baton-how-one-bank-bridging-wealth-handover-next-generation",
    "date": "17 Dec 2026",
    "disclaimer": "For information only. Not financial advice."
-  }
+  },
+  "scheduled_for": "2026-12-25T05:00"
  },
  {
   "id": "n-2026-12-26-2",
@@ -885,7 +899,7 @@
   "link": "https://www.scmp.com/business/china-business/article/3378398/bridgewaters-flagship-china-fund-may-post-first-annual-loss-amid-stock-rout",
   "source": "SCMP",
   "image": "data/news/n-2026-12-26-2.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 0.92,
   "page": {
@@ -926,7 +940,8 @@
    "link": "https://www.scmp.com/business/china-business/article/3378398/bridgewaters-flagship-china-fund-may-post-first-annual-loss-amid-stock-rout",
    "date": "17 Dec 2026",
    "disclaimer": "For information only. Not financial advice."
-  }
+  },
+  "scheduled_for": "2026-12-25T21:00"
  },
  {
   "id": "n-2026-12-27-1",
@@ -938,7 +953,7 @@
   "link": "https://www.nature.com/articles/d41586-026-03955-7",
   "source": "Nature",
   "image": "data/news/n-2026-12-27-1.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 1.15,
   "page": {
@@ -979,7 +994,8 @@
    "link": "https://www.nature.com/articles/d41586-026-03955-7",
    "date": "16 Dec 2026",
    "disclaimer": ""
-  }
+  },
+  "scheduled_for": "2026-12-26T05:00"
  },
  {
   "id": "n-2026-12-27-2",
@@ -1089,7 +1105,7 @@
   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
   "source": "BBC Business",
   "image": "data/news/n-2026-12-28-2.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 0.99,
   "page": {
@@ -1130,7 +1146,8 @@
    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
    "date": "17 Dec 2026",
    "disclaimer": "For information only. Not financial advice."
-  }
+  },
+  "scheduled_for": "2026-12-26T21:00"
  },
  {
   "id": "n-2026-12-29-1",
@@ -1142,7 +1159,7 @@
   "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
   "source": "BBC Business",
   "image": "data/news/n-2026-12-29-1.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 0.98,
   "page": {
@@ -1183,7 +1200,8 @@
    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
    "date": "17 Dec 2026",
    "disclaimer": "For information only. Not financial advice."
-  }
+  },
+  "scheduled_for": "2026-12-27T05:00"
  },
  {
   "id": "n-2026-12-29-2",
@@ -1280,7 +1298,7 @@
   "link": "https://www.nature.com/articles/d41586-026-03936-w",
   "source": "Nature",
   "image": "data/news/n-2026-12-30-2.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 1.15,
   "page": {
@@ -1318,7 +1336,8 @@
    "link": "https://www.nature.com/articles/d41586-026-03936-w",
    "date": "16 Dec 2026",
    "disclaimer": ""
-  }
+  },
+  "scheduled_for": "2026-12-27T21:00"
  },
  {
   "id": "n-2026-12-31-1",
@@ -1330,7 +1349,7 @@
   "link": "https://medicalxpress.com/news/2026-12-inflammation-fuel-alzheimer-green-tea.html",
   "source": "Medical Xpress",
   "image": "data/news/n-2026-12-31-1.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 0.98,
   "page": {
@@ -1368,7 +1387,8 @@
    "link": "https://medicalxpress.com/news/2026-12-inflammation-fuel-alzheimer-green-tea.html",
    "date": "17 Dec 2026",
    "disclaimer": "General information only. Not medical advice."
-  }
+  },
+  "scheduled_for": "2026-12-28T05:00"
  },
  {
   "id": "n-2026-12-31-2",
@@ -1380,7 +1400,7 @@
   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
   "source": "CNBC",
   "image": "data/news/n-2026-12-31-2.png",
-  "status": "ready",
+  "status": "scheduled",
   "bank": true,
   "score": 0.89,
   "page": {
@@ -1421,6 +1441,7 @@
    "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
    "date": "17 Dec 2026",
    "disclaimer": "For information only. Not financial advice."
-  }
+  },
+  "scheduled_for": "2026-12-28T21:00"
  }
 ]

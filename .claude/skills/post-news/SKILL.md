@@ -41,3 +41,17 @@ The user wants 2 posts a day, 8 h apart (21:00 and 05:00 Mac time = 10:30 AM / 6
    fresh one in its slot, and put the replaced item back to `planned` at the end of the schedule. Never leave a gap in the 2-a-day rhythm.
 4. Priorities for what is worth posting: new AI model releases and benchmark comparisons, research papers and advances (biotech,
    medicine, health, deep tech), finance companies, results and returns. Finance and medical posts keep the "not advice" line.
+
+## Proven X scheduler recipe (Dec 2026, free account, 1395x824 viewport, empty composer)
+Work on `https://x.com/home`; a free account can schedule video posts. Per post, one batch then `file_upload`:
+1. click (600,125) area is the textbox; with an EMPTY composer the schedule icon is at (553,134). Click it, wait 1.
+2. Calendar (Dec 2026): date rows y=348 (13-19), 388 (20-26), 428 (27-31); columns x=567,605,645,685,723,763,803 (Sun..Sat).
+   Click the date, click the HOUR segment (868,218), type `0500A` or `0900P` (digits+A/P fill the segments), click Schedule in picker (935,527).
+   Other months: next-month arrow at (807,~268); re-screenshot first.
+3. Click (620,125), type the text, run `find "file input"`, then `file_upload` to the ref it returns (usually ref_97) with the video from a path inside the
+   scratchpad (uploads from other folders are refused).
+4. wait 6 s, click (640,150) in the text, press `cmd+Return` (submits the scheduled post; do NOT click the Schedule button, its position moves),
+   zoom the bottom toast "Your post will be sent on ..." to verify. The composer empties, so the next post starts at step 1 without reloading.
+5. Verify at the end: schedule icon > "View Scheduled Posts", read the dialog text. Never click blind on x.com/home with a non-empty composer layout.
+Drafts persist across reloads: before typing, cmd+a, Delete in the textbox, or the text doubles.
+Spacing the 3D explode pages: `parts` (3-5), `kind` (injection|stack), `maker` come from news.py; pages live under /n/<id>/.
