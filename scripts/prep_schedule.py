@@ -37,19 +37,17 @@ def next_slots(n: int, taken: set[str], now: datetime) -> list[datetime]:
     return sorted(out)[:n]
 
 
-SOUND = ("0.07*sin(2*PI*110*t)+0.05*sin(2*PI*165*t)+0.03*sin(2*PI*220*t)"      # low pad
-         "+between(t,1.2,3.4)*0.18*(t-1.2)/2.2*(random(0)-0.5)"                  # riser while the parts come apart
-         "+gte(t,4.2)*0.2*sin(2*PI*880*t)*exp(-22*mod(t-4.2,1.9))")             # soft tick per part
-
-
-def compress(vid, out):
-    """720p, small file, with generated sound (no copyrighted audio): pad + riser + tick per part."""
+def compress(vid, out, n_parts=5):
+    """720p, small file, with original generated music + effects (src/sound.py; nothing copyrighted)."""
+    import tempfile
+    import sound
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
                                          "csv=p=0", str(vid)]).decode().strip() or 0)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(vid), "-f", "lavfi", "-i",
-                    f"aevalsrc='{SOUND}':s=44100:d={dur:.2f}", "-vf", "scale=720:-2", "-c:v", "libx264", "-crf", "30",
-                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "64k", "-af", f"afade=t=out:st={max(dur-0.8,0):.2f}:d=0.8",
-                    "-shortest", "-movflags", "+faststart", str(out)], check=True)
+    wav = Path(tempfile.mkdtemp()) / "a.wav"
+    sound.write_wav(wav, sound.make(dur, n_parts))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(vid), "-i", str(wav), "-vf", "scale=720:-2",
+                    "-c:v", "libx264", "-crf", "30", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "96k",
+                    "-af", "aecho=0.8:0.6:60:0.25,loudnorm=I=-16:TP=-1.5", "-shortest", "-movflags", "+faststart", str(out)], check=True)
 
 
 def main() -> int:
@@ -69,7 +67,7 @@ def main() -> int:
             print(f"skip {q['id']}: page not live yet / render failed")
             continue
         out = UPLOAD / f"{q['id']}.mp4"
-        compress(vid, out)
+        compress(vid, out, len((q.get('page') or {}).get('parts') or []) or 5)
         text = f"{q['x_text']} 3D version: {ms.page_url(q)}"
         plan.append({"id": q["id"], "slot": f"{slot:%FT%H:%M}", "status": "planned", "video": str(out), "text": text,
                      "field": q["field"], "score": q.get("score")})
