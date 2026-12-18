@@ -55,3 +55,17 @@ Work on `https://x.com/home`; a free account can schedule video posts. Per post,
 5. Verify at the end: schedule icon > "View Scheduled Posts", read the dialog text. Never click blind on x.com/home with a non-empty composer layout.
 Drafts persist across reloads: before typing, cmd+a, Delete in the textbox, or the text doubles.
 Spacing the 3D explode pages: `parts` (3-5), `kind` (injection|stack), `maker` come from news.py; pages live under /n/<id>/.
+
+## SESSION ROUTINE (user's standing order, 18 Dec 2026): run this whenever the user opens a session / Mac is on
+1. `git pull`. Read `data/state/news_schedule.json` (what is scheduled) and today's fresh queue items (`bank` not true).
+2. **Research now**: scan the user's industries for BIG news of the last 24 h: AI model releases and comparisons, deep tech,
+   biotech / medicine / health advances, finance companies, results and returns. Sources: news.py feeds + X Explore trends.
+   Judge by importance and what is trending, not by novelty alone.
+3. **Big news found?** Post it IMMEDIATELY (not scheduled): build the story with news.py (`--bank` logic or one item), render the
+   3D video, post from the user's Chrome. Then take the NEXT scheduled post that has not gone out, delete it in X (View Scheduled
+   Posts), and re-schedule that same story at the END of the schedule (the slot after the last one). Never leave a gap in 2/day.
+4. **Keep a 2-week buffer**: if fewer than 14 days are scheduled, run `news.yml` with `bank_days`, `scripts/prep_schedule.py`,
+   then schedule the new ones with the recipe above.
+5. **Improve the craft a little each session**: one concrete upgrade to the 3D pages / motion (templates/news3d.html): e.g. real
+   free product photos (CC0 only) as the front layer, sound/voice, better part labels. Check the result on a rendered frame.
+6. LinkedIn comes only after X runs smoothly (needs the user's LinkedIn app Client ID).
