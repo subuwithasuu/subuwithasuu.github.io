@@ -69,3 +69,10 @@ Spacing the 3D explode pages: `parts` (3-5), `kind` (injection|stack), `maker` c
 5. **Improve the craft a little each session**: one concrete upgrade to the 3D pages / motion (templates/news3d.html): e.g. real
    free product photos (CC0 only) as the front layer, sound/voice, better part labels. Check the result on a rendered frame.
 6. LinkedIn comes only after X runs smoothly (needs the user's LinkedIn app Client ID).
+
+## LinkedIn (same routine, own file)
+
+Profile (no Page; account has 0 connections so no developer app). Plan file: `data/state/li_schedule.json` (1 post/day 18:00 IST = 7:30 AM ET, text = `li_text` + 3D link, video from the X batch).
+Recipe in Claude in Chrome: `linkedin.com/feed/?shareActive=true` -> Video button -> `find` file input -> `file_upload` (separate call, scratchpad `up/<id>.mp4`) -> Next -> click text box, type text -> clock icon -> Date/Time (time field is a dropdown: click, `find` "6:00 PM", scroll_to, click) -> Confirm -> Schedule button. Close composer with Discard, never Save draft.
+Session routine = X routine: research -> big news posts NOW (no schedule) -> displaced scheduled post goes to the END of the LinkedIn schedule -> keep 2 weeks ahead. Same stories, different words (LinkedIn text, 7:30 AM ET).
+Connections: Connect (LinkedIn) / Follow (X) to field-relevant people only, 10-15 and 15-20 a day max, no notes, by hand in Chrome, never bulk.
