@@ -1064,5 +1064,33 @@
     "created": "2026-12-17T13:20:09.944298+00:00",
     "uploaded_at": "2026-12-17T14:27:08.379822+00:00",
     "publish_at": "2026-12-17T23:00:00+00:00"
+  },
+  {
+    "id": "v-ecl-cinnamon-apple-blended-cottage-cheese-bowl",
+    "slug": "cinnamon-apple-blended-cottage-cheese-bowl",
+    "board": "High Protein Snacks",
+    "style": "eclipse",
+    "hook_type": "number",
+    "title": "Cinnamon Apple Blended Cottage Cheese Bowl | 24g Protein",
+    "description": "Enjoy a Cinnamon Apple Blended Cottage Cheese Bowl with 24g of protein in just 5 minutes. This creamy, high-protein snack is perfect for a quick energy boost after the gym. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/cinnamon-apple-blended-cottage-cheese-bowl/?pin=v-ecl-cinnamon-apple-blended-cottage-cheese-bowl",
+    "keywords": "high protein snack, cottage cheese bowl, cinnamon apple snack, healthy protein snack, whipped cottage cheese, easy protein recipes",
+    "file": "v-ecl-cinnamon-apple-blended-cottage-cheese-bowl.mp4",
+    "status": "ready",
+    "created": "2026-12-18T04:17:44.020645+00:00"
+  },
+  {
+    "id": "v-ecl-slow-cooker-cottage-cheese-beef-chili",
+    "slug": "slow-cooker-cottage-cheese-beef-chili",
+    "board": "High Protein Meal Prep",
+    "style": "eclipse",
+    "hook_type": "budget",
+    "title": "Cheap High Protein Beef Chili | Slow Cooker Meal Prep",
+    "description": "Whip up a budget-friendly batch of slow cooker cottage cheese beef chili packed with 34g of protein per serving and 6 hours of slow cooking. This affordable meal prep staple uses simple pantry ingredients and lean ground beef for a hearty dish. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/slow-cooker-cottage-cheese-beef-chili/?pin=v-ecl-slow-cooker-cottage-cheese-beef-chili",
+    "keywords": "high protein chili, cottage cheese beef chili, slow cooker beef chili recipe, high protein meal prep ideas, healthy ground beef chili, easy crockpot chili",
+    "file": "v-ecl-slow-cooker-cottage-cheese-beef-chili.mp4",
+    "status": "ready",
+    "created": "2026-12-18T04:26:15.546718+00:00"
   }
 ]
