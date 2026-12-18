@@ -24,6 +24,7 @@ from PIL import Image, ImageDraw
 
 from common import DATA, STATE_DIR, load_config, log, now_utc, read_json, write_json
 from hooks import BANNED
+import art
 import photos
 from make_pin import font
 
@@ -389,6 +390,8 @@ def run(per_day: int | None = None, gem=None, bank_days: int = 0) -> list[dict]:
             while qid in taken:                  # never overwrite a banked/scheduled story (its page is already linked)
                 qid += "x"
             render(story, item, IMG_DIR / f"{qid}.png")
+            if gem and story.get("parts"):
+                art.draw(gem, story["parts"], item["field"])             # explainer diagram per part (src/art.py)
             for j, part in enumerate(story.get("parts") or []):       # free CC0/PD picture per part (src/photos.py); none = shape
                 q = str(part.pop("photo", "") or "")[:24].strip()
                 if q and photos.fetch(q, IMG_DIR / f"{qid}-{j}.jpg"):

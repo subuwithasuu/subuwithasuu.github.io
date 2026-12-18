@@ -23,13 +23,15 @@ svg#ln line{stroke:var(--a);stroke-width:1.2;opacity:.7}
 #panel p{margin:6px 0 0;font-size:17px;line-height:1.35}
 .src{position:fixed;top:14px;right:14px;font-size:12px;color:#0A111C;background:var(--a);padding:7px 12px;border-radius:99px;text-decoration:none;font-weight:800;display:none}
 #hint{position:fixed;left:0;right:0;bottom:calc(14px + env(safe-area-inset-bottom));text-align:center;font-size:13px;color:#8A97AB;pointer-events:none;transition:opacity .5s}
+#c,#labs,#ln{transition:opacity .4s}
+svg#art{position:fixed;left:2%;right:2%;top:20%;width:96%;height:46%;color:var(--a);pointer-events:none;opacity:0;transition:opacity .4s;filter:drop-shadow(0 0 7px var(--a));overflow:visible}svg#art.on{opacity:1}svg#art text{font-family:inherit;paint-order:stroke;stroke:#0A111C;stroke-width:6px}
 body.video #hint,body.video .src{display:none}
 body.video #panel{transition:none;padding:22px 24px;border-radius:26px}body.video #panel b{font-size:22px}body.video #panel p{font-size:38px;line-height:1.28;margin-top:10px}
 .w{color:#6E7C93}.w.on{color:#fff}.w.cur{color:var(--a)}
 </style></head><body>
 <canvas id="c"></canvas><div id="sp"></div>
 <div id="top"><span class="pill" id="kick"></span><span class="date" id="dt"></span><h1 id="hl"></h1><div class="stat" id="st"></div><div class="statl" id="sl"></div></div>
-<svg id="ln"></svg><div id="labs"></div>
+<svg id="art" viewBox="0 0 1000 560"></svg><svg id="ln"></svg><div id="labs"></div>
 <div id="panel"><b id="pn"></b><p id="pd"></p></div>
 <div id="hint">scroll to pull it apart · tap a part · move to rotate</div>
 <script type="module">
@@ -109,7 +111,8 @@ const labs = parts.map((p, i) => { const d = document.createElement('div'); d.cl
 
 let mx = 0, my = 0, tmx = 0, tmy = 0, p = 0, tp = 0, sel = -1, selK = 0, ex = 0;
 const ss = (a, b, x) => { x = Math.max(0, Math.min(1, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
-function pick(i) { sel = (sel === i) ? -1 : i; $('pn').textContent = sel < 0 ? '' : parts[sel].name; $('pd').textContent = sel < 0 ? '' : parts[sel].detail; $('panel').classList.toggle('show', sel >= 0);
+let artT = 0, artNew = false;
+function pick(i) { sel = (sel === i) ? -1 : i; artNew = true; $('pn').textContent = sel < 0 ? '' : parts[sel].name; $('pd').textContent = sel < 0 ? '' : parts[sel].detail; $('panel').classList.toggle('show', sel >= 0);
   labs.forEach((l, k) => l.d.classList.toggle('on', k === sel)); }
 const ray = new THREE.Raycaster(), v2 = new THREE.Vector2();
 $('c').addEventListener('click', e => { v2.set(e.clientX / innerWidth * 2 - 1, -(e.clientY / innerHeight) * 2 + 1); ray.setFromCamera(v2, cam);
@@ -120,7 +123,17 @@ let dist = 10;
 function size() { const w = innerWidth, h = innerHeight; R.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix();
   const t = Math.tan(cam.fov * Math.PI / 360); dist = 1.0 * Math.max((HORIZ ? 4.6 : 3.1) / (t * cam.aspect), (HORIZ ? 3 : 4.2) / t); }
 const tmp = new THREE.Vector3();
+function artFrame(t) {
+  const A = $('art'), pt = sel >= 0 ? parts[sel] : null;
+  if (artNew) { artNew = false; artT = t; A.innerHTML = (pt && pt.art) || ''; A.querySelectorAll('path,circle,ellipse,rect,line,polyline,polygon').forEach(e => e.setAttribute('pathLength', '1')); }
+  const on = !!(pt && pt.art); A.classList.toggle('on', on); $('c').style.opacity = on ? .1 : 1; $('labs').style.opacity = $('ln').style.opacity = on ? 0 : 1; if (!on) return;
+  const els = [...A.children].flatMap(e => e.tagName === 'g' ? [...e.children] : [e]), n = els.length, u = t - artT;
+  els.forEach((e, j) => { const r = ss(.15 + j / n * 1.1, .55 + j / n * 1.1, u), isT = e.tagName === 'text';
+    e.style.opacity = isT ? ss(1.1 + j / n * .8, 1.5 + j / n * .8, u) : r; if (!isT) { e.style.strokeDasharray = 1; e.style.strokeDashoffset = 1 - r; } });
+  A.style.transform = `translateY(${(1 - ss(0, .6, u)) * 18}px) scale(${1 + .015 * Math.sin(u * 1.4)})`;
+}
 function draw(t) {
+  artFrame(t);
   ex += ((VIDEO ? exTarget : ss(.02, .5, p)) - ex) * (VIDEO ? 1 : .12);
   selK += ((sel >= 0 ? 1 : 0) - selK) * (VIDEO ? 1 : .12);
   // layout: assembled -> exploded
