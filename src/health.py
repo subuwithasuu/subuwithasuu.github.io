@@ -204,6 +204,23 @@ def run_checks(cfg: dict, local: bool) -> list[dict]:
                 f"started {q['start_date']}, runs {cfg['schedule']['total_days']} days",
                 "Tell Claude whether to keep posting (and for how long).")
 
+    def news_posting():
+        """X / LinkedIn schedules (filled by a Claude session in Chrome) must not run dry; emails 'you' because only Claude+Chrome can refill."""
+        ist = timedelta(hours=5, minutes=30)
+
+        def ends(f, ok_status):
+            rows = [r for r in read_json(STATE_DIR / f, []) if r.get("status") in ok_status]
+            return max((datetime.fromisoformat(r["slot"]) - ist for r in rows), default=None)
+        ask = "Open Claude on the Mac (Chrome signed in) and say: run the news routine (post-news skill)."
+        for name, f, st, days in [("X", "news_schedule.json", ("scheduled",), 4), ("LinkedIn", "li_schedule.json", ("scheduled",), 2)]:
+            end = ends(f, st)
+            if end is None or end.replace(tzinfo=timezone.utc) < now + timedelta(days=days):
+                add(f"news-{name}-runway", "you", f"{name} posts are running out",
+                    f"last scheduled {name} post: {end:%d %b %H:%M} UTC" if end else "nothing scheduled", ask)
+        pool = [x for x in read_json(STATE_DIR / "news_queue.json", []) if x.get("status") == "ready"]
+        if len(pool) < 4:
+            add("news-pool-low", "auto", "Few ready news stories left", f"{len(pool)} ready", "Claude: dispatch news.yml with bank_days=7")
+
     def mac_helper():
         log_file = Path.home() / "Library/Logs/easyprotein-video-upload.log"
         out = subprocess.run(["launchctl", "print", f"gui/{os.getuid()}/com.easyproteinkitchen.videoupload"],
@@ -220,7 +237,7 @@ def run_checks(cfg: dict, local: bool) -> list[dict]:
 
     for name, fn in [("site", site), ("feeds", feeds), ("posting", posting), ("pinterest", pinterest_import),
                      ("workflows", workflows), ("runway", runway), ("gemini", gemini_key),
-                     ("goatcounter", goatcounter), ("videos", videos), ("views", views), ("schedule", schedule_end)]:
+                     ("goatcounter", goatcounter), ("videos", videos), ("views", views), ("schedule", schedule_end), ("news", news_posting)]:
         guard(name, fn)
     if local:
         guard("mac", mac_helper)
