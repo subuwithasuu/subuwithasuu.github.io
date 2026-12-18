@@ -5367,5 +5367,27 @@
     "category": "Breakfast",
     "protein_g": 31,
     "total_minutes": 40
+  },
+  {
+    "pin_id": "2026-12-17-08",
+    "via": "rss",
+    "slot": "2026-12-17#08",
+    "slug": "high-protein-egg-white-and-turkey-bacon-breakfast-burrito",
+    "kind": "image",
+    "variant": 1,
+    "board": "High Protein Breakfast",
+    "title": "25-Minute High-Protein Egg White Breakfast Burritos",
+    "description": "Whip up these high protein egg white and turkey bacon breakfast burritos in 25 minutes. Packed with 35g of protein to start your day strong. Save it for your next meal prep.",
+    "alt_text": "A halved egg white and turkey bacon breakfast burrito showing melted cheddar cheese and diced red peppers.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-egg-white-and-turkey-bacon-breakfast-burrito/?pin=2026-12-17-08",
+    "image": "pins/2026-12-17-08.jpg",
+    "posted_at": "2026-12-18T01:40:35.734061+00:00",
+    "hook_type": "speed",
+    "overlay": "25-Minute High Protein Burritos",
+    "layout": "split",
+    "palette": 3,
+    "category": "Breakfast",
+    "protein_g": 35,
+    "total_minutes": 25
   }
 ]
