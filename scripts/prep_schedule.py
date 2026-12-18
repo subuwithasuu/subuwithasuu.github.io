@@ -37,14 +37,14 @@ def next_slots(n: int, taken: set[str], now: datetime) -> list[datetime]:
     return sorted(out)[:n]
 
 
-def compress(vid, out, n_parts=5):
+def compress(vid, out, details=()):
     """720p, small file, with original generated music + effects (src/sound.py; nothing copyrighted)."""
     import tempfile
     import sound
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
                                          "csv=p=0", str(vid)]).decode().strip() or 0)
     wav = Path(tempfile.mkdtemp()) / "a.wav"
-    sound.write_wav(wav, sound.make(dur, n_parts))
+    sound.write_wav(wav, sound.make(dur, sound.starts(list(details) or ['x'] * 5)))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(vid), "-i", str(wav), "-vf", "scale=720:-2",
                     "-c:v", "libx264", "-crf", "30", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "96k",
                     "-af", "aecho=0.8:0.6:60:0.25,loudnorm=I=-16:TP=-1.5", "-shortest", "-movflags", "+faststart", str(out)], check=True)
@@ -67,7 +67,7 @@ def main() -> int:
             print(f"skip {q['id']}: page not live yet / render failed")
             continue
         out = UPLOAD / f"{q['id']}.mp4"
-        compress(vid, out, len((q.get('page') or {}).get('parts') or []) or 5)
+        compress(vid, out, [x['detail'] for x in (q.get('page') or {}).get('parts') or []])
         text = f"{q['x_text']} 3D version: {ms.page_url(q)}"
         plan.append({"id": q["id"], "slot": f"{slot:%FT%H:%M}", "status": "planned", "video": str(out), "text": text,
                      "field": q["field"], "score": q.get("score")})

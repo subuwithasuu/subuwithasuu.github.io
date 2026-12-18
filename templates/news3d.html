@@ -24,6 +24,8 @@ svg#ln line{stroke:var(--a);stroke-width:1.2;opacity:.7}
 .src{position:fixed;top:14px;right:14px;font-size:12px;color:#0A111C;background:var(--a);padding:7px 12px;border-radius:99px;text-decoration:none;font-weight:800;display:none}
 #hint{position:fixed;left:0;right:0;bottom:calc(14px + env(safe-area-inset-bottom));text-align:center;font-size:13px;color:#8A97AB;pointer-events:none;transition:opacity .5s}
 body.video #hint,body.video .src{display:none}
+body.video #panel{transition:none;padding:22px 24px;border-radius:26px}body.video #panel b{font-size:22px}body.video #panel p{font-size:38px;line-height:1.28;margin-top:10px}
+.w{color:#6E7C93}.w.on{color:#fff}.w.cur{color:var(--a)}
 </style></head><body>
 <canvas id="c"></canvas><div id="sp"></div>
 <div id="top"><span class="pill" id="kick"></span><span class="date" id="dt"></span><h1 id="hl"></h1><div class="stat" id="st"></div><div class="statl" id="sl"></div></div>
@@ -158,10 +160,18 @@ if (!VIDEO) {
   addEventListener('deviceorientation', e => { if (e.gamma != null) { tmx = Math.max(-1, Math.min(1, e.gamma / 30)); tmy = Math.max(-1, Math.min(1, (e.beta - 45) / 30)); } });
   (function loop() { mx += (tmx - mx) * .08; my += (tmy - my) * .08; p += (tp - p) * .1; draw((performance.now() - T0) / 1000); requestAnimationFrame(loop); })();
 } else {
-  const DUR = 4.2 + 1.9 * N; window.__dur = DUR;
+  // each part stays long enough to READ its sentence (captions carry the explanation, sound is optional); same formula in src/sound.py
+  const slot = p => Math.max(2.4, .6 + p.detail.split(/\s+/).length / 3.3), ST = []; let acc = 4.2;
+  parts.forEach(p => { ST.push(acc); acc += slot(p); });
+  const DUR = acc + .8; window.__dur = DUR;
+  let lastK = -9;
   window.__frame = async t => { await document.fonts.ready;
-    exTarget = ss(1.2, 3.4, t); const k = Math.floor((t - 4.2) / 1.9), want = (t >= 4.2 && k < N) ? k : -1;
-    if (want !== sel) { sel = -2; pick(want); }
+    exTarget = ss(1.2, 3.4, t); let k = -1; ST.forEach((s, j) => { if (t >= s) k = j; });
+    const want = (t >= 4.2 && t < DUR - .8) ? k : -1;
+    if (want !== lastK) { lastK = want; sel = -2; pick(want);
+      if (want >= 0) $('pd').innerHTML = parts[want].detail.split(/\s+/).map(w => `<span class="w">${w.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</span>`).join(' '); }
+    if (want >= 0) { const ws = document.querySelectorAll('#pd .w'), prog = Math.min(1, (t - ST[want] - .25) / (slot(parts[want]) - .9));
+      ws.forEach((s, j) => s.className = 'w' + (j < prog * ws.length ? ' on' : '') + (j === Math.floor(prog * ws.length) ? ' cur' : '')); }
     mx = .5 * Math.sin(t * .9); my = .3 * Math.cos(t * .7); draw(t); return true; };
   const wait = () => (window.__tex || 0) >= (window.__want || 0) ? (window.__ready = true) : setTimeout(wait, 100); wait();
 }

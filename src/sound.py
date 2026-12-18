@@ -24,7 +24,15 @@ def _put(buf: np.ndarray, sig: np.ndarray, t0: float) -> None:
         buf[i:j] += sig[: j - i]
 
 
-def make(dur: float, n_parts: int, seed: int = 7) -> np.ndarray:
+def starts(details: list[str]) -> list[float]:
+    """When each part begins: same formula as the page (templates/news3d.html), 4.2 s then one slot per part."""
+    out, t = [], 4.2
+    for d in details:
+        out.append(t); t += max(2.4, 0.6 + len(d.split()) / 3.3)
+    return out
+
+
+def make(dur: float, starts_: list[float], seed: int = 7) -> np.ndarray:
     rng = np.random.default_rng(seed)
     n = int(dur * SR)
     t = np.arange(n) / SR
@@ -48,7 +56,7 @@ def make(dur: float, n_parts: int, seed: int = 7) -> np.ndarray:
     kt = np.arange(int(0.35 * SR)) / SR
     kick = np.sin(2 * np.pi * (45 * kt + 75 * (1 - np.exp(-kt * 22)) / 22 * 1)) * np.exp(-kt * 9) * 0.5
     for i in range(int(dur / beat)):
-        if i * beat >= 4.2:
+        if i * beat >= 4.2 and i * beat < dur - 0.8:
             _put(out, kick, i * beat)
     # riser 1.2-3.4 s: noise getting brighter and louder
     r0, r1 = int(1.2 * SR), int(3.4 * SR)
@@ -59,8 +67,7 @@ def make(dur: float, n_parts: int, seed: int = 7) -> np.ndarray:
     # the hit when the stack opens, then whoosh + chime per part
     ht = np.arange(int(1.2 * SR)) / SR
     _put(out, np.sin(2 * np.pi * 52 * ht) * np.exp(-ht * 3) * 0.6 + np.sin(2 * np.pi * 1318 * ht) * np.exp(-ht * 5) * 0.08, 1.2 + 2.2 - 0.02)
-    for k in range(n_parts):
-        t0 = 4.2 + 1.9 * k
+    for k, t0 in enumerate(starts_):
         w = np.diff(rng.standard_normal(int(0.5 * SR)), prepend=0) * np.sin(np.pi * np.linspace(0, 1, int(0.5 * SR))) ** 2 * 0.12
         _put(out, w, t0 - 0.12)
         ct = np.arange(int(0.9 * SR)) / SR
@@ -77,7 +84,7 @@ def write_wav(path, sig: np.ndarray) -> None:
 
 
 if __name__ == "__main__":
-    s = make(13.0, 5)
+    s = make(13.0, starts(['one two three four five six'] * 3))
     assert len(s) == 13 * SR and 0.5 < np.abs(s).max() <= 0.86 and np.sqrt((s ** 2).mean()) > 0.03
     write_wav("/tmp/sound_test.wav", s)
     print("sound ok, rms", round(float(np.sqrt((s ** 2).mean())), 3))
