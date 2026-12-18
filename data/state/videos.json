@@ -1076,8 +1076,10 @@
     "link": "https://easyproteinkitchen.online/recipes/cinnamon-apple-blended-cottage-cheese-bowl/?pin=v-ecl-cinnamon-apple-blended-cottage-cheese-bowl",
     "keywords": "high protein snack, cottage cheese bowl, cinnamon apple snack, healthy protein snack, whipped cottage cheese, easy protein recipes",
     "file": "v-ecl-cinnamon-apple-blended-cottage-cheese-bowl.mp4",
-    "status": "ready",
-    "created": "2026-12-18T04:17:44.020645+00:00"
+    "status": "uploaded",
+    "created": "2026-12-18T04:17:44.020645+00:00",
+    "uploaded_at": "2026-12-18T14:36:59.615390+00:00",
+    "publish_at": "2026-12-18T19:00:00+00:00"
   },
   {
     "id": "v-ecl-slow-cooker-cottage-cheese-beef-chili",
@@ -1090,7 +1092,9 @@
     "link": "https://easyproteinkitchen.online/recipes/slow-cooker-cottage-cheese-beef-chili/?pin=v-ecl-slow-cooker-cottage-cheese-beef-chili",
     "keywords": "high protein chili, cottage cheese beef chili, slow cooker beef chili recipe, high protein meal prep ideas, healthy ground beef chili, easy crockpot chili",
     "file": "v-ecl-slow-cooker-cottage-cheese-beef-chili.mp4",
-    "status": "ready",
-    "created": "2026-12-18T04:26:15.546718+00:00"
+    "status": "uploaded",
+    "created": "2026-12-18T04:26:15.546718+00:00",
+    "uploaded_at": "2026-12-18T14:36:59.615390+00:00",
+    "publish_at": "2026-12-18T23:00:00+00:00"
   }
 ]

@@ -5475,5 +5475,31 @@
     "layout": "roundup",
     "palette": 4,
     "protein_g": 30
+  },
+  {
+    "pin_id": "v-ecl-cinnamon-apple-blended-cottage-cheese-bowl",
+    "via": "csv",
+    "kind": "video",
+    "slug": "cinnamon-apple-blended-cottage-cheese-bowl",
+    "board": "High Protein Snacks",
+    "title": "Cinnamon Apple Blended Cottage Cheese Bowl | 24g Protein",
+    "link": "https://easyproteinkitchen.online/recipes/cinnamon-apple-blended-cottage-cheese-bowl/?pin=v-ecl-cinnamon-apple-blended-cottage-cheese-bowl",
+    "variant": null,
+    "posted_at": "2026-12-18T19:00:00+00:00",
+    "style": "eclipse",
+    "hook_type": "number"
+  },
+  {
+    "pin_id": "v-ecl-slow-cooker-cottage-cheese-beef-chili",
+    "via": "csv",
+    "kind": "video",
+    "slug": "slow-cooker-cottage-cheese-beef-chili",
+    "board": "High Protein Meal Prep",
+    "title": "Cheap High Protein Beef Chili | Slow Cooker Meal Prep",
+    "link": "https://easyproteinkitchen.online/recipes/slow-cooker-cottage-cheese-beef-chili/?pin=v-ecl-slow-cooker-cottage-cheese-beef-chili",
+    "variant": null,
+    "posted_at": "2026-12-18T23:00:00+00:00",
+    "style": "eclipse",
+    "hook_type": "budget"
   }
 ]
