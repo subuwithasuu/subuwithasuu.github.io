@@ -11,6 +11,9 @@ on:
       bank_days:
         description: "Days of posts to bank ahead (0 = just today)"
         default: "0"
+      backfill_art:
+        description: "true = draw explainer diagrams for stories that have none"
+        default: "false"
 
 concurrency:
   group: repo-write
@@ -35,7 +38,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-        run: python src/news.py --bank ${{ inputs.bank_days || 0 }}
+        run: python src/news.py --bank ${{ inputs.bank_days || 0 }} ${{ inputs.backfill_art == 'true' && '--backfill-art' || '' }}
       - name: Save
         if: always()
         run: |

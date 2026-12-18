@@ -430,6 +430,14 @@ if __name__ == "__main__":
         gem = Gemini(load_config())
     except Exception as e:
         log(f"news: no Gemini ({str(e)[:60]}), plain choice")
+    if "--backfill-art" in sys.argv:             # draw diagrams for stories made before src/art.py existed
+        queue = read_json(QUEUE, [])
+        for q in queue:
+            pts = (q.get("page") or {}).get("parts") or []
+            if gem and pts and not any(x.get("art") for x in pts) and q["status"] in ("ready", "scheduled", "planned"):
+                art.draw(gem, pts, q["field"])
+        write_json(QUEUE, queue)
+        sys.exit(0)
     bank = int(sys.argv[sys.argv.index("--bank") + 1]) if "--bank" in sys.argv else 0
     out = run(gem=gem, bank_days=bank)
     sys.exit(0 if out or any(q["day"] == f"{now_utc():%F}" for q in read_json(QUEUE, [])) else 1)
