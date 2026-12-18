@@ -184,6 +184,10 @@ def pick(gem, cands: list[dict], n: int, per_field: int = 12) -> list[dict]:
             "finance companies, results and market returns.\nGOOD: a real new finding, dataset, "
             "result, launch or decision with concrete numbers; genuinely good news; research papers.\n"
             "BAD: politics, crime, celebrity, opinion, how-to, ads, rumours, US-only local stories, a company's paper or post about its own product, job ads, paywalled teasers.\n"
+            "QUALITY BAR: pick a story only if a smart non-expert would stop scrolling for it. Research papers only when the headline result is "
+            "understandable in one sentence AND matters (a major lab or model, a big benchmark jump, a real medical or science finding). "
+            "REJECT obscure niche arXiv papers (acronym-only titles, narrow method tweaks, 'learning to X efficiently'). Prefer a named company, "
+            "model, drug, central bank or country with a number over a method abstract.\n"
             f"Use different fields. Stories:\n{lines}\n\nReturn JSON: {{\"picks\": [story numbers]}}",
             temperature=0.2)
         ids = [int(x) for x in r["picks"]][:n]
