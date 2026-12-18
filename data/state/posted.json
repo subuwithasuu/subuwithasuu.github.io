@@ -5543,5 +5543,27 @@
     "layout": "roundup",
     "palette": 2,
     "protein_g": 30
+  },
+  {
+    "pin_id": "2026-12-18-03",
+    "via": "rss",
+    "slot": "2026-12-18#03",
+    "slug": "high-protein-chicken-and-broccoli-stir-fry-with-brown-rice",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Chicken Recipes",
+    "title": "High-Protein Meal Prep Chicken and Broccoli Stir-Fry",
+    "description": "Achieve your macro goals with this high-protein chicken and broccoli stir-fry with brown rice, offering 35g of protein per serving. It is a quick 35-minute dinner that reheats wonderfully for busy weekdays. Save it for your next meal prep.",
+    "alt_text": "Meal prep containers filled with brown rice, chicken breast, and broccoli stir-fry.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-chicken-and-broccoli-stir-fry-with-brown-rice/?pin=2026-12-18-03",
+    "image": "pins/2026-12-18-03.jpg",
+    "posted_at": "2026-12-18T17:41:19.446351+00:00",
+    "hook_type": "outcome",
+    "overlay": "Easy High Protein Dinner",
+    "layout": "band",
+    "palette": 4,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 35
   }
 ]
