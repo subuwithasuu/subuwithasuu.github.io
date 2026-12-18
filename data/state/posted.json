@@ -5523,5 +5523,25 @@
     "category": "Dinner",
     "protein_g": 35,
     "total_minutes": 375
+  },
+  {
+    "pin_id": "roundup-20261218-16",
+    "via": "rss",
+    "slot": "roundup-20261218-16",
+    "slug": "c/high-protein-meal-prep",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Meal Prep",
+    "title": "6 High Protein Meal Prep Recipes (30g+ Protein Each)",
+    "description": "6 easy high protein meal prep recipes with 30g+ protein per serving: Lean Ground Beef and Quinoa Power Bowls, Greek Yogurt Chicken Salad Meal Prep Containers, Meal Prep Turkey Sausage and Spinach Egg Muffins, Greek Lemon Herb Chicken and Quinoa Meal Prep Bowls, Peanut Butter Chocolate Whey Oatmeal, Slow Cooker Cottage Cheese Beef Chili. Real recipes with exact amounts and protein per serving. Save this pin for your next meal plan.",
+    "alt_text": "Collage of 6 high-protein dishes: Lean Ground Beef and Quinoa Power Bowls, Greek Yogurt Chicken Salad Meal Prep Containers, Meal Prep Turkey Sausage and Spinach Egg Muffins, Greek Lemon Herb Chicken and Quinoa Meal Prep Bowls, Peanut Butter Chocolate Whey Oatmeal, Slow Cooker Cottage Cheese Beef Chili",
+    "link": "https://easyproteinkitchen.online/c/high-protein-meal-prep/?pin=roundup-20261218-16",
+    "image": "pins/roundup-20261218-16.jpg",
+    "posted_at": "2026-12-18T16:40:29.487100+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "High Protein Meal Prep Recipes",
+    "layout": "roundup",
+    "palette": 2,
+    "protein_g": 30
   }
 ]
