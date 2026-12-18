@@ -2232,5 +2232,203 @@
       "date": "18 Dec 2026",
       "disclaimer": "For information only. Not financial advice."
     }
+  },
+  {
+    "id": "n-2026-12-19-1xx",
+    "day": "2026-12-19",
+    "field": "TECH",
+    "headline": "PEAR-Go: Learning to Use Robots Efficiently",
+    "x_text": "PEAR-Go: Learning to Use Robots Efficiently. Robot-use agents (RUAs) control robots with general-purpose reasoning models.",
+    "li_text": "PEAR-Go: Learning to Use Robots Efficiently\n\n• Robot-use agents (RUAs) control robots with general-purpose reasoning models.\n• Reinforcement learning with a binary success reward trains them well but at a high cost.\n• We trace this cost to two limitations of the binary reward.",
+    "link": "https://huggingface.co/papers/2612.29072",
+    "source": "Hugging Face Papers",
+    "image": "data/news/n-2026-12-19-1xx.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.58,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "PEAR-Go: Learning to Use Robots Efficiently",
+      "stat": null,
+      "facts": [
+        "Robot-use agents (RUAs) control robots with general-purpose reasoning models.",
+        "Reinforcement learning with a binary success reward trains them well but at a high cost.",
+        "We trace this cost to two limitations of the binary reward."
+      ],
+      "why": "",
+      "kind": "stack",
+      "maker": "",
+      "parts": [],
+      "source": "Hugging Face Papers",
+      "link": "https://huggingface.co/papers/2612.29072",
+      "date": "17 Dec 2026",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2026-12-19-2xx",
+    "day": "2026-12-19",
+    "field": "MEDICAL",
+    "headline": "Multiple Micronutrient Supplements May Reduce Low Birth Weight Risk",
+    "x_text": "A new Cochrane Database of Systematic Reviews study finds that multiple micronutrient supplements during pregnancy likely reduce the risk of low birth weight in low- and middle-income countries compared to iron and folic acid alone.",
+    "li_text": "Prenatal nutrition remains a cornerstone of global maternal and infant health initiatives. A recent update published in the Cochrane Database of Systematic Reviews provides new evidence on the efficacy of micronutrient supplementation during pregnancy.\n\n• The study evaluates the use of multiple micronutrient supplements (MMS) versus standard iron and folic acid regimens.\n• Results indicate that MMS likely lowers the risk of babies being born with low birth weight or small for gestational age.\n• The findings are specifically focused on outcomes observed in low- and middle-income countries.\n\nThis research highlights the importance of comprehensive prenatal care strategies in improving birth outcomes for vulnerable populations.\n\n#PublicHealth #PrenatalCare #GlobalHealth",
+    "link": "https://medicalxpress.com/news/2026-12-multiple-micronutrient-supplements-pregnancy-birth.html",
+    "source": "Medical Xpress",
+    "image": "data/news/n-2026-12-19-2xx.png",
+    "status": "ready",
+    "bank": true,
+    "score": 0.94,
+    "page": {
+      "field": "MEDICAL",
+      "accent": "#F472B6",
+      "headline": "Multiple Micronutrient Supplements May Reduce Low Birth Weight Risk",
+      "stat": {
+        "value": "Lower",
+        "label": "Risk of low birth weight"
+      },
+      "facts": [
+        "A Cochrane Database review analyzed the impact of multiple micronutrient supplements during pregnancy.",
+        "Supplements containing iron and folic acid were compared to standard iron and folic acid regimens.",
+        "The findings specifically apply to populations in low- and middle-income countries."
+      ],
+      "why": "Improving prenatal nutrition can lead to healthier birth weights, which is a critical factor for infant health and development.",
+      "kind": "stack",
+      "maker": "Cochrane Database",
+      "parts": [
+        {
+          "name": "The Update",
+          "detail": "An updated review published in the Cochrane Database of Systematic Reviews analyzed micronutrient supplementation in pregnancy.",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "The Supplements",
+          "detail": "The study examined multiple micronutrient supplements containing iron and folic acid."
+        },
+        {
+          "name": "Key Finding",
+          "detail": "The review found that MMS likely reduces the risk of low birth weight compared to iron supplementation with or without folic acid.",
+          "img": "p2.jpg"
+        },
+        {
+          "name": "Target Population",
+          "detail": "The research focused on outcomes for pregnant individuals in low- and middle-income countries.",
+          "img": "p3.jpg"
+        }
+      ],
+      "source": "Medical Xpress",
+      "link": "https://medicalxpress.com/news/2026-12-multiple-micronutrient-supplements-pregnancy-birth.html",
+      "date": "17 Dec 2026",
+      "disclaimer": "General information only. Not medical advice."
+    }
+  },
+  {
+    "id": "n-2026-12-20-1xx",
+    "day": "2026-12-20",
+    "field": "SCIENCE",
+    "headline": "Japanese Lander Discovers Potential Piece of the Moon's Mantle",
+    "x_text": "A Japanese lander has identified a rock on the lunar surface that may be a piece of the Moon's mantle. The rock, named Dalmatian, was analyzed by the SLIM lander using spectroscopy to determine its composition.",
+    "li_text": "A significant discovery from the lunar surface may finally unlock the secrets of the Moon's formation. Researchers using the JAXA Smart Lander for Investigating Moon have identified a rock that likely originated from the lunar mantle, a layer that has remained elusive to scientists for decades.\n\n• The lander used spectroscopy to analyze the composition of rocks near the Shioli crater.\n• The rock, dubbed Dalmatian, contains large olivine fragments indicating slow cooling deep underground.\n• The absence of plagioclase further supports the theory that the material originated from the mantle.\n\nConfirming the origin of this material could provide definitive data on the geological history and formation of the lunar body.\n\n#SpaceScience #LunarExploration #Geology",
+    "link": "https://www.nature.com/articles/d41586-026-04158-w",
+    "source": "Nature",
+    "image": "data/news/n-2026-12-20-1xx.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.2,
+    "page": {
+      "field": "SCIENCE",
+      "accent": "#FBBF24",
+      "headline": "Japanese Lander Discovers Potential Piece of the Moon's Mantle",
+      "stat": {
+        "value": "30cm",
+        "label": "Width of the rock named Dalmatian"
+      },
+      "facts": [
+        "The JAXA SLIM lander identified the rock near the Shioli crater using onboard spectroscopy.",
+        "The rock contains large olivine fragments, suggesting it cooled slowly deep within the Moon.",
+        "A lack of plagioclase, a mineral common in the lunar crust, supports the mantle origin theory."
+      ],
+      "why": "Studying mantle material could finally reveal how the Moon formed, a mystery that has persisted for decades.",
+      "kind": "stack",
+      "maker": "JAXA",
+      "parts": [
+        {
+          "name": "The Discovery",
+          "detail": "JAXA's SLIM lander identified a rock on the lunar surface that likely originated from the Moon's mantle.",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Spectroscopy Analysis",
+          "detail": "Scientists used a camera and spectroscopy on the lander to study the composition of ten sizeable Moon rocks.",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Mineral Composition",
+          "detail": "The rock contains large fragments of olivine, which suggests it cooled slowly deep inside the Moon.",
+          "img": "p2.jpg"
+        },
+        {
+          "name": "Verification",
+          "detail": "While the high magnesium content suggests a mantle origin, researchers note that returning samples to Earth is needed for proof."
+        }
+      ],
+      "source": "Nature",
+      "link": "https://www.nature.com/articles/d41586-026-04158-w",
+      "date": "17 Dec 2026",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2026-12-20-2xx",
+    "day": "2026-12-20",
+    "field": "SCIENCE",
+    "headline": "Scientists identify ocean glint as a signature for habitable exoplanets",
+    "x_text": "Researchers have identified the telltale glint of Earth's oceans as a potential marker for life. By applying this signature to distant planets, astronomers may be able to better identify worlds capable of supporting life.",
+    "li_text": "Astronomers are refining the search for life in the cosmos by reimagining Earth as an exoplanet. A new study by Simon et al. published in Nature highlights how specific light reflections can reveal the presence of oceans on distant worlds.\n\n• Researchers identified the signature glint of light reflected from oceans.\n• This method helps characterize planets that appear as only a few pixels on a detector.\n• The technique could distinguish potentially habitable worlds from those without life-supporting features.\n\nThis discovery provides a critical new method for identifying planets capable of hosting life across the galaxy.\n\n#Astronomy #SpaceScience #Exoplanets",
+    "link": "https://www.nature.com/articles/d41586-026-03857-8",
+    "source": "Nature",
+    "image": "data/news/n-2026-12-20-2xx.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.0,
+    "page": {
+      "field": "SCIENCE",
+      "accent": "#FBBF24",
+      "headline": "Scientists identify ocean glint as a signature for habitable exoplanets",
+      "stat": {
+        "value": "4.3 ly",
+        "label": "distance to Alpha Centauri A"
+      },
+      "facts": [
+        "Simon et al. identified a light signature from Earth's oceans that could indicate a habitable planet.",
+        "Current telescopes struggle to characterize Earth-like worlds from only a few pixels of data.",
+        "The research suggests that ocean glint can be detected even from many light years away."
+      ],
+      "why": "This method provides a new tool to identify potentially habitable planets by detecting liquid water signatures in deep space.",
+      "kind": "stack",
+      "maker": "Simon et al.",
+      "parts": [
+        {
+          "name": "New Research",
+          "detail": "Simon et al. reimagined Earth as an exoplanet to identify light signatures that mark a world as potentially habitable.",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Ocean Glint",
+          "detail": "The study identified the signature glint of light reflected from the ocean as a key indicator of a living world.",
+          "art": "<path d=\"M 100 400 L 900 400\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M 200 400 L 300 200 L 400 400\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><circle cx=\"300\" cy=\"200\" r=\"10\" fill=\"currentColor\"></circle><path d=\"M 310 210 L 350 250\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"100\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Ocean Glint</text><text x=\"300\" y=\"150\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Living World</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Detection Method",
+          "detail": "Astronomers are developing tools to identify these features even when a planet appears as only a few pixels on a detector.",
+          "art": "<rect x=\"350\" y=\"180\" width=\"300\" height=\"200\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></rect><rect x=\"370\" y=\"200\" width=\"40\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"430\" y=\"200\" width=\"40\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><rect x=\"490\" y=\"200\" width=\"40\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><path d=\"M 750 280 L 670 280\" stroke=\"currentColor\" stroke-width=\"5\"></path><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Detection Method</text><text x=\"500\" y=\"150\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Planet Pixels</text>"
+        }
+      ],
+      "source": "Nature",
+      "link": "https://www.nature.com/articles/d41586-026-03857-8",
+      "date": "16 Dec 2026",
+      "disclaimer": ""
+    }
   }
 ]
