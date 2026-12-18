@@ -4033,6 +4033,66 @@
         "palette": 0
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-21#00",
+      "due": "2026-12-21T12:26:01+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "blackened-salmon-with-quinoa-and-roasted-asparagus-high-protein-dinner",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "band",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-21#01",
+      "due": "2026-12-21T16:44:54+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-mediterranean-lentil-power-bowl",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "budget",
+        "layout": "single",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-21#02",
+      "due": "2026-12-21T22:47:46+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-cottage-cheese-buffalo-chicken-dip",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "budget",
+        "layout": "band",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-21#03",
+      "due": "2026-12-22T01:20:04+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-blended-cottage-cheese-and-herb-dip-with-grilled-chicken",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "single",
+        "palette": 0
+      },
+      "attempts": 0
     }
   ]
 }
