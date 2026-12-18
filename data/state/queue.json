@@ -3668,7 +3668,7 @@
     {
       "slot": "2026-12-18#02",
       "due": "2026-12-18T14:04:49+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "slow-cooker-high-protein-chicken-and-creamy-mashed-potatoes",
         "board": "High Protein Dinners",
@@ -3678,7 +3678,10 @@
         "layout": "single",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-18-02",
+      "posted_at": "2026-12-18T14:43:01.663437+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-18#03",
