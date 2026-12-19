@@ -89,3 +89,7 @@ X shows link posts to fewer people. Priority 0b after the video swap: for each r
 open `https://x.com/compose/post/unsent/scheduled`, `find` the item button by its "Will send on <date> at <time>" label, click it; click in the text (700,228), `cmd+a`, type `main` (no link);
 `find` "Add another post" and click it, type `3D version: <link>` (focus moves to the new box); `find` button exact label "Schedule" and click it; wait 4 s. The list shows "1 more post" on the item when it worked.
 Set `done:true` and push. New posts scheduled from now on: main text only plus a second post "3D version: <link>" (Add another post) - never the link in the first post.
+
+
+## Reddit drafts (owner approved 19 Dec 2026)
+Claude cannot open Reddit (Claude in Chrome blocks reddit.com; do NOT use other tools or scripts to reach it). So: write drafts into data/reddit/drafts.md (newest on top, ids R1, R2, ...), the owner pastes them by hand. Max 2 posts + 5 comments a day, 90/10 value-to-promo, no links early, facts only from our researched stories (same accuracy rules as X), never politics. When the owner reports "posted/skipped <id>" and later its upvotes/comments, append {id, subreddit, date, status, upvotes, comments} to data/state/reddit_log.json and every 15 days note which subreddits and topics did best and shift drafts toward them.
