@@ -5715,5 +5715,27 @@
     "category": "Lunch",
     "protein_g": 24,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-18-09",
+    "via": "rss",
+    "slot": "2026-12-18#09",
+    "slug": "high-protein-mongolian-ground-beef-rice-bowls",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Dinners",
+    "title": "High-Protein Mongolian Ground Beef Rice Bowls for Meal Prep",
+    "description": "High-Protein Mongolian Ground Beef Rice Bowls give you a macro-friendly 32 grams of protein in a quick 25-minute dinner. Enjoy tender lean beef and a sweet-savory glaze over warm rice. Save it for your next meal prep.",
+    "alt_text": "Four meal prep containers filled with rice and Mongolian ground beef garnished with sesame seeds.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-mongolian-ground-beef-rice-bowls/?pin=2026-12-18-09",
+    "image": "pins/2026-12-18-09.jpg",
+    "posted_at": "2026-12-19T01:20:09.204181+00:00",
+    "hook_type": "outcome",
+    "overlay": "Macro-Friendly Mongolian Beef Rice Bowls",
+    "layout": "band",
+    "palette": 4,
+    "category": "Dinner",
+    "protein_g": 32,
+    "total_minutes": 25
   }
 ]

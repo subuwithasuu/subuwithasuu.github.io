@@ -3794,7 +3794,7 @@
     {
       "slot": "2026-12-18#09",
       "due": "2026-12-19T01:04:47+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-mongolian-ground-beef-rice-bowls",
         "board": "High Protein Dinners",
@@ -3804,7 +3804,10 @@
         "layout": "band",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-18-09",
+      "posted_at": "2026-12-19T01:20:09.204181+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-18#10",
