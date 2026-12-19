@@ -5891,5 +5891,27 @@
     "layout": "roundup",
     "palette": 0,
     "protein_g": 20
+  },
+  {
+    "pin_id": "2026-12-19-03",
+    "via": "rss",
+    "slot": "2026-12-19#03",
+    "slug": "10-minute-cottage-cheese-scrambled-eggs",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Breakfast",
+    "title": "How to Make Cottage Cheese Scrambled Eggs",
+    "description": "Discover how adding cottage cheese to scrambled eggs creates soft, extra creamy curds while boosting protein to 25g per serving in 10 minutes. Simple, fast, and satisfying. Save this recipe for tomorrow's breakfast.",
+    "alt_text": "Whisked eggs and cottage cheese mixture getting poured into a nonstick frying pan.",
+    "link": "https://easyproteinkitchen.online/recipes/10-minute-cottage-cheese-scrambled-eggs/?pin=2026-12-19-03",
+    "image": "pins/2026-12-19-03.jpg",
+    "posted_at": "2026-12-19T17:41:26.954320+00:00",
+    "hook_type": "teacher",
+    "overlay": "The Secret to Extra Soft Eggs",
+    "layout": "split",
+    "palette": 3,
+    "category": "Breakfast",
+    "protein_g": 24,
+    "total_minutes": 10
   }
 ]

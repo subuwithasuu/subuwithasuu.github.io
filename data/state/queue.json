@@ -3884,7 +3884,7 @@
     {
       "slot": "2026-12-19#03",
       "due": "2026-12-19T17:06:11+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "10-minute-cottage-cheese-scrambled-eggs",
         "board": "High Protein Breakfast",
@@ -3894,12 +3894,15 @@
         "layout": "split",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-19-03",
+      "posted_at": "2026-12-19T17:41:26.954320+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-19#04",
       "due": "2026-12-19T17:23:38+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "high-protein-cajun-chicken-and-quinoa-meal-prep-containers",
         "board": "High Protein Meal Prep",
@@ -3909,7 +3912,8 @@
         "layout": "split",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-19#05",
