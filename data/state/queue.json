@@ -3866,7 +3866,7 @@
     {
       "slot": "2026-12-19#02",
       "due": "2026-12-19T14:08:51+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "dark-chocolate-chip-cookie-dough-protein-balls",
         "board": "High Protein Snacks",
@@ -3876,7 +3876,10 @@
         "layout": "band",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-19-02",
+      "posted_at": "2026-12-19T15:02:46.543241+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-19#03",

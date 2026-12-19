@@ -5849,5 +5849,27 @@
     "posted_at": "2026-12-19T23:00:00+00:00",
     "style": "eclipse",
     "hook_type": "number"
+  },
+  {
+    "pin_id": "2026-12-19-02",
+    "via": "rss",
+    "slot": "2026-12-19#02",
+    "slug": "dark-chocolate-chip-cookie-dough-protein-balls",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Snacks",
+    "title": "Dark Chocolate Chip Cookie Dough Protein Balls - 11g Protein",
+    "description": "These Dark Chocolate Chip Cookie Dough Protein Balls feature 11g of protein per serving and are ready in 15 minutes. They are the perfect solution for a quick, satisfying snack during a busy week. Save it for your next meal prep.",
+    "alt_text": "Close up of dark chocolate chip protein balls on a plate",
+    "link": "https://easyproteinkitchen.online/recipes/dark-chocolate-chip-cookie-dough-protein-balls/?pin=2026-12-19-02",
+    "image": "pins/2026-12-19-02.jpg",
+    "posted_at": "2026-12-19T15:02:46.543241+00:00",
+    "hook_type": "number",
+    "overlay": "11g Protein Cookie Dough Balls",
+    "layout": "band",
+    "palette": 4,
+    "category": "Snack",
+    "protein_g": 11,
+    "total_minutes": 15
   }
 ]
