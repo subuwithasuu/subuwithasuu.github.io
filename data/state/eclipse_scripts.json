@@ -32,36 +32,36 @@
     "day": "2026-12-18"
   },
   "high-protein-spinach-and-feta-cottage-cheese-frittata": {
-    "hook": "Cheap High Protein Spinach Frittata",
+    "hook": "Cheap High Protein Spinach and Feta Frittata",
     "hook_type": "budget",
-    "payoff": "Contains 21 grams of protein.",
-    "cta": "Save this for meal prep.",
+    "payoff": "21 grams of protein",
+    "cta": "Save for breakfast",
     "source": "gemini",
-    "day": "2026-12-18"
+    "day": "2026-12-19"
   },
   "high-protein-huevos-rancheros-breakfast-skillet": {
-    "hook": "38g Protein Breakfast Skillet Recipe",
-    "hook_type": "number",
-    "payoff": "Ready in 25 total minutes.",
-    "cta": "Save it for morning.",
+    "hook": "Cheap High Protein Huevos Rancheros Skillet",
+    "hook_type": "budget",
+    "payoff": "38 grams of protein",
+    "cta": "Save for breakfast",
     "source": "gemini",
-    "day": "2026-12-18"
+    "day": "2026-12-19"
   },
   "air-fryer-parmesan-crusted-chicken-breasts": {
-    "hook": "42g Protein Air Fryer Chicken",
-    "hook_type": "number",
-    "payoff": "Ready in 22 minutes.",
-    "cta": "Save this easy dinner.",
+    "hook": "22-Minute Air Fryer Parmesan Crusted Chicken",
+    "hook_type": "speed",
+    "payoff": "42 grams of protein",
+    "cta": "Save it for dinner",
     "source": "gemini",
-    "day": "2026-12-18"
+    "day": "2026-12-19"
   },
   "10-minute-cottage-cheese-scrambled-eggs": {
-    "hook": "10-Minute Cottage Cheese Eggs",
+    "hook": "10-Minute Cottage Cheese Scrambled Eggs",
     "hook_type": "speed",
-    "payoff": "Delivers 24 grams of protein.",
-    "cta": "Save this breakfast idea.",
+    "payoff": "24 grams of protein",
+    "cta": "Save for breakfast",
     "source": "gemini",
-    "day": "2026-12-18"
+    "day": "2026-12-19"
   },
   "dark-chocolate-chip-cookie-dough-protein-balls": {
     "hook": "11g Protein Cookie Dough Balls",
@@ -78,5 +78,37 @@
     "cta": "Save it for tomorrow.",
     "source": "gemini",
     "day": "2026-12-18"
+  },
+  "crockpot-shredded-chicken-taco-bowls-with-black-beans": {
+    "hook": "42g Protein Crockpot Shredded Chicken Taco Bowls",
+    "hook_type": "number",
+    "payoff": "Dump and go meal prep",
+    "cta": "Save it for later",
+    "source": "gemini",
+    "day": "2026-12-19"
+  },
+  "high-protein-greek-yogurt-caesar-chicken-salad-cups": {
+    "hook": "25-Minute High-Protein Greek Yogurt Caesar Chicken",
+    "hook_type": "speed",
+    "payoff": "29 grams of protein",
+    "cta": "Save for meal prep",
+    "source": "gemini",
+    "day": "2026-12-19"
+  },
+  "high-protein-sheet-pan-lemon-herb-chicken-breast-and-green-beans": {
+    "hook": "35g Protein Sheet Pan Lemon Herb Chicken",
+    "hook_type": "number",
+    "payoff": "Ready in 25 minutes",
+    "cta": "Save it for dinner",
+    "source": "gemini",
+    "day": "2026-12-19"
+  },
+  "pan-seared-tuna-steaks-with-sesame-garlic-edamame-and-jasmine-rice": {
+    "hook": "42g Protein Pan-Seared Tuna Steaks",
+    "hook_type": "number",
+    "payoff": "Ready in 25 minutes",
+    "cta": "Save it for dinner",
+    "source": "gemini",
+    "day": "2026-12-19"
   }
 }
