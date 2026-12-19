@@ -5913,5 +5913,25 @@
     "category": "Breakfast",
     "protein_g": 24,
     "total_minutes": 10
+  },
+  {
+    "pin_id": "roundup-20261219-19",
+    "via": "rss",
+    "slot": "roundup-20261219-19",
+    "slug": "c/high-protein-dinners",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Dinners",
+    "title": "8 Easy High Protein Meals (25g+ Protein Each)",
+    "description": "8 easy easy high protein meals with 25g+ protein per serving: Turkey Meatball Marinara with Chickpea Pasta, Turkey and Bean Chili, Mediterranean Lentil Power Bowl, Shakshuka with Eggs and White Beans, Post-Workout Chocolate Protein Cream of Rice Bowl, Garlic and Cottage Cheese Mashed Potatoes with Lean Steak, Chicken Teriyaki Stir-Fry, Crispy Ground Turkey Taco Bowl with Black Beans. Real recipes with exact amounts and protein per serving. Save this pin for your next meal plan.",
+    "alt_text": "Collage of 8 high-protein dishes: Turkey Meatball Marinara with Chickpea Pasta, Turkey and Bean Chili, Mediterranean Lentil Power Bowl, Shakshuka with Eggs and White Beans, Post-Workout Chocolate Protein Cream of Rice Bowl, Garlic and Cottage Cheese Mashed Potatoes with Lean Steak, Chicken Teriyaki Stir-Fry, Crispy Ground Turkey Taco Bowl with Black Beans",
+    "link": "https://easyproteinkitchen.online/c/high-protein-dinners/?pin=roundup-20261219-19",
+    "image": "pins/roundup-20261219-19.jpg",
+    "posted_at": "2026-12-19T19:40:23.408444+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "Easy High Protein Meals",
+    "layout": "roundup",
+    "palette": 4,
+    "protein_g": 25
   }
 ]
