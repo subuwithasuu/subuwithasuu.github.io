@@ -1,0 +1,295 @@
+{
+  "title": "High-Protein Greek Yogurt Caesar Chicken Salad Cups",
+  "description": "These high-protein Greek yogurt Caesar chicken salad cups pack 29 grams of protein per serving and are ready in 25 minutes. Crisp romaine leaves hold a creamy, protein-packed filling made with tender chicken breast and Greek yogurt dressing. Save it for your next meal prep.",
+  "cuisine": "American",
+  "category": "Snack",
+  "servings": 4,
+  "protein_g_per_serving": 35,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "1",
+      "unit": "pound",
+      "item": "boneless skinless chicken breasts",
+      "metric": "454 g",
+      "note": "trimmed"
+    },
+    {
+      "qty": "3/4",
+      "unit": "cup",
+      "item": "plain nonfat Greek yogurt",
+      "metric": "170 g",
+      "note": "strained"
+    },
+    {
+      "qty": "2",
+      "unit": "tablespoons",
+      "item": "grated Parmesan cheese",
+      "metric": "15 g",
+      "note": "finely grated"
+    },
+    {
+      "qty": "1",
+      "unit": "tablespoon",
+      "item": "fresh lemon juice",
+      "metric": "15 ml",
+      "note": "freshly squeezed"
+    },
+    {
+      "qty": "1",
+      "unit": "teaspoon",
+      "item": "minced garlic",
+      "metric": "5 g",
+      "note": "fresh"
+    },
+    {
+      "qty": "1",
+      "unit": "teaspoon",
+      "item": "Dijon mustard",
+      "metric": "5 g",
+      "note": "smooth"
+    },
+    {
+      "qty": "1",
+      "unit": "teaspoon",
+      "item": "anchovy paste",
+      "metric": "5 g",
+      "note": "optional"
+    },
+    {
+      "qty": "2",
+      "unit": "heads",
+      "item": "romaine lettuce",
+      "metric": "300 g",
+      "note": "leaves separated into cups"
+    },
+    {
+      "qty": "1/4",
+      "unit": "teaspoon",
+      "item": "salt",
+      "metric": "1 g",
+      "note": "kosher"
+    },
+    {
+      "qty": "1/4",
+      "unit": "teaspoon",
+      "item": "black pepper",
+      "metric": "1 g",
+      "note": "freshly cracked"
+    }
+  ],
+  "steps": [
+    "Season the boneless skinless chicken breasts with salt and black pepper on all sides.",
+    "Heat a 10-inch skillet over medium-high heat with a light spray of oil for 2 minutes, add the chicken, and cook for 6 to 7 minutes per side until golden brown and the internal temperature reaches 165°F (74°C).",
+    "Remove the chicken from the skillet, let it rest on a cutting board for 5 minutes, then dice it into small, even cubes.",
+    "In a medium mixing bowl, whisk together the plain nonfat Greek yogurt, grated Parmesan cheese, fresh lemon juice, minced garlic, Dijon mustard, and anchovy paste until smooth.",
+    "Add the diced chicken to the yogurt dressing bowl and toss until thoroughly coated.",
+    "Arrange the romaine lettuce leaves on a platter and spoon the chicken salad mixture evenly into each leaf cup, then serve immediately."
+  ],
+  "tips": [
+    "Use rotisserie chicken breast as a shortcut to cut the total time down to 10 minutes.",
+    "Store the chicken salad mixture separately from the romaine leaves in airtight containers to keep the lettuce crisp.",
+    "Make ahead by prepping the chicken salad up to 3 days in advance for quick snacking."
+  ],
+  "storage": "Keep the chicken salad in an airtight container in the refrigerator for up to 3 days. Do not freeze.",
+  "tools": [
+    "10-inch skillet",
+    "cutting board",
+    "chef's knife",
+    "mixing bowl",
+    "whisk"
+  ],
+  "keywords": [
+    "high protein snacks",
+    "high protein meals",
+    "protein snacks",
+    "high protein recipes",
+    "high protein meal prep",
+    "protein meals",
+    "high protein low calorie meals"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Snacks: Greek Yogurt Caesar Chicken Salad Cups",
+      "description": "Make high protein snacks fast with these Greek Yogurt Caesar Chicken Salad Cups delivering 29g protein in just 25 minutes. Creamy dressing coats tender chicken inside crisp romaine cups. Save it for your next meal prep.",
+      "overlay": "29g Protein Caesar Chicken Cups",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "Diced chicken mixed with creamy Greek yogurt dressing served inside crisp green romaine lettuce leaves."
+    },
+    {
+      "hook_type": "speed",
+      "title": "High Protein Recipes: 25-Minute Chicken Salad Cups",
+      "description": "These high protein recipes feature quick 25-minute chicken salad cups packed with 29g protein per serving. Lean chicken breast meets a bold Greek yogurt Caesar dressing inside fresh romaine leaves. Save it for your next meal prep.",
+      "overlay": "25-Minute Chicken Salad Cups",
+      "subline": "29g Protein Per Serving",
+      "alt_text": "Close-up of fresh chicken salad cups garnished with grated parmesan cheese on a white plate."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Cheap High Protein Meal Prep: Caesar Chicken Salad Cups",
+      "description": "Master cheap high protein meal prep using simple ingredients like chicken breast and Greek yogurt to build 29g protein cups. This 25-minute recipe delivers maximum flavor with minimal effort. Save it for your next meal prep.",
+      "overlay": "Easy Meal Prep Chicken Cups",
+      "subline": "29g Protein Packed",
+      "alt_text": "Several crisp romaine lettuce leaves filled with creamy chicken salad arranged neatly on a dark cutting board."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Meals: Caesar Chicken Salad Cups",
+      "description": "Prep high protein meals ahead of time with these Caesar chicken salad cups ready in 25 minutes. Each serving provides 29g protein using creamy Greek yogurt instead of heavy mayo. Save it for your next meal prep.",
+      "overlay": "Healthy Greek Yogurt Chicken Salad",
+      "subline": "Meal Prep Friendly",
+      "alt_text": "A healthy chicken salad cup held in hand showing the creamy texture and fresh lettuce wrap."
+    }
+  ],
+  "video_script": {
+    "hook": "Make these 29 grams of protein Caesar chicken salad cups in 25 minutes.",
+    "steps_short": [
+      "Season chicken breast with salt and pepper.",
+      "Sear in a hot skillet until 165°F and dice.",
+      "Whisk Greek yogurt, parmesan, lemon, and garlic.",
+      "Toss the diced chicken into the creamy dressing.",
+      "Spoon the mixture into crisp romaine lettuce leaves."
+    ],
+    "outro": "Find the full recipe and nutrition details on our website."
+  },
+  "photo_queries": [
+    "chicken salad cups in lettuce leaves",
+    "healthy chicken salad meal prep",
+    "greek yogurt chicken salad wrap"
+  ],
+  "must_match": [
+    "chicken",
+    "salad",
+    "cups"
+  ],
+  "board": "High Protein Snacks",
+  "slug": "high-protein-greek-yogurt-caesar-chicken-salad-cups",
+  "protein_g": 29,
+  "photos": [
+    {
+      "id": "u-M3cNCGLf2NE",
+      "width": 2624,
+      "height": 3936,
+      "alt": "Chicken salad with croutons and pomegranate seeds",
+      "photographer": "Rodrigo Rodrigues | WOLF Λ R T",
+      "photographer_url": "https://unsplash.com/@wolfart32?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/chicken-salad-with-croutons-and-pomegranate-seeds-M3cNCGLf2NE?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1760888549075-0b9727e07735?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y2hpY2tlbiUyMHNhbGFkJTIwY3VwcyUyMGluJTIwbGV0dHVjZSUyMGxlYXZlc3xlbnwxfDF8fHwxNzk3NjYwNDI1fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1760888549075-0b9727e07735?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y2hpY2tlbiUyMHNhbGFkJTIwY3VwcyUyMGluJTIwbGV0dHVjZSUyMGxlYXZlc3xlbnwxfDF8fHwxNzk3NjYwNDI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/M3cNCGLf2NE/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y2hpY2tlbiUyMHNhbGFkJTIwY3VwcyUyMGluJTIwbGV0dHVjZSUyMGxlYXZlc3xlbnwxfDF8fHwxNzk3NjYwNDI1fDA",
+      "score": 11
+    },
+    {
+      "id": "u-MdewPG0w_dc",
+      "width": 3024,
+      "height": 4032,
+      "alt": "a salad with chicken, tomatoes, lettuce, olives, and cheese Healthy salad with chicken, tomato, croutons and parmigiana",
+      "photographer": "Svitlana",
+      "photographer_url": "https://unsplash.com/@kekse_und_ich?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-salad-with-chicken-tomatoes-lettuce-olives-and-cheese-MdewPG0w_dc?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1690573313202-4493a7d02e9c?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8aGVhbHRoeSUyMGNoaWNrZW4lMjBzYWxhZCUyMG1lYWwlMjBwcmVwfGVufDF8MXx8fDE3OTc2NjA0MjZ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1690573313202-4493a7d02e9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8aGVhbHRoeSUyMGNoaWNrZW4lMjBzYWxhZCUyMG1lYWwlMjBwcmVwfGVufDF8MXx8fDE3OTc2NjA0MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/MdewPG0w_dc/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8aGVhbHRoeSUyMGNoaWNrZW4lMjBzYWxhZCUyMG1lYWwlMjBwcmVwfGVufDF8MXx8fDE3OTc2NjA0MjZ8MA",
+      "score": 11
+    },
+    {
+      "id": "u-z5weOEE56hw",
+      "width": 4000,
+      "height": 5333,
+      "alt": "A wooden bowl filled with rice, chicken, and salad",
+      "photographer": "joe boshra",
+      "photographer_url": "https://unsplash.com/@joestudios?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-wooden-bowl-filled-with-rice-chicken-and-salad-z5weOEE56hw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1762631383846-6bead15b9796?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8aGVhbHRoeSUyMGNoaWNrZW4lMjBzYWxhZCUyMG1lYWwlMjBwcmVwfGVufDF8MXx8fDE3OTc2NjA0MjZ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1762631383846-6bead15b9796?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8aGVhbHRoeSUyMGNoaWNrZW4lMjBzYWxhZCUyMG1lYWwlMjBwcmVwfGVufDF8MXx8fDE3OTc2NjA0MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/z5weOEE56hw/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8aGVhbHRoeSUyMGNoaWNrZW4lMjBzYWxhZCUyMG1lYWwlMjBwcmVwfGVufDF8MXx8fDE3OTc2NjA0MjZ8MA",
+      "score": 11
+    },
+    {
+      "id": "u-m3OuPu9oTuY",
+      "width": 2567,
+      "height": 3801,
+      "alt": "vegetable salad in bowl",
+      "photographer": "Freddy G",
+      "photographer_url": "https://unsplash.com/@freddygmedia?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/vegetable-salad-in-bowl-m3OuPu9oTuY?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1560125738-21281f9d9b27?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8aGVhbHRoeSUyMGNoaWNrZW4lMjBzYWxhZCUyMG1lYWwlMjBwcmVwfGVufDF8MXx8fDE3OTc2NjA0MjZ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1560125738-21281f9d9b27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8aGVhbHRoeSUyMGNoaWNrZW4lMjBzYWxhZCUyMG1lYWwlMjBwcmVwfGVufDF8MXx8fDE3OTc2NjA0MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/m3OuPu9oTuY/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Nnx8aGVhbHRoeSUyMGNoaWNrZW4lMjBzYWxhZCUyMG1lYWwlMjBwcmVwfGVufDF8MXx8fDE3OTc2NjA0MjZ8MA",
+      "score": 6
+    },
+    {
+      "id": "u-uvN8FREavi8",
+      "width": 3648,
+      "height": 5616,
+      "alt": "vegetable salad Fast Food",
+      "photographer": "FAYYAZ KH",
+      "photographer_url": "https://unsplash.com/@fayyazkh?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/vegetable-salad-uvN8FREavi8?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1575890125244-db52b074ca9e?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGhlYWx0aHklMjBjaGlja2VuJTIwc2FsYWQlMjBtZWFsJTIwcHJlcHxlbnwxfDF8fHwxNzk3NjYwNDI2fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1575890125244-db52b074ca9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGhlYWx0aHklMjBjaGlja2VuJTIwc2FsYWQlMjBtZWFsJTIwcHJlcHxlbnwxfDF8fHwxNzk3NjYwNDI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/uvN8FREavi8/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGhlYWx0aHklMjBjaGlja2VuJTIwc2FsYWQlMjBtZWFsJTIwcHJlcHxlbnwxfDF8fHwxNzk3NjYwNDI2fDA",
+      "score": 6
+    },
+    {
+      "id": "u-rFNAyoJNWd0",
+      "width": 3024,
+      "height": 4032,
+      "alt": "sliced tomato and green vegetable on brown ceramic bowl Bowl of salad",
+      "photographer": "Andrii Leonov",
+      "photographer_url": "https://unsplash.com/@leoand1?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sliced-tomato-and-green-vegetable-on-brown-ceramic-bowl-rFNAyoJNWd0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1617212287762-93de692f8c8b?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjN8fGhlYWx0aHklMjBjaGlja2VuJTIwc2FsYWQlMjBtZWFsJTIwcHJlcHxlbnwxfDF8fHwxNzk3NjYwNDI2fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1617212287762-93de692f8c8b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjN8fGhlYWx0aHklMjBjaGlja2VuJTIwc2FsYWQlMjBtZWFsJTIwcHJlcHxlbnwxfDF8fHwxNzk3NjYwNDI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/rFNAyoJNWd0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjN8fGhlYWx0aHklMjBjaGlja2VuJTIwc2FsYWQlMjBtZWFsJTIwcHJlcHxlbnwxfDF8fHwxNzk3NjYwNDI2fDA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Classic Caesar Salad",
+            "url": "https://www.seriouseats.com/classic-caesar-salad-recipe"
+          },
+          {
+            "name": "Skinnytaste - Healthy Chicken Caesar Salad",
+            "url": "https://www.skinnytaste.com/chicken-caesar-salad/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [
+      "unusual unit 'pound' for 'boneless skinless chicken breasts'",
+      "unusual unit 'tablespoons' for 'grated Parmesan cheese'",
+      "unusual unit 'tablespoon' for 'fresh lemon juice'",
+      "unusual unit 'teaspoon' for 'minced garlic'",
+      "unusual unit 'teaspoon' for 'Dijon mustard'",
+      "unusual unit 'teaspoon' for 'anchovy paste'",
+      "unusual unit 'heads' for 'romaine lettuce'",
+      "unusual unit 'teaspoon' for 'salt'",
+      "unusual unit 'teaspoon' for 'black pepper'"
+    ],
+    "model": "gemini-3.5-flash"
+  },
+  "created": "2026-12-19"
+}

@@ -1,0 +1,278 @@
+{
+  "title": "High-Protein Sheet Pan Lemon Herb Chicken Breast and Green Beans",
+  "description": "Tender lemon herb chicken breast and crisp green beans roast together on a single pan for an easy weeknight dinner with 35 grams of protein per serving. This simple meal comes together in just 25 minutes from prep to table. Save it for your next meal prep.",
+  "cuisine": "American",
+  "category": "Dinner",
+  "servings": 4,
+  "protein_g_per_serving": 35,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "4",
+      "unit": "large",
+      "item": "boneless skinless chicken breasts",
+      "metric": "680 g",
+      "note": "trimmed of excess fat"
+    },
+    {
+      "qty": "1",
+      "unit": "pound",
+      "item": "fresh green beans",
+      "metric": "454 g",
+      "note": "stem ends trimmed"
+    },
+    {
+      "qty": "2",
+      "unit": "tablespoons",
+      "item": "olive oil",
+      "metric": "30 ml",
+      "note": "divided"
+    },
+    {
+      "qty": "2",
+      "unit": "tablespoons",
+      "item": "fresh lemon juice",
+      "metric": "30 ml",
+      "note": "plus lemon wedges for serving"
+    },
+    {
+      "qty": "3",
+      "unit": "cloves",
+      "item": "garlic",
+      "metric": "9 g",
+      "note": "minced"
+    },
+    {
+      "qty": "1",
+      "unit": "teaspoon",
+      "item": "dried oregano",
+      "metric": "3 g",
+      "note": "crushed"
+    },
+    {
+      "qty": "1",
+      "unit": "teaspoon",
+      "item": "kosher salt",
+      "metric": "6 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1/2",
+      "unit": "teaspoon",
+      "item": "black pepper",
+      "metric": "2 g",
+      "note": "divided"
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 400°F [200°C] and line a large rimmed baking sheet with parchment paper.",
+    "In a small bowl, whisk together 1 tablespoon of olive oil, lemon juice, minced garlic, oregano, half of the salt, and half of the black pepper.",
+    "Place the chicken breasts on one side of the prepared baking sheet and brush the lemon herb mixture evenly over all sides of the chicken.",
+    "Toss the trimmed green beans on the other side of the baking sheet with the remaining 1 tablespoon of olive oil, remaining salt, and remaining black pepper until evenly coated.",
+    "Bake in the preheated oven at 400°F [200°C] for 15 to 18 minutes, or until the chicken reaches an internal temperature of 165°F [74°C] and the green beans are tender-crisp with light charring.",
+    "Remove from the oven, let the chicken rest for 5 minutes, then slice and serve immediately with fresh lemon wedges."
+  ],
+  "tips": [
+    "Ensure chicken breasts are roughly even in thickness so they cook at the same rate.",
+    "Store leftovers in an airtight container in the refrigerator for up to 4 days.",
+    "Reheat gently in the microwave or a warm skillet until warmed through."
+  ],
+  "storage": "Refrigerate in an airtight container for up to 4 days.",
+  "tools": [
+    "large rimmed baking sheet",
+    "parchment paper",
+    "small mixing bowl",
+    "whisk",
+    "instant-read digital meat thermometer"
+  ],
+  "keywords": [
+    "high protein meals",
+    "high protein dinner",
+    "high protein meal prep",
+    "high protein recipes",
+    "sheet pan chicken breast",
+    "lemon herb chicken and green beans",
+    "easy high protein dinners"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Dinner: Sheet Pan Lemon Herb Chicken and Green Beans",
+      "description": "Get 35g of protein with this easy sheet pan lemon herb chicken breast and green beans recipe made in 25 minutes. Perfect for quick weeknight dinners or meal prep. Save it for your next meal prep.",
+      "overlay": "35g Protein Sheet Pan Chicken",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "Baked chicken breast and green beans on a sheet pan with lemon wedges"
+    },
+    {
+      "hook_type": "speed",
+      "title": "High Protein Meals: 25-Minute Sheet Pan Lemon Chicken Dinner",
+      "description": "Make a quick 25-minute high protein meal featuring lemon herb chicken breast and tender green beans with 35g of protein per serving. Simple cleanup on one pan. Save it for your next meal prep.",
+      "overlay": "25-Minute Lemon Chicken Dinner",
+      "subline": "35g Protein Per Serving",
+      "alt_text": "Sliced lemon herb chicken breast next to roasted green beans on parchment paper"
+    },
+    {
+      "hook_type": "budget",
+      "title": "High Protein Dinner: Simple Sheet Pan Lemon Chicken and Beans",
+      "description": "Cook an affordable high protein meal with chicken breast and green beans delivering 35g of protein in just 25 minutes. Uses basic pantry ingredients and one pan. Save it for your next meal prep.",
+      "overlay": "Easy Pantry Sheet Pan Chicken",
+      "subline": "35g Protein Meal Prep",
+      "alt_text": "Close up of roasted green beans and juicy seasoned chicken breast"
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Meal Prep: Lemon Herb Chicken and Green Beans",
+      "description": "Prep your high protein meals ahead with this easy sheet pan lemon herb chicken breast and green beans recipe providing 35g of protein. Ready in 25 minutes total. Save it for your next meal prep.",
+      "overlay": "Prep Once: High Protein Chicken",
+      "subline": "35g Protein Per Serving",
+      "alt_text": "Meal prep container filled with roasted chicken breast and green beans"
+    }
+  ],
+  "video_script": {
+    "hook": "Make this 25-minute sheet pan chicken dinner with 35 grams of protein.",
+    "steps_short": [
+      "Line a baking sheet with parchment paper.",
+      "Place chicken breasts on one side and brush with lemon herb marinade.",
+      "Toss green beans in olive oil, salt, and pepper on the other side.",
+      "Bake at 400 degrees Fahrenheit for 15 minutes until the chicken reaches 165 degrees.",
+      "Rest, slice, and serve with fresh lemon wedges."
+    ],
+    "outro": "Get the full recipe and nutrition breakdown on the website."
+  },
+  "photo_queries": [
+    "sheet pan lemon herb chicken breast and green beans",
+    "baked chicken breast with green beans",
+    "high protein chicken dinner on baking sheet"
+  ],
+  "must_match": [
+    "chicken",
+    "beans",
+    "lemon"
+  ],
+  "board": "30 Minute High Protein Meals",
+  "slug": "high-protein-sheet-pan-lemon-herb-chicken-breast-and-green-beans",
+  "protein_g": 35,
+  "photos": [
+    {
+      "id": "u-fQIisY75G-4",
+      "width": 4488,
+      "height": 6725,
+      "alt": "a lemon, garlic, and herbs on a black surface A lemon, garlic, rosemary, and tomato on a black surface",
+      "photographer": "Serhii Kalyn",
+      "photographer_url": "https://unsplash.com/@serhiikalyn?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-lemon-garlic-and-herbs-on-a-black-surface-fQIisY75G-4?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1701960980837-f8a10c704789?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjN8fHNoZWV0JTIwcGFuJTIwbGVtb24lMjBoZXJiJTIwY2hpY2tlbiUyMGJyZWFzdCUyMGFuZCUyMGdyZWVuJTIwYmVhbnN8ZW58MXwxfHx8MTc5NzY2MDUyMXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1701960980837-f8a10c704789?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjN8fHNoZWV0JTIwcGFuJTIwbGVtb24lMjBoZXJiJTIwY2hpY2tlbiUyMGJyZWFzdCUyMGFuZCUyMGdyZWVuJTIwYmVhbnN8ZW58MXwxfHx8MTc5NzY2MDUyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/fQIisY75G-4/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjN8fHNoZWV0JTIwcGFuJTIwbGVtb24lMjBoZXJiJTIwY2hpY2tlbiUyMGJyZWFzdCUyMGFuZCUyMGdyZWVuJTIwYmVhbnN8ZW58MXwxfHx8MTc5NzY2MDUyMXww",
+      "score": 8
+    },
+    {
+      "id": "u-DQdDD3iwt2I",
+      "width": 2000,
+      "height": 3000,
+      "alt": "green peas on top of brown wooden chopping board Prepping Green Beans",
+      "photographer": "Neha Deshmukh",
+      "photographer_url": "https://unsplash.com/@nehadeshmukh?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/green-peas-on-top-of-brown-wooden-chopping-board-DQdDD3iwt2I?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1424593463432-4104fa2c015a?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fHNoZWV0JTIwcGFuJTIwbGVtb24lMjBoZXJiJTIwY2hpY2tlbiUyMGJyZWFzdCUyMGFuZCUyMGdyZWVuJTIwYmVhbnN8ZW58MXwxfHx8MTc5NzY2MDUyMXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1424593463432-4104fa2c015a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fHNoZWV0JTIwcGFuJTIwbGVtb24lMjBoZXJiJTIwY2hpY2tlbiUyMGJyZWFzdCUyMGFuZCUyMGdyZWVuJTIwYmVhbnN8ZW58MXwxfHx8MTc5NzY2MDUyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/DQdDD3iwt2I/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fHNoZWV0JTIwcGFuJTIwbGVtb24lMjBoZXJiJTIwY2hpY2tlbiUyMGJyZWFzdCUyMGFuZCUyMGdyZWVuJTIwYmVhbnN8ZW58MXwxfHx8MTc5NzY2MDUyMXww",
+      "score": 8
+    },
+    {
+      "id": "u-dkyzXKh9UA4",
+      "width": 3024,
+      "height": 4032,
+      "alt": "a close up of a plate of food with lemons",
+      "photographer": "Ronit Shaked",
+      "photographer_url": "https://unsplash.com/@ronit_sha?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-close-up-of-a-plate-of-food-with-lemons-dkyzXKh9UA4?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1642338320882-d966ad8587f2?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fHNoZWV0JTIwcGFuJTIwbGVtb24lMjBoZXJiJTIwY2hpY2tlbiUyMGJyZWFzdCUyMGFuZCUyMGdyZWVuJTIwYmVhbnN8ZW58MXwxfHx8MTc5NzY2MDUyMXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1642338320882-d966ad8587f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fHNoZWV0JTIwcGFuJTIwbGVtb24lMjBoZXJiJTIwY2hpY2tlbiUyMGJyZWFzdCUyMGFuZCUyMGdyZWVuJTIwYmVhbnN8ZW58MXwxfHx8MTc5NzY2MDUyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/dkyzXKh9UA4/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fHNoZWV0JTIwcGFuJTIwbGVtb24lMjBoZXJiJTIwY2hpY2tlbiUyMGJyZWFzdCUyMGFuZCUyMGdyZWVuJTIwYmVhbnN8ZW58MXwxfHx8MTc5NzY2MDUyMXww",
+      "score": 6
+    },
+    {
+      "id": "u-ULNq-XqvGGM",
+      "width": 3578,
+      "height": 4472,
+      "alt": "a person is holding a lemon over a plate of food",
+      "photographer": "Sama Hosseini",
+      "photographer_url": "https://unsplash.com/@samahosseini?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-person-is-holding-a-lemon-over-a-plate-of-food-ULNq-XqvGGM?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1643381367072-8a7b387f1c53?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fHNoZWV0JTIwcGFuJTIwbGVtb24lMjBoZXJiJTIwY2hpY2tlbiUyMGJyZWFzdCUyMGFuZCUyMGdyZWVuJTIwYmVhbnN8ZW58MXwxfHx8MTc5NzY2MDUyMXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1643381367072-8a7b387f1c53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fHNoZWV0JTIwcGFuJTIwbGVtb24lMjBoZXJiJTIwY2hpY2tlbiUyMGJyZWFzdCUyMGFuZCUyMGdyZWVuJTIwYmVhbnN8ZW58MXwxfHx8MTc5NzY2MDUyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/ULNq-XqvGGM/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fHNoZWV0JTIwcGFuJTIwbGVtb24lMjBoZXJiJTIwY2hpY2tlbiUyMGJyZWFzdCUyMGFuZCUyMGdyZWVuJTIwYmVhbnN8ZW58MXwxfHx8MTc5NzY2MDUyMXww",
+      "score": 6
+    },
+    {
+      "id": "u-XqvlGdx76Xo",
+      "width": 3744,
+      "height": 4845,
+      "alt": "grilled meat dish lemon poppyseed poundcake",
+      "photographer": "Cristina Matos-Albers",
+      "photographer_url": "https://unsplash.com/@matosalbers?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/grilled-meat-dish-XqvlGdx76Xo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1576618148265-d77ad31fa462?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjh8fHNoZWV0JTIwcGFuJTIwbGVtb24lMjBoZXJiJTIwY2hpY2tlbiUyMGJyZWFzdCUyMGFuZCUyMGdyZWVuJTIwYmVhbnN8ZW58MXwxfHx8MTc5NzY2MDUyMXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1576618148265-d77ad31fa462?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjh8fHNoZWV0JTIwcGFuJTIwbGVtb24lMjBoZXJiJTIwY2hpY2tlbiUyMGJyZWFzdCUyMGFuZCUyMGdyZWVuJTIwYmVhbnN8ZW58MXwxfHx8MTc5NzY2MDUyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/XqvlGdx76Xo/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjh8fHNoZWV0JTIwcGFuJTIwbGVtb24lMjBoZXJiJTIwY2hpY2tlbiUyMGJyZWFzdCUyMGFuZCUyMGdyZWVuJTIwYmVhbnN8ZW58MXwxfHx8MTc5NzY2MDUyMXww",
+      "score": 6
+    },
+    {
+      "id": "u-7cxSDJZ1YH0",
+      "width": 3766,
+      "height": 5649,
+      "alt": "fried chicken wings in round white ceramic plate",
+      "photographer": "Eiliv Aceron",
+      "photographer_url": "https://unsplash.com/@shootdelicious?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/fried-chicken-wings-in-round-white-ceramic-plate-7cxSDJZ1YH0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1562672623-11d8f6cbd35d?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8YmFrZWQlMjBjaGlja2VuJTIwYnJlYXN0JTIwd2l0aCUyMGdyZWVuJTIwYmVhbnN8ZW58MXwxfHx8MTc5NzY2MDUyMnww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1562672623-11d8f6cbd35d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8YmFrZWQlMjBjaGlja2VuJTIwYnJlYXN0JTIwd2l0aCUyMGdyZWVuJTIwYmVhbnN8ZW58MXwxfHx8MTc5NzY2MDUyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/7cxSDJZ1YH0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8YmFrZWQlMjBjaGlja2VuJTIwYnJlYXN0JTIwd2l0aCUyMGdyZWVuJTIwYmVhbnN8ZW58MXwxfHx8MTc5NzY2MDUyMnww",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Damn Delicious - Sheet Pan Lemon Herb Chicken and Veggies",
+            "url": "https://damndelicious.net/2019/04/10/sheet-pan-lemon-herb-chicken-and-veggies/"
+          },
+          {
+            "name": "Well Plated - Healthy Sheet Pan Lemon Herb Chicken",
+            "url": "https://www.wellplated.com/sheet-pan-lemon-herb-chicken/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [
+      "unusual unit 'pound' for 'fresh green beans'",
+      "unusual unit 'tablespoons' for 'olive oil'",
+      "unusual unit 'tablespoons' for 'fresh lemon juice'",
+      "unusual unit 'teaspoon' for 'dried oregano'",
+      "unusual unit 'teaspoon' for 'kosher salt'",
+      "unusual unit 'teaspoon' for 'black pepper'"
+    ],
+    "model": "gemini-3.5-flash"
+  },
+  "created": "2026-12-19"
+}

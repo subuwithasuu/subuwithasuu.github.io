@@ -1,0 +1,257 @@
+{
+  "title": "Crockpot Shredded Chicken Taco Bowls with Black Beans",
+  "description": "Crockpot shredded chicken taco bowls with black beans make an easy high-protein meal prep recipe with 42g of protein per serving and just 25 minutes of active time. Tender seasoned chicken and protein-rich beans pair with fluffy rice for a satisfying lunch or dinner.",
+  "cuisine": "Mexican-American",
+  "category": "Meal Prep",
+  "servings": 4,
+  "protein_g_per_serving": 42,
+  "prep_minutes": 10,
+  "cook_minutes": 240,
+  "total_minutes": 250,
+  "ingredients": [
+    {
+      "qty": "1 1/2",
+      "unit": "lbs",
+      "item": "boneless skinless chicken breasts",
+      "metric": "680 g",
+      "note": "trimmed"
+    },
+    {
+      "qty": "1",
+      "unit": "packet",
+      "item": "taco seasoning",
+      "metric": "28 g",
+      "note": "low sodium"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "salsa",
+      "metric": "120 ml",
+      "note": "your favorite variety"
+    },
+    {
+      "qty": "1",
+      "unit": "can",
+      "item": "black beans",
+      "metric": "400 g",
+      "note": "rinsed and drained"
+    },
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "cooked brown rice",
+      "metric": "390 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "shredded cheddar cheese",
+      "metric": "56 g",
+      "note": "divided"
+    }
+  ],
+  "steps": [
+    "Place 680 g of boneless skinless chicken breasts into the 6-quart slow cooker. Sprinkle 28 g of taco seasoning evenly over the chicken, then pour 120 ml of salsa on top.",
+    "Cover and cook on LOW heat for 4 hours, or until the chicken reaches an internal temperature of 165°F (74°C) and easily pulls apart with a fork.",
+    "Remove the cooked chicken from the slow cooker and use two forks to shred the meat completely, then return the shredded chicken back to the slow cooker juices.",
+    "Add 400 g of rinsed black beans directly into the slow cooker with the shredded chicken and stir to combine, letting them warm through on LOW heat for 10 minutes.",
+    "Divide 390 g of cooked brown rice evenly among four meal prep containers, top each with the chicken and black bean mixture, and sprinkle with 56 g of shredded cheddar cheese."
+  ],
+  "tips": [
+    "Swap brown rice for quinoa or cauliflower rice to fit your specific macro goals.",
+    "Store meal prep containers in the refrigerator for up to 4 days.",
+    "Reheat in the microwave for 90 seconds until steaming hot before eating."
+  ],
+  "storage": "Store in airtight containers in the refrigerator for up to 4 days or freeze for up to 3 months.",
+  "tools": [
+    "6-quart slow cooker",
+    "two forks",
+    "measuring cups",
+    "four meal prep containers"
+  ],
+  "keywords": [
+    "high protein meal prep",
+    "chicken taco bowls",
+    "crockpot chicken meal prep",
+    "high protein dinner",
+    "healthy chicken and beans",
+    "easy meal prep recipes"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Meal Prep: Crockpot Chicken Taco Bowls",
+      "description": "High protein meal prep gets easier with these crockpot shredded chicken taco bowls with black beans, packed with 42g of protein per serving and ready in 250 minutes. Tender chicken, protein-rich beans, and rice create a macro-friendly lunch or dinner. Save it for your next meal prep.",
+      "overlay": "42g Protein Chicken Taco Bowls",
+      "subline": "High Protein Meal Prep",
+      "alt_text": "Four meal prep containers filled with brown rice, shredded taco chicken, black beans, and melted cheese."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Cheap High Protein Meal Prep Chicken Taco Bowls",
+      "description": "Cheap high protein meal prep features these crockpot shredded chicken taco bowls with black beans delivering 42g of protein per serving in 250 minutes. Simple pantry ingredients come together for effortless weekday lunches. Save it for your next meal prep.",
+      "overlay": "Easy Bulk Chicken Meal Prep",
+      "subline": "Budget Friendly Ingredients",
+      "alt_text": "Close-up of shredded taco chicken and black beans in a bowl garnished with cheese."
+    },
+    {
+      "hook_type": "speed",
+      "title": "High Protein Dinner: Slow Cooker Chicken Bowls",
+      "description": "High protein dinner is effortless with 250-minute crockpot shredded chicken taco bowls with black beans, providing 42g of protein per serving. Let your slow cooker do the work for a delicious, macro-friendly meal. Save it for your next meal prep.",
+      "overlay": "Set And Forget Chicken Dinner",
+      "subline": "Ready in 250 Minutes",
+      "alt_text": "Slow cooker filled with shredded Mexican chicken and black beans."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Recipes: Chicken and Black Bean Bowls",
+      "description": "High protein recipes like these crockpot shredded chicken taco bowls with black beans give you 42g of protein per serving and make meal prep a breeze. Enjoy a flavorful, balanced dish all week long. Save it for your next meal prep.",
+      "overlay": "Prep Once Eat All Week",
+      "subline": "42g Protein Per Serving",
+      "alt_text": "Overhead view of stacked meal prep containers with chicken taco bowls."
+    }
+  ],
+  "video_script": {
+    "hook": "Make these crockpot chicken taco bowls with 42 grams of protein.",
+    "steps_short": [
+      "Place chicken, taco seasoning, and salsa into the slow cooker.",
+      "Cook on low heat for 4 hours until 165 degrees Fahrenheit.",
+      "Shred the tender chicken and return it to the juices.",
+      "Stir in black beans and let them warm through.",
+      "Divide rice, chicken, beans, and cheese into containers."
+    ],
+    "outro": "Get the full recipe on the website."
+  },
+  "photo_queries": [
+    "chicken taco bowls meal prep containers",
+    "shredded chicken and black beans bowl",
+    "slow cooker chicken taco bowls"
+  ],
+  "must_match": [
+    "chicken",
+    "bowls",
+    "beans"
+  ],
+  "board": "High Protein Meal Prep",
+  "slug": "crockpot-shredded-chicken-taco-bowls-with-black-beans",
+  "protein_g": 42,
+  "photos": [
+    {
+      "id": "u-HfP6kWFQvfU",
+      "width": 2268,
+      "height": 4032,
+      "alt": "a bowl of food food, lunch, dinner, vegan, colorful, cafe, restaurant ",
+      "photographer": "Anna Sullivan",
+      "photographer_url": "https://unsplash.com/@aesullivan2010?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-food-HfP6kWFQvfU?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1652056434157-0acc35cf5dbd?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8c2hyZWRkZWQlMjBjaGlja2VuJTIwYW5kJTIwYmxhY2slMjBiZWFucyUyMGJvd2x8ZW58MXwxfHx8MTc5NzY2MDIxMHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1652056434157-0acc35cf5dbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8c2hyZWRkZWQlMjBjaGlja2VuJTIwYW5kJTIwYmxhY2slMjBiZWFucyUyMGJvd2x8ZW58MXwxfHx8MTc5NzY2MDIxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/HfP6kWFQvfU/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8c2hyZWRkZWQlMjBjaGlja2VuJTIwYW5kJTIwYmxhY2slMjBiZWFucyUyMGJvd2x8ZW58MXwxfHx8MTc5NzY2MDIxMHww",
+      "score": 6
+    },
+    {
+      "id": "u-m2TCwvhMjek",
+      "width": 5504,
+      "height": 8256,
+      "alt": "a bowl of food sitting on top of a table",
+      "photographer": "Natalia Marcelewicz",
+      "photographer_url": "https://unsplash.com/@nataliila?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-food-sitting-on-top-of-a-table-m2TCwvhMjek?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1690021416491-885d0cd1f250?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8c2hyZWRkZWQlMjBjaGlja2VuJTIwYW5kJTIwYmxhY2slMjBiZWFucyUyMGJvd2x8ZW58MXwxfHx8MTc5NzY2MDIxMHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1690021416491-885d0cd1f250?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8c2hyZWRkZWQlMjBjaGlja2VuJTIwYW5kJTIwYmxhY2slMjBiZWFucyUyMGJvd2x8ZW58MXwxfHx8MTc5NzY2MDIxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/m2TCwvhMjek/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8c2hyZWRkZWQlMjBjaGlja2VuJTIwYW5kJTIwYmxhY2slMjBiZWFucyUyMGJvd2x8ZW58MXwxfHx8MTc5NzY2MDIxMHww",
+      "score": 6
+    },
+    {
+      "id": "u-8OK7anaEKMo",
+      "width": 4016,
+      "height": 6016,
+      "alt": "a white bowl filled with food on top of a table",
+      "photographer": "Luna Wang",
+      "photographer_url": "https://unsplash.com/@lunawangjl?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-white-bowl-filled-with-food-on-top-of-a-table-8OK7anaEKMo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1672842744841-1cad5133bc24?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fHNocmVkZGVkJTIwY2hpY2tlbiUyMGFuZCUyMGJsYWNrJTIwYmVhbnMlMjBib3dsfGVufDF8MXx8fDE3OTc2NjAyMTF8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1672842744841-1cad5133bc24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fHNocmVkZGVkJTIwY2hpY2tlbiUyMGFuZCUyMGJsYWNrJTIwYmVhbnMlMjBib3dsfGVufDF8MXx8fDE3OTc2NjAyMTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/8OK7anaEKMo/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTZ8fHNocmVkZGVkJTIwY2hpY2tlbiUyMGFuZCUyMGJsYWNrJTIwYmVhbnMlMjBib3dsfGVufDF8MXx8fDE3OTc2NjAyMTF8MA",
+      "score": 6
+    },
+    {
+      "id": "u-aQTdDehaJKs",
+      "width": 2075,
+      "height": 3130,
+      "alt": "A bowl of food with a spoon on a table Ilford 3200",
+      "photographer": "T",
+      "photographer_url": "https://unsplash.com/@tanyabarrow?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-food-with-a-spoon-on-a-table-aQTdDehaJKs?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1765448809103-69ebebc36918?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjF8fHNocmVkZGVkJTIwY2hpY2tlbiUyMGFuZCUyMGJsYWNrJTIwYmVhbnMlMjBib3dsfGVufDF8MXx8fDE3OTc2NjAyMTF8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1765448809103-69ebebc36918?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjF8fHNocmVkZGVkJTIwY2hpY2tlbiUyMGFuZCUyMGJsYWNrJTIwYmVhbnMlMjBib3dsfGVufDF8MXx8fDE3OTc2NjAyMTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/aQTdDehaJKs/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjF8fHNocmVkZGVkJTIwY2hpY2tlbiUyMGFuZCUyMGJsYWNrJTIwYmVhbnMlMjBib3dsfGVufDF8MXx8fDE3OTc2NjAyMTF8MA",
+      "score": 6
+    },
+    {
+      "id": "u-HtRTsaVyIcM",
+      "width": 4000,
+      "height": 6000,
+      "alt": "a bowl of food on a wooden table",
+      "photographer": "Madeline Liu",
+      "photographer_url": "https://unsplash.com/@madeline_sd?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-food-on-a-wooden-table-HtRTsaVyIcM?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1685270386881-afb0676b1f34?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fHNocmVkZGVkJTIwY2hpY2tlbiUyMGFuZCUyMGJsYWNrJTIwYmVhbnMlMjBib3dsfGVufDF8MXx8fDE3OTc2NjAyMTF8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1685270386881-afb0676b1f34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fHNocmVkZGVkJTIwY2hpY2tlbiUyMGFuZCUyMGJsYWNrJTIwYmVhbnMlMjBib3dsfGVufDF8MXx8fDE3OTc2NjAyMTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/HtRTsaVyIcM/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjV8fHNocmVkZGVkJTIwY2hpY2tlbiUyMGFuZCUyMGJsYWNrJTIwYmVhbnMlMjBib3dsfGVufDF8MXx8fDE3OTc2NjAyMTF8MA",
+      "score": 6
+    },
+    {
+      "id": "u-nBZD0N_fIm4",
+      "width": 3122,
+      "height": 4158,
+      "alt": "white ceramic bowl with food",
+      "photographer": "Dongsh",
+      "photographer_url": "https://unsplash.com/@dongsh?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/white-ceramic-bowl-with-food-nBZD0N_fIm4?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1628268444675-784a289d3a30?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fHNocmVkZGVkJTIwY2hpY2tlbiUyMGFuZCUyMGJsYWNrJTIwYmVhbnMlMjBib3dsfGVufDF8MXx8fDE3OTc2NjAyMTF8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1628268444675-784a289d3a30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fHNocmVkZGVkJTIwY2hpY2tlbiUyMGFuZCUyMGJsYWNrJTIwYmVhbnMlMjBib3dsfGVufDF8MXx8fDE3OTc2NjAyMTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/nBZD0N_fIm4/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fHNocmVkZGVkJTIwY2hpY2tlbiUyMGFuZCUyMGJsYWNrJTIwYmVhbnMlMjBib3dsfGVufDF8MXx8fDE3OTc2NjAyMTF8MA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Skinnytaste - Slow Cooker Salsa Verde Chicken",
+            "url": "https://www.skinnytaste.com/slow-cooker-salsa-verde-chicken/"
+          },
+          {
+            "name": "Budget Bytes - Slow Cooker Salsa Chicken",
+            "url": "https://www.budgetbytes.com/slow-cooker-salsa-chicken/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [
+      "total time 250 min is above the 45 min target",
+      "unusual unit 'packet' for 'taco seasoning'"
+    ],
+    "model": "gemini-3.5-flash"
+  },
+  "created": "2026-12-19"
+}

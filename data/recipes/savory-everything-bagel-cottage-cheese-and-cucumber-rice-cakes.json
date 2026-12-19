@@ -1,0 +1,238 @@
+{
+  "title": "Savory Everything Bagel Cottage Cheese and Cucumber Rice Cakes",
+  "description": "These savory everything bagel cottage cheese and cucumber rice cakes deliver 13g of protein in just 5 minutes. Creamy cottage cheese and crunchy cucumber top crispy rice cakes with bold seasoning.",
+  "cuisine": "American",
+  "category": "Snack",
+  "servings": 2,
+  "protein_g_per_serving": 14,
+  "prep_minutes": 5,
+  "cook_minutes": 0,
+  "total_minutes": 5,
+  "ingredients": [
+    {
+      "qty": "4",
+      "unit": "whole",
+      "item": "plain brown rice cakes",
+      "metric": "36 g",
+      "note": "crispy"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "low-fat cottage cheese",
+      "metric": "226 g",
+      "note": "chilled"
+    },
+    {
+      "qty": "1/2",
+      "unit": "medium",
+      "item": "english cucumber",
+      "metric": "100 g",
+      "note": "thinly sliced"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "everything bagel seasoning",
+      "metric": "9 g",
+      "note": "standard blend"
+    }
+  ],
+  "steps": [
+    "Place 4 plain brown rice cakes on a clean cutting board or plate in a single layer.",
+    "Divide 226 g of chilled low-fat cottage cheese evenly across the 4 rice cakes, spreading it into an even layer using the back of a spoon.",
+    "Arrange the thinly sliced cucumber (100 g total) neatly over the cottage cheese layer on each rice cake until fully covered.",
+    "Sprinkle 1 tbsp of everything bagel seasoning evenly over the cucumbers and cottage cheese, ensuring a uniform coating before serving immediately."
+  ],
+  "tips": [
+    "Use thick-cut cucumber slices for extra crunch.",
+    "Assemble right before eating to keep the rice cakes crisp."
+  ],
+  "storage": "Best consumed immediately. Not recommended for make-ahead storage due to moisture from the cucumbers.",
+  "tools": [
+    "cutting board",
+    "chef's knife",
+    "measuring cups",
+    "spoon"
+  ],
+  "keywords": [
+    "high protein snacks",
+    "protein snacks",
+    "cottage cheese snacks",
+    "savory rice cake toppings",
+    "easy high protein recipes",
+    "quick macro friendly snacks"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Snacks: 13g Protein Rice Cakes in 5 Minutes",
+      "description": "High protein snacks like these savory everything bagel cottage cheese and cucumber rice cakes deliver 13g of protein in just 5 minutes. Quick to assemble and packed with flavor, this is a macro-friendly snack you will make on repeat. Save it for your next meal prep.",
+      "overlay": "13g Protein Rice Cake Snacks",
+      "subline": "Ready in 5 Minutes",
+      "alt_text": "Two crispy rice cakes topped with white cottage cheese, sliced cucumbers, and dark everything bagel seasoning."
+    },
+    {
+      "hook_type": "speed",
+      "title": "Protein Snacks: 5-Minute Everything Bagel Rice Cakes",
+      "description": "Protein snacks do not get easier than these savory everything bagel cottage cheese and cucumber rice cakes, ready in 5 minutes with 13g of protein. Crisp rice cakes meet creamy cottage cheese and crunchy vegetables for a satisfying bite. Save it for your next meal prep.",
+      "overlay": "5-Minute Rice Cake Snacks",
+      "subline": "13g Protein Per Serving",
+      "alt_text": "Close-up of a rice cake topped with creamy cottage cheese, fresh cucumber slices, and everything bagel seasoning."
+    },
+    {
+      "hook_type": "budget",
+      "title": "Protein Snacks: Cheap 4-Ingredient Cucumber Rice Cakes",
+      "description": "Protein snacks made affordably with just 4 simple ingredients deliver 13g of protein in 5 minutes. These savory everything bagel cottage cheese and cucumber rice cakes make macro tracking simple and delicious. Save it for your next meal prep.",
+      "overlay": "4-Ingredient Protein Snacks",
+      "subline": "Budget Friendly and Fast",
+      "alt_text": "A plate holding two stacked rice cakes topped with cottage cheese, cucumber slices, and seasoning."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Snacks: Savory Cottage Cheese Rice Cakes",
+      "description": "High protein snacks that satisfy savory cravings are easy with these everything bagel cottage cheese and cucumber rice cakes, offering 13g of protein in 5 minutes. They make a refreshing, macro-friendly bite for any busy afternoon. Save it for your next meal prep.",
+      "overlay": "Crispy Cottage Cheese Rice Cakes",
+      "subline": "13g Protein Packed",
+      "alt_text": "Overhead view of rice cakes topped with white cottage cheese, green cucumber rounds, and bagel seasoning."
+    }
+  ],
+  "video_script": {
+    "hook": "Make these savory rice cakes with 13 grams of protein in 5 minutes.",
+    "steps_short": [
+      "Lay out four plain brown rice cakes on a plate.",
+      "Spread low-fat cottage cheese evenly over each rice cake.",
+      "Top the cottage cheese with thin slices of fresh cucumber.",
+      "Sprinkle everything bagel seasoning generously over the top."
+    ],
+    "outro": "Find the full recipe details on the website."
+  },
+  "photo_queries": [
+    "cottage cheese rice cakes with cucumber and everything bagel seasoning",
+    "savory high protein rice cake snack",
+    "healthy cottage cheese snack plate"
+  ],
+  "must_match": [
+    "rice",
+    "cheese",
+    "cucumber",
+    "snack"
+  ],
+  "board": "High Protein Snacks",
+  "slug": "savory-everything-bagel-cottage-cheese-and-cucumber-rice-cakes",
+  "protein_g": 13,
+  "photos": [
+    {
+      "id": "u-jntQPBIK_sE",
+      "width": 3819,
+      "height": 5728,
+      "alt": "a plate of cheese",
+      "photographer": "Christina",
+      "photographer_url": "https://unsplash.com/@christina_92?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-plate-of-cheese-jntQPBIK_sE?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1661349008073-136bed6e6788?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8aGVhbHRoeSUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBzbmFjayUyMHBsYXRlfGVufDF8MXx8fDE3OTc2NjA0MTR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1661349008073-136bed6e6788?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8aGVhbHRoeSUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBzbmFjayUyMHBsYXRlfGVufDF8MXx8fDE3OTc2NjA0MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/jntQPBIK_sE/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8aGVhbHRoeSUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBzbmFjayUyMHBsYXRlfGVufDF8MXx8fDE3OTc2NjA0MTR8MA",
+      "score": 8
+    },
+    {
+      "id": "u-o0KkA3tqMIA",
+      "width": 3705,
+      "height": 4631,
+      "alt": "a green plate topped with cheese and fruit",
+      "photographer": "Marios Gkortsilas",
+      "photographer_url": "https://unsplash.com/@mr_mgk?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-green-plate-topped-with-cheese-and-fruit-o0KkA3tqMIA?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1675670638315-73517b091212?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8aGVhbHRoeSUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBzbmFjayUyMHBsYXRlfGVufDF8MXx8fDE3OTc2NjA0MTR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1675670638315-73517b091212?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8aGVhbHRoeSUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBzbmFjayUyMHBsYXRlfGVufDF8MXx8fDE3OTc2NjA0MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/o0KkA3tqMIA/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8aGVhbHRoeSUyMGNvdHRhZ2UlMjBjaGVlc2UlMjBzbmFjayUyMHBsYXRlfGVufDF8MXx8fDE3OTc2NjA0MTR8MA",
+      "score": 8
+    },
+    {
+      "id": "u-VJj3zVblZC8",
+      "width": 3024,
+      "height": 4032,
+      "alt": "sliced carrots and white cheese on white ceramic plate",
+      "photographer": "sopo tsulukidze",
+      "photographer_url": "https://unsplash.com/@sopots?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sliced-carrots-and-white-cheese-on-white-ceramic-plate-VJj3zVblZC8?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1611668317874-d0ae6dab6e12?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fGhlYWx0aHklMjBjb3R0YWdlJTIwY2hlZXNlJTIwc25hY2slMjBwbGF0ZXxlbnwxfDF8fHwxNzk3NjYwNDE0fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1611668317874-d0ae6dab6e12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fGhlYWx0aHklMjBjb3R0YWdlJTIwY2hlZXNlJTIwc25hY2slMjBwbGF0ZXxlbnwxfDF8fHwxNzk3NjYwNDE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/VJj3zVblZC8/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fGhlYWx0aHklMjBjb3R0YWdlJTIwY2hlZXNlJTIwc25hY2slMjBwbGF0ZXxlbnwxfDF8fHwxNzk3NjYwNDE0fDA",
+      "score": 8
+    },
+    {
+      "id": "u-kxkhXoEFwW4",
+      "width": 4000,
+      "height": 6000,
+      "alt": "a plate of cheese and strawberries on a table",
+      "photographer": "Dima Solomin",
+      "photographer_url": "https://unsplash.com/@solomin_d?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-plate-of-cheese-and-strawberries-on-a-table-kxkhXoEFwW4?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1653812218901-63e4dd97f49e?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGhlYWx0aHklMjBjb3R0YWdlJTIwY2hlZXNlJTIwc25hY2slMjBwbGF0ZXxlbnwxfDF8fHwxNzk3NjYwNDE0fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1653812218901-63e4dd97f49e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGhlYWx0aHklMjBjb3R0YWdlJTIwY2hlZXNlJTIwc25hY2slMjBwbGF0ZXxlbnwxfDF8fHwxNzk3NjYwNDE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/kxkhXoEFwW4/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGhlYWx0aHklMjBjb3R0YWdlJTIwY2hlZXNlJTIwc25hY2slMjBwbGF0ZXxlbnwxfDF8fHwxNzk3NjYwNDE0fDA",
+      "score": 8
+    },
+    {
+      "id": "u-Pg_A1jDbn3k",
+      "width": 4000,
+      "height": 6000,
+      "alt": "A person holding a plate of cheese and fruit Cheese in the mountains",
+      "photographer": "Julian Rösner",
+      "photographer_url": "https://unsplash.com/@kipfarl?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-person-holding-a-plate-of-cheese-and-fruit-Pg_A1jDbn3k?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1721306573544-695cc13da5ee?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MzB8fGhlYWx0aHklMjBjb3R0YWdlJTIwY2hlZXNlJTIwc25hY2slMjBwbGF0ZXxlbnwxfDF8fHwxNzk3NjYwNDE0fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1721306573544-695cc13da5ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MzB8fGhlYWx0aHklMjBjb3R0YWdlJTIwY2hlZXNlJTIwc25hY2slMjBwbGF0ZXxlbnwxfDF8fHwxNzk3NjYwNDE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/Pg_A1jDbn3k/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MzB8fGhlYWx0aHklMjBjb3R0YWdlJTIwY2hlZXNlJTIwc25hY2slMjBwbGF0ZXxlbnwxfDF8fHwxNzk3NjYwNDE0fDA",
+      "score": 8
+    },
+    {
+      "id": "u-esi5WK1u-NU",
+      "width": 3952,
+      "height": 5928,
+      "alt": "A white plate topped with cucumbers and other food",
+      "photographer": "Leo_Visions",
+      "photographer_url": "https://unsplash.com/@leo_visions_?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-white-plate-topped-with-cucumbers-and-other-food-esi5WK1u-NU?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1730793666183-87e5d08a0137?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y290dGFnZSUyMGNoZWVzZSUyMHJpY2UlMjBjYWtlcyUyMHdpdGglMjBjdWN1bWJlciUyMGFuZCUyMGV2ZXJ5dGhpbmclMjBiYWdlbCUyMHNlYXNvbmluZ3xlbnwxfDF8fHwxNzk3NjYwNDEzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1730793666183-87e5d08a0137?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y290dGFnZSUyMGNoZWVzZSUyMHJpY2UlMjBjYWtlcyUyMHdpdGglMjBjdWN1bWJlciUyMGFuZCUyMGV2ZXJ5dGhpbmclMjBiYWdlbCUyMHNlYXNvbmluZ3xlbnwxfDF8fHwxNzk3NjYwNDEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/esi5WK1u-NU/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Y290dGFnZSUyMGNoZWVzZSUyMHJpY2UlMjBjYWtlcyUyMHdpdGglMjBjdWN1bWJlciUyMGFuZCUyMGV2ZXJ5dGhpbmclMjBiYWdlbCUyMHNlYXNvbmluZ3xlbnwxfDF8fHwxNzk3NjYwNDEzfDA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "EatingWell - Cottage Cheese & Cucumber Rice Cake",
+            "url": "https://www.eatingwell.com"
+          },
+          {
+            "name": "Skinnytaste - Everything Bagel Cottage Cheese Rice Cakes",
+            "url": "https://www.skinnytaste.com"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash"
+  },
+  "created": "2026-12-19"
+}

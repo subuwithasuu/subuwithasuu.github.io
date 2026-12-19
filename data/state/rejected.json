@@ -8438,5 +8438,447 @@
     "board": "High Protein Meal Prep",
     "reason": "only 0 matching real photos",
     "date": "2026-12-15"
+  },
+  {
+    "title": "Slow Cooker High-Protein White Bean and Turkey Chili",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cooking lean ground turkey for 4 hours on low in a slow cooker after it is already fully cooked will cause it to dry out and become tough. Standard practice for slow cooker chili with pre-browned meat is 2 to 3 hours on low, or the meat should be added raw directly to the slow cooker to simmer for 4 hours.",
+            "The salt content (1/2 tsp for 4 servings plus 2 cups broth and canned beans) is low compared to standard tested recipes; standard is closer to 1 tsp total salt for adequate flavor development."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - White Turkey Chili",
+              "url": "https://www.seriouseats.com/"
+            },
+            {
+              "name": "Skinnytaste - Slow Cooker White Turkey Chili",
+              "url": "https://www.skinnytaste.com/"
+            },
+            {
+              "name": "Allrecipes - White Bean Turkey Chili",
+              "url": "https://www.allrecipes.com/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Slow cookers are generally designed to cook on LOW for 6-8 hours or HIGH for 3-4 hours; a 2-hour total cook time in a slow cooker is far too short for the flavors to meld properly, especially when pre-cooked meat is added. Furthermore, 2 hours on LOW or 1 hour on HIGH will barely bring a cold slow cooker full of broth and beans up to a proper simmer. Recommended slow cooker time for pre-cooked meat chilis is at least 4 hours on LOW or 2-3 hours on HIGH, or alternatively, the recipe can be finished on the stovetop in 30 minutes."
+          ],
+          "sources": [
+            {
+              "name": "Skinnytaste - Slow Cooker White Chicken Chili",
+              "url": "https://www.skinnytaste.com/slow-cooker-white-chicken-chili/"
+            },
+            {
+              "name": "Cookie and Kate - Creamy White Chicken Chili",
+              "url": "https://cookieandkate.com/creamy-white-chicken-chili-recipe/"
+            },
+            {
+              "name": "Allrecipes - Best White Turkey Chili",
+              "url": "https://www.allrecipes.com/recipe/216568/white-turkey-chili/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-19"
+  },
+  {
+    "title": "High-Protein Lentil and Quinoa Salad Prep",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Salt and black pepper are listed in step 4 of the instructions but are completely missing from the ingredients list.",
+            "1 cup of dry quinoa yields about 3 cups of cooked quinoa, which, combined with 1 can of lentils, 1 cup edamame, and 1 cup tomatoes, makes a massive quantity that significantly exceeds the standard 4 meal-prep servings intended here, throwing off the ingredient ratios per serving."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Quinoa Salad with Cucumber, Tomato, and Feta",
+              "url": "https://www.seriouseats.com"
+            },
+            {
+              "name": "BBC Good Food - Lentil & quinoa salad",
+              "url": "https://www.bbcgoodfood.com"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Edamame is raw/frozen and needs brief steaming or boiling for safe and palatable consumption, as raw edamame can cause digestive discomfort.",
+            "Step 2 asks for the quinoa to cool 'completely for 10 minutes', which is physically impossible and contradicts total time constraints."
+          ],
+          "sources": [
+            {
+              "name": "Cookie and Kate - Mediterranean Quinoa Salad",
+              "url": "https://cookieandkate.com/mediterranean-quinoa-salad-recipe/"
+            },
+            {
+              "name": "BBC Good Food - Lentil and feta salad",
+              "url": "https://www.bbcgoodfood.com/recipes/lentil-feta-salad"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Greek Lemon Herb Chicken and Brown Rice Meal Prep Containers",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "rules": [
+        "variant 0: claims 40 Minutes but recipe takes 60 min",
+        "variant 2: claims 40-Minute but recipe takes 60 min",
+        "variant 2: claims 40-Minute but recipe takes 60 min",
+        "variant 2: number 40 in pin text is not a fact of this recipe",
+        "variant 2: number 40 in pin text is not a fact of this recipe"
+      ]
+    },
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Sheet Pan Turkey Sausage and Roasted Vegetable Bowls",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Baking at 400°F for only 15 minutes is insufficient to properly roast dense vegetables like bell peppers and red onions and caramelize zucchini on a crowded sheet pan. Standard recipes roast at 400°F–425°F for 20 to 25 minutes.",
+            "Using only 2 tablespoons of olive oil for 454g of sausage and about 850g of vegetables is a bit low for proper roasting; increasing to 3 tablespoons prevents sticking and promotes better browning."
+          ],
+          "sources": [
+            {
+              "name": "Damn Delicious - Sheet Pan Sausage and Veggies",
+              "url": "https://damndelicious.net/2016/04/20/sheet-pan-sausage-and-veggies/"
+            },
+            {
+              "name": "Chelsea's Messy Apron - Sheet Pan Sausage and Vegetables",
+              "url": "https://www.chelseasmessyapron.com/sheet-pan-sausage-and-vegetables/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Baking on parchment paper at 400°F prevents the vegetables and sliced sausage from getting proper browning and charring compared to roasting directly on an ungreased or lightly oiled metal baking sheet.",
+            "Zucchini releases a lot of moisture during roasting; overcrowding a single baking sheet with 16 oz of sausage and three large vegetables can cause steaming instead of roasting. Dividing across two baking sheets or increasing the temperature to 425°F is standard for crisp-tender results."
+          ],
+          "sources": [
+            {
+              "name": "Damn Delicious - Sheet Pan Sausage and Veggies",
+              "url": "https://damndelicious.net/2016/04/25/sheet-pan-sausage-and-veggies/"
+            },
+            {
+              "name": "Well Plated by Erin - Sheet Pan Sausage and Peppers",
+              "url": "https://www.wellplated.com/sheet-pan-sausage-and-peppers/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Garlic Herb Steak Bites with Sweet Potato and Broccoli Meal Prep",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "1/2-inch diced sweet potatoes will not become tender and fork-pierced in only 15 minutes at 400°F; standard roast time is 20-25 minutes.",
+            "Adding broccoli for only the last 8 minutes of a 15-minute sweet potato roast means the sweet potatoes have already baked for 7 minutes, leaving a total of only 15 minutes for the sweet potatoes—insufficient time for thorough cooking.",
+            "Working in batches is specified for the steak, but no extra oil is provided for subsequent batches if needed, though 1 tablespoon is generally sufficient for 1.5 lbs if done properly in a large enough skillet."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - Garlic Butter Steak Bites",
+              "url": "https://www.recipetineats.com/garlic-butter-steak-bites/"
+            },
+            {
+              "name": "Allrecipes - Garlic Butter Steak Bites",
+              "url": "https://www.allrecipes.com/recipe/284795/garlic-butter-steak-bites/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The salt quantity (1/2 tsp total for 1.5 lbs steak, 400g sweet potato, and 360g broccoli) is significantly under-salted and will taste bland compared to reputable standards (usually around 1 to 1.5 tsp total salt for this volume of food).",
+            "Cooking steak bites over high heat in a cast-iron skillet while adding minced garlic directly to the pan simultaneously will cause the garlic to burn and turn bitter within seconds; garlic should be added near the end with butter or oil lowered in heat."
+          ],
+          "sources": [
+            {
+              "name": "Allrecipes - Garlic Butter Steak Bites and Potatoes",
+              "url": "https://www.allrecipes.com/recipe/284792/garlic-butter-steak-bites-and-potatoes/"
+            },
+            {
+              "name": "RecipeTin Eats - Garlic Butter Steak Bites",
+              "url": "https://www.recipetineats.com/garlic-butter-steak-bites/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Lemon Herb Baked Cod with Quinoa and Roasted Asparagus",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cod fillets (680g total, ~170g each) placed on the same baking sheet as asparagus for 12-15 minutes at 400°F will overcook and dry out. Standard baking time for cod fillets of this thickness at 400°F is 10-12 minutes.",
+            "The recipe steps instruct to place the asparagus on the baking sheet and roast for 15 minutes, then add the cod to the *same* baking sheet and bake for another 12 to 15 minutes, which would result in the asparagus roasting for a total of 25-30 minutes and burning. Asparagus and cod need to go in together for a synchronized time (10-12 minutes), or the asparagus should be started earlier."
+          ],
+          "sources": [
+            {
+              "name": "NYT Cooking - Baked Cod With Lemon and Garlic",
+              "url": "https://cooking.nytimes.com/"
+            },
+            {
+              "name": "Serious Eats - Easy Baked Cod Recipe",
+              "url": "https://www.seriouseats.com/"
+            },
+            {
+              "name": "Allrecipes - Basic Quinoa",
+              "url": "https://www.allrecipes.com/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Baking asparagus and cod simultaneously on a single sheet pan at 400°F (200°C) for 10-12 minutes creates a food safety and doneness conflict: 10-12 minutes is sufficient for thin asparagus, but standard sheet-pan cod typically requires 12-15 minutes depending on thickness, and the USDA recommended internal temperature for fish is 145°F (63°C) rather than 135°F-140°F.",
+            "Total salt (1/2 teaspoon for 680g cod, 1 cup dry quinoa, and 1 bunch asparagus) is significantly under-salted compared to standard test kitchen ratios (typically 1 to 1.5 teaspoons total for this volume of food)."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Easy Baked Cod With Garlic, Lemon, and Herbs",
+              "url": "https://www.seriouseats.com/"
+            },
+            {
+              "name": "BBC Good Food - Lemon & herb baked cod",
+              "url": "https://www.bbcgoodfood.com/"
+            },
+            {
+              "name": "Allrecipes - Baked Cod with Quinoa and Asparagus",
+              "url": "https://www.allrecipes.com/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-19"
+  },
+  {
+    "title": "High-Protein Greek Yogurt Ranch Dip with Crunchy Veggie Sticks",
+    "board": "High Protein Snacks",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 15g, ingredients give ~10g"
+      ]
+    },
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Almond Butter Vanilla Protein Energy Balls",
+    "board": "High Protein Snacks",
+    "reason": "only 2 matching real photos",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Crispy Air Fryer Sea Salt and Black Pepper Roasted Edamame",
+    "board": "High Protein Snacks",
+    "reason": {
+      "rules": [
+        "total time 15 < prep 5 + cook 13",
+        "protein overclaimed: says 14g, ingredients give ~8g",
+        "only ~7g protein per serving (board needs 10g+)"
+      ]
+    },
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Maple Pecan Cottage Cheese Protein Balls",
+    "board": "High Protein Snacks",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "1 cup of wet cottage cheese against only 1 1/2 cups of oats and 1/3 cup protein powder creates an excessively wet, soupy mixture that will not form a thick, sticky dough or hold its shape as rolled balls, even after refrigeration. The amount of dry ingredients (oats/protein powder) needs to be increased significantly relative to the liquid/dairy base."
+          ],
+          "sources": [
+            {
+              "name": "EatingWell - Cottage Cheese Protein Balls",
+              "url": "https://www.eatingwell.com/"
+            },
+            {
+              "name": "Feel Good Foodie - No-Bake Energy Bites",
+              "url": "https://feelgoodfoodie.net/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Liquid-to-dry ratio is incorrect; 1/2 cup cottage cheese and 1/4 cup maple syrup (total 3/4 cup wet/moist ingredients) is insufficient to hydrate 2 1/2 cups of dry rolled oats and 1/2 cup protein powder, resulting in a crumbly mixture that will not form dough.",
+            "Protein powder absorbs a large amount of liquid; standard recipes using 2.5 cups of oats and 1/2 cup protein powder typically require at least 1 cup to 1.5 cups of sticky binder (such as nut butter and honey/maple syrup), or significantly fewer oats (e.g., 1 to 1.5 cups)."
+          ],
+          "sources": [
+            {
+              "name": "EatingWell - Cottage Cheese Protein Balls",
+              "url": "https://www.eatingwell.com/"
+            },
+            {
+              "name": "Ambitious Kitchen - Healthy Oatmeal Protein Energy Balls",
+              "url": "https://www.ambitiouskitchen.com/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Chocolate Chip Cashew Butter Protein Energy Balls",
+    "board": "High Protein Snacks",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 12g, ingredients give ~7g",
+        "only ~7g protein per serving (board needs 10g+)"
+      ]
+    },
+    "date": "2026-12-19"
+  },
+  {
+    "title": "High-Protein Zucchini Noodles with Lean Turkey Bolognese",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Salt content is too low for 1.5 lbs of meat and vegetables; standard savory dishes require around 1 to 1.5 tsp of salt (6-9g) for this volume.",
+            "Adding raw zucchini noodles directly to a hot skillet with sauce causes them to release massive amounts of water, watering down the bolognese and making the dish soggy."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Quick Turkey Bolognese",
+              "url": "https://www.seriouseats.com/"
+            },
+            {
+              "name": "Allrecipes - Zucchini Noodle Bolognese",
+              "url": "https://www.allrecipes.com/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "1 cup of marinara sauce is insufficient for 1.5 lbs of lean ground turkey and 600g of zucchini noodles; the meat-to-sauce ratio is dry, typical recipes call for at least 2 to 3 cups (or 24 oz to 32 oz jar) of marinara for this amount of meat.",
+            "Adding raw zucchini noodles directly to the hot skillet with only 1-2 minutes of tossing will result in undercooked, watery, or unevenly heated zucchini, and salting/draining without squeezing firmly leaves too much trapped moisture."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Pressure Cooker Bolognese Sauce",
+              "url": "https://www.seriouseats.com/pressure-cooker-ragu-bolognese-sauce-recipe"
+            },
+            {
+              "name": "Well Plated - Healthy Turkey Bolognese with Zucchini Noodles",
+              "url": "https://www.wellplated.com/turkey-bolognese-zucchini-noodles/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-19"
+  },
+  {
+    "title": "High-Protein Garlic Butter Shrimp and Edamame Skillet",
+    "board": "30 Minute High Protein Meals",
+    "reason": "only 2 matching real photos",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "High-Protein Greek Yogurt Broccoli Cheddar Soup",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Adding high-protein Greek yogurt directly to a hot soup base without tempering or while the pot is on or recently removed from heat can cause the yogurt to curdle due to high acid and heat.",
+            "Adding cheddar cheese to boiling or very hot soup causes the proteins to tighten and the fat to separate into a greasy mess. The heat must be turned off or lowered significantly before adding cheese."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Easy Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Broccoli Cheese Soup",
+              "url": "https://www.recipetineats.com/broccoli-cheese-soup/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Adding cold dairy (yogurt/milk mixture) and high heat or improper tempering can cause the nonfat Greek yogurt to curdle. While the recipe attempts to temper, the remaining 1/2 cup of skim milk should be whisked into the pot earlier or tempered with the yogurt completely.",
+            "Step 4 references '1 1/2 cups (360 ml) of the skim milk', but the total skim milk listed is 2 cups (480 ml), leaving 1/2 cup for the yogurt mixture in step 6. The ingredient note says 'divided' but the breakdown in steps should match cleanly."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Easy Broccoli Cheddar Soup",
+              "url": "https://www.seriouseats.com/easy-broccoli-cheddar-soup-recipe"
+            },
+            {
+              "name": "Allrecipes - Creamy Broccoli Cheddar Soup",
+              "url": "https://www.allrecipes.com/recipe/13297/broccoli-cheddar-soup/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-19"
   }
 ]
