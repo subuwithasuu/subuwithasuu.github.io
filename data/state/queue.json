@@ -3830,7 +3830,7 @@
     {
       "slot": "2026-12-19#00",
       "due": "2026-12-19T12:35:32+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "cinnamon-apple-blended-cottage-cheese-bowl",
         "board": "High Protein Snacks",
@@ -3840,7 +3840,10 @@
         "layout": "band",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-19-00",
+      "posted_at": "2026-12-19T13:03:56.669728+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-19#01",
