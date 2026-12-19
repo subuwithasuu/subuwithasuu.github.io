@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T04:12:16.082390+00:00",
+  "updated": "2026-12-19T03:43:25.673553+00:00",
   "daily": {
     "2026-11-25": 0,
     "2026-11-26": 0,
@@ -24,39 +24,40 @@
     "2026-12-15": 9,
     "2026-12-16": 10,
     "2026-12-17": 13,
-    "2026-12-18": 0
+    "2026-12-18": 6,
+    "2026-12-19": 2
   },
   "boards_30d": {
     "https://www.pinterest.com/theeasyproteinkitchen/30-minute-high-protein-meals/": {
-      "Impressions": 79,
+      "Impressions": 80,
       "Engagement": 2,
       "Pin clicks": 0,
       "Outbound clicks": 0,
       "Saves": 2
     },
     "https://www.pinterest.com/theeasyproteinkitchen/high-protein-snacks/": {
-      "Impressions": 54,
+      "Impressions": 56,
       "Engagement": 0,
       "Pin clicks": 0,
       "Outbound clicks": 0,
       "Saves": 0
     },
     "https://www.pinterest.com/theeasyproteinkitchen/high-protein-meal-prep/": {
-      "Impressions": 54,
+      "Impressions": 55,
       "Engagement": 3,
       "Pin clicks": 2,
       "Outbound clicks": 1,
       "Saves": 0
     },
     "https://www.pinterest.com/theeasyproteinkitchen/high-protein-vegetarian/": {
-      "Impressions": 44,
+      "Impressions": 45,
       "Engagement": 3,
       "Pin clicks": 2,
       "Outbound clicks": 0,
       "Saves": 1
     },
     "https://www.pinterest.com/theeasyproteinkitchen/high-protein-chicken-recipes/": {
-      "Impressions": 41,
+      "Impressions": 42,
       "Engagement": 0,
       "Pin clicks": 0,
       "Outbound clicks": 0,
@@ -69,27 +70,27 @@
       "Outbound clicks": 0,
       "Saves": 0
     },
+    "https://www.pinterest.com/theeasyproteinkitchen/high-protein-dinners/": {
+      "Impressions": 35,
+      "Engagement": 1,
+      "Pin clicks": 1,
+      "Outbound clicks": 0,
+      "Saves": 0
+    },
     "https://www.pinterest.com/theeasyproteinkitchen/budget-high-protein-meals/": {
       "Impressions": 34,
       "Engagement": 0,
       "Pin clicks": 0,
       "Outbound clicks": 0,
       "Saves": 0
-    },
-    "https://www.pinterest.com/theeasyproteinkitchen/high-protein-dinners/": {
-      "Impressions": 33,
-      "Engagement": 1,
-      "Pin clicks": 1,
-      "Outbound clicks": 0,
-      "Saves": 0
     }
   },
   "pins_30d": {
     "https://www.pinterest.com/pin/275915914668865991/": {
-      "Impressions": 37
+      "Impressions": 36
     },
     "https://www.pinterest.com/pin/275915914668866014/": {
-      "Impressions": 27
+      "Impressions": 28
     },
     "https://www.pinterest.com/pin/275915914668953216/": {
       "Impressions": 15
@@ -226,10 +227,10 @@
     "https://www.pinterest.com/pin/275915914669242262/": {
       "Impressions": 3
     },
-    "https://www.pinterest.com/pin/275915914669025788/": {
+    "https://www.pinterest.com/pin/275915914669127753/": {
       "Impressions": 2
     },
-    "https://www.pinterest.com/pin/275915914669639597/": {
+    "https://www.pinterest.com/pin/275915914669066792/": {
       "Impressions": 2
     },
     "https://www.pinterest.com/pin/275915914669369889/": {
@@ -299,7 +300,8 @@
     "https://www.pinterest.com/pin/275915914669025973/": "2026-11-29-02",
     "https://www.pinterest.com/pin/275915914669242262/": "2026-12-02-08",
     "https://www.pinterest.com/pin/275915914669025796/": "2026-11-27-02",
-    "https://www.pinterest.com/pin/275915914669369889/": "roundup-20261205-14"
+    "https://www.pinterest.com/pin/275915914669369889/": "roundup-20261205-14",
+    "https://www.pinterest.com/pin/275915914669066792/": "v-high-protein-chocolate-peanut-butter-mousse"
   },
   "self_views": {
     "note": "our own helper opened these pin pages on 2026-12-10 13:41-13:59 UTC+5:30; subtract",
