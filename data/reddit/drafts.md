@@ -7,6 +7,25 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R21 | comment | r/economics or r/finance (check rules; no links) | status: draft
+Comment: Hong Kong firm PAG is buying income-producing businesses from distressed Chinese developers, with control deals tied to Wanda and Evergrande and Agile Group as the latest reported target. Buyers with cash can pick up assets that stressed sellers must sell. Not advice.
+
+## R20 | comment | r/askscience or r/biology (check rules; no links) | status: draft
+Comment: Researchers report that newborn naked mole rats can breathe through their skin. That fits their oxygen-scarce underground burrows, where this adaptation would help them survive.
+
+## R19 | comment | r/medicine or r/askscience (check rules; no links) | status: draft
+Comment: A Thorax study reports a 40% higher risk of sleep disorders (insomnia, nightmares) in preschool children taking montelukast. It is observational, so it shows association, not cause. Parents should not change a prescription without asking the prescriber. Not medical advice.
+
+## R18 | discussion post | r/MachineLearning or r/artificial (read sidebar rules first) | status: draft
+Title: WorldAtlas, a unified benchmark for world-generation models: do these metrics capture what matters?
+Body: Researchers introduced WorldAtlas to evaluate world generation models on visual quality, spatiotemporal consistency and controllability across 44 settings. Are benchmarks that combine these three axes useful, or do they hide trade-offs between them?
+(Source: Dec 2026 research news. Add the link if the subreddit requires one.)
+
+## R17 | discussion post | r/biology or r/askscience (read sidebar rules first) | status: draft
+Title: Newborn naked mole rats reportedly breathe through their skin. How would that work physiologically?
+Body: New research reports that newborn naked mole rats can breathe through their skin, an adaptation for oxygen-scarce underground burrows. Is skin respiration plausible mainly because of their tiny size and thin skin? Curious what others know.
+(Early finding. Source: Dec 2026 science news.)
+
 ## R16 | comment | r/economics or r/investing (check rules; no links) | status: draft
 Comment: The Bank of Japan raised its policy rate to 1.5% in a 7-2 vote, its third hike this year. Core inflation is 2.6%, still above the 2% target, even though GDP shrank at an annualised 0.8% in Q3. So the central bank is weighing inflation against weak growth. Not advice.
 
