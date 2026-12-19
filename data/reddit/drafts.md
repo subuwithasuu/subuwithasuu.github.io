@@ -7,6 +7,26 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R16 | comment | r/economics or r/investing (check rules; no links) | status: draft
+Comment: The Bank of Japan raised its policy rate to 1.5% in a 7-2 vote, its third hike this year. Core inflation is 2.6%, still above the 2% target, even though GDP shrank at an annualised 0.8% in Q3. So the central bank is weighing inflation against weak growth. Not advice.
+
+## R15 | comment | r/science or r/askscience (check rules; no links) | status: draft
+Comment: The superconductivity result near 0 C used a hydrogen, lanthanum and scandium compound and was reported by independent labs. It needs pressure above two million atmospheres, so it is a physics milestone, not a usable material yet.
+
+## R14 | comment | r/space or r/astronomy (check rules; no links) | status: draft
+Comment: JAXA's SLIM lander found a rock with large olivine fragments and little plagioclase, which fits a deep-cooled mantle origin. One rock is not proof, but a mantle sample on the surface helps test models of how the Moon formed.
+
+## R13 | discussion post | r/LocalLLaMA or r/artificial (read sidebar rules first) | status: draft
+Title: Mistral 5 Nano (95B) reportedly runs on a single Hopper GPU. How useful is that for self-hosting?
+Body: Mistral AI and NVIDIA released Mistral 5 Nano (95B) and Flash (422B) as open-weight models. Nano is said to run on one Hopper GPU and be over 15x faster than Mistral Large 4. Has anyone compared real throughput and quality against their current setup?
+(Source: Dec 2026 news. Benchmarks are vendor-reported.)
+
+## R12 | discussion post | r/askscience or r/microbiology (read sidebar rules first) | status: draft
+Title: Why did it take 20 years for an antibiotic in a stored soil sample to be found?
+Body: A compound from a 20-year-old Saskatchewan soil sample jams protein-building machinery in the tuberculosis bacterium, and a tweaked version hit several drug-resistant species. Is this more about new screening methods than the sample itself?
+(Early finding, not a drug.)
+
+---
 ## R10 | comment | r/science (reply under a thread on the Moon-mantle rock; check rules) | status: draft
 Comment: Japan's SLIM lander used spectroscopy on a rock called Dalmatian and reports it may be a piece of the Moon's mantle. That matters because mantle rock is normally buried; one exposed sample helps test models of how the Moon formed. It is one rock, so it needs follow-up.
 (Source: headline from Dec 2026 news. Check the source before pasting.)
