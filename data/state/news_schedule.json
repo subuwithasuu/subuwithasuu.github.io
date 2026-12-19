@@ -254,7 +254,7 @@
   {
     "id": "n-2026-12-19-2xxx",
     "slot": "2027-01-01T21:00",
-    "status": "planned",
+    "status": "scheduled",
     "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-19-2xxx.mp4",
     "text": "Researchers found a powerful antibiotic in a soil sample from Saskatchewan collected over 20 years ago. The compound targets tuberculosis-causing bacteria by jamming their protein-building machinery. 3D version: https://easyproteinkitchen.online/n/n-2026-12-19-2xxx/",
     "field": "SCIENCE",
@@ -263,7 +263,7 @@
   {
     "id": "n-2026-12-20-1x",
     "slot": "2027-01-02T05:00",
-    "status": "planned",
+    "status": "scheduled",
     "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-20-1x.mp4",
     "text": "Mistral AI and NVIDIA introduced Mistral 5 Nano and Flash. Nano runs on a single Hopper GPU over 15x faster than Mistral Large 4, while Flash matches frontier model performance at a lower cost and parameter footprint. 3D version: https://easyproteinkitchen.online/n/n-2026-12-20-1x/",
     "field": "TECH",
@@ -272,7 +272,7 @@
   {
     "id": "n-2026-12-20-1xx",
     "slot": "2027-01-02T21:00",
-    "status": "planned",
+    "status": "scheduled",
     "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-20-1xx.mp4",
     "text": "A Japanese lander has identified a rock on the lunar surface that may be a piece of the Moon's mantle. The rock, named Dalmatian, was analyzed by the SLIM lander using spectroscopy to determine its composition. 3D version: https://easyproteinkitchen.online/n/n-2026-12-20-1xx/",
     "field": "SCIENCE",
