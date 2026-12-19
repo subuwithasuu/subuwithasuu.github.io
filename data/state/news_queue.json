@@ -2748,5 +2748,110 @@
       "date": "18 Dec 2026",
       "disclaimer": "General information only. Not medical advice."
     }
+  },
+  {
+    "id": "n-2026-12-19-1xxxx",
+    "day": "2026-12-19",
+    "field": "MEDICAL",
+    "headline": "Montelukast Linked to 40% Higher Risk of Sleep Disorders in Preschool Children",
+    "x_text": "A study published in Thorax found that the asthma drug montelukast (Singulair) increases the risk of sleep disorders in preschool children by 40%, potentially leading to insomnia, nightmares, and sleepwalking.",
+    "li_text": "Preschool children taking a common asthma drug face a heightened risk of sleep disruption.\n\n• Montelukast, also known as Singulair, increases sleep disorder risks in young children by 40%.\n• Identified adverse effects include insomnia, nightmares, and sleepwalking among preschool kids.\n• Findings on the widely prescribed asthma medication were published in the journal Thorax.\n\nThe study links a standard pediatric asthma medication to significant sleep-related disturbances.\n\n#Asthma #Pediatrics #SleepDisorders",
+    "link": "https://medicalxpress.com/news/2026-12-popular-asthma-drug-insomnia-nightmares.html",
+    "source": "Medical Xpress",
+    "image": "data/news/n-2026-12-19-1xxxx.png",
+    "status": "ready",
+    "bank": false,
+    "score": 0.89,
+    "page": {
+      "field": "MEDICAL",
+      "accent": "#F472B6",
+      "headline": "Montelukast Linked to 40% Higher Risk of Sleep Disorders in Preschool Children",
+      "stat": {
+        "value": "40%",
+        "label": "increased risk of sleep disorders in young children"
+      },
+      "facts": [
+        "Preschool children taking montelukast face higher risks of insomnia, nightmares, and sleepwalking.",
+        "The medication, also sold as Singulair, is widely prescribed for asthma.",
+        "Researchers reported the 40% increased risk of sleep disorders in the journal Thorax."
+      ],
+      "why": "Widely prescribed asthma treatments may cause significant sleep disorders like insomnia and sleepwalking in young kids.",
+      "kind": "injection",
+      "maker": "Thorax researchers",
+      "parts": [
+        {
+          "name": "Montelukast",
+          "detail": "A widely prescribed asthma medication, also known as Singulair, evaluated in a new study.",
+          "art": "<g stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"><path d=\"M220 80 v110 c0 50 -70 90 -110 140 m110 -140 c0 50 70 90 110 140\" stroke-width=\"5\" stroke-linecap=\"round\"></path><path d=\"M110 330 c-30 40 -40 90 -10 130 c30 40 80 30 100 -20\" stroke-dasharray=\"6 8\"></path><path d=\"M330 330 c30 40 40 90 10 130 c-30 40 -80 30 -100 -20\" stroke-dasharray=\"6 8\"></path><circle cx=\"220\" cy=\"280\" r=\"70\" stroke-dasharray=\"4 6\"></circle><path d=\"M290 280 L480 280\" stroke-dasharray=\"6 6\" stroke-width=\"2\"></path><circle cx=\"720\" cy=\"280\" r=\"190\" fill=\"currentColor\" fill-opacity=\"0.12\"></circle><circle cx=\"720\" cy=\"280\" r=\"140\" stroke-width=\"3\"></circle><path d=\"M720 180 C680 180 660 210 640 230 C610 240 600 270 610 295 C600 320 630 350 655 355 C675 380 710 380 735 365 C765 380 800 360 815 335 C840 315 840 275 820 250 C830 220 805 190 770 195 C750 180 730 180 720 180 Z\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke-width=\"4\"></path><circle cx=\"700\" cy=\"265\" r=\"12\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><circle cx=\"735\" cy=\"290\" r=\"8\"></circle><circle cx=\"750\" cy=\"250\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><circle cx=\"675\" cy=\"300\" r=\"7\"></circle><path d=\"M630 120 L660 160 M645 130 L675 140\" stroke-width=\"3\"></path><path d=\"M810 120 L780 160 M795 130 L765 140\" stroke-width=\"3\"></path><circle cx=\"630\" cy=\"120\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"810\" cy=\"120\" r=\"6\" fill=\"currentColor\"></circle></g><text x=\"220\" y=\"500\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Montelukast</text><text x=\"720\" y=\"515\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">asthma medication</text>"
+        },
+        {
+          "name": "40% Elevated Risk",
+          "detail": "The study found that the drug increases the risk of sleep disorders in young children by 40%.",
+          "art": "<g stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"><path d=\"M160 420 H840\" stroke-width=\"3\" stroke-dasharray=\"8 8\"></path><path d=\"M180 420 C240 420 260 380 300 380 C340 380 360 420 420 420\" stroke-width=\"3\"></path><path d=\"M420 420 C460 420 480 350 510 310 C540 270 560 170 600 170 C640 170 660 250 700 320 C730 380 760 420 820 420\" stroke-width=\"5\"></path><path d=\"M420 420 C460 420 480 350 510 310 C540 270 560 170 600 170 C640 170 660 250 700 320 C730 380 760 420 820 420 L820 420 L420 420 Z\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"none\"></path><line x1=\"600\" y1=\"380\" x2=\"600\" y2=\"190\" stroke-width=\"3\" stroke-dasharray=\"4 4\"></line><path d=\"M590 205 L600 180 L610 205\" stroke-width=\"3\"></path><circle cx=\"600\" cy=\"170\" r=\"14\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke-width=\"4\"></circle><circle cx=\"600\" cy=\"170\" r=\"32\" stroke-width=\"2\" stroke-dasharray=\"5 5\"></circle><circle cx=\"300\" cy=\"380\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><path d=\"M740 230 Q800 230 830 270\" stroke-width=\"2\" stroke-dasharray=\"4 4\"></path><circle cx=\"830\" cy=\"270\" r=\"5\" fill=\"currentColor\"></circle></g><text x=\"600\" y=\"110\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Elevated Risk</text><text x=\"500\" y=\"490\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">sleep disorders</text>"
+        },
+        {
+          "name": "Observed Disorders",
+          "detail": "Preschool children receiving the medication were found to suffer from insomnia, nightmares, and sleepwalking.",
+          "art": "<g stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"><g transform=\"translate(200, 240)\"><circle cx=\"0\" cy=\"0\" r=\"90\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke-width=\"3\"></circle><path d=\"M-60 0 Q0 -50 60 0 Q0 50 -60 0 Z\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><circle cx=\"0\" cy=\"0\" r=\"24\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke-width=\"4\"></circle><circle cx=\"0\" cy=\"0\" r=\"8\" fill=\"#ffffff\"></circle><path d=\"M-25 -65 L-15 -48 M0 -75 L0 -55 M25 -65 L15 -48\" stroke-width=\"3\"></path></g><g transform=\"translate(500, 240)\"><circle cx=\"0\" cy=\"0\" r=\"90\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke-width=\"3\"></circle><path d=\"M-55 15 C-65 -15 -35 -40 -15 -30 C-5 -55 35 -50 45 -30 C65 -30 70 -5 55 15 C65 35 40 55 15 45 C-5 60 -45 50 -45 30 C-65 30 -65 15 -55 15 Z\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke-width=\"3\"></path><path d=\"M-30 0 L-10 15 L5 -15 L25 10 L40 -5\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></g><g transform=\"translate(800, 240)\"><circle cx=\"0\" cy=\"0\" r=\"90\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke-width=\"3\"></circle><path d=\"M-50 40 Q-20 20 -10 -10 Q0 -40 30 -50\" stroke-dasharray=\"6 6\" stroke-width=\"3\"></path><ellipse cx=\"-40\" cy=\"35\" rx=\"8\" ry=\"14\" transform=\"rotate(35 -40 35)\" fill=\"currentColor\" fill-opacity=\"0.3\"></ellipse><ellipse cx=\"-15\" cy=\"5\" rx=\"8\" ry=\"14\" transform=\"rotate(15 -15 5)\" fill=\"currentColor\" fill-opacity=\"0.3\"></ellipse><ellipse cx=\"10\" cy=\"-25\" rx=\"8\" ry=\"14\" transform=\"rotate(40 10 -25)\" fill=\"currentColor\" fill-opacity=\"0.3\"></ellipse><path d=\"M20 -35 L45 -60 M35 -60 L45 -60 L45 -50\" stroke-width=\"3\"></path></g></g><text x=\"200\" y=\"420\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">insomnia</text><text x=\"500\" y=\"420\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">nightmares</text><text x=\"800\" y=\"420\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">sleepwalking</text>"
+        }
+      ],
+      "source": "Medical Xpress",
+      "link": "https://medicalxpress.com/news/2026-12-popular-asthma-drug-insomnia-nightmares.html",
+      "date": "18 Dec 2026",
+      "disclaimer": "General information only. Not medical advice."
+    }
+  },
+  {
+    "id": "n-2026-12-19-2xxxx",
+    "day": "2026-12-19",
+    "field": "FINANCE",
+    "headline": "PAG Acquires Distressed Assets Across China's Property Sector",
+    "x_text": "Hong Kong investment firm PAG is actively acquiring income-generating businesses from distressed Chinese developers, with recent control deals involving Wanda, Evergrande, and latest target Agile Group.",
+    "li_text": "Alternative asset manager PAG is expanding its footprint across mainland China's distressed real estate market.\n\n• Over the past three years, PAG has struck control deals tied to Dalian Wanda Group and China Evergrande Group.\n• The Hong Kong firm focuses on acquiring income-generating businesses from cash-strapped developers.\n• Filings reveal Agile Group and its property management arm, A-Living, are its latest targets.\n\nCash-strapped developers are offloading performing assets to institutional investors seeking distressed opportunities.\n\n#RealEstate #PrivateEquity #ChinaBusiness",
+    "link": "https://www.scmp.com/business/article/3378649/evergrande-agile-pag-digs-deep-gold-distressed-property-sector",
+    "source": "SCMP",
+    "image": "data/news/n-2026-12-19-2xxxx.png",
+    "status": "ready",
+    "bank": false,
+    "score": 0.91,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "PAG Acquires Distressed Assets Across China's Property Sector",
+      "stat": {
+        "value": "3 years",
+        "label": "Period of PAG striking major China developer control deals"
+      },
+      "facts": [
+        "PAG has emerged as an active buyer of income-generating assets from cash-strapped mainland developers.",
+        "Over three years, the firm completed control deals tied to Dalian Wanda Group and China Evergrande Group.",
+        "Filings on Wednesday show Agile Group and property management arm A-Living are PAG's latest targets."
+      ],
+      "why": "Cash-strapped Chinese developers are offloading income-generating units to alternative asset managers to secure liquidity.",
+      "kind": "stack",
+      "maker": "PAG",
+      "parts": [
+        {
+          "name": "Buyer Profile",
+          "detail": "Hong Kong-based alternative asset manager PAG is an active buyer in mainland China's distressed property market.",
+          "art": "<rect x=\"120\" y=\"180\" width=\"280\" height=\"300\" rx=\"8\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></rect><path d=\"M120 280 L400 280 M120 380 L400 380\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M200 180 L200 480 M320 180 L320 480\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 6\"></path><path d=\"M260 210 L275 250 L245 295 L270 340 L250 400\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"245\" cy=\"295\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"3\"></circle><circle cx=\"270\" cy=\"340\" r=\"5\" fill=\"currentColor\"></circle><path d=\"M840 100 L620 280\" stroke=\"currentColor\" stroke-width=\"4\"></path><polygon points=\"600,296 630,290 622,262\" fill=\"currentColor\"></polygon><circle cx=\"840\" cy=\"100\" r=\"42\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"4\"></circle><circle cx=\"840\" cy=\"100\" r=\"16\" fill=\"currentColor\" fill-opacity=\"0.4\"></circle><path d=\"M760 165 L680 230\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"8 6\"></path><circle cx=\"715\" cy=\"200\" r=\"5\" fill=\"currentColor\"></circle><rect x=\"440\" y=\"330\" width=\"200\" height=\"150\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"3\"></rect><path d=\"M440 390 L640 390 M520 330 L520 480\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"5 5\"></path><path d=\"M480 360 L510 420\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"840\" y=\"60\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">asset manager</text><text x=\"680\" y=\"315\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">active buyer</text>"
+        },
+        {
+          "name": "Prior Targets",
+          "detail": "Over the past three years, PAG has struck control deals tied to Dalian Wanda Group and China Evergrande Group.",
+          "art": "<circle cx=\"280\" cy=\"280\" r=\"130\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></circle><circle cx=\"280\" cy=\"280\" r=\"85\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"8 6\"></circle><circle cx=\"280\" cy=\"280\" r=\"28\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"3\"></circle><circle cx=\"720\" cy=\"280\" r=\"130\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></circle><circle cx=\"720\" cy=\"280\" r=\"85\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"8 6\"></circle><circle cx=\"720\" cy=\"280\" r=\"28\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"3\"></circle><path d=\"M410 240 L590 240 M410 320 L590 320\" stroke=\"currentColor\" stroke-width=\"4\"></path><polygon points=\"410,240 430,225 430,255\" fill=\"currentColor\"></polygon><polygon points=\"590,240 570,225 570,255\" fill=\"currentColor\"></polygon><polygon points=\"410,320 430,305 430,335\" fill=\"currentColor\"></polygon><polygon points=\"590,320 570,305 570,335\" fill=\"currentColor\"></polygon><rect x=\"450\" y=\"210\" width=\"100\" height=\"140\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"3\"></rect><circle cx=\"500\" cy=\"280\" r=\"12\" fill=\"currentColor\"></circle><path d=\"M280 150 L280 90 M280 410 L280 470\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 6\"></path><path d=\"M720 150 L720 90 M720 410 L720 470\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 6\"></path><text x=\"500\" y=\"185\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">control deals</text><text x=\"280\" y=\"460\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Dalian Wanda Group</text>"
+        },
+        {
+          "name": "Agile Group Target",
+          "detail": "Recent filings show Agile Group and its property management arm, A-Living, are the firm's latest targets.",
+          "art": "<rect x=\"180\" y=\"160\" width=\"280\" height=\"240\" rx=\"14\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></rect><path d=\"M180 240 L460 240 M180 320 L460 320\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 6\"></path><circle cx=\"320\" cy=\"280\" r=\"42\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"3\"></circle><circle cx=\"320\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><rect x=\"640\" y=\"210\" width=\"220\" height=\"140\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"4\"></rect><circle cx=\"750\" cy=\"280\" r=\"28\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"3\"></circle><path d=\"M460 280 L640 280\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"550\" cy=\"280\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"280\" r=\"4\" fill=\"currentColor\"></circle><circle cx=\"600\" cy=\"280\" r=\"4\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"280\" r=\"240\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"12 12\"></circle><circle cx=\"500\" cy=\"280\" r=\"170\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 6\"></circle><path d=\"M500 20 L500 80 M500 480 L500 540\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M200 280 L240 280 M760 280 L800 280\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"320\" y=\"130\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Agile Group</text><text x=\"750\" y=\"180\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">A-Living</text>",
+          "img": "p2.jpg"
+        }
+      ],
+      "source": "SCMP",
+      "link": "https://www.scmp.com/business/article/3378649/evergrande-agile-pag-digs-deep-gold-distressed-property-sector",
+      "date": "19 Dec 2026",
+      "disclaimer": "For information only. Not financial advice."
+    }
   }
 ]
