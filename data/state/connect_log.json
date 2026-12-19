@@ -17,5 +17,12 @@
   "note2": "Run 2 (Chrome connected): scheduled 3 posts Jan1 21:00-Jan2 21:00 with link-reply thread; buffer ends 2027-01-02T21:00. Trends all India politics/sports, nothing in our fields; no X replies/follows this run.",
   "linkedin": "parked",
   "run3": "Chrome connected; X news/trends all India politics, nothing in our fields; buffer ends 2027-01-02T21:00 (>14d); no replies/follows this run; Pinterest not touched, health.json only."
- }
+ },
+ "x_replies": [
+  {
+   "date": "2026-12-19",
+   "account": "@Nature",
+   "topic": "CO2 / El Nino"
+  }
+ ]
 }
