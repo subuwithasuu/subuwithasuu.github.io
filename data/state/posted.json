@@ -5871,5 +5871,25 @@
     "category": "Snack",
     "protein_g": 11,
     "total_minutes": 15
+  },
+  {
+    "pin_id": "roundup-20261219-16",
+    "via": "rss",
+    "slot": "roundup-20261219-16",
+    "slug": "c/high-protein-vegetarian",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Vegetarian",
+    "title": "4 High Protein Vegetarian Meals (20g+ Protein Each)",
+    "description": "4 easy high protein vegetarian meals with 20g+ protein per serving: Smashed Edamame and White Bean Toast with Feta, Spicy Edamame and Crispy Tempeh Buddha Bowl, Mediterranean Chickpea and Greek Yogurt Power Bowl, Crispy Peanut Tofu and Edamame Stir-Fry. Real recipes with exact amounts and protein per serving. Save this pin for your next meal plan.",
+    "alt_text": "Collage of 4 high-protein dishes: Smashed Edamame and White Bean Toast with Feta, Spicy Edamame and Crispy Tempeh Buddha Bowl, Mediterranean Chickpea and Greek Yogurt Power Bowl, Crispy Peanut Tofu and Edamame Stir-Fry",
+    "link": "https://easyproteinkitchen.online/c/high-protein-vegetarian/?pin=roundup-20261219-16",
+    "image": "pins/roundup-20261219-16.jpg",
+    "posted_at": "2026-12-19T16:00:46.697102+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "High Protein Vegetarian Meals",
+    "layout": "roundup",
+    "palette": 0,
+    "protein_g": 20
   }
 ]
