@@ -7,6 +7,17 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R10 | comment | r/science (reply under a thread on the Moon-mantle rock; check rules) | status: draft
+Comment: Japan's SLIM lander used spectroscopy on a rock called Dalmatian and reports it may be a piece of the Moon's mantle. That matters because mantle rock is normally buried; one exposed sample helps test models of how the Moon formed. It is one rock, so it needs follow-up.
+(Source: headline from Dec 2026 news. Check the source before pasting.)
+
+---
+## R9 | discussion post | r/askscience or r/medicine (check rules) | status: draft
+Title: Study links montelukast to a 40% higher risk of sleep disorders in preschool children. How strong is that kind of evidence?
+Body: A new analysis reports a 40% higher risk of sleep disorders in young children taking montelukast. Observational studies like this can show association, not cause. What would you look for before changing how it is prescribed?
+(Source: Dec 2026 medical news. Add the link if the subreddit requires it. Not medical advice.)
+
+---
 ## R4 | discussion post | r/physics or r/science (check rules) | status: draft
 Title: Physicists report superconductivity near 0 degrees C, but only under ultra-high pressure
 Body: A Nature report describes a record-warm superconducting transition close to water's freezing point. The catch is the pressure: it needs ultra-high pressure, so this is a physics milestone, not a room-condition material. What would it take to bring that pressure down?
