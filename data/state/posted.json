@@ -5671,5 +5671,27 @@
     "layout": "roundup",
     "palette": 4,
     "protein_g": 138
+  },
+  {
+    "pin_id": "2026-12-18-07",
+    "via": "rss",
+    "slot": "2026-12-18#07",
+    "slug": "vanilla-whey-cream-of-rice-berry-bowl",
+    "kind": "image",
+    "variant": 0,
+    "board": "30 Minute High Protein Meals",
+    "title": "Vanilla Whey & Cream of Rice Berry Bowl | 28g Protein Breakfast",
+    "description": "This Vanilla Whey and Cream of Rice Berry Bowl provides 28g of protein and is ready in just 10 minutes. It is a simple, effective way to start your morning with a balanced meal. Save it for your next meal prep.",
+    "alt_text": "A warm bowl of creamy white rice cereal topped with fresh blueberries, strawberries, and a dollop of yogurt.",
+    "link": "https://easyproteinkitchen.online/recipes/vanilla-whey-cream-of-rice-berry-bowl/?pin=2026-12-18-07",
+    "image": "pins/2026-12-18-07.jpg",
+    "posted_at": "2026-12-19T00:05:00.184917+00:00",
+    "hook_type": "number",
+    "overlay": "28g Protein Cream of Rice Bowl",
+    "layout": "band",
+    "palette": 3,
+    "category": "Breakfast",
+    "protein_g": 28,
+    "total_minutes": 10
   }
 ]

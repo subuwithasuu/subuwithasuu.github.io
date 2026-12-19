@@ -3758,7 +3758,7 @@
     {
       "slot": "2026-12-18#07",
       "due": "2026-12-18T23:49:41+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "vanilla-whey-cream-of-rice-berry-bowl",
         "board": "30 Minute High Protein Meals",
@@ -3768,7 +3768,10 @@
         "layout": "band",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-18-07",
+      "posted_at": "2026-12-19T00:05:00.184917+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-18#08",
