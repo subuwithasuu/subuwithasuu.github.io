@@ -1,254 +1,281 @@
 [
- {
-  "id": "n-2026-12-18-2",
-  "slot": "2026-12-18T21:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-18-2.mp4",
-  "text": "Researchers have identified a naturally occurring peptide that reduces body weight and suppresses appetite in mice. Unlike current GLP-1 drugs, this molecule does not appear to trigger nausea-like behaviors in the subjects. 3D version: https://easyproteinkitchen.online/n/n-2026-12-18-2/",
-  "field": "SCIENCE",
-  "score": 1.35
- },
- {
-  "id": "n-2026-12-19-1",
-  "slot": "2026-12-19T05:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-19-1.mp4",
-  "text": "The Federal Reserve has banned former Heritage State Bank CEO Kevin Kavanaugh from the banking industry and fined him $125,000 for his role in approving loans based on improper real estate appraisals. 3D version: https://easyproteinkitchen.online/n/n-2026-12-19-1/",
-  "field": "FINANCE",
-  "score": 1.18
- },
- {
-  "id": "n-2026-12-19-2",
-  "slot": "2026-12-19T21:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-19-2.mp4",
-  "text": "A new 18-country study published in the Lancet finds that Tamiflu does not improve survival for critically ill flu patients. While effective early in an infection, the drug showed no benefit for those already in the ICU. 3D version: https://easyproteinkitchen.online/n/n-2026-12-19-2/",
-  "field": "MEDICAL",
-  "score": 1.17
- },
- {
-  "id": "n-2026-12-20-2",
-  "slot": "2026-12-20T05:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-20-2.mp4",
-  "text": "An international study of 269,284 UK Biobank participants has identified blood metabolites that may help predict dementia risk and explain how certain risk factors contribute to the condition. 3D version: https://easyproteinkitchen.online/n/n-2026-12-20-2/",
-  "field": "MEDICAL",
-  "score": 0.99
- },
- {
-  "id": "n-2026-12-21-1",
-  "slot": "2026-12-20T21:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-21-1.mp4",
-  "text": "Immune cells treated with mRNA produce antibodies against TBE virus. The tick-borne encephalitis (TBE) virus can cause severe inflammation of the brain. 3D version: https://easyproteinkitchen.online/n/n-2026-12-21-1/",
-  "field": "MEDICAL",
-  "score": 0.99
- },
- {
-  "id": "n-2026-12-21-2",
-  "slot": "2026-12-21T05:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-21-2.mp4",
-  "text": "Researchers from PolyU VCLab have introduced StreamDuo, a framework that improves streaming video understanding by balancing historical context with real-time perception through on-policy self-distillation. 3D version: https://easyproteinkitchen.online/n/n-2026-12-21-2/",
-  "field": "TECH",
-  "score": 1.38
- },
- {
-  "id": "n-2026-12-22-1",
-  "slot": "2026-12-21T21:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-22-1.mp4",
-  "text": "Researchers introduced AuraWorld, an agent harness that allows AI to build and evolve virtual worlds from a single image. By using coding and review capabilities, the system iteratively improves its rendering to match the agent vision. 3D version: https://easyproteinkitchen.online/n/n-2026-12-22-1/",
-  "field": "TECH",
-  "score": 1.32
- },
- {
-  "id": "n-2026-12-22-2",
-  "slot": "2026-12-22T05:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-22-2.mp4",
-  "text": "A study from the University of Wisconsin\u2013Madison shows that a peptide called CGRP, typically linked to migraine pain, can restore youthful function to aged blood stem cells in mice by mimicking signals from bone marrow nerves. 3D version: https://easyproteinkitchen.online/n/n-2026-12-22-2/",
-  "field": "SCIENCE",
-  "score": 1.15
- },
- {
-  "id": "n-2026-12-23-1",
-  "slot": "2026-12-22T21:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-23-1.mp4",
-  "text": "Deloitte China says Hong Kong needs further listing reforms to attract heavyweight foreign IPOs. While the city expects 130 new listings next year, current overseas applicants are dominated by small- and mid-cap firms. 3D version: https://easyproteinkitchen.online/n/n-2026-12-23-1/",
-  "field": "FINANCE",
-  "score": 0.95
- },
- {
-  "id": "n-2026-12-23-2",
-  "slot": "2026-12-23T05:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-23-2.mp4",
-  "text": "India and the EU have signed a comprehensive trade deal covering 96% of EU exports to India and 99% of Indian exports to the EU. The agreement aims to strengthen cooperation in technology, clean energy, and pharmaceuticals. 3D version: https://easyproteinkitchen.online/n/n-2026-12-23-2/",
-  "field": "FINANCE",
-  "score": 0.93
- },
- {
-  "id": "n-2026-12-24-1",
-  "slot": "2026-12-23T21:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-24-1.mp4",
-  "text": "Switching sides: How immune cells turn into drivers of inflammation in obesity. The fat tissue around our internal organs is not a passive storage site. 3D version: https://easyproteinkitchen.online/n/n-2026-12-24-1/",
-  "field": "MEDICAL",
-  "score": 1.0
- },
- {
-  "id": "n-2026-12-25-1",
-  "slot": "2026-12-24T05:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-25-1.mp4",
-  "text": "OpenAI researchers have demonstrated dynamic weird machine programming, using GPT-6 Cyber to achieve reliable code execution against an NGINX HTTP/2 vulnerability where conventional exploits consistently failed. 3D version: https://easyproteinkitchen.online/n/n-2026-12-25-1/",
-  "field": "TECH",
-  "score": 1.1
- },
- {
-  "id": "n-2026-12-25-2",
-  "slot": "2026-12-24T21:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-25-2.mp4",
-  "text": "Researchers have introduced Cosmos-Latent-Policy, a framework that learns robotic action policies by using latent states from a video foundation model, eliminating the need for costly video generation during inference. 3D version: https://easyproteinkitchen.online/n/n-2026-12-25-2/",
-  "field": "TECH",
-  "score": 1.08
- },
- {
-  "id": "n-2026-12-26-1",
-  "slot": "2026-12-25T05:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-26-1.mp4",
-  "text": "Asia is preparing for a massive intergenerational wealth transfer. McKinsey estimates that $5.8 trillion will pass between generations by 2030, prompting banks to rethink how they support the next generation of family leaders. 3D version: https://easyproteinkitchen.online/n/n-2026-12-26-1/",
-  "field": "FINANCE",
-  "score": 0.92
- },
- {
-  "id": "n-2026-12-26-2",
-  "slot": "2026-12-25T21:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-26-2.mp4",
-  "text": "Ray Dalio\u2019s Bridgewater Associates flagship China fund is on track for its first annual loss since inception. The All Weather Plus No 3 fund saw a 1.9 percent decline in November, bringing its annual loss to more than 3 percent. 3D version: https://easyproteinkitchen.online/n/n-2026-12-26-2/",
-  "field": "FINANCE",
-  "score": 0.92
- },
- {
-  "id": "n-2026-12-27-1",
-  "slot": "2026-12-26T05:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-27-1.mp4",
-  "text": "A new study published in Nature reports that a single-dose gene therapy improved brain function and behavior in mice and marmosets with SHANK3 mutations, a genetic form of autism that currently lacks effective treatment options. 3D version: https://easyproteinkitchen.online/n/n-2026-12-27-1/",
-  "field": "SCIENCE",
-  "score": 1.15
- },
- {
-  "id": "n-2026-12-28-2",
-  "slot": "2026-12-26T21:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-28-2.mp4",
-  "text": "The Bank of England has held interest rates at 4% following a 5-4 vote. While policymakers kept rates steady for now, they warned that a further increase could be possible as early as February depending on energy price trends. 3D version: https://easyproteinkitchen.online/n/n-2026-12-28-2/",
-  "field": "FINANCE",
-  "score": 0.99
- },
- {
-  "id": "n-2026-12-29-1",
-  "slot": "2026-12-27T05:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-29-1.mp4",
-  "text": "The European Commission has fined TikTok \u20ac1.91 billion for failing to mitigate risks related to addictive design. The platform is now required to disable features like infinite scroll and implement usage safeguards for all users. 3D version: https://easyproteinkitchen.online/n/n-2026-12-29-1/",
-  "field": "FINANCE",
-  "score": 0.98
- },
- {
-  "id": "n-2026-12-30-2",
-  "slot": "2026-12-27T21:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-30-2.mp4",
-  "text": "A new mathematical model reveals that the common human mutational signature SBS5 is caused by collateral mutagenesis. The study shows how various types of DNA damage funnel into this specific signature during the repair process. 3D version: https://easyproteinkitchen.online/n/n-2026-12-30-2/",
-  "field": "SCIENCE",
-  "score": 1.15
- },
- {
-  "id": "n-2026-12-31-1",
-  "slot": "2026-12-28T05:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-31-1.mp4",
-  "text": "University of Queensland researchers have identified a link between body inflammation and Alzheimer's. Inflammation increases a protein fragment called SAA27, which accelerates the buildup of amyloid-beta plaques in the brain. 3D version: https://easyproteinkitchen.online/n/n-2026-12-31-1/",
-  "field": "MEDICAL",
-  "score": 0.98
- },
- {
-  "id": "n-2026-12-31-2",
-  "slot": "2026-12-28T21:00",
-  "status": "scheduled",
-  "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-31-2.mp4",
-  "text": "Chicago Fed President Austan Goolsbee warns that AI data center buildouts are creating persistent, demand-driven inflation. He notes that price pressures are spreading beyond AI-adjacent sectors, making it harder for the Fed to manage. 3D version: https://easyproteinkitchen.online/n/n-2026-12-31-2/",
-  "field": "FINANCE",
-  "score": 0.89
- },
- {
-  "id": "n-2026-12-18-1x",
-  "slot": "2026-12-29T05:00",
-  "status": "scheduled",
-  "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-18-1x.mp4",
-  "text": "Researchers have discovered that newborn naked mole rats can breathe through their skin. This unique adaptation helps the rodents survive in the oxygen-scarce environments of their deep underground burrows. 3D version: https://easyproteinkitchen.online/n/n-2026-12-18-1x/",
-  "field": "SCIENCE",
-  "score": 0.79
- },
- {
-  "id": "n-2026-12-18-2x",
-  "slot": "2026-12-29T21:00",
-  "status": "scheduled",
-  "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-18-2x.mp4",
-  "text": "Researchers have introduced WorldAtlas, a unified benchmark designed to evaluate world generation models. It assesses visual quality, spatiotemporal consistency, and controllability across 44 different model variants. 3D version: https://easyproteinkitchen.online/n/n-2026-12-18-2x/",
-  "field": "TECH",
-  "score": 1.46
- },
- {
-  "id": "n-2026-12-19-1x",
-  "slot": "2026-12-30T05:00",
-  "status": "scheduled",
-  "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-19-1x.mp4",
-  "text": "The Bank of Japan raised its key interest rate to 1.5 percent, the highest since 1995. Policymakers voted 7-2 to curb inflation driven by AI demand, elevated oil prices, and a weak yen. 3D version: https://easyproteinkitchen.online/n/n-2026-12-19-1x/",
-  "field": "FINANCE",
-  "score": 0.99
- },
- {
-  "id": "n-2026-12-19-1xx",
-  "slot": "2026-12-30T21:00",
-  "status": "scheduled",
-  "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-19-1xx.mp4",
-  "text": "PEAR-Go: Learning to Use Robots Efficiently. Robot-use agents (RUAs) control robots with general-purpose reasoning models. 3D version: https://easyproteinkitchen.online/n/n-2026-12-19-1xx/",
-  "field": "TECH",
-  "score": 1.58
- },
- {
-  "id": "n-2026-12-19-1xxx",
-  "slot": "2026-12-31T05:00",
-  "status": "scheduled",
-  "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-19-1xxx.mp4",
-  "text": "The Asian Infrastructure Investment Bank plans to raise about US$15 billion in 2027, up from a record US$11 billion this year, as demand for its loans grows amid tighter external financing for emerging markets. 3D version: https://easyproteinkitchen.online/n/n-2026-12-19-1xxx/",
-  "field": "FINANCE",
-  "score": 0.99
- },
- {
-  "id": "n-2026-12-19-2x",
-  "slot": "2026-12-31T21:00",
-  "status": "scheduled",
-  "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-19-2x.mp4",
-  "text": "Chinese embedded memory maker Rayson Hi-Tech raised US$129M in its Hong Kong IPO. Shares surged up to 53% on debut before closing at HK$313, up 43.6% from the HK$218 offer price, amid retail oversubscription of 713 times. 3D version: https://easyproteinkitchen.online/n/n-2026-12-19-2x/",
-  "field": "FINANCE",
-  "score": 0.96
- },
- {
-  "id": "n-2026-12-19-2xx",
-  "slot": "2027-01-01T05:00",
-  "status": "scheduled",
-  "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-19-2xx.mp4",
-  "text": "A new Cochrane Database of Systematic Reviews study finds that multiple micronutrient supplements during pregnancy likely reduce the risk of low birth weight in low- and middle-income countries compared to iron and folic acid alone. 3D version: https://easyproteinkitchen.online/n/n-2026-12-19-2xx/",
-  "field": "MEDICAL",
-  "score": 0.94
- }
+  {
+    "id": "n-2026-12-18-2",
+    "slot": "2026-12-18T21:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-18-2.mp4",
+    "text": "Researchers have identified a naturally occurring peptide that reduces body weight and suppresses appetite in mice. Unlike current GLP-1 drugs, this molecule does not appear to trigger nausea-like behaviors in the subjects. 3D version: https://easyproteinkitchen.online/n/n-2026-12-18-2/",
+    "field": "SCIENCE",
+    "score": 1.35
+  },
+  {
+    "id": "n-2026-12-19-1",
+    "slot": "2026-12-19T05:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-19-1.mp4",
+    "text": "The Federal Reserve has banned former Heritage State Bank CEO Kevin Kavanaugh from the banking industry and fined him $125,000 for his role in approving loans based on improper real estate appraisals. 3D version: https://easyproteinkitchen.online/n/n-2026-12-19-1/",
+    "field": "FINANCE",
+    "score": 1.18
+  },
+  {
+    "id": "n-2026-12-19-2",
+    "slot": "2026-12-19T21:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-19-2.mp4",
+    "text": "A new 18-country study published in the Lancet finds that Tamiflu does not improve survival for critically ill flu patients. While effective early in an infection, the drug showed no benefit for those already in the ICU. 3D version: https://easyproteinkitchen.online/n/n-2026-12-19-2/",
+    "field": "MEDICAL",
+    "score": 1.17
+  },
+  {
+    "id": "n-2026-12-20-2",
+    "slot": "2026-12-20T05:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-20-2.mp4",
+    "text": "An international study of 269,284 UK Biobank participants has identified blood metabolites that may help predict dementia risk and explain how certain risk factors contribute to the condition. 3D version: https://easyproteinkitchen.online/n/n-2026-12-20-2/",
+    "field": "MEDICAL",
+    "score": 0.99
+  },
+  {
+    "id": "n-2026-12-21-1",
+    "slot": "2026-12-20T21:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-21-1.mp4",
+    "text": "Immune cells treated with mRNA produce antibodies against TBE virus. The tick-borne encephalitis (TBE) virus can cause severe inflammation of the brain. 3D version: https://easyproteinkitchen.online/n/n-2026-12-21-1/",
+    "field": "MEDICAL",
+    "score": 0.99
+  },
+  {
+    "id": "n-2026-12-21-2",
+    "slot": "2026-12-21T05:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-21-2.mp4",
+    "text": "Researchers from PolyU VCLab have introduced StreamDuo, a framework that improves streaming video understanding by balancing historical context with real-time perception through on-policy self-distillation. 3D version: https://easyproteinkitchen.online/n/n-2026-12-21-2/",
+    "field": "TECH",
+    "score": 1.38
+  },
+  {
+    "id": "n-2026-12-22-1",
+    "slot": "2026-12-21T21:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-22-1.mp4",
+    "text": "Researchers introduced AuraWorld, an agent harness that allows AI to build and evolve virtual worlds from a single image. By using coding and review capabilities, the system iteratively improves its rendering to match the agent vision. 3D version: https://easyproteinkitchen.online/n/n-2026-12-22-1/",
+    "field": "TECH",
+    "score": 1.32
+  },
+  {
+    "id": "n-2026-12-22-2",
+    "slot": "2026-12-22T05:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-22-2.mp4",
+    "text": "A study from the University of Wisconsin–Madison shows that a peptide called CGRP, typically linked to migraine pain, can restore youthful function to aged blood stem cells in mice by mimicking signals from bone marrow nerves. 3D version: https://easyproteinkitchen.online/n/n-2026-12-22-2/",
+    "field": "SCIENCE",
+    "score": 1.15
+  },
+  {
+    "id": "n-2026-12-23-1",
+    "slot": "2026-12-22T21:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-23-1.mp4",
+    "text": "Deloitte China says Hong Kong needs further listing reforms to attract heavyweight foreign IPOs. While the city expects 130 new listings next year, current overseas applicants are dominated by small- and mid-cap firms. 3D version: https://easyproteinkitchen.online/n/n-2026-12-23-1/",
+    "field": "FINANCE",
+    "score": 0.95
+  },
+  {
+    "id": "n-2026-12-23-2",
+    "slot": "2026-12-23T05:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-23-2.mp4",
+    "text": "India and the EU have signed a comprehensive trade deal covering 96% of EU exports to India and 99% of Indian exports to the EU. The agreement aims to strengthen cooperation in technology, clean energy, and pharmaceuticals. 3D version: https://easyproteinkitchen.online/n/n-2026-12-23-2/",
+    "field": "FINANCE",
+    "score": 0.93
+  },
+  {
+    "id": "n-2026-12-24-1",
+    "slot": "2026-12-23T21:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-24-1.mp4",
+    "text": "Switching sides: How immune cells turn into drivers of inflammation in obesity. The fat tissue around our internal organs is not a passive storage site. 3D version: https://easyproteinkitchen.online/n/n-2026-12-24-1/",
+    "field": "MEDICAL",
+    "score": 1.0
+  },
+  {
+    "id": "n-2026-12-25-1",
+    "slot": "2026-12-24T05:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-25-1.mp4",
+    "text": "OpenAI researchers have demonstrated dynamic weird machine programming, using GPT-6 Cyber to achieve reliable code execution against an NGINX HTTP/2 vulnerability where conventional exploits consistently failed. 3D version: https://easyproteinkitchen.online/n/n-2026-12-25-1/",
+    "field": "TECH",
+    "score": 1.1
+  },
+  {
+    "id": "n-2026-12-25-2",
+    "slot": "2026-12-24T21:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-25-2.mp4",
+    "text": "Researchers have introduced Cosmos-Latent-Policy, a framework that learns robotic action policies by using latent states from a video foundation model, eliminating the need for costly video generation during inference. 3D version: https://easyproteinkitchen.online/n/n-2026-12-25-2/",
+    "field": "TECH",
+    "score": 1.08
+  },
+  {
+    "id": "n-2026-12-26-1",
+    "slot": "2026-12-25T05:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-26-1.mp4",
+    "text": "Asia is preparing for a massive intergenerational wealth transfer. McKinsey estimates that $5.8 trillion will pass between generations by 2030, prompting banks to rethink how they support the next generation of family leaders. 3D version: https://easyproteinkitchen.online/n/n-2026-12-26-1/",
+    "field": "FINANCE",
+    "score": 0.92
+  },
+  {
+    "id": "n-2026-12-26-2",
+    "slot": "2026-12-25T21:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-26-2.mp4",
+    "text": "Ray Dalio’s Bridgewater Associates flagship China fund is on track for its first annual loss since inception. The All Weather Plus No 3 fund saw a 1.9 percent decline in November, bringing its annual loss to more than 3 percent. 3D version: https://easyproteinkitchen.online/n/n-2026-12-26-2/",
+    "field": "FINANCE",
+    "score": 0.92
+  },
+  {
+    "id": "n-2026-12-27-1",
+    "slot": "2026-12-26T05:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-27-1.mp4",
+    "text": "A new study published in Nature reports that a single-dose gene therapy improved brain function and behavior in mice and marmosets with SHANK3 mutations, a genetic form of autism that currently lacks effective treatment options. 3D version: https://easyproteinkitchen.online/n/n-2026-12-27-1/",
+    "field": "SCIENCE",
+    "score": 1.15
+  },
+  {
+    "id": "n-2026-12-28-2",
+    "slot": "2026-12-26T21:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-28-2.mp4",
+    "text": "The Bank of England has held interest rates at 4% following a 5-4 vote. While policymakers kept rates steady for now, they warned that a further increase could be possible as early as February depending on energy price trends. 3D version: https://easyproteinkitchen.online/n/n-2026-12-28-2/",
+    "field": "FINANCE",
+    "score": 0.99
+  },
+  {
+    "id": "n-2026-12-29-1",
+    "slot": "2026-12-27T05:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-29-1.mp4",
+    "text": "The European Commission has fined TikTok €1.91 billion for failing to mitigate risks related to addictive design. The platform is now required to disable features like infinite scroll and implement usage safeguards for all users. 3D version: https://easyproteinkitchen.online/n/n-2026-12-29-1/",
+    "field": "FINANCE",
+    "score": 0.98
+  },
+  {
+    "id": "n-2026-12-30-2",
+    "slot": "2026-12-27T21:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-30-2.mp4",
+    "text": "A new mathematical model reveals that the common human mutational signature SBS5 is caused by collateral mutagenesis. The study shows how various types of DNA damage funnel into this specific signature during the repair process. 3D version: https://easyproteinkitchen.online/n/n-2026-12-30-2/",
+    "field": "SCIENCE",
+    "score": 1.15
+  },
+  {
+    "id": "n-2026-12-31-1",
+    "slot": "2026-12-28T05:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-31-1.mp4",
+    "text": "University of Queensland researchers have identified a link between body inflammation and Alzheimer's. Inflammation increases a protein fragment called SAA27, which accelerates the buildup of amyloid-beta plaques in the brain. 3D version: https://easyproteinkitchen.online/n/n-2026-12-31-1/",
+    "field": "MEDICAL",
+    "score": 0.98
+  },
+  {
+    "id": "n-2026-12-31-2",
+    "slot": "2026-12-28T21:00",
+    "status": "scheduled",
+    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-31-2.mp4",
+    "text": "Chicago Fed President Austan Goolsbee warns that AI data center buildouts are creating persistent, demand-driven inflation. He notes that price pressures are spreading beyond AI-adjacent sectors, making it harder for the Fed to manage. 3D version: https://easyproteinkitchen.online/n/n-2026-12-31-2/",
+    "field": "FINANCE",
+    "score": 0.89
+  },
+  {
+    "id": "n-2026-12-18-1x",
+    "slot": "2026-12-29T05:00",
+    "status": "scheduled",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-18-1x.mp4",
+    "text": "Researchers have discovered that newborn naked mole rats can breathe through their skin. This unique adaptation helps the rodents survive in the oxygen-scarce environments of their deep underground burrows. 3D version: https://easyproteinkitchen.online/n/n-2026-12-18-1x/",
+    "field": "SCIENCE",
+    "score": 0.79
+  },
+  {
+    "id": "n-2026-12-18-2x",
+    "slot": "2026-12-29T21:00",
+    "status": "scheduled",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-18-2x.mp4",
+    "text": "Researchers have introduced WorldAtlas, a unified benchmark designed to evaluate world generation models. It assesses visual quality, spatiotemporal consistency, and controllability across 44 different model variants. 3D version: https://easyproteinkitchen.online/n/n-2026-12-18-2x/",
+    "field": "TECH",
+    "score": 1.46
+  },
+  {
+    "id": "n-2026-12-19-1x",
+    "slot": "2026-12-30T05:00",
+    "status": "scheduled",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-19-1x.mp4",
+    "text": "The Bank of Japan raised its key interest rate to 1.5 percent, the highest since 1995. Policymakers voted 7-2 to curb inflation driven by AI demand, elevated oil prices, and a weak yen. 3D version: https://easyproteinkitchen.online/n/n-2026-12-19-1x/",
+    "field": "FINANCE",
+    "score": 0.99
+  },
+  {
+    "id": "n-2026-12-19-1xx",
+    "slot": "2026-12-30T21:00",
+    "status": "scheduled",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-19-1xx.mp4",
+    "text": "PEAR-Go: Learning to Use Robots Efficiently. Robot-use agents (RUAs) control robots with general-purpose reasoning models. 3D version: https://easyproteinkitchen.online/n/n-2026-12-19-1xx/",
+    "field": "TECH",
+    "score": 1.58
+  },
+  {
+    "id": "n-2026-12-19-1xxx",
+    "slot": "2026-12-31T05:00",
+    "status": "scheduled",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-19-1xxx.mp4",
+    "text": "The Asian Infrastructure Investment Bank plans to raise about US$15 billion in 2027, up from a record US$11 billion this year, as demand for its loans grows amid tighter external financing for emerging markets. 3D version: https://easyproteinkitchen.online/n/n-2026-12-19-1xxx/",
+    "field": "FINANCE",
+    "score": 0.99
+  },
+  {
+    "id": "n-2026-12-19-2x",
+    "slot": "2026-12-31T21:00",
+    "status": "scheduled",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-19-2x.mp4",
+    "text": "Chinese embedded memory maker Rayson Hi-Tech raised US$129M in its Hong Kong IPO. Shares surged up to 53% on debut before closing at HK$313, up 43.6% from the HK$218 offer price, amid retail oversubscription of 713 times. 3D version: https://easyproteinkitchen.online/n/n-2026-12-19-2x/",
+    "field": "FINANCE",
+    "score": 0.96
+  },
+  {
+    "id": "n-2026-12-19-2xx",
+    "slot": "2027-01-01T05:00",
+    "status": "scheduled",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-19-2xx.mp4",
+    "text": "A new Cochrane Database of Systematic Reviews study finds that multiple micronutrient supplements during pregnancy likely reduce the risk of low birth weight in low- and middle-income countries compared to iron and folic acid alone. 3D version: https://easyproteinkitchen.online/n/n-2026-12-19-2xx/",
+    "field": "MEDICAL",
+    "score": 0.94
+  },
+  {
+    "id": "n-2026-12-19-2xxx",
+    "slot": "2027-01-01T21:00",
+    "status": "planned",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-19-2xxx.mp4",
+    "text": "Researchers found a powerful antibiotic in a soil sample from Saskatchewan collected over 20 years ago. The compound targets tuberculosis-causing bacteria by jamming their protein-building machinery. 3D version: https://easyproteinkitchen.online/n/n-2026-12-19-2xxx/",
+    "field": "SCIENCE",
+    "score": 1.2
+  },
+  {
+    "id": "n-2026-12-20-1x",
+    "slot": "2027-01-02T05:00",
+    "status": "planned",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-20-1x.mp4",
+    "text": "Mistral AI and NVIDIA introduced Mistral 5 Nano and Flash. Nano runs on a single Hopper GPU over 15x faster than Mistral Large 4, while Flash matches frontier model performance at a lower cost and parameter footprint. 3D version: https://easyproteinkitchen.online/n/n-2026-12-20-1x/",
+    "field": "TECH",
+    "score": 1.36
+  },
+  {
+    "id": "n-2026-12-20-1xx",
+    "slot": "2027-01-02T21:00",
+    "status": "planned",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-20-1xx.mp4",
+    "text": "A Japanese lander has identified a rock on the lunar surface that may be a piece of the Moon's mantle. The rock, named Dalmatian, was analyzed by the SLIM lander using spectroscopy to determine its composition. 3D version: https://easyproteinkitchen.online/n/n-2026-12-20-1xx/",
+    "field": "SCIENCE",
+    "score": 1.2
+  }
 ]
