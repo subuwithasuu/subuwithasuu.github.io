@@ -34,6 +34,8 @@ IMG_DIR = DATA / "news"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ResearchDigest/1.0)"}
 MAX_AGE_H = 48
 SKIP = re.compile(r"STAT\+|pharmalittle|the download|newsletter|podcast|week in|roundup|live updates", re.I)
+# obscure method papers: acronym-colon titles, "learning to X", "towards/beyond ..."; minor fund/listing filler
+NICHE = re.compile(r"^[A-Za-z0-9\-]{2,14}: |\blearning to\b|\b(towards?|beyond)\b|\bbenchmark for\b|fund assets|^(how|why) ", re.I)
 JUNK = re.compile(r"browser|cookie|subscribe|javascript|sign in|newsletter|closing date|all rights reserved", re.I)
 ADVICE = re.compile(r"\b(buy|sell|short|you should|will (soar|crash|surge|plunge|skyrocket)|"
                     r"cures?|guaranteed|can'?t lose|to the moon)\b", re.I)
@@ -52,7 +54,7 @@ SOURCES = [
     ("Quanta Magazine", "https://api.quantamagazine.org/feed/", "SCIENCE", 1.3),
     ("Nature", "https://www.nature.com/nature.rss", "SCIENCE", 1.5),
     ("Hacker News", "hn", "TECH", 1.0),
-    ("Hugging Face Papers", "hf", "TECH", 1.4),
+    ("Hugging Face Papers", "hf", "TECH", 1.0),
     ("OpenAI", "https://openai.com/news/rss.xml", "TECH", 1.5),
     ("Google DeepMind", "https://deepmind.google/blog/rss.xml", "TECH", 1.5),
     ("Hugging Face Blog", "https://huggingface.co/blog/feed.xml", "TECH", 1.3),
@@ -120,7 +122,7 @@ def _fetch(src) -> list[dict]:
             return [{"title": p["paper"]["title"], "link": f"https://huggingface.co/papers/{p['paper']['id']}",
                      "when": _when(p["paper"].get("publishedAt")) or now_utc(), "source": name, "field": field,
                      "weight": weight + min(p["paper"].get("upvotes", 0), 100) / 100,
-                     "summary": _clean(p["paper"].get("summary"))[:1500]} for p in r.json() if p["paper"].get("upvotes", 0) >= 25]
+                     "summary": _clean(p["paper"].get("summary"))[:1500]} for p in r.json() if p["paper"].get("upvotes", 0) >= 60 and not NICHE.search(p["paper"]["title"])]
         if url == "hn":                          # front page with real vote counts = what the crowd finds interesting
             r = requests.get("https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=60", headers=UA, timeout=20)
             r.raise_for_status()
@@ -142,7 +144,7 @@ def gather(max_age_h: int = MAX_AGE_H) -> list[dict]:
     seen = read_json(SEEN, {})
     now = now_utc()
     fresh = [i for i in items if i["link"] not in seen and now - i["when"] <= timedelta(hours=max_age_h)
-             and (len(i["summary"]) >= 80 or i.get("rich")) and not SKIP.search(i["title"])]
+             and (len(i["summary"]) >= 80 or i.get("rich")) and not SKIP.search(i["title"]) and not (i["source"] in ("Hugging Face Papers", "SCMP") and NICHE.search(i["title"]))]
     words = [{w for w in re.findall(r"[a-z0-9]{5,}", i["title"].lower())} for i in fresh]
     for k, i in enumerate(fresh):                # score: source quality + crowd votes, newer first, +buzz when other outlets cover it
         buzz = sum(1 for j, o in enumerate(fresh) if o["source"] != i["source"] and len(words[k] & words[j]) >= 3)
