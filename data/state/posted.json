@@ -5823,5 +5823,31 @@
     "category": "Dinner",
     "protein_g": 35,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "v-ecl-dark-chocolate-chip-cookie-dough-protein-balls",
+    "via": "csv",
+    "kind": "video",
+    "slug": "dark-chocolate-chip-cookie-dough-protein-balls",
+    "board": "High Protein Snacks",
+    "title": "Dark Chocolate Chip Cookie Dough Protein Balls - 11g Protein",
+    "link": "https://easyproteinkitchen.online/recipes/dark-chocolate-chip-cookie-dough-protein-balls/?pin=v-ecl-dark-chocolate-chip-cookie-dough-protein-balls",
+    "variant": null,
+    "posted_at": "2026-12-19T19:00:00+00:00",
+    "style": "eclipse",
+    "hook_type": "number"
+  },
+  {
+    "pin_id": "v-ecl-slow-cooker-high-protein-chicken-and-creamy-mashed-p",
+    "via": "csv",
+    "kind": "video",
+    "slug": "slow-cooker-high-protein-chicken-and-creamy-mashed-potatoes",
+    "board": "High Protein Dinners",
+    "title": "High-Protein Chicken and Mashed Potatoes: 35g Protein Dinner",
+    "link": "https://easyproteinkitchen.online/recipes/slow-cooker-high-protein-chicken-and-creamy-mashed-potatoes/?pin=v-ecl-slow-cooker-high-protein-chicken-and-creamy-mashed-p",
+    "variant": null,
+    "posted_at": "2026-12-19T23:00:00+00:00",
+    "style": "eclipse",
+    "hook_type": "number"
   }
 ]

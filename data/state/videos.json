@@ -1108,8 +1108,10 @@
     "link": "https://easyproteinkitchen.online/recipes/dark-chocolate-chip-cookie-dough-protein-balls/?pin=v-ecl-dark-chocolate-chip-cookie-dough-protein-balls",
     "keywords": "protein balls recipe, high protein snacks, cookie dough protein bites, easy protein snacks, no bake protein balls, healthy snack prep",
     "file": "v-ecl-dark-chocolate-chip-cookie-dough-protein-balls.mp4",
-    "status": "ready",
-    "created": "2026-12-19T03:44:09.179139+00:00"
+    "status": "uploaded",
+    "created": "2026-12-19T03:44:09.179139+00:00",
+    "uploaded_at": "2026-12-19T14:48:17.156457+00:00",
+    "publish_at": "2026-12-19T19:00:00+00:00"
   },
   {
     "id": "v-ecl-slow-cooker-high-protein-chicken-and-creamy-mashed-p",
@@ -1122,7 +1124,9 @@
     "link": "https://easyproteinkitchen.online/recipes/slow-cooker-high-protein-chicken-and-creamy-mashed-potatoes/?pin=v-ecl-slow-cooker-high-protein-chicken-and-creamy-mashed-p",
     "keywords": "high protein chicken dinner, slow cooker chicken and potatoes, healthy crockpot chicken recipe, high protein meal prep ideas, creamy mashed potatoes and chicken, easy high protein dinner",
     "file": "v-ecl-slow-cooker-high-protein-chicken-and-creamy-mashed-p.mp4",
-    "status": "ready",
-    "created": "2026-12-19T03:44:54.721498+00:00"
+    "status": "uploaded",
+    "created": "2026-12-19T03:44:54.721498+00:00",
+    "uploaded_at": "2026-12-19T14:48:17.156457+00:00",
+    "publish_at": "2026-12-19T23:00:00+00:00"
   }
 ]
