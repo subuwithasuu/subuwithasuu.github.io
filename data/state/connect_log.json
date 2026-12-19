@@ -12,7 +12,23 @@
   "linkedin": "parked: identity verification required"
  },
  "2026-12-19": {
-  "x_follows": [],
+  "x_follows": [
+   "Reuters",
+   "NASA",
+   "esa",
+   "WHO",
+   "JAMA_current",
+   "SpaceX",
+   "NASAWebb",
+   "TheLancet",
+   "ScienceMagazine",
+   "federalreserve",
+   "ecb",
+   "OpenAI",
+   "AnthropicAI",
+   "GoogleDeepMind",
+   "CERN"
+  ],
   "note": "Claude in Chrome not connected during 12:22 IST scheduled run (retried twice); no X actions taken. Video swaps all done; buffer ends 2027-01-01T05:00",
   "note2": "Run 2 (Chrome connected): scheduled 3 posts Jan1 21:00-Jan2 21:00 with link-reply thread; buffer ends 2027-01-02T21:00. Trends all India politics/sports, nothing in our fields; no X replies/follows this run.",
   "linkedin": "parked",
@@ -39,7 +55,20 @@
   {
    "date": "2026-12-19",
    "count": 5,
-   "note": "5 clean saves to High Protein Dinners (pin-page flow). 1 earlier stray to High Protein Vegetarian possibly undone: check board."
+   "note": "5 clean saves to High Protein Dinners. Stray save in High Protein Vegetarian was deleted 19 Dec."
+  }
+ ],
+ "pinterest_follows": [
+  {
+   "date": "2026-12-19",
+   "count": 5,
+   "accounts": [
+    "My Tasty Curry",
+    "All Nutritious",
+    "Food For Fitness",
+    "High Protein Vegetarian",
+    "Krista Easy Healthy Recipes"
+   ]
   }
  ]
 }

@@ -7,6 +7,28 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R4 | discussion post | r/physics or r/science (check rules) | status: draft
+Title: Physicists report superconductivity near 0 degrees C, but only under ultra-high pressure
+Body: A Nature report describes a record-warm superconducting transition close to water's freezing point. The catch is the pressure: it needs ultra-high pressure, so this is a physics milestone, not a room-condition material. What would it take to bring that pressure down?
+(Source: Nature news, Dec 2026. Add the link if the subreddit requires one.)
+
+## R5 | discussion post | r/science or r/microbiology (check rules) | status: draft
+Title: A powerful antibiotic has been found in a soil sample that sat in storage for 20 years
+Body: Nature reports a potent antibiotic discovered in a 20-year-old soil sample. Old sample collections may hold compounds nobody has screened. It is an early finding, not a drug. Does anyone know how long screening to a clinical candidate usually takes?
+(Source: Nature news, Dec 2026. Add the link if required.)
+
+## R6 | comment template | r/economics, r/investing (check rules) | status: draft
+Use under a post about gold or central banks:
+"Central banks have been the biggest buyers of gold lately. China added 103 tonnes to its reserves, according to SCMP. Official buyers move on policy goals, not price, which is why they differ from ETF flows."
+
+## R7 | comment template | r/science, r/askscience (check rules) | status: draft
+Use under a post about menopause or hot flashes:
+"A new mouse study identified a specific neural circuit linked to hot flashes. It is early and in mice, but it gives researchers a defined target instead of only hormone-based treatment."
+
+## R8 | comment template | r/space, r/astronomy (check rules) | status: draft
+Use under a post about exoplanets or habitability:
+"Researchers propose that glint, light reflecting off an ocean surface, could be a signature of habitable exoplanets. It would be a way to look for liquid water directly rather than only inferring it."
+
 ## R1 | discussion post | r/economics or r/finance (check rules) | status: draft
 Title: Bank of Japan raised its policy rate to 1.5%, the highest since 1995. The vote was 7-2.
 Body: The board cited inflation driven by AI demand, elevated oil prices and a weak yen. The two dissenters wanted to wait. What does a rate this high do to the carry trade people have used for years?
