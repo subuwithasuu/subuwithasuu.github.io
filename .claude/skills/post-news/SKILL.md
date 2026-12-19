@@ -82,3 +82,10 @@ LinkedIn is PARKED (identity verification asked, 18 Dec): do not touch it until 
 ## Swap an old scheduled video for the new one IN PLACE (do this, not delete + recreate)
 List: `data/state/video_swap.json` (rows `done:false` are still the old silent video; `.new.mp4` files are made by a background render, if one is missing run `scripts/prep_schedule.py`-style `ms.render_video` + `ps.compress` for that id, and copy the file into the scratchpad because `file_upload` needs a readable folder).
 Per post: `https://x.com/compose/post/unsent/scheduled` -> click the item (list is in slot order) -> `find` "Remove <name>.mp4" and click it -> `find` `file-input in "@Shubk27065 Will send on"` and `file_upload` the new mp4 (separate call) -> wait 6, scroll the dialog down, check the duration is the new one (about 23-30 s), click Schedule (923,662) -> reopen the list and check there is still ONE post for the slot. Set `done:true`, commit. Posts whose slot has already passed: skip.
+
+
+## Move the link into a self-reply (reach fix, 19 Dec 2026)
+X shows link posts to fewer people. Priority 0b after the video swap: for each row in `data/state/link_reply.json` with `done:false`, earliest slot first (skip passed slots, up to 6 per run):
+open `https://x.com/compose/post/unsent/scheduled`, `find` the item button by its "Will send on <date> at <time>" label, click it; click in the text (700,228), `cmd+a`, type `main` (no link);
+`find` "Add another post" and click it, type `3D version: <link>` (focus moves to the new box); `find` button exact label "Schedule" and click it; wait 4 s. The list shows "1 more post" on the item when it worked.
+Set `done:true` and push. New posts scheduled from now on: main text only plus a second post "3D version: <link>" (Add another post) - never the link in the first post.
