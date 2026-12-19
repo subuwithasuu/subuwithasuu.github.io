@@ -5801,5 +5801,27 @@
     "layout": "roundup",
     "palette": 2,
     "protein_g": 30
+  },
+  {
+    "pin_id": "2026-12-19-01",
+    "via": "rss",
+    "slot": "2026-12-19#01",
+    "slug": "high-protein-creamy-tuscan-chicken-skillet",
+    "kind": "image",
+    "variant": 2,
+    "board": "30 Minute High Protein Meals",
+    "title": "High-Protein Creamy Tuscan Chicken Skillet | Easy One-Pan Meal",
+    "description": "Achieve your fitness goals with this high-protein creamy Tuscan chicken skillet offering 35g protein in a fast 25-minute recipe. Tender chicken in a garlic spinach sauce makes an ideal dinner. Save it for your next meal prep.",
+    "alt_text": "A cast iron skillet containing creamy Tuscan chicken breast cutlets surrounded by a rich sauce.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-creamy-tuscan-chicken-skillet/?pin=2026-12-19-01",
+    "image": "pins/2026-12-19-01.jpg",
+    "posted_at": "2026-12-19T13:17:16.612666+00:00",
+    "hook_type": "outcome",
+    "overlay": "Creamy Tuscan Chicken Meal Prep",
+    "layout": "band",
+    "palette": 0,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 25
   }
 ]
