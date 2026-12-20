@@ -6392,5 +6392,25 @@
     "layout": "roundup",
     "palette": 2,
     "protein_g": 30
+  },
+  {
+    "pin_id": "roundup-20261220-22",
+    "via": "rss",
+    "slot": "roundup-20261220-22",
+    "slug": "c/high-protein-meal-prep",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Meal Prep",
+    "title": "High Protein Meal Plan: Full Day of Eating (116g Protein)",
+    "description": "A full day of high protein eating with 116g protein from real food: Peanut Butter Banana Overnight Oats, Chicken Teriyaki Stir-Fry, No-Bake Peanut Butter Oatmeal Protein Balls, Pan-Seared Salmon with Lemon Herb Quinoa. Easy recipes with exact amounts. Save this meal plan for next week.",
+    "alt_text": "High protein meal plan collage: Peanut Butter Banana Overnight Oats, Chicken Teriyaki Stir-Fry, No-Bake Peanut Butter Oatmeal Protein Balls, Pan-Seared Salmon with Lemon Herb Quinoa",
+    "link": "https://easyproteinkitchen.online/c/high-protein-meal-prep/?pin=roundup-20261220-22",
+    "image": "pins/roundup-20261220-22.jpg",
+    "posted_at": "2026-12-20T22:20:30.402934+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "Full Day of Eating",
+    "layout": "roundup",
+    "palette": 0,
+    "protein_g": 116
   }
 ]
