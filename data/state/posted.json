@@ -6412,5 +6412,27 @@
     "layout": "roundup",
     "palette": 0,
     "protein_g": 116
+  },
+  {
+    "pin_id": "2026-12-20-02",
+    "via": "rss",
+    "slot": "2026-12-20#02",
+    "slug": "high-protein-greek-yogurt-berry-parfait-bowl",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Snacks",
+    "title": "High Protein Greek Yogurt Berry Parfait Bowl",
+    "description": "This high-protein Greek yogurt berry parfait bowl delivers 22g of protein in 5 minutes. It is a simple, refreshing snack perfect for post-workout recovery or a quick afternoon pick-me-up. Save it for your next meal prep.",
+    "alt_text": "A white bowl filled with thick Greek yogurt topped with fresh blueberries, chia seeds, and chopped almonds.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-greek-yogurt-berry-parfait-bowl/?pin=2026-12-20-02",
+    "image": "pins/2026-12-20-02.jpg",
+    "posted_at": "2026-12-20T22:55:52.646276+00:00",
+    "hook_type": "number",
+    "overlay": "22g Protein Greek Yogurt Parfait",
+    "layout": "band",
+    "palette": 4,
+    "category": "Snack",
+    "protein_g": 22,
+    "total_minutes": 5
   }
 ]
