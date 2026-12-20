@@ -1363,5 +1363,33 @@
     "file": "v-whipped-cottage-cheese-and-honey-bowl-with-almonds.mp4",
     "status": "ready",
     "created": "2026-12-20T00:15:42.223775+00:00"
+  },
+  {
+    "id": "v-ecl-crockpot-shredded-chicken-taco-bowls-with-black-bean",
+    "slug": "crockpot-shredded-chicken-taco-bowls-with-black-beans",
+    "board": "High Protein Meal Prep",
+    "style": "eclipse",
+    "hook_type": "number",
+    "title": "High Protein Meal Prep: Crockpot Chicken Taco Bowls",
+    "description": "High protein meal prep gets easier with these crockpot shredded chicken taco bowls with black beans, packed with 42g of protein per serving and ready in 250 minutes. Tender chicken, protein-rich beans, and rice create a macro-friendly lunch or dinner. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/crockpot-shredded-chicken-taco-bowls-with-black-beans/?pin=v-ecl-crockpot-shredded-chicken-taco-bowls-with-black-bean",
+    "keywords": "high protein meal prep, chicken taco bowls, crockpot chicken meal prep, high protein dinner, healthy chicken and beans, easy meal prep recipes",
+    "file": "v-ecl-crockpot-shredded-chicken-taco-bowls-with-black-bean.mp4",
+    "status": "ready",
+    "created": "2026-12-20T03:58:33.691760+00:00"
+  },
+  {
+    "id": "v-ecl-high-protein-greek-yogurt-caesar-chicken-salad-cups",
+    "slug": "high-protein-greek-yogurt-caesar-chicken-salad-cups",
+    "board": "High Protein Snacks",
+    "style": "eclipse",
+    "hook_type": "speed",
+    "title": "High Protein Recipes: 25-Minute Chicken Salad Cups",
+    "description": "These high protein recipes feature quick 25-minute chicken salad cups packed with 29g protein per serving. Lean chicken breast meets a bold Greek yogurt Caesar dressing inside fresh romaine leaves. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-greek-yogurt-caesar-chicken-salad-cups/?pin=v-ecl-high-protein-greek-yogurt-caesar-chicken-salad-cups",
+    "keywords": "high protein snacks, high protein meals, protein snacks, high protein recipes, high protein meal prep, protein meals, high protein low calorie meals",
+    "file": "v-ecl-high-protein-greek-yogurt-caesar-chicken-salad-cups.mp4",
+    "status": "ready",
+    "created": "2026-12-20T03:59:26.658384+00:00"
   }
 ]
