@@ -3952,7 +3952,7 @@
     {
       "slot": "2026-12-19#07",
       "due": "2026-12-19T23:38:48+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-turkey-meatball-marinara-with-chickpea-pasta",
         "board": "High Protein Dinners",
@@ -3962,12 +3962,15 @@
         "layout": "split",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-19-07",
+      "posted_at": "2026-12-20T00:42:44.410477+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-19#08",
       "due": "2026-12-20T00:31:00+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-huevos-rancheros-breakfast-skillet",
         "board": "Budget High Protein Meals",
@@ -3977,7 +3980,10 @@
         "layout": "single",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-19-08",
+      "posted_at": "2026-12-20T00:42:44.722329+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-19#09",
