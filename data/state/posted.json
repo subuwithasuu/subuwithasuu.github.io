@@ -6019,5 +6019,27 @@
     "category": "Breakfast",
     "protein_g": 38,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "2026-12-19-09",
+    "via": "rss",
+    "slot": "2026-12-19#09",
+    "slug": "post-workout-chocolate-protein-cream-of-rice-bowl",
+    "kind": "image",
+    "variant": 1,
+    "board": "30 Minute High Protein Meals",
+    "title": "Pantry-Staple High Protein Rice Bowl",
+    "description": "Make this high protein cream of rice using simple ingredients like rice cereal, egg whites, and protein powder. A fast and affordable way to hit your protein goals after the gym. Save it for your meal plan.",
+    "alt_text": "A smooth chocolate rice pudding bowl with peanut butter drizzle on a wooden table.",
+    "link": "https://easyproteinkitchen.online/recipes/post-workout-chocolate-protein-cream-of-rice-bowl/?pin=2026-12-19-09",
+    "image": "pins/2026-12-19-09.jpg",
+    "posted_at": "2026-12-20T01:42:37.323268+00:00",
+    "hook_type": "budget",
+    "overlay": "Pantry Staple High Protein Bowl",
+    "layout": "single",
+    "palette": 1,
+    "category": "Breakfast | Snack",
+    "protein_g": 41,
+    "total_minutes": 15
   }
 ]
