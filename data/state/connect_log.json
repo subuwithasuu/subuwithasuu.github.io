@@ -32,7 +32,8 @@
   "note": "Claude in Chrome not connected during 12:22 IST scheduled run (retried twice); no X actions taken. Video swaps all done; buffer ends 2027-01-01T05:00",
   "note2": "Run 2 (Chrome connected): scheduled 3 posts Jan1 21:00-Jan2 21:00 with link-reply thread; buffer ends 2027-01-02T21:00. Trends all India politics/sports, nothing in our fields; no X replies/follows this run.",
   "linkedin": "parked",
-  "run3": "Chrome connected; X news/trends all India politics, nothing in our fields; buffer ends 2027-01-02T21:00 (>14d); no replies/follows this run; Pinterest not touched, health.json only."
+  "run3": "Chrome connected; X news/trends all India politics, nothing in our fields; buffer ends 2027-01-02T21:00 (>14d); no replies/follows this run; Pinterest not touched, health.json only.",
+  "run4": "Chrome extension not connected again; no X posting/replies/follows/Pinterest; buffer ends 2027-01-02T21:00 (~13d), ready pool 27, no workflow dispatched; no new Reddit drafts (R17-R21 still unposted); health.json ok (2026-12-20); LinkedIn parked."
  },
  "x_replies": [
   {
