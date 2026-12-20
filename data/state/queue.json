@@ -4006,7 +4006,7 @@
     {
       "slot": "2026-12-19#10",
       "due": "2026-12-20T02:03:33+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "greek-yogurt-buffalo-chicken-dip-with-veggies",
         "board": "High Protein Snacks",
@@ -4016,7 +4016,8 @@
         "layout": "band",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-20#00",
