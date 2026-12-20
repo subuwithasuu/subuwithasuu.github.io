@@ -76,6 +76,7 @@
     "run1": "Chrome connected; X news = India politics/bank breach/Anthropic policy, nothing bigger in our fields; buffer ends 2027-01-02T21:00 (~13.8d, borderline, ready pool 27 so no workflow dispatch yet); no replies/follows this run; Pinterest health.json ok (12-19); LinkedIn parked.",
     "run2": "Chrome connected; X news all India politics/finance, nothing in our fields; buffer ends 2027-01-02T21:00 (~13.7d, ready pool 27, no workflow dispatched, no scheduling done); no replies/follows; Pinterest health.json ok; Reddit drafts R17-R21 added; LinkedIn parked.",
     "run3": "Chrome extension not connected; no X posting/replies/follows/Pinterest; buffer ends 2027-01-02T21:00 (~13.5d), ready pool 27, no workflow dispatched; Reddit drafts already added in run2 (R17-R21), none added; health.json ok (12-19); LinkedIn parked.",
-    "run4": "Chrome connected; X news = Deloitte breach/India politics, nothing bigger in our fields; buffer ends 2027-01-02T21:00 (~13.5d, ready pool 29, no workflow dispatched, nothing scheduled); no replies/follows/Pinterest/Reddit this run; health.json ok; LinkedIn parked."
+    "run4": "Chrome connected; X news = Deloitte breach/India politics, nothing bigger in our fields; buffer ends 2027-01-02T21:00 (~13.5d, ready pool 29, no workflow dispatched, nothing scheduled); no replies/follows/Pinterest/Reddit this run; health.json ok; LinkedIn parked.",
+    "run5": "Chrome extension not connected; no X posting/replies/follows/Pinterest; buffer unchanged (ends 2027-01-02T21:00), no workflow dispatched; Reddit drafts already added today (R17-R21), none added; LinkedIn parked."
   }
 }
