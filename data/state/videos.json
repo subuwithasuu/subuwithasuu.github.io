@@ -12,7 +12,8 @@
     "status": "uploaded",
     "created": "2026-11-27T05:40:28.505689+00:00",
     "uploaded_at": "2026-11-27T08:31:53.717646+00:00",
-    "publish_at": "2026-11-27T19:00:00+00:00"
+    "publish_at": "2026-11-27T19:00:00+00:00",
+    "pruned": true
   },
   {
     "id": "v-crispy-ground-turkey-taco-bowl-with-black-beans",
@@ -27,7 +28,8 @@
     "status": "uploaded",
     "created": "2026-11-27T05:41:20.875394+00:00",
     "uploaded_at": "2026-11-27T08:31:53.717646+00:00",
-    "publish_at": "2026-11-28T01:00:00+00:00"
+    "publish_at": "2026-11-28T01:00:00+00:00",
+    "pruned": true
   },
   {
     "id": "v-high-protein-chicken-teriyaki-stir-fry",
@@ -42,7 +44,8 @@
     "status": "uploaded",
     "created": "2026-11-27T05:42:20.060859+00:00",
     "uploaded_at": "2026-11-27T08:31:53.717646+00:00",
-    "publish_at": "2026-11-28T19:00:00+00:00"
+    "publish_at": "2026-11-28T19:00:00+00:00",
+    "pruned": true
   },
   {
     "id": "v-high-protein-turkey-and-black-bean-burrito-bowls",
@@ -57,7 +60,8 @@
     "status": "uploaded",
     "created": "2026-11-27T05:43:11.613980+00:00",
     "uploaded_at": "2026-11-27T08:31:53.717646+00:00",
-    "publish_at": "2026-11-29T01:00:00+00:00"
+    "publish_at": "2026-11-29T01:00:00+00:00",
+    "pruned": true
   },
   {
     "id": "v-mediterranean-chickpea-and-greek-yogurt-power-bowl",
@@ -72,7 +76,8 @@
     "status": "uploaded",
     "created": "2026-11-27T05:44:05.526829+00:00",
     "uploaded_at": "2026-11-27T08:31:53.717646+00:00",
-    "publish_at": "2026-11-29T19:00:00+00:00"
+    "publish_at": "2026-11-29T19:00:00+00:00",
+    "pruned": true
   },
   {
     "id": "v-savory-cottage-cheese-and-avocado-toast",
@@ -87,7 +92,8 @@
     "status": "uploaded",
     "created": "2026-11-27T05:44:54.661183+00:00",
     "uploaded_at": "2026-11-27T08:31:53.717646+00:00",
-    "publish_at": "2026-11-30T01:00:00+00:00"
+    "publish_at": "2026-11-30T01:00:00+00:00",
+    "pruned": true
   },
   {
     "id": "v-high-protein-chocolate-peanut-butter-mousse",
@@ -102,7 +108,8 @@
     "status": "uploaded",
     "created": "2026-11-27T05:45:47.024837+00:00",
     "uploaded_at": "2026-11-27T08:31:53.717646+00:00",
-    "publish_at": "2026-11-30T19:00:00+00:00"
+    "publish_at": "2026-11-30T19:00:00+00:00",
+    "pruned": true
   },
   {
     "id": "v-quick-korean-lean-ground-beef-rice-bowl",
@@ -117,7 +124,8 @@
     "status": "uploaded",
     "created": "2026-11-27T05:46:44.319411+00:00",
     "uploaded_at": "2026-11-27T08:31:53.717646+00:00",
-    "publish_at": "2026-12-01T01:00:00+00:00"
+    "publish_at": "2026-12-01T01:00:00+00:00",
+    "pruned": true
   },
   {
     "id": "v-honey-garlic-glazed-chicken-thighs",
@@ -132,7 +140,8 @@
     "status": "uploaded",
     "created": "2026-11-27T05:47:48.338632+00:00",
     "uploaded_at": "2026-11-27T08:31:53.717646+00:00",
-    "publish_at": "2026-12-01T19:00:00+00:00"
+    "publish_at": "2026-12-01T19:00:00+00:00",
+    "pruned": true
   },
   {
     "id": "v-lean-ground-beef-and-quinoa-power-bowls",
@@ -147,7 +156,8 @@
     "status": "uploaded",
     "created": "2026-11-27T05:48:55.005365+00:00",
     "uploaded_at": "2026-11-27T08:31:53.717646+00:00",
-    "publish_at": "2026-12-02T01:00:00+00:00"
+    "publish_at": "2026-12-02T01:00:00+00:00",
+    "pruned": true
   },
   {
     "id": "v-spicy-cajun-salmon-and-asparagus-sheet-pan-25-minute-dinner",
@@ -162,7 +172,8 @@
     "status": "uploaded",
     "created": "2026-11-27T05:49:42.777681+00:00",
     "uploaded_at": "2026-11-27T08:31:53.717646+00:00",
-    "publish_at": "2026-12-02T19:00:00+00:00"
+    "publish_at": "2026-12-02T19:00:00+00:00",
+    "pruned": true
   },
   {
     "id": "v-vanilla-berry-greek-yogurt-protein-bowl",
@@ -177,7 +188,8 @@
     "status": "uploaded",
     "created": "2026-11-27T05:50:29.286010+00:00",
     "uploaded_at": "2026-11-27T08:31:53.717646+00:00",
-    "publish_at": "2026-12-03T01:00:00+00:00"
+    "publish_at": "2026-12-03T01:00:00+00:00",
+    "pruned": true
   },
   {
     "id": "v-high-protein-cottage-cheese-cookie-dough",
@@ -192,7 +204,8 @@
     "status": "uploaded",
     "created": "2026-11-27T05:51:30.438657+00:00",
     "uploaded_at": "2026-11-27T08:31:53.717646+00:00",
-    "publish_at": "2026-12-03T19:00:00+00:00"
+    "publish_at": "2026-12-03T19:00:00+00:00",
+    "pruned": true
   },
   {
     "id": "v-sheet-pan-lemon-herb-chicken-breast-and-asparagus-easy-meal-",
@@ -207,7 +220,8 @@
     "status": "uploaded",
     "created": "2026-11-27T05:52:34.042337+00:00",
     "uploaded_at": "2026-11-27T08:31:53.717646+00:00",
-    "publish_at": "2026-12-04T01:00:00+00:00"
+    "publish_at": "2026-12-04T01:00:00+00:00",
+    "pruned": true
   },
   {
     "id": "v-high-protein-smoky-tempeh-and-egg-breakfast-wrap",
@@ -1128,5 +1142,226 @@
     "created": "2026-12-19T03:44:54.721498+00:00",
     "uploaded_at": "2026-12-19T14:48:17.156457+00:00",
     "publish_at": "2026-12-19T23:00:00+00:00"
+  },
+  {
+    "id": "v-list-high-protein-breakfast-ideas-1",
+    "slug": "c/high-protein-breakfast",
+    "board": "High Protein Breakfast",
+    "list_kw": "High Protein Breakfast Ideas",
+    "title": "6 High Protein Breakfast Ideas (High Protein Recipes)",
+    "description": "6 High Protein Breakfast Ideas: Egg and Black Bean Breakfast Burrito, Jennifer Aniston-Style Protein Egg White Oatmeal: Fluffy & Creamy, Cottage Cheese Scrambled Eggs, Vanilla Berry Greek Yogurt Protein Bowl, Cottage Cheese Pancakes, Savory Cottage Cheese and Avocado Toast. Real recipes with protein per serving. Save this list for your next meal plan.",
+    "link": "https://easyproteinkitchen.online/c/high-protein-breakfast/?pin=v-list-high-protein-breakfast-ideas-1",
+    "keywords": "high protein breakfast ideas, high protein recipes, high protein meals",
+    "file": "v-list-high-protein-breakfast-ideas-1.mp4",
+    "status": "ready",
+    "created": "2026-12-20T00:02:26.676848+00:00"
+  },
+  {
+    "id": "v-list-high-protein-dinner-ideas-1",
+    "slug": "c/high-protein-dinners",
+    "board": "High Protein Dinners",
+    "list_kw": "High Protein Dinner Ideas",
+    "title": "6 High Protein Dinner Ideas (High Protein Recipes)",
+    "description": "6 High Protein Dinner Ideas: Turkey Meatball Marinara with Chickpea Pasta, Korean Lean Ground Beef Rice Bowl, Air Fryer Parmesan Crusted Chicken Breasts, Mongolian Ground Beef Rice Bowls, Air Fryer Crispy Chicken Breast Nuggets, Pan-Seared Salmon with Lemon Herb Quinoa. Real recipes with protein per serving. Save this list for your next meal plan.",
+    "link": "https://easyproteinkitchen.online/c/high-protein-dinners/?pin=v-list-high-protein-dinner-ideas-1",
+    "keywords": "high protein dinner ideas, high protein recipes, high protein meals",
+    "file": "v-list-high-protein-dinner-ideas-1.mp4",
+    "status": "ready",
+    "created": "2026-12-20T00:03:31.059302+00:00"
+  },
+  {
+    "id": "v-list-high-protein-meal-prep-recipes-1",
+    "slug": "c/high-protein-meal-prep",
+    "board": "High Protein Meal Prep",
+    "list_kw": "High Protein Meal Prep Recipes",
+    "title": "6 High Protein Meal Prep Recipes (High Protein Recipes)",
+    "description": "6 High Protein Meal Prep Recipes: Greek Yogurt Chicken Salad Meal Prep Containers, Slow Cooker Cottage Cheese Beef Chili, Peanut Butter Chocolate Whey Oatmeal, Meal Prep Turkey Sausage and Spinach Egg Muffins, Lean Ground Beef and Quinoa Power Bowls, Greek Lemon Herb Chicken and Quinoa Meal Prep Bowls. Real recipes with protein per serving. Save this list for your next meal plan.",
+    "link": "https://easyproteinkitchen.online/c/high-protein-meal-prep/?pin=v-list-high-protein-meal-prep-recipes-1",
+    "keywords": "high protein meal prep recipes, high protein recipes, high protein meals",
+    "file": "v-list-high-protein-meal-prep-recipes-1.mp4",
+    "status": "ready",
+    "created": "2026-12-20T00:04:34.788968+00:00"
+  },
+  {
+    "id": "v-list-high-protein-snacks-1",
+    "slug": "c/high-protein-snacks",
+    "board": "High Protein Snacks",
+    "list_kw": "High Protein Snacks",
+    "title": "6 High Protein Snacks (High Protein Recipes)",
+    "description": "6 High Protein Snacks: Savory Cottage Cheese and Herb Dip with Crudites, No-Bake Peanut Butter Oatmeal Protein Balls, Whipped Cottage Cheese and Honey Bowl with Almonds, Peanut Butter Protein Balls, Savory Cottage Cheese and Herb Dip with Vegetable Crudites, Cottage Cheese Cookie Dough. Real recipes with protein per serving. Save this list for your next meal plan.",
+    "link": "https://easyproteinkitchen.online/c/high-protein-snacks/?pin=v-list-high-protein-snacks-1",
+    "keywords": "high protein snacks, high protein recipes, high protein meals",
+    "file": "v-list-high-protein-snacks-1.mp4",
+    "status": "ready",
+    "created": "2026-12-20T00:05:33.069013+00:00"
+  },
+  {
+    "id": "v-list-cheap-high-protein-meal-prep-1",
+    "slug": "c/budget-high-protein-meals",
+    "board": "Budget High Protein Meals",
+    "list_kw": "Cheap High Protein Meal Prep",
+    "title": "6 Cheap High Protein Meal Prep (High Protein Recipes)",
+    "description": "6 Cheap High Protein Meal Prep: Turkey and Bean Chili, One-Skillet Honey Soy Chicken Thighs with Steamed Edamame, One-Skillet Crispy Chicken Thighs with Black Beans and Rice, Shakshuka with Eggs and White Beans, Crispy Ground Turkey Taco Bowl with Black Beans, Huevos Rancheros Breakfast Skillet. Real recipes with protein per serving. Save this list for your next meal plan.",
+    "link": "https://easyproteinkitchen.online/c/budget-high-protein-meals/?pin=v-list-cheap-high-protein-meal-prep-1",
+    "keywords": "cheap high protein meal prep, high protein recipes, high protein meals",
+    "file": "v-list-cheap-high-protein-meal-prep-1.mp4",
+    "status": "ready",
+    "created": "2026-12-20T00:06:36.244853+00:00"
+  },
+  {
+    "id": "v-list-30-minute-high-protein-meals-1",
+    "slug": "c/30-minute-high-protein-meals",
+    "board": "30 Minute High Protein Meals",
+    "list_kw": "30 Minute High Protein Meals",
+    "title": "6 30 Minute High Protein Meals (High Protein Recipes)",
+    "description": "6 30 Minute High Protein Meals: Chicken Teriyaki Stir-Fry, Vanilla Whey & Cream of Rice Berry Bowl, Sweet Chili Shrimp and Edamame Stir-Fry, Lemon Garlic Shrimp and White Bean Skillet, Blended Cottage Cheese Alfredo Pasta with Shrimp, Blended Cottage Cheese Alfredo Pasta with Grilled Chicken. Real recipes with protein per serving. Save this list for your next meal plan.",
+    "link": "https://easyproteinkitchen.online/c/30-minute-high-protein-meals/?pin=v-list-30-minute-high-protein-meals-1",
+    "keywords": "30 minute high protein meals, high protein recipes, high protein meals",
+    "file": "v-list-30-minute-high-protein-meals-1.mp4",
+    "status": "ready",
+    "created": "2026-12-20T00:07:38.716716+00:00"
+  },
+  {
+    "id": "v-list-high-protein-chicken-recipes-1",
+    "slug": "c/high-protein-chicken-recipes",
+    "board": "High Protein Chicken Recipes",
+    "list_kw": "High Protein Chicken Recipes",
+    "title": "6 High Protein Chicken Recipes (High Protein Recipes)",
+    "description": "6 High Protein Chicken Recipes: Chicken and Broccoli Stir-Fry with Brown Rice, Chicken Burrito Bowl with Greek Yogurt Crema, Air Fryer Buffalo Chicken Breast Tenders with Greek Yogurt Ranch, Air Fryer Parmesan Crusted Chicken Breasts, Air Fryer Crispy Chicken Breast Nuggets, Honey Garlic Glazed Chicken Thighs. Real recipes with protein per serving. Save this list for your next meal plan.",
+    "link": "https://easyproteinkitchen.online/c/high-protein-chicken-recipes/?pin=v-list-high-protein-chicken-recipes-1",
+    "keywords": "high protein chicken recipes, high protein recipes, high protein meals",
+    "file": "v-list-high-protein-chicken-recipes-1.mp4",
+    "status": "ready",
+    "created": "2026-12-20T00:08:43.016377+00:00"
+  },
+  {
+    "id": "v-crockpot-shredded-chicken-taco-bowls-with-black-beans",
+    "slug": "crockpot-shredded-chicken-taco-bowls-with-black-beans",
+    "board": "High Protein Meal Prep",
+    "variant": 3,
+    "title": "High Protein Recipes: Chicken and Black Bean Bowls",
+    "description": "High protein recipes like these crockpot shredded chicken taco bowls with black beans give you 42g of protein per serving and make meal prep a breeze. Enjoy a flavorful, balanced dish all week long. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/crockpot-shredded-chicken-taco-bowls-with-black-beans/?pin=v-crockpot-shredded-chicken-taco-bowls-with-black-beans",
+    "keywords": "high protein meal prep, chicken taco bowls, crockpot chicken meal prep, high protein dinner, healthy chicken and beans, easy meal prep recipes",
+    "file": "v-crockpot-shredded-chicken-taco-bowls-with-black-beans.mp4",
+    "status": "ready",
+    "created": "2026-12-20T00:09:28.793468+00:00"
+  },
+  {
+    "id": "v-high-protein-sheet-pan-lemon-herb-chicken-breast-and-green-b",
+    "slug": "high-protein-sheet-pan-lemon-herb-chicken-breast-and-green-beans",
+    "board": "30 Minute High Protein Meals",
+    "variant": 3,
+    "title": "High Protein Meal Prep: Lemon Herb Chicken and Green Beans",
+    "description": "Prep your high protein meals ahead with this easy sheet pan lemon herb chicken breast and green beans recipe providing 35g of protein. Ready in 25 minutes total. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-sheet-pan-lemon-herb-chicken-breast-and-green-beans/?pin=v-high-protein-sheet-pan-lemon-herb-chicken-breast-and-green-b",
+    "keywords": "high protein meals, high protein dinner, high protein meal prep, high protein recipes, sheet pan chicken breast, lemon herb chicken and green beans, easy high protein dinners",
+    "file": "v-high-protein-sheet-pan-lemon-herb-chicken-breast-and-green-b.mp4",
+    "status": "ready",
+    "created": "2026-12-20T00:10:17.857934+00:00"
+  },
+  {
+    "id": "v-high-protein-greek-yogurt-caesar-chicken-salad-cups",
+    "slug": "high-protein-greek-yogurt-caesar-chicken-salad-cups",
+    "board": "High Protein Snacks",
+    "variant": 0,
+    "title": "High Protein Snacks: Greek Yogurt Caesar Chicken Salad Cups",
+    "description": "Make high protein snacks fast with these Greek Yogurt Caesar Chicken Salad Cups delivering 29g protein in just 25 minutes. Creamy dressing coats tender chicken inside crisp romaine cups. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-greek-yogurt-caesar-chicken-salad-cups/?pin=v-high-protein-greek-yogurt-caesar-chicken-salad-cups",
+    "keywords": "high protein snacks, high protein meals, protein snacks, high protein recipes, high protein meal prep, protein meals, high protein low calorie meals",
+    "file": "v-high-protein-greek-yogurt-caesar-chicken-salad-cups.mp4",
+    "status": "ready",
+    "created": "2026-12-20T00:11:04.379449+00:00"
+  },
+  {
+    "id": "v-vanilla-whey-cream-of-rice-berry-bowl",
+    "slug": "vanilla-whey-cream-of-rice-berry-bowl",
+    "board": "30 Minute High Protein Meals",
+    "variant": 0,
+    "title": "Vanilla Whey & Cream of Rice Berry Bowl | 28g Protein Breakfast",
+    "description": "This Vanilla Whey and Cream of Rice Berry Bowl provides 28g of protein and is ready in just 10 minutes. It is a simple, effective way to start your morning with a balanced meal. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/vanilla-whey-cream-of-rice-berry-bowl/?pin=v-vanilla-whey-cream-of-rice-berry-bowl",
+    "keywords": "high protein breakfast, cream of rice recipe, vanilla whey breakfast, quick protein bowl, gym breakfast ideas, post workout meal",
+    "file": "v-vanilla-whey-cream-of-rice-berry-bowl.mp4",
+    "status": "ready",
+    "created": "2026-12-20T00:11:41.891172+00:00"
+  },
+  {
+    "id": "v-savory-everything-bagel-cottage-cheese-and-cucumber-rice-cak",
+    "slug": "savory-everything-bagel-cottage-cheese-and-cucumber-rice-cakes",
+    "board": "High Protein Snacks",
+    "variant": 1,
+    "title": "Protein Snacks: 5-Minute Everything Bagel Rice Cakes",
+    "description": "Protein snacks do not get easier than these savory everything bagel cottage cheese and cucumber rice cakes, ready in 5 minutes with 13g of protein. Crisp rice cakes meet creamy cottage cheese and crunchy vegetables for a satisfying bite. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/savory-everything-bagel-cottage-cheese-and-cucumber-rice-cakes/?pin=v-savory-everything-bagel-cottage-cheese-and-cucumber-rice-cak",
+    "keywords": "high protein snacks, protein snacks, cottage cheese snacks, savory rice cake toppings, easy high protein recipes, quick macro friendly snacks",
+    "file": "v-savory-everything-bagel-cottage-cheese-and-cucumber-rice-cak.mp4",
+    "status": "ready",
+    "created": "2026-12-20T00:12:24.522101+00:00"
+  },
+  {
+    "id": "v-greek-yogurt-buffalo-chicken-dip-with-veggies",
+    "slug": "greek-yogurt-buffalo-chicken-dip-with-veggies",
+    "board": "High Protein Snacks",
+    "variant": 2,
+    "title": "25-Minute Buffalo Chicken Dip - High Protein Greek Yogurt Recipe",
+    "description": "This 25-minute high protein Greek yogurt buffalo chicken dip provides 24g of protein per serving and uses simple ingredients for a fast, macro-friendly snack. Bake it until bubbly and serve with fresh vegetables. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/greek-yogurt-buffalo-chicken-dip-with-veggies/?pin=v-greek-yogurt-buffalo-chicken-dip-with-veggies",
+    "keywords": "high protein buffalo chicken dip, greek yogurt buffalo chicken dip, healthy buffalo chicken dip recipe, high protein snack ideas, easy macro friendly dip, buffalo chicken dip with veggies",
+    "file": "v-greek-yogurt-buffalo-chicken-dip-with-veggies.mp4",
+    "status": "ready",
+    "created": "2026-12-20T00:13:12.375466+00:00"
+  },
+  {
+    "id": "v-high-protein-greek-yogurt-berry-parfait-bowl",
+    "slug": "high-protein-greek-yogurt-berry-parfait-bowl",
+    "board": "High Protein Snacks",
+    "variant": 3,
+    "title": "High Protein Greek Yogurt Berry Parfait Bowl",
+    "description": "Master the perfect high-protein Greek yogurt berry parfait bowl for a balanced snack. With 22g of protein and a 5-minute prep time, it is the ideal way to hit your daily goals. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-greek-yogurt-berry-parfait-bowl/?pin=v-high-protein-greek-yogurt-berry-parfait-bowl",
+    "keywords": "high protein snack, greek yogurt bowl, healthy protein snack, easy protein breakfast, berry parfait recipe, macro friendly snacks",
+    "file": "v-high-protein-greek-yogurt-berry-parfait-bowl.mp4",
+    "status": "ready",
+    "created": "2026-12-20T00:13:50.013934+00:00"
+  },
+  {
+    "id": "v-peanut-butter-protein-energy-balls",
+    "slug": "peanut-butter-protein-energy-balls",
+    "board": "High Protein Snacks",
+    "variant": 0,
+    "title": "Peanut Butter Protein Energy Balls: 11g Protein Snack",
+    "description": "These peanut butter protein energy balls deliver 11 grams of protein per serving and take only 10 minutes to make without baking. Perfect for post-workout fuel or quick snacking during a busy week. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/peanut-butter-protein-energy-balls/?pin=v-peanut-butter-protein-energy-balls",
+    "keywords": "peanut butter protein energy balls, high protein snacks, protein ball recipe, no bake protein snacks, peanut butter protein bites, healthy meal prep snacks",
+    "file": "v-peanut-butter-protein-energy-balls.mp4",
+    "status": "ready",
+    "created": "2026-12-20T00:14:31.836722+00:00"
+  },
+  {
+    "id": "v-savory-cottage-cheese-and-smoked-salmon-rice-cakes",
+    "slug": "savory-cottage-cheese-and-smoked-salmon-rice-cakes",
+    "board": "High Protein Snacks",
+    "variant": 1,
+    "title": "Savory Cottage Cheese and Smoked Salmon Rice Cakes",
+    "description": "Savory cottage cheese and smoked salmon rice cakes are a budget-friendly way to hit your protein goals with 14g per serving in 5 minutes. Use pantry staples to build a fresh, savory snack anytime. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/savory-cottage-cheese-and-smoked-salmon-rice-cakes/?pin=v-savory-cottage-cheese-and-smoked-salmon-rice-cakes",
+    "keywords": "high protein snacks, cottage cheese recipes, smoked salmon rice cakes, easy protein snacks, macro friendly snacks, quick healthy snacks",
+    "file": "v-savory-cottage-cheese-and-smoked-salmon-rice-cakes.mp4",
+    "status": "ready",
+    "created": "2026-12-20T00:15:07.294283+00:00"
+  },
+  {
+    "id": "v-whipped-cottage-cheese-and-honey-bowl-with-almonds",
+    "slug": "whipped-cottage-cheese-and-honey-bowl-with-almonds",
+    "board": "High Protein Snacks",
+    "variant": 2,
+    "title": "5-Minute Whipped Cottage Cheese and Honey Snack",
+    "description": "Make this 5-minute whipped cottage cheese and honey bowl for a quick 28g protein snack. It is a simple way to enjoy a creamy, satisfying treat between workouts. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/whipped-cottage-cheese-and-honey-bowl-with-almonds/?pin=v-whipped-cottage-cheese-and-honey-bowl-with-almonds",
+    "keywords": "high protein snack, cottage cheese bowl, whipped cottage cheese, easy protein snack, healthy snack ideas, post workout snack",
+    "file": "v-whipped-cottage-cheese-and-honey-bowl-with-almonds.mp4",
+    "status": "ready",
+    "created": "2026-12-20T00:15:42.223775+00:00"
   }
 ]
