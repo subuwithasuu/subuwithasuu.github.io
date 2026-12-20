@@ -4198,6 +4198,66 @@
         "palette": 0
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-23#00",
+      "due": "2026-12-23T12:53:05+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "sheet-pan-chicken-fajitas-with-bell-peppers-and-onions",
+        "board": "High Protein Chicken Recipes",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "single",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-23#01",
+      "due": "2026-12-23T16:41:36+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "pan-seared-tuna-steaks-with-sesame-garlic-edamame-and-jasmine-rice",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "split",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-23#02",
+      "due": "2026-12-23T23:15:43+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-sheet-pan-lemon-herb-chicken-breast-and-green-beans",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-23#03",
+      "due": "2026-12-24T00:51:53+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "one-skillet-crispy-chicken-thighs-with-black-beans-and-rice",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "budget",
+        "layout": "band",
+        "palette": 3
+      },
+      "attempts": 0
     }
   ]
 }
