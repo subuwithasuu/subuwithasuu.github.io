@@ -6350,5 +6350,27 @@
     "layout": "roundup",
     "palette": 4,
     "protein_g": 25
+  },
+  {
+    "pin_id": "2026-12-20-01",
+    "via": "rss",
+    "slot": "2026-12-20#01",
+    "slug": "high-protein-egg-and-black-bean-breakfast-burrito",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Breakfast",
+    "title": "High Protein Egg and Black Bean Breakfast Burrito - The Toasting Trick",
+    "description": "Learn how to make a high protein egg and black bean breakfast burrito with perfectly set eggs and toasted tortillas. This 25-minute recipe packs 27g of protein into every serving. Save it for your next meal prep.",
+    "alt_text": "A close-up shot of a breakfast burrito being toasted in a skillet until golden brown.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-egg-and-black-bean-breakfast-burrito/?pin=2026-12-20-01",
+    "image": "pins/2026-12-20-01.jpg",
+    "posted_at": "2026-12-20T17:01:07.994569+00:00",
+    "hook_type": "teacher",
+    "overlay": "The Secret to Crispy Burritos",
+    "layout": "split",
+    "palette": 0,
+    "category": "Breakfast",
+    "protein_g": 27,
+    "total_minutes": 25
   }
 ]
