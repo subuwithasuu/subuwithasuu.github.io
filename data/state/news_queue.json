@@ -2853,5 +2853,118 @@
       "date": "19 Dec 2026",
       "disclaimer": "For information only. Not financial advice."
     }
+  },
+  {
+    "id": "n-2026-12-20-1xxxx",
+    "day": "2026-12-20",
+    "field": "TECH",
+    "headline": "Uncensored DeepSeek v4.1 Flash Reaches 812 Tokens per Second",
+    "x_text": "Uncensored DeepSeek v4.1 1214 Flash delivers 812 tokens per second with a blended real cost of $0.0094 per million tokens, driven by a 95.2% cached input mix. Competing providers range from $0.026 to $0.047.",
+    "li_text": "Prompt caching is driving down the practical cost of serving uncensored open-weight models.\n\n• Uncensored DeepSeek v4.1 1214 Flash reaches 812 tokens per second.\n• Blended real cost drops to $0.0094 per million tokens with 95.2% cached input.\n• Alternative providers for the model range from $0.026 to $0.047 per million tokens.\n\nHigh cache hit rates significantly lower inference bills compared to standard list prices.\n\n#ArtificialIntelligence #DeepSeek #TechNews",
+    "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "source": "Hacker News",
+    "image": "data/news/n-2026-12-20-1xxxx.png",
+    "status": "ready",
+    "bank": false,
+    "score": 1.19,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "Uncensored DeepSeek v4.1 Flash Reaches 812 Tokens per Second",
+      "stat": {
+        "value": "812 tok/s",
+        "label": "Generation speed of uncensored DeepSeek v4.1 1214 Flash"
+      },
+      "facts": [
+        "Real cost is $0.0094 per million tokens based on a typical traffic mix with 95.2% cached inputs.",
+        "List prices per million tokens are $0.0938 for input, $0.003 for cached input, and $0.375 for output.",
+        "Alternative providers for uncensored DeepSeek V4.1 Flash range in real cost from $0.026 to $0.047."
+      ],
+      "why": "Heavy prompt caching drastically reduces the blended real cost of serving uncensored open-weight AI models.",
+      "kind": "stack",
+      "maker": "DeepSeek",
+      "parts": [
+        {
+          "name": "Generation Speed",
+          "detail": "Uncensored DeepSeek v4.1 1214 Flash operates at a speed of 812 tokens per second.",
+          "art": "<path d=\"M200 280 H800\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M250 200 L400 280 L250 360\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M500 200 L650 280 L500 360\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"350\" cy=\"280\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"600\" cy=\"280\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"750\" cy=\"280\" r=\"12\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><text x=\"500\" y=\"100\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Generation Speed</text>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Input Pricing",
+          "detail": "Standard input pricing is $0.0938 per million tokens, while cached input costs $0.003 per million.",
+          "art": "<path d=\"M200 400 L800 200\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M300 250 L300 380\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M700 120 L700 250\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"300\" cy=\"350\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><circle cx=\"700\" cy=\"150\" r=\"20\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><text x=\"500\" y=\"480\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Input Pricing</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Traffic Mix Cost",
+          "detail": "Real cost reaches $0.0094 per million tokens using 4.1% new input, 95.2% cached input, and 0.72% output.",
+          "art": "<rect x=\"250\" y=\"200\" width=\"500\" height=\"160\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><path d=\"M350 200 V360\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M650 200 V360\" stroke=\"currentColor\" stroke-width=\"3\"></path><circle cx=\"300\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"700\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><text x=\"500\" y=\"150\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Traffic Mix Cost</text>",
+          "img": "p2.jpg"
+        },
+        {
+          "name": "Provider Landscape",
+          "detail": "Selected providers with higher real costs for abliterated DeepSeek V4.1 Flash range from $0.026 to $0.047.",
+          "art": "<path d=\"M200 350 Q 350 150, 500 350 T 800 350\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"300\" cy=\"280\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"350\" r=\"12\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><circle cx=\"700\" cy=\"280\" r=\"8\" fill=\"currentColor\"></circle><path d=\"M350 400 H650\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"450\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Provider Landscape</text>",
+          "img": "p3.jpg"
+        }
+      ],
+      "source": "Hacker News",
+      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "date": "20 Dec 2026",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2026-12-20-2xxxx",
+    "day": "2026-12-20",
+    "field": "MEDICAL",
+    "headline": "New Natural Antibiotic Targets Tuberculosis Bacteria",
+    "x_text": "An international research team has identified a natural antibiotic that targets tuberculosis bacteria. By deciphering the compound's mechanism of action, researchers have established a potential basis for future drug development.",
+    "li_text": "Tuberculosis remains the deadliest bacterial infectious disease on the planet, creating an urgent need for new therapeutic approaches. An international research team has made a significant discovery in the fight against this pathogen by identifying a natural antibiotic with a unique mechanism of action.\n\n• Researchers identified a natural compound that effectively targets mycobacteria.\n• The team successfully deciphered the specific mechanism of action for this antibiotic.\n• This discovery provides a new foundation for the development of future tuberculosis treatments.\n\nThis work is critical because it offers a novel pathway for drug development against a disease that continues to claim lives globally.\n\n#Tuberculosis #Antibiotics #MedicalResearch",
+    "link": "https://medicalxpress.com/news/2026-12-natural-antibiotic-tackles-tuberculosis-bacteria.html",
+    "source": "Medical Xpress",
+    "image": "data/news/n-2026-12-20-2xxxx.png",
+    "status": "ready",
+    "bank": false,
+    "score": 0.84,
+    "page": {
+      "field": "MEDICAL",
+      "accent": "#F472B6",
+      "headline": "New Natural Antibiotic Targets Tuberculosis Bacteria",
+      "stat": null,
+      "facts": [
+        "Tuberculosis is currently the deadliest bacterial infectious disease worldwide.",
+        "An international research team identified a natural antibiotic that combats the bacteria.",
+        "The team successfully deciphered the mechanism of action used by the compound."
+      ],
+      "why": "The discovery provides a potential foundation for developing new drugs to address a leading global health threat.",
+      "kind": "injection",
+      "maker": "International research team",
+      "parts": [
+        {
+          "name": "The Discovery",
+          "detail": "An international research team has discovered a promising natural antibiotic against tuberculosis.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"120\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></circle><path d=\"M420 200 L580 360 M580 200 L420 360\" stroke=\"currentColor\" stroke-width=\"2\"></path><circle cx=\"450\" cy=\"250\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"310\" r=\"10\" fill=\"currentColor\"></circle><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\">Natural Antibiotic</text>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Mechanism of Action",
+          "detail": "The researchers deciphered the mechanism of action, which involves hitting a newfound target on the bacteria.",
+          "art": "<ellipse cx=\"500\" cy=\"280\" rx=\"200\" ry=\"100\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></ellipse><path d=\"M350 280 Q400 200 500 280 T650 280\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"500\" cy=\"280\" r=\"30\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></circle><path d=\"M500 280 L600 150\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"600\" y=\"140\" font-size=\"30\" fill=\"#ffffff\">Newfound Target</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Future Potential",
+          "detail": "The compound could provide a basis for the development of new drugs to treat the disease.",
+          "art": "<rect x=\"300\" y=\"180\" width=\"400\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></rect><path d=\"M350 330 L450 230 L550 330 L650 230\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><circle cx=\"450\" cy=\"230\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"330\" r=\"15\" fill=\"currentColor\"></circle><text x=\"500\" y=\"420\" font-size=\"30\" fill=\"#ffffff\">New Drugs</text>",
+          "img": "p2.jpg"
+        }
+      ],
+      "source": "Medical Xpress",
+      "link": "https://medicalxpress.com/news/2026-12-natural-antibiotic-tackles-tuberculosis-bacteria.html",
+      "date": "19 Dec 2026",
+      "disclaimer": "General information only. Not medical advice."
+    }
   }
 ]
