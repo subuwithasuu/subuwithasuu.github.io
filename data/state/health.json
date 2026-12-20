@@ -1,6 +1,14 @@
 {
-  "checked": "2026-12-20T11:59:54.944038+00:00",
+  "checked": "2026-12-20T12:47:59.816130+00:00",
   "where": "github",
-  "ok": true,
-  "issues": []
+  "ok": false,
+  "issues": [
+    {
+      "id": "news-LinkedIn-runway",
+      "who": "you",
+      "title": "LinkedIn posts are running out",
+      "detail": "last scheduled LinkedIn post: 22 Dec 12:30 UTC",
+      "fix": "Open Claude on the Mac (Chrome signed in) and say: run the news routine (post-news skill)."
+    }
+  ]
 }
