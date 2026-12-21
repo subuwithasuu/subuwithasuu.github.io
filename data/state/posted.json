@@ -6434,5 +6434,27 @@
     "category": "Snack",
     "protein_g": 22,
     "total_minutes": 5
+  },
+  {
+    "pin_id": "2026-12-20-03",
+    "via": "rss",
+    "slot": "2026-12-20#03",
+    "slug": "air-fryer-parmesan-crusted-chicken-breasts",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Chicken Recipes",
+    "title": "Crispy Air Fryer Parmesan Crusted Chicken Breasts",
+    "description": "Get restaurant-style air fryer Parmesan crusted chicken breasts with 42g of protein ready in 22 minutes. A simple high-protein meal prep option that stays crispy and delicious. Save it for your next meal prep.",
+    "alt_text": "Plated air fryer Parmesan chicken breast with side salad",
+    "link": "https://easyproteinkitchen.online/recipes/air-fryer-parmesan-crusted-chicken-breasts/?pin=2026-12-20-03",
+    "image": "pins/2026-12-20-03.jpg",
+    "posted_at": "2026-12-21T01:03:37.031683+00:00",
+    "hook_type": "outcome",
+    "overlay": "Prep Once for High-Protein Dinners",
+    "layout": "split",
+    "palette": 1,
+    "category": "Dinner",
+    "protein_g": 42,
+    "total_minutes": 22
   }
 ]
