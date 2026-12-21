@@ -1,90 +1,94 @@
 {
-  "updated": "2026-12-21T09:02:35.440906+00:00",
+  "updated": "2026-12-21T18:13:41.088866+00:00",
   "source": "news headlines",
   "trends": [
     {
-      "trend": "Protein-Maxxing & Functional Flour",
-      "why_now": "Healthline and local news highlight the viral 'proteinmaxxing' trend alongside rising search interest in high protein flour.",
+      "trend": "Protein-Maxxing High-Fiber Salads",
+      "why_now": "Food & Wine and Healthline report that high-protein, high-fiber internet salads are taking over social feeds alongside the broader 'protein-maxxing' movement.",
       "dish_ideas": [
-        "High-Protein Banana Bread with Protein Flour",
-        "Protein-Packed Sourdough Pancakes",
-        "Macro-Friendly Cinnamon Mug Cake"
+        "High-Protein Chopped Chicken and Chickpea Salad",
+        "Massaged Kale and Edamame Protein Crunch Salad",
+        "Quinoa and Tuna Power Bowl with Lemon-Tahini Dressing"
       ],
       "boards": [
-        "High Protein Breakfast",
-        "High Protein Meal Prep"
-      ],
-      "source": "https://www.healthline.com"
-    },
-    {
-      "trend": "Viral High-Protein Creamy Noodles",
-      "why_now": "Allrecipes featured a recipe on how to make high-protein creamy buttered noodles gaining traction across digital food media.",
-      "dish_ideas": [
-        "High-Protein Garlic Butter Cottage Cheese Pasta",
-        "Creamy Greek Yogurt Parmesan Noodles",
-        "Quick High-Protein Alfredo with Chickpea Pasta"
-      ],
-      "boards": [
+        "High Protein Dinners",
         "30 Minute High Protein Meals",
-        "High Protein Dinners"
-      ],
-      "source": "https://www.allrecipes.com"
-    },
-    {
-      "trend": "Beanmania and Plant-Based Fiber-Protein Combos",
-      "why_now": "Pinterest Predicts 2027 and Green Queen cite 'Beanmania' as beans become a top predicted food trend combining protein and fiber.",
-      "dish_ideas": [
-        "Crispy Roasted Chickpea and White Bean Power Salad",
-        "High-Protein Tuscan White Bean and Kale Soup",
-        "Spicy Black Bean and Quinoa Meal Prep Bowls"
-      ],
-      "boards": [
-        "High Protein Vegetarian",
         "High Protein Meal Prep"
-      ],
-      "source": "https://www.farms.com"
-    },
-    {
-      "trend": "Cottage Cheese Upgrades and Toasts",
-      "why_now": "Verywell Health and The New York Times highlight how whipped and premium cottage cheese varieties are dominating viral food trends.",
-      "dish_ideas": [
-        "Whipped Cottage Cheese Avocado Toast with Everything Bagel Seasoning",
-        "High-Protein Cottage Cheese Scrambled Eggs",
-        "Cottage Cheese Pesto Dip with Crudités"
-      ],
-      "boards": [
-        "High Protein Breakfast",
-        "High Protein Snacks"
-      ],
-      "source": "https://www.verywellhealth.com"
-    },
-    {
-      "trend": "High-Protein Sunday Meal Prep Salads",
-      "why_now": "Food & Wine highlights that a massive high-protein, high-fiber salad is taking over the internet for easy meal prepping.",
-      "dish_ideas": [
-        "Chopped Chicken and Edamame Crunch Salad",
-        "High-Protein Quinoa, Chickpea and Feta Salad",
-        "Mason Jar Tuna and White Bean Meal Prep Salad"
-      ],
-      "boards": [
-        "High Protein Meal Prep",
-        "30 Minute High Protein Meals"
       ],
       "source": "https://www.foodandwine.com"
     },
     {
-      "trend": "High-Protein Holiday Party Snacks and Dips",
-      "why_now": "Aligns with Pinterest seasonal planning for holiday party appetizers, festive snacking, and easy high-protein crowd-pleasers.",
+      "trend": "Viral Cottage Cheese Upgrades & Toasts",
+      "why_now": "Verywell Health highlights cottage cheese toast as a top dietitian-approved food trend, backed by taste-test demand for creamy, craveable tubs reported across media.",
       "dish_ideas": [
-        "Greek Yogurt Buffalo Chicken Dip",
+        "Everything Bagel Cottage Cheese Toast with Smoked Salmon",
+        "Whipped Cottage Cheese Bowl with Berries and Honey",
+        "Savory Cottage Cheese Toast with Sliced Avocado and Seeds"
+      ],
+      "boards": [
+        "High Protein Breakfast",
+        "High Protein Snacks",
+        "30 Minute High Protein Meals"
+      ],
+      "source": "https://www.verywellhealth.com"
+    },
+    {
+      "trend": "Beanmania & Plant-Based Protein Prep",
+      "why_now": "Pinterest Predicts 2027 and Green Queen cite beans and plant-based proteins as a massive rising trend, matching search spikes for high-protein vegetarian meal prep.",
+      "dish_ideas": [
+        "High-Protein Three-Bean and Quinoa Chili",
+        "Spiced Crispy Chickpea and Lentil Meal Prep Bowls",
+        "White Bean and Spinach High-Protein Skillet Bake"
+      ],
+      "boards": [
+        "High Protein Vegetarian",
+        "High Protein Meal Prep",
+        "Budget High Protein Meals"
+      ],
+      "source": "https://www.greenqueen.com.media"
+    },
+    {
+      "trend": "High-Protein Breakfast Upgrades (No Eggs)",
+      "why_now": "Martha Stewart highlights non-egg high-protein breakfast ideas meeting surging Google search interest for quick morning protein hits.",
+      "dish_ideas": [
+        "Greek Yogurt and Chia Seed Protein Power Bowl",
+        "Jennifer Aniston-Style Protein-Boosted Oatmeal with Almond Butter",
+        "Cottage Cheese and Berry Protein Smoothie"
+      ],
+      "boards": [
+        "High Protein Breakfast",
+        "30 Minute High Protein Meals"
+      ],
+      "source": "https://www.marthastewart.com"
+    },
+    {
+      "trend": "High-Protein Holiday Party Snacks & Appetizers",
+      "why_now": "Pinterest Predicts and seasonal planning for Christmas and New Year's Eve drive massive interest in party-friendly high-protein bites and snacks.",
+      "dish_ideas": [
         "High-Protein Charcuterie Nachos with Turkey Pepperoni",
-        "Whipped Feta and White Bean Holiday Dip"
+        "Whipped Feta and Greek Yogurt Dip with Crudités",
+        "Balsamic Glazed Chicken Meatball Skewers"
       ],
       "boards": [
         "High Protein Snacks",
         "High Protein Dinners"
       ],
-      "source": "https://www.bhg.com"
+      "source": "https://www.news.pinterest.com"
+    },
+    {
+      "trend": "High-Protein Sunday Meal Prep Lunches",
+      "why_now": "BuzzFeed highlights 24 high-protein lunches to prep on Sunday, aligning directly with strong Google search surges for high-protein meal prep ideas.",
+      "dish_ideas": [
+        "Lemon Herb Chicken and Sweet Potato Meal Prep Containers",
+        "Greek Chicken and Quinoa Salad Meal Prep Boxes",
+        "Turkey Taco and Black Bean Meal Prep Bowls"
+      ],
+      "boards": [
+        "High Protein Meal Prep",
+        "High Protein Chicken Recipes",
+        "30 Minute High Protein Meals"
+      ],
+      "source": "https://www.buzzfeed.com"
     }
   ]
 }
