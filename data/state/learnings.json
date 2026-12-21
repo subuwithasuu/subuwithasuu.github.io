@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-21T00:01:27.643295+00:00",
-  "n_scored": 200,
+  "updated": "2026-12-21T10:59:20.295289+00:00",
+  "n_scored": 205,
   "enough_data": true,
   "weights": {
     "hook_type": {
-      "number": 1.794,
-      "outcome": 1.047,
-      "speed": 0.723,
-      "budget": 1.025,
+      "number": 1.146,
+      "outcome": 0.84,
+      "speed": 0.542,
+      "budget": 0.745,
       "roundup": 0.5,
       "teacher": 0.5,
-      "how_without": 0.892,
+      "how_without": 0.793,
       "contrarian": 0.5
     },
     "layout": {
-      "single": 1.505,
-      "split": 0.916,
-      "video": 1.086,
-      "band": 0.806,
+      "video": 2.0,
+      "single": 0.909,
+      "split": 0.648,
+      "band": 0.628,
       "roundup": 0.5
     },
     "palette": {
-      "4": 2.0,
-      "3": 2.0,
-      "1": 0.591,
-      "2": 0.578,
+      "4": 1.323,
+      "3": 1.439,
+      "1": 0.5,
+      "2": 0.5,
       "0": 0.5,
       "5": 0.833,
       "6": 0.833,
@@ -47,32 +47,32 @@
       "23": 0.833
     },
     "board": {
-      "High Protein Meal Prep": 1.945,
-      "30 Minute High Protein Meals": 1.526,
-      "High Protein Vegetarian": 1.11,
-      "High Protein Snacks": 0.936,
-      "Budget High Protein Meals": 0.827,
-      "High Protein Breakfast": 0.674,
-      "High Protein Chicken Recipes": 0.591,
+      "High Protein Snacks": 2.0,
+      "30 Minute High Protein Meals": 1.144,
+      "High Protein Meal Prep": 1.163,
+      "High Protein Vegetarian": 0.846,
+      "Budget High Protein Meals": 0.598,
+      "High Protein Breakfast": 0.506,
+      "High Protein Chicken Recipes": 0.522,
       "High Protein Dinners": 0.5
     },
     "kind": {
-      "image": 0.98,
-      "video": 1.086
+      "video": 2.0,
+      "image": 0.645
     },
     "protein_band": {
-      "30-39g": 1.245,
-      "<20g": 0.922,
-      "20-29g": 0.564,
-      "40g+": 0.525
+      "30-39g": 0.797,
+      "<20g": 0.739,
+      "20-29g": 0.5,
+      "40g+": 0.5
     },
     "time_band": {
-      "16-30 min": 1.226,
-      "<=15 min": 0.898,
-      ">30 min": 0.743
+      "16-30 min": 0.763,
+      "<=15 min": 0.699,
+      ">30 min": 0.661
     },
     "style": {
-      "plain": 1.086
+      "plain": 2.0
     }
   },
   "patterns": [
@@ -80,14 +80,6 @@
       "attr": "protein_band",
       "value": "20-29g",
       "top": 0,
-      "bottom": 4,
-      "weight": 0.564,
-      "winner": false
-    },
-    {
-      "attr": "hook_type",
-      "value": "roundup",
-      "top": 1,
       "bottom": 4,
       "weight": 0.5,
       "winner": false
@@ -97,23 +89,15 @@
       "value": "number",
       "top": 3,
       "bottom": 0,
-      "weight": 1.794,
+      "weight": 1.146,
       "winner": true
     },
     {
       "attr": "hook_type",
-      "value": "teacher",
-      "top": 0,
-      "bottom": 3,
-      "weight": 0.5,
-      "winner": false
-    },
-    {
-      "attr": "layout",
-      "value": "band",
+      "value": "roundup",
       "top": 1,
       "bottom": 4,
-      "weight": 0.806,
+      "weight": 0.5,
       "winner": false
     },
     {
@@ -129,7 +113,7 @@
       "value": "video",
       "top": 3,
       "bottom": 0,
-      "weight": 1.086,
+      "weight": 2.0,
       "winner": true
     },
     {
@@ -137,23 +121,15 @@
       "value": "4",
       "top": 3,
       "bottom": 0,
-      "weight": 2.0,
+      "weight": 1.323,
       "winner": true
     },
     {
-      "attr": "palette",
-      "value": "2",
-      "top": 0,
-      "bottom": 3,
-      "weight": 0.578,
-      "winner": false
-    },
-    {
-      "attr": "kind",
-      "value": "video",
-      "top": 3,
-      "bottom": 0,
-      "weight": 1.086,
+      "attr": "board",
+      "value": "High Protein Snacks",
+      "top": 4,
+      "bottom": 1,
+      "weight": 2.0,
       "winner": true
     },
     {
@@ -161,30 +137,38 @@
       "value": "image",
       "top": 7,
       "bottom": 10,
-      "weight": 0.98,
+      "weight": 0.645,
       "winner": false
+    },
+    {
+      "attr": "kind",
+      "value": "video",
+      "top": 3,
+      "bottom": 0,
+      "weight": 2.0,
+      "winner": true
     },
     {
       "attr": "style",
       "value": "plain",
       "top": 3,
       "bottom": 0,
-      "weight": 1.086,
+      "weight": 2.0,
       "winner": true
     }
   ],
   "top10": [
     {
-      "pin_id": "2026-11-26-05",
-      "title": "High-Protein Turkey and Black Bean Burrito Bowls | 35g Protein",
-      "board": "High Protein Meal Prep",
-      "kind": "image",
-      "hook_type": "number",
-      "layout": "single",
-      "palette": "4",
+      "pin_id": "v-high-protein-chocolate-peanut-butter-mousse",
+      "title": "30g Protein Chocolate Peanut Butter Mousse (10 Minutes)",
+      "board": "High Protein Snacks",
+      "kind": "video",
+      "hook_type": null,
+      "layout": "video",
+      "palette": null,
       "saves": 0,
       "clicks": 0,
-      "score": 29
+      "score": 111
     },
     {
       "pin_id": "2026-11-26-04",
@@ -235,6 +219,18 @@
       "score": 12
     },
     {
+      "pin_id": "2026-11-26-05",
+      "title": "High-Protein Turkey and Black Bean Burrito Bowls | 35g Protein",
+      "board": "High Protein Meal Prep",
+      "kind": "image",
+      "hook_type": "number",
+      "layout": "single",
+      "palette": "4",
+      "saves": 0,
+      "clicks": 0,
+      "score": 11
+    },
+    {
       "pin_id": "2026-11-28-06",
       "title": "10-Minute High-Protein Cottage Cheese Cookie Dough",
       "board": "High Protein Snacks",
@@ -281,69 +277,9 @@
       "saves": 0,
       "clicks": 0,
       "score": 6
-    },
-    {
-      "pin_id": "v-lean-ground-beef-and-quinoa-power-bowls",
-      "title": "30-Minute Quinoa Power Bowls with Lean Beef",
-      "board": "High Protein Meal Prep",
-      "kind": "video",
-      "hook_type": null,
-      "layout": "video",
-      "palette": null,
-      "saves": 0,
-      "clicks": 0,
-      "score": 6
     }
   ],
   "bottom10": [
-    {
-      "pin_id": "2026-12-12-05",
-      "title": "How to Make High-Protein Mongolian Ground Beef Rice Bowls",
-      "board": "High Protein Dinners",
-      "kind": "image",
-      "hook_type": "teacher",
-      "layout": "band",
-      "palette": "0",
-      "saves": 0,
-      "clicks": 0,
-      "score": 0
-    },
-    {
-      "pin_id": "2026-12-12-06",
-      "title": "How to Make High-Protein Creamy Tuscan Chicken Skillet",
-      "board": "30 Minute High Protein Meals",
-      "kind": "image",
-      "hook_type": "teacher",
-      "layout": "band",
-      "palette": "3",
-      "saves": 0,
-      "clicks": 0,
-      "score": 0
-    },
-    {
-      "pin_id": "2026-12-12-07",
-      "title": "10-Minute High-Protein Savory Cottage Cheese and Herb Dip",
-      "board": "High Protein Snacks",
-      "kind": "image",
-      "hook_type": "speed",
-      "layout": "band",
-      "palette": "2",
-      "saves": 0,
-      "clicks": 0,
-      "score": 0
-    },
-    {
-      "pin_id": "2026-12-13-00",
-      "title": "Budget High-Protein Turkey and Black Bean Chili",
-      "board": "Budget High Protein Meals",
-      "kind": "image",
-      "hook_type": "budget",
-      "layout": "band",
-      "palette": "2",
-      "saves": 0,
-      "clicks": 0,
-      "score": 0
-    },
     {
       "pin_id": "roundup-20261213-13",
       "title": "6 High Protein Dinner Ideas (35g+ Protein Each)",
@@ -412,6 +348,54 @@
       "hook_type": "roundup",
       "layout": "roundup",
       "palette": "23",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-12-13-03",
+      "title": "The Secret to Sticky Garlic Chicken Thighs",
+      "board": "High Protein Chicken Recipes",
+      "kind": "image",
+      "hook_type": "teacher",
+      "layout": "single",
+      "palette": "1",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-12-13-04",
+      "title": "Skip the Shake: High Protein Tempeh & Edamame Bowl",
+      "board": "High Protein Vegetarian",
+      "kind": "image",
+      "hook_type": "contrarian",
+      "layout": "split",
+      "palette": "3",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-12-13-05",
+      "title": "Pantry-Friendly High-Protein Turkey Meatball Marinara",
+      "board": "High Protein Dinners",
+      "kind": "image",
+      "hook_type": "budget",
+      "layout": "single",
+      "palette": "1",
+      "saves": 0,
+      "clicks": 0,
+      "score": 0
+    },
+    {
+      "pin_id": "2026-12-13-06",
+      "title": "Pantry-Friendly High Protein Lemon Garlic Shrimp and White Bean Skillet",
+      "board": "30 Minute High Protein Meals",
+      "kind": "image",
+      "hook_type": "budget",
+      "layout": "split",
+      "palette": "3",
       "saves": 0,
       "clicks": 0,
       "score": 0
