@@ -7,6 +7,14 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R23 | comment | r/askscience or r/microbiology (check rules; no links) | status: draft
+Comment: A team has identified a natural compound that targets tuberculosis bacteria and worked out how it acts on them. Knowing the mechanism is what lets chemists design better versions later. It is early lab work, so it is a basis for future drug development, not a treatment yet.
+
+## R22 | discussion post | r/biology or r/askscience (read sidebar rules first) | status: draft
+Title: Researchers report a natural antibiotic that targets tuberculosis bacteria. Why does knowing the mechanism matter so much?
+Body: An international research team identified a natural compound active against TB bacteria and deciphered how it works. Early finding, a potential basis for future drug development. How much does a clear mechanism of action speed up turning a natural product into a usable drug?
+(Source: Dec 2026 science news.)
+
 ## R21 | comment | r/economics or r/finance (check rules; no links) | status: draft
 Comment: Hong Kong firm PAG is buying income-producing businesses from distressed Chinese developers, with control deals tied to Wanda and Evergrande and Agile Group as the latest reported target. Buyers with cash can pick up assets that stressed sellers must sell. Not advice.
 

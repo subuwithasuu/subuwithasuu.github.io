@@ -78,5 +78,8 @@
     "run3": "Chrome extension not connected; no X posting/replies/follows/Pinterest; buffer ends 2027-01-02T21:00 (~13.5d), ready pool 27, no workflow dispatched; Reddit drafts already added in run2 (R17-R21), none added; health.json ok (12-19); LinkedIn parked.",
     "run4": "Chrome connected; X news = Deloitte breach/India politics, nothing bigger in our fields; buffer ends 2027-01-02T21:00 (~13.5d, ready pool 29, no workflow dispatched, nothing scheduled); no replies/follows/Pinterest/Reddit this run; health.json ok; LinkedIn parked.",
     "run5": "Chrome extension not connected; no X posting/replies/follows/Pinterest; buffer unchanged (ends 2027-01-02T21:00), no workflow dispatched; Reddit drafts already added today (R17-R21), none added; LinkedIn parked."
+  },
+  "2026-12-21": {
+    "run1": "Chrome connected; X news = Musk metrics/India politics/trade, nothing in our fields; buffer ends 2027-01-02T21:00 (~12.6d), ready pool 29 so no workflow dispatch; prep_schedule.py ran, 3D render timed out for n-2026-12-19-1xxxx so nothing new planned/scheduled; no replies/follows/Pinterest; Reddit drafts R22-R23 added; health.json shows LinkedIn runway issue (parked); LinkedIn untouched."
   }
 }
