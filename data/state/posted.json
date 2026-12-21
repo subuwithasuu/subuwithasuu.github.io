@@ -6456,5 +6456,25 @@
     "category": "Dinner",
     "protein_g": 42,
     "total_minutes": 22
+  },
+  {
+    "pin_id": "roundup-20261221-13",
+    "via": "rss",
+    "slot": "roundup-20261221-13",
+    "slug": "c/high-protein-meal-prep",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Meal Prep",
+    "title": "8 High Protein Lunch Ideas (30g+ Protein Each)",
+    "description": "8 easy high protein lunch ideas with 30g+ protein per serving: Greek Lemon Herb Chicken and Quinoa Meal Prep Bowls, Blended Cottage Cheese Alfredo Pasta with Grilled Chicken, Greek Yogurt Chicken Salad Meal Prep Containers, Sweet Chili Shrimp and Edamame Stir-Fry, Garlic Butter Shrimp and Zucchini Noodles, Meal Prep Turkey Sausage and Spinach Egg Muffins, Lemon Garlic Shrimp and White Bean Skillet, Slow Cooker Cottage Cheese Beef Chili. Real recipes with exact amounts and protein per serving. Sa",
+    "alt_text": "Collage of 8 high-protein dishes: Greek Lemon Herb Chicken and Quinoa Meal Prep Bowls, Blended Cottage Cheese Alfredo Pasta with Grilled Chicken, Greek Yogurt Chicken Salad Meal Prep Containers, Sweet Chili Shrimp and Edamame Stir-Fry, Garlic Butter Shrimp and Zucchini Noodles, Meal Prep Turkey Sausage and Spinach Egg Muffins, Lemon Garlic Shrimp and White Bean Skillet, Slow Cooker Cottage Cheese Beef Chili",
+    "link": "https://easyproteinkitchen.online/c/high-protein-meal-prep/?pin=roundup-20261221-13",
+    "image": "pins/roundup-20261221-13.jpg",
+    "posted_at": "2026-12-21T13:00:35.185123+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "High Protein Lunch Ideas",
+    "layout": "roundup",
+    "palette": 4,
+    "protein_g": 30
   }
 ]

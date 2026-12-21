@@ -4110,7 +4110,7 @@
     {
       "slot": "2026-12-21#00",
       "due": "2026-12-21T12:26:01+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "blackened-salmon-with-quinoa-and-roasted-asparagus-high-protein-dinner",
         "board": "High Protein Dinners",
@@ -4120,7 +4120,8 @@
         "layout": "band",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-21#01",
