@@ -6551,5 +6551,25 @@
     "layout": "roundup",
     "palette": 0,
     "protein_g": 20
+  },
+  {
+    "pin_id": "roundup-20261221-22",
+    "via": "rss",
+    "slot": "roundup-20261221-22",
+    "slug": "c/high-protein-meal-prep",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Meal Prep",
+    "title": "High Protein Meal Plan: Full Day of Eating (130g Protein)",
+    "description": "A full day of high protein eating with 130g protein from real food: Jennifer Aniston-Style Protein Egg White Oatmeal: Fluffy & Creamy, Sweet Chili Shrimp and Edamame Stir-Fry, Chocolate Peanut Butter Mousse, Chicken Burrito Bowl with Greek Yogurt Crema. Easy recipes with exact amounts. Save this meal plan for next week.",
+    "alt_text": "High protein meal plan collage: Jennifer Aniston-Style Protein Egg White Oatmeal: Fluffy & Creamy, Sweet Chili Shrimp and Edamame Stir-Fry, Chocolate Peanut Butter Mousse, Chicken Burrito Bowl with Greek Yogurt Crema",
+    "link": "https://easyproteinkitchen.online/c/high-protein-meal-prep/?pin=roundup-20261221-22",
+    "image": "pins/roundup-20261221-22.jpg",
+    "posted_at": "2026-12-21T22:00:29.901380+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "Full Day of Eating",
+    "layout": "roundup",
+    "palette": 4,
+    "protein_g": 130
   }
 ]
