@@ -6509,5 +6509,27 @@
     "layout": "roundup",
     "palette": 2,
     "protein_g": 20
+  },
+  {
+    "pin_id": "2026-12-21-01",
+    "via": "rss",
+    "slot": "2026-12-21#01",
+    "slug": "high-protein-mediterranean-lentil-power-bowl",
+    "kind": "image",
+    "variant": 1,
+    "board": "Budget High Protein Meals",
+    "title": "Budget Mediterranean Lentil Power Bowl | High Protein Prep",
+    "description": "Make this budget-friendly Mediterranean lentil power bowl for a low cost lunch with 33g protein per serving in 35 minutes. Fresh, crisp, and high in fiber. Save it for your next meal prep.",
+    "alt_text": "Four meal prep glass bowls packed with lentils, chickpeas, fresh Mediterranean vegetables, and crumbled feta.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-mediterranean-lentil-power-bowl/?pin=2026-12-21-01",
+    "image": "pins/2026-12-21-01.jpg",
+    "posted_at": "2026-12-21T17:02:47.660890+00:00",
+    "hook_type": "budget",
+    "overlay": "Cheap High Protein Lentil Bowl",
+    "layout": "single",
+    "palette": 3,
+    "category": "Lunch",
+    "protein_g": 33,
+    "total_minutes": 35
   }
 ]
