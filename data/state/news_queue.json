@@ -2966,5 +2966,115 @@
       "date": "19 Dec 2026",
       "disclaimer": "General information only. Not medical advice."
     }
+  },
+  {
+    "id": "n-2026-12-21-1xx",
+    "day": "2026-12-21",
+    "field": "MEDICAL",
+    "headline": "Genetic Risk Factors Explain Prostate Cancer Disparities in Black Men",
+    "x_text": "New research from the Keck School of Medicine of USC shows that genetic risk factors explain why prostate cancer incidence and mortality rates are higher in Black men compared to white men in the United States.",
+    "li_text": "New research from the Keck School of Medicine of USC provides critical insight into the health disparities surrounding prostate cancer. By analyzing genetic risk factors, the study clarifies the biological drivers behind the higher incidence and mortality rates observed in Black men compared to white men in the United States. This work highlights the importance of genetic epidemiology in understanding population-specific health outcomes.\n\n• Researchers identified genetic risk factors as a primary driver of the incidence gap.\n• The study confirms these factors also contribute to higher mortality rates in Black men.\n• The findings were led by the Center for Genetic Epidemiology at the Keck School of Medicine of USC.\n\nUnderstanding these genetic components is a vital step toward addressing the systemic disparities in prostate cancer outcomes.\n\n#ProstateCancer #Genetics #HealthEquity",
+    "link": "https://medicalxpress.com/news/2026-12-genetic-accounts-gap-prostate-cancer.html",
+    "source": "Medical Xpress",
+    "image": "data/news/n-2026-12-21-1xx.png",
+    "status": "ready",
+    "bank": false,
+    "score": 0.99,
+    "page": {
+      "field": "MEDICAL",
+      "accent": "#F472B6",
+      "headline": "Genetic Risk Factors Explain Prostate Cancer Disparities in Black Men",
+      "stat": null,
+      "facts": [
+        "Researchers at the Keck School of Medicine of USC led the study on prostate cancer incidence.",
+        "Genetic risk factors account for the higher prostate cancer incidence in Black men versus white men.",
+        "The study found that genetic risk factors also contribute to higher mortality rates in Black men."
+      ],
+      "why": "Understanding the genetic basis of these disparities is essential for addressing the gap in cancer outcomes between populations.",
+      "kind": "stack",
+      "maker": "Keck School of Medicine of USC",
+      "parts": [
+        {
+          "name": "The Discovery",
+          "detail": "Genetic risk factors explain why prostate cancer incidence is higher in Black men than in white men in the United States.",
+          "art": "<circle cx=\"300\" cy=\"280\" r=\"100\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></circle><path d=\"M350 280 Q 450 150 550 280\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M350 280 Q 450 410 550 280\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"600\" cy=\"280\" r=\"120\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.25\"></circle><circle cx=\"600\" cy=\"280\" r=\"40\" fill=\"currentColor\"></circle><text x=\"450\" y=\"120\" font-size=\"30\" fill=\"#ffffff\">Genetic Risk</text><text x=\"750\" y=\"450\" font-size=\"30\" fill=\"#ffffff\">Prostate Cancer</text>"
+        },
+        {
+          "name": "Mortality Impact",
+          "detail": "The study showed that genetic risk factors also help account for the higher mortality rate in Black men.",
+          "art": "<path d=\"M200 400 L 800 400\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M250 400 L 250 200\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M500 400 L 500 100\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M750 400 L 750 50\" stroke=\"currentColor\" stroke-width=\"5\"></path><circle cx=\"250\" cy=\"200\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"100\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"750\" cy=\"50\" r=\"15\" fill=\"currentColor\"></circle><text x=\"500\" y=\"480\" font-size=\"30\" fill=\"#ffffff\">Mortality Impact</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Research Lead",
+          "detail": "New research was led by the Center for Genetic Epidemiology at the Keck School of Medicine of USC.",
+          "art": "<rect x=\"300\" y=\"180\" width=\"400\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><path d=\"M400 280 L 600 280\" stroke=\"currentColor\" stroke-width=\"6\"></path><path d=\"M500 180 L 500 380\" stroke=\"currentColor\" stroke-width=\"6\"></path><circle cx=\"500\" cy=\"280\" r=\"20\" fill=\"currentColor\"></circle><circle cx=\"400\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"600\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"180\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"380\" r=\"10\" fill=\"currentColor\"></circle><text x=\"500\" y=\"150\" font-size=\"30\" fill=\"#ffffff\">Research Lead</text>",
+          "img": "p2.jpg"
+        }
+      ],
+      "source": "Medical Xpress",
+      "link": "https://medicalxpress.com/news/2026-12-genetic-accounts-gap-prostate-cancer.html",
+      "date": "21 Dec 2026",
+      "disclaimer": "General information only. Not medical advice."
+    }
+  },
+  {
+    "id": "n-2026-12-21-2xx",
+    "day": "2026-12-21",
+    "field": "TECH",
+    "headline": "Japan's Smartphone Act: One Year of App Store Fee Reductions",
+    "x_text": "One year after Japan's smartphone act, the JFTC reports lower in-app fees and new alternative app stores on iOS. While 4% of users changed browsers, developers continue to push for more clarity on fee structures and entry requirements.",
+    "li_text": "Japan's regulatory approach to smartphone ecosystems is yielding measurable shifts in app store competition one year post-enforcement.\n\n• Apple and Google have both introduced alternative billing routes with reduced commission rates for developers.\n• New iOS app stores including AltStore, Aptoide, and Epic Games have launched to challenge existing distribution models.\n• The JFTC held 180 meetings with businesses to monitor compliance and address developer concerns regarding fee transparency.\n\nThis ongoing oversight highlights the tension between platform gatekeepers and the developer community as regulators push for greater market openness.\n\n#TechPolicy #JapanBusiness #AppEconomy",
+    "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+    "source": "Hacker News",
+    "image": "data/news/n-2026-12-21-2xx.png",
+    "status": "ready",
+    "bank": false,
+    "score": 1.0,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "Japan's Smartphone Act: One Year of App Store Fee Reductions",
+      "stat": {
+        "value": "4%",
+        "label": "users who switched browser or search engine"
+      },
+      "facts": [
+        "Google Play's in-app commission in Japan dropped from 30% to 25% starting September 2026.",
+        "Apple now allows developers to promote different prices and discounts within apps for various payment options.",
+        "Google reduced the Android app store install procedure from eight steps down to four."
+      ],
+      "why": "The JFTC is monitoring competitive pressure on app fees and store access to ensure fair market practices for developers and users.",
+      "kind": "stack",
+      "maker": "JFTC",
+      "parts": [
+        {
+          "name": "Fee Adjustments",
+          "detail": "Competitive pressure has led to lower in-app purchase fees, with Apple at 26% and Google Play at 25%.",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Alternative Stores",
+          "detail": "Several alternative app stores have launched on iOS, including AltStore, Aptoide, Onside, Epic Games and GAMES STORE.",
+          "art": "<rect x=\"300\" y=\"180\" width=\"400\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><path d=\"M350 230 H450 M350 280 H450 M350 330 H450\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"550\" cy=\"230\" r=\"20\" stroke=\"currentColor\" stroke-width=\"3\"></circle><circle cx=\"550\" cy=\"280\" r=\"20\" stroke=\"currentColor\" stroke-width=\"3\"></circle><circle cx=\"550\" cy=\"330\" r=\"20\" stroke=\"currentColor\" stroke-width=\"3\"></circle><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">ALTERNATIVE STORES</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Regulatory Oversight",
+          "detail": "The JFTC held 180 meetings with businesses and plans to review the act three years after enforcement.",
+          "img": "p2.jpg"
+        },
+        {
+          "name": "Install Flow",
+          "detail": "Google cut the Android install procedure from eight steps to four, while Apple plans changes to its own flow.",
+          "art": "<path d=\"M200 280 H350 L400 230 L550 230 L600 280 H800\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><circle cx=\"200\" cy=\"280\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"800\" cy=\"280\" r=\"15\" fill=\"currentColor\"></circle><path d=\"M450 230 L450 180\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M500 230 L500 180\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"400\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">INSTALL FLOW</text>",
+          "img": "p3.jpg"
+        }
+      ],
+      "source": "Hacker News",
+      "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "date": "21 Dec 2026",
+      "disclaimer": ""
+    }
   }
 ]
