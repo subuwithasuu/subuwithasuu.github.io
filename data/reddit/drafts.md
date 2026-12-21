@@ -7,6 +7,17 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R26 | comment | r/askscience or r/physics (check rules; no links) | status: draft
+Comment: Jilin University physicists report superconductivity at 0 °C in a hydrogen, lanthanum and scandium material, confirmed by two other labs. It needs extremely high pressure, so it is a milestone for high-pressure physics, not a room-condition superconductor.
+
+## R25 | comment | r/economics or r/investing (check rules; no links) | status: draft
+Comment: Emerging-market central banks remain net gold buyers. Poland led purchases, and China added 103 tonnes between January and September, bringing its reserves to 2,410 tonnes, about 8.5% of official reserves. Not advice.
+
+## R24 | discussion post | r/medicine or r/askscience (read sidebar rules first) | status: draft
+Title: A Groningen analysis says a Danish ovarian-development study does not justify changing acetaminophen guidance in pregnancy. How should such findings be weighed?
+Body: Researchers at University Medical Center Groningen concluded that findings from a Danish study on ovarian development do not warrant changing current guidance on acetaminophen use during pregnancy. When an observational study and a re-analysis disagree, what makes a re-analysis more or less convincing?
+(Not medical advice. Source: Dec 2026 medical news.)
+
 ## R23 | comment | r/askscience or r/microbiology (check rules; no links) | status: draft
 Comment: A team has identified a natural compound that targets tuberculosis bacteria and worked out how it acts on them. Knowing the mechanism is what lets chemists design better versions later. It is early lab work, so it is a basis for future drug development, not a treatment yet.
 
