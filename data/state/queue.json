@@ -4337,6 +4337,66 @@
         "palette": 4
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-25#00",
+      "due": "2026-12-25T13:11:53+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-sweet-chili-shrimp-and-edamame-stir-fry",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "outcome",
+        "layout": "split",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-25#01",
+      "due": "2026-12-25T17:26:43+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "whipped-cottage-cheese-and-honey-bowl-with-almonds",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-25#02",
+      "due": "2026-12-25T23:51:56+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "slow-cooker-high-protein-chicken-and-creamy-mashed-potatoes",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "budget",
+        "layout": "split",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-25#03",
+      "due": "2026-12-26T00:51:38+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "slow-cooker-cottage-cheese-beef-chili",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "outcome",
+        "layout": "single",
+        "palette": 4
+      },
+      "attempts": 0
     }
   ]
 }
