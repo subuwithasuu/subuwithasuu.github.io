@@ -6591,5 +6591,27 @@
     "layout": "roundup",
     "palette": 2,
     "protein_g": 30
+  },
+  {
+    "pin_id": "2026-12-22-00",
+    "via": "rss",
+    "slot": "2026-12-22#00",
+    "slug": "jennifer-aniston-style-protein-egg-white-oatmeal-fluffy-creamy",
+    "kind": "image",
+    "variant": 1,
+    "board": "High Protein Breakfast",
+    "title": "Pantry High Protein Breakfast: Egg White Oatmeal Recipe",
+    "description": "Make a budget-friendly high protein breakfast using simple pantry staples and fresh egg whites. This 15-minute oatmeal recipe yields 20g protein per serving without expensive powders. Save it for your next meal prep.",
+    "alt_text": "Close up of creamy textured oatmeal in a ceramic bowl with fruit.",
+    "link": "https://easyproteinkitchen.online/recipes/jennifer-aniston-style-protein-egg-white-oatmeal-fluffy-creamy/?pin=2026-12-22-00",
+    "image": "pins/2026-12-22-00.jpg",
+    "posted_at": "2026-12-22T15:03:11.641128+00:00",
+    "hook_type": "budget",
+    "overlay": "Simple Pantry High Protein Breakfast",
+    "layout": "band",
+    "palette": 1,
+    "category": "Breakfast",
+    "protein_g": 20,
+    "total_minutes": 15
   }
 ]

@@ -4176,7 +4176,7 @@
     {
       "slot": "2026-12-22#00",
       "due": "2026-12-22T14:25:05+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "jennifer-aniston-style-protein-egg-white-oatmeal-fluffy-creamy",
         "board": "High Protein Breakfast",
@@ -4186,7 +4186,10 @@
         "layout": "band",
         "palette": 1
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-22-00",
+      "posted_at": "2026-12-22T15:03:11.641128+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-22#01",
