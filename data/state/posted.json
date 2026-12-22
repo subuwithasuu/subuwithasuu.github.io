@@ -6653,5 +6653,25 @@
     "layout": "roundup",
     "palette": 4,
     "protein_g": 30
+  },
+  {
+    "pin_id": "roundup-20261222-22",
+    "via": "rss",
+    "slot": "roundup-20261222-22",
+    "slug": "c/high-protein-meal-prep",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Meal Prep",
+    "title": "High Protein Meal Plan: Full Day of Eating (127g Protein)",
+    "description": "A full day of high protein eating with 127g protein from real food: Vanilla Berry Greek Yogurt Protein Bowl, Chicken Teriyaki Stir-Fry, Cottage Cheese Cookie Dough, Garlic and Cottage Cheese Mashed Potatoes with Lean Steak. Easy recipes with exact amounts. Save this meal plan for next week.",
+    "alt_text": "High protein meal plan collage: Vanilla Berry Greek Yogurt Protein Bowl, Chicken Teriyaki Stir-Fry, Cottage Cheese Cookie Dough, Garlic and Cottage Cheese Mashed Potatoes with Lean Steak",
+    "link": "https://easyproteinkitchen.online/c/high-protein-meal-prep/?pin=roundup-20261222-22",
+    "image": "pins/roundup-20261222-22.jpg",
+    "posted_at": "2026-12-22T22:20:31.462481+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "Full Day of Eating",
+    "layout": "roundup",
+    "palette": 2,
+    "protein_g": 127
   }
 ]
