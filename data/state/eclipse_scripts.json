@@ -37,7 +37,7 @@
     "payoff": "Ready in 25 minutes",
     "cta": "Save it for later",
     "source": "gemini",
-    "day": "2026-12-21"
+    "day": "2026-12-22"
   },
   "high-protein-huevos-rancheros-breakfast-skillet": {
     "hook": "38g Protein Huevos Rancheros Skillet",
@@ -45,7 +45,7 @@
     "payoff": "Ready in 25 minutes",
     "cta": "Save it for later",
     "source": "gemini",
-    "day": "2026-12-21"
+    "day": "2026-12-22"
   },
   "air-fryer-parmesan-crusted-chicken-breasts": {
     "hook": "42g Protein Air Fryer Chicken",
@@ -53,7 +53,7 @@
     "payoff": "Ready in 22 minutes",
     "cta": "Save it for later",
     "source": "gemini",
-    "day": "2026-12-21"
+    "day": "2026-12-22"
   },
   "10-minute-cottage-cheese-scrambled-eggs": {
     "hook": "24g Protein Cottage Cheese Eggs",
@@ -61,7 +61,7 @@
     "payoff": "Ready in 10 minutes",
     "cta": "Save it for later",
     "source": "gemini",
-    "day": "2026-12-21"
+    "day": "2026-12-22"
   },
   "dark-chocolate-chip-cookie-dough-protein-balls": {
     "hook": "11g Protein Cookie Dough Balls",
@@ -72,12 +72,12 @@
     "day": "2026-12-18"
   },
   "high-protein-peanut-butter-chocolate-whey-oatmeal": {
-    "hook": "32g Protein Peanut Butter Oatmeal",
+    "hook": "32g Protein Chocolate Peanut Oatmeal",
     "hook_type": "number",
     "payoff": "Ready in 15 minutes",
     "cta": "Save it for later",
     "source": "gemini",
-    "day": "2026-12-21"
+    "day": "2026-12-22"
   },
   "crockpot-shredded-chicken-taco-bowls-with-black-beans": {
     "hook": "42g Protein Crockpot Shredded Chicken Taco Bowls",
@@ -101,15 +101,15 @@
     "payoff": "Ready in 25 minutes",
     "cta": "Save it for later",
     "source": "gemini",
-    "day": "2026-12-21"
+    "day": "2026-12-22"
   },
   "pan-seared-tuna-steaks-with-sesame-garlic-edamame-and-jasmine-rice": {
-    "hook": "42g Protein Pan Seared Tuna",
+    "hook": "42g Protein Pan-Seared Tuna Steaks",
     "hook_type": "number",
     "payoff": "Ready in 25 minutes",
     "cta": "Save it for later",
     "source": "gemini",
-    "day": "2026-12-21"
+    "day": "2026-12-22"
   },
   "savory-everything-bagel-cottage-cheese-and-cucumber-rice-cakes": {
     "hook": "Cheap High Protein Everything Bagel Rice Cakes",
@@ -125,6 +125,6 @@
     "payoff": "Ready in 25 minutes",
     "cta": "Save it for later",
     "source": "gemini",
-    "day": "2026-12-21"
+    "day": "2026-12-22"
   }
 }
