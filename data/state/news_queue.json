@@ -3076,5 +3076,121 @@
       "date": "21 Dec 2026",
       "disclaimer": ""
     }
+  },
+  {
+    "id": "n-2026-12-22-1xx",
+    "day": "2026-12-22",
+    "field": "TECH",
+    "headline": "Anthropic Launches Opus 5.6 and Sonnet 5.6",
+    "x_text": "Anthropic launched Opus 5.6 and Sonnet 5.6, featuring improved vision and spatial awareness. Sonnet 5.6 is now the default model on the Free plan, and holiday usage limits are temporarily increased up to 2x for eligible paid plans.",
+    "li_text": "Anthropic has announced the release of Opus 5.6 and Sonnet 5.6, bringing enhanced intelligence and capabilities for coding, analysis, and design.\n\n• Opus 5.6 features major improvements in vision and spatial awareness, reading sources deeply and checking its work.\n• Sonnet 5.6 brings near-frontier intelligence as the new default model on the Free plan on claude.ai.\n• Strong safeguards are implemented across high-risk areas including biology, cybersecurity, and cryptography.\n\nThese models deliver better performance across benchmarks while maintaining competitive pricing and expanded holiday usage limits.\n\n#ArtificialIntelligence #TechNews #MachineLearning",
+    "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "source": "Hacker News",
+    "image": "data/news/n-2026-12-22-1xx.png",
+    "status": "ready",
+    "bank": false,
+    "score": 1.19,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "Anthropic Launches Opus 5.6 and Sonnet 5.6",
+      "stat": {
+        "value": "2x",
+        "label": "Holiday usage limit increase for eligible paid plans"
+      },
+      "facts": [
+        "Opus 5.6 and Sonnet 5.6 are two new models launched for coding, analysis, and design.",
+        "Sonnet 5.6 is the new default model on the Free plan on claude.ai.",
+        "Safeguards cover biology, cybersecurity, AI research, and cryptography."
+      ],
+      "why": "These new models offer improved intelligence, spatial awareness, and vision capabilities while maintaining competitive pricing.",
+      "kind": "stack",
+      "maker": "Anthropic",
+      "parts": [
+        {
+          "name": "New Models",
+          "detail": "We're launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design.",
+          "art": "<rect x=\"250\" y=\"160\" width=\"500\" height=\"240\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.12\"></rect><line x1=\"250\" y1=\"280\" x2=\"750\" y2=\"280\" stroke=\"currentColor\" stroke-width=\"3\"></line><circle cx=\"350\" cy=\"220\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"650\" cy=\"340\" r=\"8\" fill=\"currentColor\"></circle><path d=\"M400 220 L450 220\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M600 340 L550 340\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><text x=\"500\" y=\"120\" text-anchor=\"middle\" font-size=\"30\" fill=\"#ffffff\">New Models</text>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Spatial Skills",
+          "detail": "Their improved spatial skills contribute to Claude 3D Builds, a new type of artifact where Claude can easily create 3D models.",
+          "art": "<rect x=\"300\" y=\"160\" width=\"400\" height=\"280\" rx=\"15\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><path d=\"M350 380 L500 220 L650 380 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><circle cx=\"500\" cy=\"220\" r=\"10\" fill=\"currentColor\"></circle><path d=\"M420 300 L470 250\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M580 300 L530 250\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"120\" text-anchor=\"middle\" font-size=\"30\" fill=\"#ffffff\">Spatial Skills</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Safety Protections",
+          "detail": "These safeguards cover biology, cybersecurity, a narrow slice of AI research, and cryptography.",
+          "art": "<rect x=\"280\" y=\"140\" width=\"440\" height=\"300\" rx=\"30\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><circle cx=\"500\" cy=\"290\" r=\"100\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"500\" cy=\"290\" r=\"60\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></circle><path d=\"M500 150 L500 190\" stroke=\"currentColor\" stroke-width=\"4\"></path><text x=\"500\" y=\"100\" text-anchor=\"middle\" font-size=\"30\" fill=\"#ffffff\">Safety Protections</text>",
+          "img": "p2.jpg"
+        },
+        {
+          "name": "Cost and Effort",
+          "detail": "At Medium effort, Opus 5.6 scores 59 to Opus 5.5's 45, and Sonnet 5.6 scores 49 to Sonnet 5.5's 28.",
+          "art": "<rect x=\"200\" y=\"200\" width=\"250\" height=\"200\" rx=\"10\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><rect x=\"550\" y=\"120\" width=\"250\" height=\"280\" rx=\"10\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.25\"></rect><path d=\"M450 300 L550 200\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"325\" cy=\"300\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"675\" cy=\"260\" r=\"12\" fill=\"currentColor\"></circle><text x=\"500\" y=\"80\" text-anchor=\"middle\" font-size=\"30\" fill=\"#ffffff\">Cost and Effort</text>",
+          "img": "p3.jpg"
+        }
+      ],
+      "source": "Hacker News",
+      "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "date": "21 Dec 2026",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2026-12-22-2xx",
+    "day": "2026-12-22",
+    "field": "SCIENCE",
+    "headline": "AI Models Refute the Exponential Time Hypothesis",
+    "x_text": "OpenAI and Anthropic separately refuted the exponential time hypothesis, showing that the 3SAT problem can be solved much faster than computer scientists previously anticipated and upending decades of computational complexity research.",
+    "li_text": "A bedrock assumption in computer science has just been refuted by AI.\n\n• OpenAI and Anthropic separately refuted the exponential time hypothesis.\n• The work shows 3SAT can be solved much faster than anticipated.\n• Hundreds of results relying on the hypothesis are now thrown into question.\n\nThis matters because it upends decades of work on computational difficulty and challenges cryptographic security assumptions.\n\n#ComputerScience #AI #Mathematics",
+    "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+    "source": "Quanta Magazine",
+    "image": "data/news/n-2026-12-22-2xx.png",
+    "status": "ready",
+    "bank": false,
+    "score": 0.97,
+    "page": {
+      "field": "SCIENCE",
+      "accent": "#FBBF24",
+      "headline": "AI Models Refute the Exponential Time Hypothesis",
+      "stat": {
+        "value": "3SAT",
+        "label": "Foundational problem involving on/off switches"
+      },
+      "facts": [
+        "OpenAI and Anthropic separately refuted the exponential time hypothesis.",
+        "The exponential time hypothesis assumed 3SAT required checking every solution.",
+        "The discovery upended core assumptions about computational problem difficulty."
+      ],
+      "why": "It collapses a load-bearing pillar of computational complexity and questions cryptographic hardness.",
+      "kind": "stack",
+      "maker": "OpenAI",
+      "parts": [
+        {
+          "name": "AI Discovery",
+          "detail": "An AI model showed that 3SAT is easier than anticipated.",
+          "art": "<rect x=\"250\" y=\"80\" width=\"500\" height=\"400\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><path d=\"M300 200 H400 V300 H300 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></path><path d=\"M600 200 H700 V300 H600 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></path><path d=\"M450 150 L550 410\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"500\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"350\" cy=\"250\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"650\" cy=\"250\" r=\"6\" fill=\"currentColor\"></circle><text x=\"500\" y=\"50\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"30\">AI Discovery</text>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "The Problem",
+          "detail": "3SAT concerns how to satisfy certain logical rules.",
+          "art": "<path d=\"M350 160 L650 160 L650 400 L350 400 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></path><path d=\"M400 220 H600\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M400 280 H600\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M400 340 H500\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"550\" cy=\"340\" r=\"12\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"3\"></circle><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"30\">The Problem</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "The Impact",
+          "detail": "The disproof confounded decades of work on computational difficulty.",
+          "art": "<path d=\"M200 280 L400 180 L800 380\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><path d=\"M400 180 L400 380\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"10,10\" fill=\"none\"></path><circle cx=\"400\" cy=\"180\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"4\"></circle><circle cx=\"400\" cy=\"380\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"4\"></circle><path d=\"M550 250 L650 300\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M630 300 L650 300 L645 285\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><text x=\"500\" y=\"100\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"30\">The Impact</text>",
+          "img": "p2.jpg"
+        }
+      ],
+      "source": "Quanta Magazine",
+      "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "date": "21 Dec 2026",
+      "disclaimer": ""
+    }
   }
 ]
