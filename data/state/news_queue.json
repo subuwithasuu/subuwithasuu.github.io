@@ -3192,5 +3192,115 @@
       "date": "21 Dec 2026",
       "disclaimer": ""
     }
+  },
+  {
+    "id": "n-2026-12-23-1xx",
+    "day": "2026-12-23",
+    "field": "SCIENCE",
+    "headline": "SpaceX Completes First Full Recovery of Starship Rocket",
+    "x_text": "SpaceX has completed its first full recovery of a Starship rocket by successfully catching both the Super Heavy booster and the upper stage from the same launch during Starship Flight 16.",
+    "li_text": "SpaceX has achieved a major milestone in rocket reusability with its first-ever double catch.\n\n• SpaceX successfully caught Starship Flight 16's upper stage on Tuesday afternoon.\n• The Super Heavy booster was recovered minutes after liftoff on Monday.\n• This marks the first time both stages of an orbital rocket have been recovered from the same launch.\n\nThis accomplishment represents a significant step forward as both stages of an orbital rocket are recovered together for the first time.\n\n#SpaceX #Starship #Aerospace",
+    "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Science",
+    "image": "data/news/n-2026-12-23-1xx.png",
+    "status": "ready",
+    "bank": false,
+    "score": 0.87,
+    "page": {
+      "field": "SCIENCE",
+      "accent": "#FBBF24",
+      "headline": "SpaceX Completes First Full Recovery of Starship Rocket",
+      "stat": {
+        "value": "16",
+        "label": "Starship flight mission achieving the first double catch"
+      },
+      "facts": [
+        "SpaceX completed its first-ever double catch after successfully catching Starship Flight 16's upper stage.",
+        "The Super Heavy booster was recovered by SpaceX minutes after liftoff on Monday.",
+        "This marks the first time both stages of an orbital rocket have been recovered from the same launch."
+      ],
+      "why": "It is the first time both stages of an orbital rocket have been successfully recovered from a single launch.",
+      "kind": "stack",
+      "maker": "SpaceX",
+      "parts": [
+        {
+          "name": "Super Heavy Booster",
+          "detail": "SpaceX recovered the Super Heavy booster minutes after liftoff on Monday.",
+          "art": "<rect x=\"450\" y=\"80\" width=\"100\" height=\"400\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><path d=\"M430 140 L450 100 L550 100 L570 140\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M440 440 L560 440 L530 520 L470 520 Z\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.3\"></path><path d=\"M480 500 L520 500\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"470\" cy=\"200\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"530\" cy=\"250\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"350\" r=\"10\" fill=\"currentColor\"></circle><path d=\"M480 300 Q500 270 520 300\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><path d=\"M500 220 L500 180 M490 190 L500 180 L510 190\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><text x=\"500\" y=\"50\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Super Heavy</text>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Upper Stage",
+          "detail": "SpaceX completed its first-ever double catch after successfully catching Starship Flight 16's upper stage on Tuesday afternoon.",
+          "art": "<rect x=\"470\" y=\"60\" width=\"60\" height=\"360\" rx=\"30\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><path d=\"M470 120 L530 120\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><path d=\"M470 200 L530 200\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><path d=\"M470 280 L530 280\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><path d=\"M480 420 L520 420 L500 480 Z\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.3\"></path><circle cx=\"500\" cy=\"160\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"240\" r=\"8\" fill=\"currentColor\"></circle><path d=\"M450 350 Q430 380 460 400\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><path d=\"M550 350 Q570 380 540 400\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><path d=\"M500 400 L500 360 M490 370 L500 360 L510 370\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><text x=\"500\" y=\"35\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Upper Stage</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Double Catch",
+          "detail": "Tuesday's catch marks the first time both stages of an orbital rocket have been recovered.",
+          "art": "<rect x=\"350\" y=\"100\" width=\"80\" height=\"360\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><rect x=\"570\" y=\"100\" width=\"80\" height=\"360\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><rect x=\"460\" y=\"160\" width=\"80\" height=\"240\" rx=\"25\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><path d=\"M390 280 L460 280 M440 270 L460 280 L440 290\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M610 280 L540 280 M560 270 L540 280 L560 290\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"420\" cy=\"280\" r=\"5\" fill=\"currentColor\"></circle><circle cx=\"580\" cy=\"280\" r=\"5\" fill=\"currentColor\"></circle><text x=\"500\" y=\"70\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Double Catch</text>",
+          "img": "p2.jpg"
+        }
+      ],
+      "source": "BBC Science",
+      "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
+      "date": "23 Dec 2026",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2026-12-23-2xx",
+    "day": "2026-12-23",
+    "field": "FINANCE",
+    "headline": "Hong Kong and Macau Link Cross-Border Data Platforms to Boost Lending",
+    "x_text": "Hong Kong and Macau have officially linked cross-border data validation platforms with mainland cities, helping Greater Bay Area banks access customer data to issue credit cards and loans, according to the HKMA.",
+    "li_text": "Cross-border lending in the Greater Bay Area is receiving a data validation upgrade.\n\nAccording to the Hong Kong Monetary Authority, cross-border platforms have officially connected regional financial hubs:\n\n• Hong Kong and Macau linked their separate data validation platforms with mainland cities.\n• One setup connects Hong Kong and Shenzhen, while Macau links to eight other mainland cities.\n• The linkage allows banks to more easily access customer and company data.\n\nWhy it matters: The integration helps Greater Bay Area banks issue credit cards and loans.\n\n#Banking #Fintech #GreaterBayArea",
+    "link": "https://www.scmp.com/business/banking-finance/article/3379141/hong-kong-macau-link-cross-border-data-platforms-boost-greater-bay-area-lending",
+    "source": "SCMP",
+    "image": "data/news/n-2026-12-23-2xx.png",
+    "status": "ready",
+    "bank": false,
+    "score": 1.0,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "Hong Kong and Macau Link Cross-Border Data Platforms to Boost Lending",
+      "stat": {
+        "value": "8 cities",
+        "label": "mainland cities linked with Macau's data platform"
+      },
+      "facts": [
+        "Hong Kong and Macau linked separate cross-border data validation platforms with mainland cities.",
+        "One platform links Hong Kong and Shenzhen, while the other links Macau with eight mainland cities.",
+        "The HKMA said the move allows banks to more easily access customer and company data for lending."
+      ],
+      "why": "The system enables banks across Greater Bay Area cities to issue credit cards and loans more easily.",
+      "kind": "stack",
+      "maker": "HKMA",
+      "parts": [
+        {
+          "name": "Hong Kong Link",
+          "detail": "Operates as a cross-border data validation platform connecting Hong Kong and Shenzhen.",
+          "art": "<line x1=\"500\" y1=\"50\" x2=\"500\" y2=\"510\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"12 12\" stroke-opacity=\"0.35\"></line><rect x=\"110\" y=\"190\" width=\"230\" height=\"160\" rx=\"24\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><rect x=\"135\" y=\"215\" width=\"180\" height=\"110\" rx=\"14\" stroke=\"currentColor\" stroke-width=\"2\" stroke-opacity=\"0.6\"></rect><rect x=\"660\" y=\"190\" width=\"230\" height=\"160\" rx=\"24\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><rect x=\"685\" y=\"215\" width=\"180\" height=\"110\" rx=\"14\" stroke=\"currentColor\" stroke-width=\"2\" stroke-opacity=\"0.6\"></rect><polygon points=\"500,185 575,270 500,355 425,270\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.22\"></polygon><polygon points=\"500,215 545,270 500,325 455,270\" stroke=\"currentColor\" stroke-width=\"2\"></polygon><path d=\"M480 270 L495 285 L525 250\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><line x1=\"340\" y1=\"270\" x2=\"425\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"575\" y1=\"270\" x2=\"660\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"4\"></line><circle cx=\"380\" cy=\"270\" r=\"7\" fill=\"currentColor\"></circle><circle cx=\"620\" cy=\"270\" r=\"7\" fill=\"currentColor\"></circle><path d=\"M225 190 C 225 110, 775 110, 775 190\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"8 8\"></path><path d=\"M225 350 C 225 430, 775 430, 775 350\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"8 8\"></path><circle cx=\"500\" cy=\"130\" r=\"5\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"410\" r=\"5\" fill=\"currentColor\"></circle><text x=\"225\" y=\"278\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Hong Kong</text><text x=\"775\" y=\"278\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Shenzhen</text><text x=\"500\" y=\"460\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">data validation</text>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Macau Network",
+          "detail": "Connects Macau with eight other mainland cities in the Greater Bay Area.",
+          "art": "<polygon points=\"680,260 627,387 500,440 373,387 320,260 373,133 500,80 627,133\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 6\" stroke-opacity=\"0.4\" fill=\"none\"></polygon><line x1=\"500\" y1=\"260\" x2=\"680\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"500\" y1=\"260\" x2=\"627\" y2=\"387\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"500\" y1=\"260\" x2=\"500\" y2=\"440\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"500\" y1=\"260\" x2=\"373\" y2=\"387\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"500\" y1=\"260\" x2=\"320\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"500\" y1=\"260\" x2=\"373\" y2=\"133\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"500\" y1=\"260\" x2=\"500\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"500\" y1=\"260\" x2=\"627\" y2=\"133\" stroke=\"currentColor\" stroke-width=\"3\"></line><circle cx=\"500\" cy=\"260\" r=\"65\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.22\"></circle><circle cx=\"500\" cy=\"260\" r=\"78\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"4 6\"></circle><circle cx=\"680\" cy=\"260\" r=\"20\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"627\" cy=\"387\" r=\"20\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"500\" cy=\"440\" r=\"20\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"373\" cy=\"387\" r=\"20\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"320\" cy=\"260\" r=\"20\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"373\" cy=\"133\" r=\"20\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"500\" cy=\"80\" r=\"20\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"627\" cy=\"133\" r=\"20\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"590\" cy=\"260\" r=\"5\" fill=\"currentColor\"></circle><circle cx=\"436\" cy=\"324\" r=\"5\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"170\" r=\"5\" fill=\"currentColor\"></circle><text x=\"500\" y=\"270\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Macau</text><text x=\"500\" y=\"515\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Greater Bay Area</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Credit & Loan Services",
+          "detail": "Enables regional banks to access customer and corporate records to issue credit cards and loans.",
+          "art": "<ellipse cx=\"210\" cy=\"190\" rx=\"80\" ry=\"26\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.25\"></ellipse><path d=\"M130 190 v60 c0 16 36 28 80 28 s80 -12 80 -28 v-60\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></path><path d=\"M130 250 v60 c0 16 36 28 80 28 s80 -12 80 -28 v-60\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></path><polygon points=\"500,165 590,260 500,355 410,260\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></polygon><rect x=\"465\" y=\"225\" width=\"70\" height=\"70\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"3\"></rect><circle cx=\"500\" cy=\"260\" r=\"14\" stroke=\"currentColor\" stroke-width=\"3\"></circle><path d=\"M290 260 L410 260\" stroke=\"currentColor\" stroke-width=\"4\"></path><polygon points=\"400,250 415,260 400,270\" fill=\"currentColor\"></polygon><rect x=\"710\" y=\"135\" width=\"180\" height=\"115\" rx=\"16\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><rect x=\"735\" y=\"175\" width=\"36\" height=\"28\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"3\"></rect><line x1=\"710\" y1=\"160\" x2=\"890\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"2\"></line><rect x=\"725\" y=\"295\" width=\"150\" height=\"115\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><line x1=\"750\" y1=\"330\" x2=\"845\" y2=\"330\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"750\" y1=\"355\" x2=\"820\" y2=\"355\" stroke=\"currentColor\" stroke-width=\"3\"></line><circle cx=\"835\" cy=\"375\" r=\"12\" stroke=\"currentColor\" stroke-width=\"3\"></circle><path d=\"M590 235 C 645 235, 655 195, 710 195\" stroke=\"currentColor\" stroke-width=\"4\"></path><polygon points=\"700,187 715,195 700,203\" fill=\"currentColor\"></polygon><path d=\"M590 285 C 645 285, 665 350, 725 350\" stroke=\"currentColor\" stroke-width=\"4\"></path><polygon points=\"715,342 730,350 715,358\" fill=\"currentColor\"></polygon><circle cx=\"350\" cy=\"260\" r=\"6\" fill=\"currentColor\"></circle><text x=\"210\" y=\"385\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">records</text><text x=\"500\" y=\"420\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">regional banks</text><text x=\"800\" y=\"460\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">loans</text>",
+          "img": "p2.jpg"
+        }
+      ],
+      "source": "SCMP",
+      "link": "https://www.scmp.com/business/banking-finance/article/3379141/hong-kong-macau-link-cross-border-data-platforms-boost-greater-bay-area-lending",
+      "date": "23 Dec 2026",
+      "disclaimer": "For information only. Not financial advice."
+    }
   }
 ]
