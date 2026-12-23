@@ -8880,5 +8880,638 @@
       ]
     },
     "date": "2026-12-19"
+  },
+  {
+    "title": "High-Protein Chopped Chicken and Chickpea Salad",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Missing salt and pepper in the ingredients list despite being referenced in the steps.",
+            "The dressing ratio is slightly unbalanced; standard vinaigrettes for this volume of salad typically require more acidity or seasoning to cut through the starch of the chickpeas.",
+            "The chicken cooking time is slightly high for 1/2-inch cubes, which may lead to dry chicken."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Mediterranean Chickpea Salad with Chicken",
+              "url": "https://www.seriouseats.com"
+            },
+            {
+              "name": "RecipeTin Eats - Mediterranean Chicken Salad",
+              "url": "https://www.recipetineats.com"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe uses 1/4 cup of olive oil in the dressing, but the steps only account for the 'remaining' oil after using 1 tablespoon for cooking. This leaves the dressing ratio unbalanced and potentially too acidic.",
+            "The salt quantity (1 tsp for 1.5 lbs of chicken plus 2 cans of chickpeas) is slightly low for this volume of food; 1.5 to 2 teaspoons is standard for this serving size to ensure proper seasoning.",
+            "The cooking time for 1.5 lbs of cubed chicken in a single skillet is likely to cause overcrowding, leading to steaming rather than browning. The cook time should be increased to ensure proper browning."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Mediterranean Chickpea Salad with Chicken",
+              "url": "https://www.seriouseats.com/mediterranean-chickpea-salad-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Mediterranean Chicken Salad",
+              "url": "https://www.recipetineats.com/mediterranean-chicken-salad/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Spiced Crispy Chickpea and Lentil Meal Prep Bowls",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The cook time for brown lentils is insufficient; 1 cup of dry brown lentils typically requires 20-30 minutes of simmering to become tender, not 15 minutes.",
+            "The total cook time is inaccurate because the lentils and chickpeas are cooked simultaneously, but the lentils require more time than the 15 minutes allotted.",
+            "The recipe lacks salt; 1 tbsp of spice blend is insufficient to season 1kg of legumes (chickpeas and lentils)."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Basic Lentils",
+              "url": "https://www.seriouseats.com/basic-lentils-recipe"
+            },
+            {
+              "name": "BBC Good Food - Roasted Chickpeas",
+              "url": "https://www.bbcgoodfood.com/recipes/roasted-chickpeas"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The lentil-to-water ratio is slightly high for 1 cup of dry lentils; 2.5 to 3 cups of water is standard, but the cooking time of 25-30 minutes is correct for brown lentils.",
+            "The spice blend quantity (2 tbsp) is excessive for the amount of chickpeas and lentils provided, potentially leading to an overly salty or bitter dish.",
+            "The recipe lacks an acid component (lemon juice or vinegar) which is essential for balancing the earthiness of lentils and the richness of Greek yogurt."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Roasted Chickpeas",
+              "url": "https://www.seriouseats.com/crispy-roasted-chickpeas-recipe"
+            },
+            {
+              "name": "BBC Good Food - Lentil Salad",
+              "url": "https://www.bbcgoodfood.com/recipes/lentil-salad"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Lemon Herb Chicken and Sweet Potato Meal Prep Containers",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The cook time for 1/2-inch sweet potatoes is insufficient at 10 minutes; they require 25-30 minutes total to be tender.",
+            "Adding chicken to the pan after only 10 minutes of potato roasting will result in undercooked potatoes or overcooked, dry chicken.",
+            "The total cook time of 15 minutes is inaccurate for the combined ingredients."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - Sheet Pan Lemon Herb Chicken and Potatoes",
+              "url": "https://www.recipetineats.com/sheet-pan-lemon-herb-chicken-potatoes/"
+            },
+            {
+              "name": "Serious Eats - Sheet Pan Chicken and Sweet Potatoes",
+              "url": "https://www.seriouseats.com/sheet-pan-chicken-sweet-potatoes-recipe"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The sweet potatoes are cut into 1/2-inch cubes while the chicken is 1-inch cubes; the potatoes will overcook and turn to mush if roasted for 15 minutes before adding the chicken, then another 18 minutes.",
+            "The total cook time is slightly underestimated for the volume of ingredients on a single sheet pan, which often leads to steaming rather than roasting if crowded."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - Lemon Herb Roasted Chicken and Potatoes",
+              "url": "https://www.recipetineats.com/lemon-herb-roasted-chicken-and-potatoes/"
+            },
+            {
+              "name": "Serious Eats - Sheet-Pan Chicken with Sweet Potatoes",
+              "url": "https://www.seriouseats.com/sheet-pan-chicken-sweet-potatoes-recipe"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-23"
+  },
+  {
+    "title": "High-Protein Three-Bean and Quinoa Chili",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The liquid-to-quinoa ratio is insufficient. 1 cup of quinoa requires at least 2 cups of liquid to cook properly, but with the addition of beans and tomatoes, the mixture will be too thick and likely burn at the bottom before the quinoa is tender.",
+            "The cook time is too short. Quinoa typically takes 15-20 minutes to simmer, but in a thick chili base, it requires more time to hydrate properly without scorching.",
+            "The seasoning is insufficient for the volume of ingredients (approx 2.5kg of food). 2 tbsp of chili powder is low, and there is no mention of salt, cumin, or acidity to balance the tomatoes."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Easy Vegetarian Chili",
+              "url": "https://www.seriouseats.com/easy-vegetarian-chili-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Quinoa Chili",
+              "url": "https://www.recipetineats.com/quinoa-chili/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The liquid-to-quinoa ratio is too high for a chili consistency; 1 cup of quinoa typically requires 2 cups of liquid, but with the moisture from 28oz of tomatoes, 3 cups of broth will result in a soup rather than a chili.",
+            "The cook time is sufficient for quinoa, but the flavors of the chili powder and tomatoes benefit from a slightly longer simmer to meld, though 25 minutes is acceptable for a quick meal prep version."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Easy Vegetarian Chili",
+              "url": "https://www.seriouseats.com/easy-vegetarian-chili-recipe"
+            },
+            {
+              "name": "Cookie and Kate - Vegetarian Chili",
+              "url": "https://cookieandkate.com/vegetarian-chili-recipe/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Massaged Kale and Edamame Protein Crunch Salad",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The dressing ratio is insufficient for 8 cups of kale and 2 cups of edamame; standard ratios for a salad of this volume require at least 1/3 to 1/2 cup of dressing total.",
+            "The chicken cooking time (6-7 minutes per side) is excessive for standard 6-8oz breasts and will result in dry, overcooked meat; 4-5 minutes per side is standard for 165°F.",
+            "The recipe lacks seasoning (salt/pepper) for the salad components themselves, relying only on the soy sauce in the dressing."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - The Best Kale Salad",
+              "url": "https://www.seriouseats.com/kale-salad-with-lemon-dressing-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Kale Salad",
+              "url": "https://www.recipetineats.com/kale-salad/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The oil quantity in the dressing is insufficient for 8 cups of kale; standard ratios for kale salads require more emulsified fat to properly coat the fibrous leaves.",
+            "The chicken cooking time is slightly aggressive for 1.5 lbs of breast; 4-5 minutes per side may result in undercooked centers if the breasts are thick.",
+            "The recipe lacks a seasoning step for the chicken (salt/pepper) in the ingredient list."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Massaged Kale Salad with Edamame",
+              "url": "https://www.seriouseats.com/kale-salad-edamame-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Kale Salad with Lemon Dressing",
+              "url": "https://www.recipetineats.com/kale-salad/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-23"
+  },
+  {
+    "title": "White Bean and Spinach High-Protein Skillet Bake",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "rules": [
+        "total time 25 < prep 10 + cook 20",
+        "poultry recipe must state internal temp 165°F (74°C)"
+      ]
+    },
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Balsamic Glazed Chicken Meatball Skewers",
+    "board": "High Protein Snacks",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Missing salt and pepper: The original recipe lacks seasoning, which is essential for flavor in ground poultry.",
+            "Missing fat/binder: Lean ground chicken requires additional fat (like olive oil or parmesan) to prevent the meatballs from becoming dry and rubbery.",
+            "Missing aromatics: Garlic powder alone is insufficient; fresh onion or garlic is standard for structural flavor."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - Chicken Meatballs",
+              "url": "https://www.recipetineats.com/chicken-meatballs/"
+            },
+            {
+              "name": "Serious Eats - Easy Chicken Meatballs",
+              "url": "https://www.seriouseats.com/easy-chicken-meatballs-recipe"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The salt content (1 tsp for 1 lb of meat) is slightly high for a recipe using salty ingredients like parmesan and store-bought balsamic glaze, which can lead to an overly salty final product.",
+            "The recipe lacks a fat source (like olive oil or milk-soaked breadcrumbs) to keep lean ground chicken moist, which often results in dry, rubbery meatballs.",
+            "The steps do not mention oiling the meatballs or the pan, which is necessary for browning and preventing sticking."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - Chicken Meatballs",
+              "url": "https://www.recipetineats.com/chicken-meatballs/"
+            },
+            {
+              "name": "Serious Eats - Easy Chicken Meatballs",
+              "url": "https://www.seriouseats.com/easy-chicken-meatballs-recipe"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Greek Yogurt and Egg White Breakfast Frittata Cups",
+    "board": "High Protein Snacks",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The ratio of liquid egg whites to yogurt is too high in liquid, which can lead to a rubbery or watery texture; standard recipes use whole eggs or a mix to provide structure.",
+            "The cooking time of 15 minutes at 375°F is often insufficient for egg-white-only mixtures to set properly in the center, risking a raw, runny interior.",
+            "The recipe lacks a leavening agent or sufficient fat/protein structure to prevent the cups from collapsing significantly upon cooling."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Easy Egg Muffins",
+              "url": "https://www.seriouseats.com/easy-egg-muffins-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Egg Muffins",
+              "url": "https://www.recipetineats.com/egg-muffins/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The ratio of eggs to muffin cups is too low for 12 cups; 8 eggs will result in very thin, flat muffins. Standard ratios use 10-12 eggs for 12 cups.",
+            "The cooking time is slightly aggressive for a 12-cup tin; 20-22 minutes at 375°F is correct, but the recipe needs to specify that the eggs should reach an internal temperature of 160°F (71°C) for food safety."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Easy Egg Muffins",
+              "url": "https://www.seriouseats.com/easy-egg-muffins-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Egg Muffins",
+              "url": "https://www.recipetineats.com/egg-muffins/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Almond Butter and Collagen Protein Energy Bites",
+    "board": "High Protein Snacks",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The ratio of dry ingredients (oats and collagen) to wet ingredients (almond butter and honey) is too low, resulting in a mixture that is too sticky to roll into balls without additional binding or chilling time.",
+            "The recipe lacks a pinch of salt, which is standard in energy bite recipes to balance the sweetness of the honey and the richness of the nut butter."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - No-Bake Energy Bites",
+              "url": "https://www.seriouseats.com/no-bake-energy-bites-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Healthy Energy Balls",
+              "url": "https://www.recipetineats.com/energy-balls/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The ratio of dry ingredients (2 cups oats + 1/2 cup collagen) to wet ingredients (1 cup almond butter + 1/3 cup honey) is too dry. Standard ratios for energy bites typically use 1 cup of oats per 1/2 cup of nut butter/honey mixture to ensure the balls hold their shape without crumbling.",
+            "The yield calculation is incorrect; 2 cups of oats plus the other ingredients will produce significantly more than 12 small balls, or the balls will be excessively large and difficult to bind."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - No-Bake Energy Bites",
+              "url": "https://www.seriouseats.com/no-bake-energy-bites-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Healthy Energy Balls",
+              "url": "https://www.recipetineats.com/energy-balls/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Steamed Edamame with Sea Salt and Chili Flakes",
+    "board": "High Protein Snacks",
+    "reason": "only 1 matching real photos",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Cottage Cheese and Egg White Power Scramble",
+    "board": "High Protein Snacks",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The ratio of cottage cheese to egg whites is slightly low for optimal texture; standard recipes suggest a 1:2 or 1:3 ratio by volume to ensure the cottage cheese provides creaminess without making the eggs watery.",
+            "Cooking egg whites alone for 2 minutes before adding cottage cheese risks overcooking the whites, leading to a rubbery texture. Incorporating the cottage cheese earlier or blending it ensures a uniform, creamy scramble."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Fluffy Scrambled Eggs with Cottage Cheese",
+              "url": "https://www.seriouseats.com/cottage-cheese-scrambled-eggs-recipe"
+            },
+            {
+              "name": "EatingWell - Cottage Cheese Scrambled Eggs",
+              "url": "https://www.eatingwell.com/recipe/8023667/cottage-cheese-scrambled-eggs/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The ratio of cottage cheese to egg whites is high, which can lead to excessive liquid release (weeping) during cooking. Standard ratios suggest a lower volume of cottage cheese to ensure the eggs set properly.",
+            "Cooking egg whites alone with cottage cheese often results in a rubbery texture compared to using whole eggs. Adding a small amount of fat or adjusting the heat is necessary for a creamy consistency."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Fluffy Scrambled Eggs with Cottage Cheese",
+              "url": "https://www.seriouseats.com/cottage-cheese-scrambled-eggs"
+            },
+            {
+              "name": "Bon Appétit - Cottage Cheese Scrambled Eggs",
+              "url": "https://www.bonappetit.com/recipe/cottage-cheese-scrambled-eggs"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-23"
+  },
+  {
+    "title": "High-Protein Three-Bean and Quinoa Chili",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The cook time is insufficient. Quinoa typically requires 15-20 minutes to cook, and the chili needs additional time for flavors to meld and the liquid to reduce properly.",
+            "The liquid-to-quinoa ratio is slightly low for a 15-minute simmer; 2 cups of broth plus the liquid from the tomatoes is likely to result in scorched quinoa or a very dry texture before the quinoa is fully cooked.",
+            "The recipe lacks salt and acidity (e.g., lime juice or cumin), which are standard for balancing chili flavors."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Easy Vegetarian Chili",
+              "url": "https://www.seriouseats.com/easy-vegetarian-chili-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Quinoa Chili",
+              "url": "https://www.recipetineats.com/quinoa-chili/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Liquid-to-quinoa ratio is too high for a chili consistency; 1 cup of quinoa typically requires 2 cups of liquid, but with 28oz of tomatoes, the total liquid is excessive, resulting in a soup rather than a chili.",
+            "Cooking time is insufficient for the volume of ingredients; 25 minutes is barely enough to cook the quinoa, but the chili needs more time to develop flavor and thicken properly.",
+            "The salt content is low for the total volume of ingredients (approx 1.5kg of solids plus liquid)."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Easy Vegetarian Chili",
+              "url": "https://www.seriouseats.com/easy-vegetarian-chili-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Quinoa Chili",
+              "url": "https://www.recipetineats.com/quinoa-chili/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Crispy Baked Tempeh and Broccoli Quinoa Bowls",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The total time is unrealistic; quinoa takes 15 minutes to cook plus 5-10 minutes to rest, and the oven needs time to preheat. Total time should be at least 35-40 minutes.",
+            "The tempeh and broccoli are tossed in the sauce before baking; the sugar in the maple syrup and the moisture from the broccoli will cause the tempeh to steam rather than crisp. Standard practice is to bake the tempeh first or toss with sauce after baking/during the last few minutes.",
+            "The broccoli will likely burn or become mushy if baked for the full 18 minutes alongside the tempeh, as broccoli florets typically roast in 10-12 minutes."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Baked Tempeh",
+              "url": "https://www.seriouseats.com/crispy-baked-tempeh"
+            },
+            {
+              "name": "RecipeTin Eats - Quinoa Salad",
+              "url": "https://www.recipetineats.com/quinoa-salad/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The tempeh is likely to be dry or under-seasoned; standard recipes suggest steaming tempeh first to remove bitterness and improve marinade absorption.",
+            "The broccoli will likely burn or dry out if tossed in the sauce before roasting; it is standard to roast vegetables with oil/salt first and glaze after or toss lightly.",
+            "The total cook time is slightly optimistic; 25 minutes is sufficient for the tempeh, but the broccoli needs to be added earlier or at a different temperature to ensure both are cooked correctly."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Baked Tempeh",
+              "url": "https://www.seriouseats.com/crispy-baked-tempeh"
+            },
+            {
+              "name": "RecipeTin Eats - Quinoa Salad Bowls",
+              "url": "https://www.recipetineats.com/quinoa-salad-bowls/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-23"
+  },
+  {
+    "title": "High-Protein Greek Yogurt and Spinach Stuffed Bell Peppers",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The use of Greek yogurt as a primary binder in a baked stuffed pepper is unconventional and prone to curdling/separating at 400°F. Standard recipes use cooked rice, quinoa, or breadcrumbs to absorb moisture and provide structure.",
+            "The cook time of 25 minutes is insufficient for raw bell peppers to reach a tender, palatable texture; standard recipes require 40-50 minutes.",
+            "The filling lacks a starch component, which will result in a watery, loose consistency once the spinach releases its water and the yogurt heats up."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Stuffed Peppers",
+              "url": "https://www.seriouseats.com/classic-stuffed-peppers-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Stuffed Peppers",
+              "url": "https://www.recipetineats.com/stuffed-peppers/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The marinara sauce ratio is too low (1/2 cup for 4 peppers); standard recipes use 1.5-2 cups to prevent the filling from drying out during the 45-minute bake.",
+            "The recipe lacks an aromatic base (onions/garlic) which is standard in reputable recipes to provide depth of flavor.",
+            "The cooking time for the peppers is sufficient, but the filling needs more liquid/binder to ensure it isn't crumbly."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Classic Stuffed Peppers",
+              "url": "https://www.seriouseats.com/classic-stuffed-peppers-recipe"
+            },
+            {
+              "name": "RecipeTin Eats - Stuffed Peppers",
+              "url": "https://www.recipetineats.com/stuffed-peppers/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Sheet Pan Roasted Tofu and Chickpea Harvest Bake",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The cook time of 15 minutes is insufficient for tofu and chickpeas to achieve a crispy texture at 425°F; standard recipes require 25-30 minutes.",
+            "The tahini is too thick to drizzle directly from the jar; it requires thinning with water and lemon juice to create a sauce consistency.",
+            "The tofu needs a starch coating (cornstarch) to achieve a crispy exterior, which is standard practice in reputable recipes."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Sheet-Pan Tofu and Vegetables",
+              "url": "https://www.seriouseats.com/crispy-sheet-pan-tofu-vegetables"
+            },
+            {
+              "name": "RecipeTin Eats - Sheet Pan Tofu and Veggies",
+              "url": "https://www.recipetineats.com/sheet-pan-tofu-and-veggies/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The total_minutes calculation is mathematically incorrect (prep 10 + cook 30 = 40, not 25).",
+            "Tossing tofu with cornstarch and then immediately adding liquid ingredients (soy sauce/oil) in the same bowl will cause the cornstarch to turn into a gummy paste rather than creating a crispy coating. The tofu should be tossed with cornstarch separately or the liquid should be added to the vegetables only."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Sheet Pan Tofu and Vegetables",
+              "url": "https://www.seriouseats.com/crispy-sheet-pan-tofu-vegetables"
+            },
+            {
+              "name": "RecipeTin Eats - Sheet Pan Tofu and Veggies",
+              "url": "https://www.recipetineats.com/sheet-pan-tofu-and-vegetables/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-23"
   }
 ]

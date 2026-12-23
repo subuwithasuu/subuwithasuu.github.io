@@ -1,0 +1,291 @@
+{
+  "title": "High Protein Chopped Chicken and Chickpea Salad",
+  "description": "This high protein chopped chicken and chickpea salad delivers 35g of protein per serving and comes together in just 25 minutes. It features crisp vegetables, tender chicken, and a creamy lemon-tahini dressing for a satisfying meal.",
+  "cuisine": "American",
+  "category": "Lunch",
+  "servings": 4,
+  "protein_g_per_serving": 35,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "1.25",
+      "unit": "lbs",
+      "item": "boneless skinless chicken breast, cubed",
+      "metric": "567 g",
+      "note": "seasoned with 1 tsp salt and 1 tsp smoked paprika"
+    },
+    {
+      "qty": "1",
+      "unit": "can",
+      "item": "chickpeas",
+      "metric": "425 g",
+      "note": "drained and rinsed"
+    },
+    {
+      "qty": "1",
+      "unit": "large",
+      "item": "cucumber",
+      "metric": "300 g",
+      "note": "diced"
+    },
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "cherry tomatoes",
+      "metric": "300 g",
+      "note": "halved"
+    },
+    {
+      "qty": "0.5",
+      "unit": "cup",
+      "item": "tahini",
+      "metric": "120 g"
+    },
+    {
+      "qty": "4",
+      "unit": "tbsp",
+      "item": "lemon juice",
+      "metric": "60 ml"
+    },
+    {
+      "qty": "1",
+      "unit": "clove",
+      "item": "garlic",
+      "metric": "5 g",
+      "note": "minced"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "olive oil",
+      "metric": "14 g"
+    },
+    {
+      "qty": "0.5",
+      "unit": "tsp",
+      "item": "salt",
+      "metric": "3 g",
+      "note": "for dressing"
+    }
+  ],
+  "steps": [
+    "Season the cubed chicken with salt and paprika.",
+    "Heat olive oil in a 12-inch non-stick skillet over medium-high heat.",
+    "Add chicken to the skillet and cook for 8-10 minutes, stirring occasionally, until the chicken reaches an internal temperature of 165°F (74°C) and is golden brown. Remove from heat and let cool slightly.",
+    "In a small bowl, whisk together tahini, lemon juice, minced garlic, salt, and 3-4 tablespoons of water until smooth and creamy.",
+    "In a large mixing bowl, combine the cooked chicken, chickpeas, diced cucumber, and halved cherry tomatoes.",
+    "Pour the dressing over the salad and toss thoroughly until all ingredients are evenly coated before serving."
+  ],
+  "tips": [
+    "Store the dressing separately from the salad if prepping ahead to keep the vegetables crisp.",
+    "Add fresh parsley or mint for extra brightness.",
+    "Ensure chicken pieces are uniform in size for even cooking."
+  ],
+  "storage": "Keep in an airtight container in the refrigerator for up to 3 days.",
+  "tools": [
+    "12-inch non-stick skillet",
+    "large mixing bowl",
+    "whisk",
+    "chef's knife"
+  ],
+  "keywords": [
+    "high protein meals",
+    "high protein recipes",
+    "high protein dinner",
+    "high protein meal prep",
+    "chicken salad recipe",
+    "healthy lunch ideas"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Meals: Chopped Chicken and Chickpea Salad",
+      "description": "This high protein chopped chicken and chickpea salad provides 35g of protein per serving and takes 25 minutes to prepare. It is a perfect balance of lean protein and fiber-rich legumes for a quick lunch. Save it for your next meal prep.",
+      "overlay": "35g Protein Chopped Chicken Salad",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "A colorful chopped chicken and chickpea salad in a bowl with lemon-tahini dressing."
+    },
+    {
+      "hook_type": "speed",
+      "title": "High Protein Recipes: 25-Minute Chicken Chickpea Salad",
+      "description": "This high protein chopped chicken and chickpea salad provides 35g of protein per serving and takes 25 minutes to prepare. It is a perfect balance of lean protein and fiber-rich legumes for a quick lunch. Save it for your next meal prep.",
+      "overlay": "25-Minute High Protein Chicken Salad",
+      "subline": "35g Protein Per Serving",
+      "alt_text": "Close up of a healthy chopped chicken and chickpea salad with creamy dressing."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Meal Prep: Chopped Chicken and Chickpea Salad",
+      "description": "This high protein chopped chicken and chickpea salad provides 35g of protein per serving and takes 25 minutes to prepare. It is a perfect balance of lean protein and fiber-rich legumes for a quick lunch. Save it for your next meal prep.",
+      "overlay": "Prep Once, Eat 35g Protein",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "Finished chicken and chickpea salad in meal prep containers."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "High Protein Dinner: The Trick to Quick Chicken Salad",
+      "description": "This high protein chopped chicken and chickpea salad provides 35g of protein per serving and takes 25 minutes to prepare. It is a perfect balance of lean protein and fiber-rich legumes for a quick lunch. Save it for your next meal prep.",
+      "overlay": "The Secret to High-Protein Salad",
+      "subline": "35g Protein in 25 Minutes",
+      "alt_text": "A bowl of chopped chicken salad being tossed with lemon-tahini dressing."
+    }
+  ],
+  "video_script": {
+    "hook": "Need a quick lunch with 35 grams of protein?",
+    "steps_short": [
+      "Sauté cubed chicken breast in a skillet until it reaches 165 degrees.",
+      "Whisk together tahini and lemon juice for a creamy, zesty dressing.",
+      "Combine the cooked chicken with chickpeas, cucumber, and tomatoes in a bowl.",
+      "Toss everything with the dressing until well coated."
+    ],
+    "outro": "Find the full recipe and nutrition breakdown on our website."
+  },
+  "photo_queries": [
+    "chopped chicken and chickpea salad bowl",
+    "healthy chicken salad with tahini dressing",
+    "high protein meal prep salad"
+  ],
+  "must_match": [
+    "chicken",
+    "salad",
+    "chickpeas"
+  ],
+  "board": "30 Minute High Protein Meals",
+  "slug": "high-protein-chopped-chicken-and-chickpea-salad",
+  "protein_g": 35,
+  "photos": [
+    {
+      "id": "u-lCzfUBEOuTA",
+      "width": 3746,
+      "height": 4683,
+      "alt": "a white bowl filled with a salad on top of a table Chicken and Chickpeas Salad",
+      "photographer": "Imad 786",
+      "photographer_url": "https://unsplash.com/@imad8321?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-white-bowl-filled-with-a-salad-on-top-of-a-table-lCzfUBEOuTA?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1688923130928-8468d6af8d7e?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Y2hvcHBlZCUyMGNoaWNrZW4lMjBhbmQlMjBjaGlja3BlYSUyMHNhbGFkJTIwYm93bHxlbnwxfDF8fHwxNzk4MDEzNDg3fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1688923130928-8468d6af8d7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Y2hvcHBlZCUyMGNoaWNrZW4lMjBhbmQlMjBjaGlja3BlYSUyMHNhbGFkJTIwYm93bHxlbnwxfDF8fHwxNzk4MDEzNDg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/lCzfUBEOuTA/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Y2hvcHBlZCUyMGNoaWNrZW4lMjBhbmQlMjBjaGlja3BlYSUyMHNhbGFkJTIwYm93bHxlbnwxfDF8fHwxNzk4MDEzNDg3fDA",
+      "score": 18
+    },
+    {
+      "id": "u--8xzDOlH_ec",
+      "width": 3834,
+      "height": 4793,
+      "alt": "a bowl of salad next to a bowl of salad Chicken and Chickpeas Salad",
+      "photographer": "Imad 786",
+      "photographer_url": "https://unsplash.com/@imad8321?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-salad-next-to-a-bowl-of-salad--8xzDOlH_ec?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1688923130957-a291083e69fe?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8Y2hvcHBlZCUyMGNoaWNrZW4lMjBhbmQlMjBjaGlja3BlYSUyMHNhbGFkJTIwYm93bHxlbnwxfDF8fHwxNzk4MDEzNDg3fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1688923130957-a291083e69fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8Y2hvcHBlZCUyMGNoaWNrZW4lMjBhbmQlMjBjaGlja3BlYSUyMHNhbGFkJTIwYm93bHxlbnwxfDF8fHwxNzk4MDEzNDg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/-8xzDOlH_ec/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8Y2hvcHBlZCUyMGNoaWNrZW4lMjBhbmQlMjBjaGlja3BlYSUyMHNhbGFkJTIwYm93bHxlbnwxfDF8fHwxNzk4MDEzNDg3fDA",
+      "score": 18
+    },
+    {
+      "id": "u-ExL03jU8Vd8",
+      "width": 2133,
+      "height": 2844,
+      "alt": "Chicken salad with crispy wonton strips in a bowl Chicken salad with crispy wontons and chopped romaine in a white serving bowl.",
+      "photographer": "sheri silver",
+      "photographer_url": "https://unsplash.com/@sheri_silver?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/chicken-salad-with-crispy-wonton-strips-in-a-bowl-ExL03jU8Vd8?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1757625768432-101f24b1a9ed?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGNob3BwZWQlMjBjaGlja2VuJTIwYW5kJTIwY2hpY2twZWElMjBzYWxhZCUyMGJvd2x8ZW58MXwxfHx8MTc5ODAxMzQ4N3ww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1757625768432-101f24b1a9ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGNob3BwZWQlMjBjaGlja2VuJTIwYW5kJTIwY2hpY2twZWElMjBzYWxhZCUyMGJvd2x8ZW58MXwxfHx8MTc5ODAxMzQ4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/ExL03jU8Vd8/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTd8fGNob3BwZWQlMjBjaGlja2VuJTIwYW5kJTIwY2hpY2twZWElMjBzYWxhZCUyMGJvd2x8ZW58MXwxfHx8MTc5ODAxMzQ4N3ww",
+      "score": 15
+    },
+    {
+      "id": "u-emy9Rhhn2PI",
+      "width": 4284,
+      "height": 5712,
+      "alt": "A colorful bowl of rice, chickpeas, and salad",
+      "photographer": "Sumit Bhatia",
+      "photographer_url": "https://unsplash.com/@iamsumitbhatia?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-colorful-bowl-of-rice-chickpeas-and-salad-emy9Rhhn2PI?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1771074168450-11e3f8b7aa53?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGNob3BwZWQlMjBjaGlja2VuJTIwYW5kJTIwY2hpY2twZWElMjBzYWxhZCUyMGJvd2x8ZW58MXwxfHx8MTc5ODAxMzQ4N3ww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1771074168450-11e3f8b7aa53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGNob3BwZWQlMjBjaGlja2VuJTIwYW5kJTIwY2hpY2twZWElMjBzYWxhZCUyMGJvd2x8ZW58MXwxfHx8MTc5ODAxMzQ4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/emy9Rhhn2PI/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fGNob3BwZWQlMjBjaGlja2VuJTIwYW5kJTIwY2hpY2twZWElMjBzYWxhZCUyMGJvd2x8ZW58MXwxfHx8MTc5ODAxMzQ4N3ww",
+      "score": 13
+    },
+    {
+      "id": "u-xK7ypbdAVh0",
+      "width": 3648,
+      "height": 5472,
+      "alt": "Grilled chicken salad with tomatoes and creamy dressing",
+      "photographer": "abolfazl babaei",
+      "photographer_url": "https://unsplash.com/@aban_pics?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/grilled-chicken-salad-with-tomatoes-and-creamy-dressing-xK7ypbdAVh0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1765894711192-d35787eee3b6?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8aGVhbHRoeSUyMGNoaWNrZW4lMjBzYWxhZCUyMHdpdGglMjB0YWhpbmklMjBkcmVzc2luZ3xlbnwxfDF8fHwxNzk4MDEzNDg4fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1765894711192-d35787eee3b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8aGVhbHRoeSUyMGNoaWNrZW4lMjBzYWxhZCUyMHdpdGglMjB0YWhpbmklMjBkcmVzc2luZ3xlbnwxfDF8fHwxNzk4MDEzNDg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/xK7ypbdAVh0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8aGVhbHRoeSUyMGNoaWNrZW4lMjBzYWxhZCUyMHdpdGglMjB0YWhpbmklMjBkcmVzc2luZ3xlbnwxfDF8fHwxNzk4MDEzNDg4fDA",
+      "score": 13
+    },
+    {
+      "id": "u-9TogNg01qzI",
+      "width": 2591,
+      "height": 3772,
+      "alt": "Grilled chicken salad with avocado and tomatoes Grilled Chicken Salad with Avocado and Creamy Dressing",
+      "photographer": "Ani Augustine",
+      "photographer_url": "https://unsplash.com/@stinoco?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/grilled-chicken-salad-with-avocado-and-tomatoes-9TogNg01qzI?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1761315600943-d8a5bb0c499f?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fGhlYWx0aHklMjBjaGlja2VuJTIwc2FsYWQlMjB3aXRoJTIwdGFoaW5pJTIwZHJlc3Npbmd8ZW58MXwxfHx8MTc5ODAxMzQ4OHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1761315600943-d8a5bb0c499f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fGhlYWx0aHklMjBjaGlja2VuJTIwc2FsYWQlMjB3aXRoJTIwdGFoaW5pJTIwZHJlc3Npbmd8ZW58MXwxfHx8MTc5ODAxMzQ4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/9TogNg01qzI/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fGhlYWx0aHklMjBjaGlja2VuJTIwc2FsYWQlMjB3aXRoJTIwdGFoaW5pJTIwZHJlc3Npbmd8ZW58MXwxfHx8MTc5ODAxMzQ4OHww",
+      "score": 13
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "fix",
+        "issues": [
+          "The dressing lacks salt, pepper, and aromatics (garlic/herbs) standard in tahini-based dressings, which will result in a bland dish.",
+          "The chicken is seasoned only by the dressing; it needs salt and spices (e.g., cumin, paprika, or salt/pepper) during the cooking process to be palatable.",
+          "The dressing volume is insufficient for the quantity of ingredients (1.25 lbs chicken + 1 can chickpeas + 600g vegetables)."
+        ],
+        "sources": [
+          {
+            "name": "Serious Eats - Mediterranean Chickpea Salad with Chicken",
+            "url": "https://www.seriouseats.com"
+          },
+          {
+            "name": "RecipeTin Eats - Mediterranean Chicken Salad",
+            "url": "https://www.recipetineats.com"
+          }
+        ],
+        "grounded": false
+      },
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Mediterranean Chickpea Salad with Chicken",
+            "url": "https://www.seriouseats.com"
+          },
+          {
+            "name": "RecipeTin Eats - Mediterranean Chicken Salad",
+            "url": "https://www.recipetineats.com"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "created": "2026-12-23"
+}

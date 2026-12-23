@@ -1,0 +1,187 @@
+{
+  "title": "High Protein Snacks: Whipped Cottage Cheese and Pesto Dip",
+  "description": "This whipped cottage cheese and pesto dip provides 12g of protein per serving and comes together in just 5 minutes. It is a creamy, savory snack perfect for dipping crisp cucumber rounds.",
+  "cuisine": "American",
+  "category": "Snack",
+  "servings": 4,
+  "protein_g_per_serving": 14,
+  "prep_minutes": 5,
+  "cook_minutes": 0,
+  "total_minutes": 5,
+  "ingredients": [
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "low-fat cottage cheese",
+      "metric": "450 g",
+      "note": "full-fat or low-fat"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "basil pesto",
+      "metric": "60 g",
+      "note": "store-bought or homemade"
+    },
+    {
+      "qty": "2",
+      "unit": "large",
+      "item": "English cucumbers",
+      "metric": "600 g",
+      "note": "sliced into 1/2-inch rounds"
+    }
+  ],
+  "steps": [
+    "Place the cottage cheese into a food processor or high-speed blender.",
+    "Process the cottage cheese on high for 60 seconds until the texture is completely smooth and airy.",
+    "Transfer the whipped cheese to a serving bowl and fold in the pesto until evenly marbled.",
+    "Arrange the cucumber rounds on a platter and serve immediately with the dip."
+  ],
+  "tips": [
+    "If the dip is too thick, add one teaspoon of water or olive oil to the blender to loosen it.",
+    "Store the dip in an airtight container in the refrigerator for up to 3 days.",
+    "Top with toasted pine nuts or extra fresh basil for added texture."
+  ],
+  "storage": "Keep refrigerated in an airtight container for up to 3 days.",
+  "tools": [
+    "food processor",
+    "rubber spatula",
+    "serving bowl",
+    "chef's knife"
+  ],
+  "keywords": [
+    "high protein snacks",
+    "high protein recipes",
+    "protein snacks",
+    "cottage cheese recipes",
+    "healthy snack ideas",
+    "easy high protein snacks"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Snacks: Whipped Cottage Cheese and Pesto Dip",
+      "description": "High protein snacks don't get easier than this 12g protein whipped cottage cheese and pesto dip. It takes only 5 minutes to blend and is the perfect pairing for crisp cucumber slices. Save it for your next meal prep.",
+      "overlay": "12g Protein Cottage Cheese Dip",
+      "subline": "Ready in 5 Minutes",
+      "alt_text": "A bowl of whipped cottage cheese swirled with green pesto, served with sliced cucumber rounds."
+    },
+    {
+      "hook_type": "speed",
+      "title": "High Protein Snacks: 5-Minute Whipped Pesto Dip",
+      "description": "High protein snacks like this 5-minute whipped cottage cheese and pesto dip are ideal for busy days. With 12g of protein per serving, it keeps you fueled between gym sessions. Save it for your next meal prep.",
+      "overlay": "5-Minute High Protein Snack",
+      "subline": "12g Protein Per Serving",
+      "alt_text": "Close up of a creamy green pesto dip with a cucumber slice."
+    },
+    {
+      "hook_type": "how_without",
+      "title": "High Protein Snacks: How to Make Dip Without Greek Yogurt",
+      "description": "High protein snacks are easy when you use cottage cheese instead of yogurt. This whipped cottage cheese and pesto dip delivers 12g of protein in just 5 minutes. Save it for your next meal prep.",
+      "overlay": "High Protein Dip Without Yogurt",
+      "subline": "12g Protein Per Serving",
+      "alt_text": "Whipped cottage cheese dip in a white bowl with fresh basil garnish."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "High Protein Snacks: The Secret to Creamy Cottage Cheese",
+      "description": "High protein snacks rely on the secret of blending cottage cheese until smooth. This 12g protein whipped pesto dip is ready in 5 minutes and pairs perfectly with fresh cucumber. Save it for your next meal prep.",
+      "overlay": "The Secret to Creamy Dip",
+      "subline": "12g Protein, 5 Minutes",
+      "alt_text": "A food processor bowl filled with whipped cottage cheese and pesto."
+    }
+  ],
+  "video_script": {
+    "hook": "Need high protein snacks? This dip has 12 grams of protein.",
+    "steps_short": [
+      "Add two cups of cottage cheese to your food processor.",
+      "Blend on high for one minute until it is perfectly smooth.",
+      "Transfer to a bowl and fold in your favorite pesto.",
+      "Serve with crisp cucumber rounds for a fast, healthy snack."
+    ],
+    "outro": "Find the full recipe and nutrition details on our website."
+  },
+  "photo_queries": [
+    "whipped cottage cheese dip with pesto and cucumbers",
+    "healthy high protein snack bowl with vegetables",
+    "creamy green pesto dip in a white bowl"
+  ],
+  "must_match": [
+    "cottage",
+    "cheese",
+    "pesto",
+    "cucumber"
+  ],
+  "board": "High Protein Snacks",
+  "slug": "high-protein-snacks-whipped-cottage-cheese-and-pesto-dip",
+  "protein_g": 12,
+  "photos": [
+    {
+      "id": "u-xxFlRFNsBoU",
+      "width": 3911,
+      "height": 5867,
+      "alt": "a bowl of cucumbers and onions on a table",
+      "photographer": "Alex Bayev",
+      "photographer_url": "https://unsplash.com/@alexbayev?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-cucumbers-and-onions-on-a-table-xxFlRFNsBoU?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1679735107918-15112296e28d?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fHdoaXBwZWQlMjBjb3R0YWdlJTIwY2hlZXNlJTIwZGlwJTIwd2l0aCUyMHBlc3RvJTIwYW5kJTIwY3VjdW1iZXJzfGVufDF8MXx8fDE3OTgwMTMyNzR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1679735107918-15112296e28d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fHdoaXBwZWQlMjBjb3R0YWdlJTIwY2hlZXNlJTIwZGlwJTIwd2l0aCUyMHBlc3RvJTIwYW5kJTIwY3VjdW1iZXJzfGVufDF8MXx8fDE3OTgwMTMyNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/xxFlRFNsBoU/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fHdoaXBwZWQlMjBjb3R0YWdlJTIwY2hlZXNlJTIwZGlwJTIwd2l0aCUyMHBlc3RvJTIwYW5kJTIwY3VjdW1iZXJzfGVufDF8MXx8fDE3OTgwMTMyNzR8MA",
+      "score": 6
+    },
+    {
+      "id": "u-5ukaK7VCqfU",
+      "width": 3024,
+      "height": 4032,
+      "alt": "sliced cucumber on white ceramic plate Avocado Caprese",
+      "photographer": "Danjel Qose",
+      "photographer_url": "https://unsplash.com/@danjelqose?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sliced-cucumber-on-white-ceramic-plate-5ukaK7VCqfU?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1614605976297-a79a118683c3?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fHdoaXBwZWQlMjBjb3R0YWdlJTIwY2hlZXNlJTIwZGlwJTIwd2l0aCUyMHBlc3RvJTIwYW5kJTIwY3VjdW1iZXJzfGVufDF8MXx8fDE3OTgwMTMyNzR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1614605976297-a79a118683c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fHdoaXBwZWQlMjBjb3R0YWdlJTIwY2hlZXNlJTIwZGlwJTIwd2l0aCUyMHBlc3RvJTIwYW5kJTIwY3VjdW1iZXJzfGVufDF8MXx8fDE3OTgwMTMyNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/5ukaK7VCqfU/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fHdoaXBwZWQlMjBjb3R0YWdlJTIwY2hlZXNlJTIwZGlwJTIwd2l0aCUyMHBlc3RvJTIwYW5kJTIwY3VjdW1iZXJzfGVufDF8MXx8fDE3OTgwMTMyNzR8MA",
+      "score": 6
+    },
+    {
+      "id": "u-IoLlPAXbHmI",
+      "width": 5472,
+      "height": 7296,
+      "alt": "sliced cucumber and tomato on white ceramic plate",
+      "photographer": "Nadine Primeau",
+      "photographer_url": "https://unsplash.com/@nadineprimeau?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sliced-cucumber-and-tomato-on-white-ceramic-plate-IoLlPAXbHmI?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1602093811733-7aca4b7d32ca?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGhlYWx0aHklMjBoaWdoJTIwcHJvdGVpbiUyMHNuYWNrJTIwYm93bCUyMHdpdGglMjB2ZWdldGFibGVzfGVufDF8MXx8fDE3OTgwMTMyNzR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1602093811733-7aca4b7d32ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGhlYWx0aHklMjBoaWdoJTIwcHJvdGVpbiUyMHNuYWNrJTIwYm93bCUyMHdpdGglMjB2ZWdldGFibGVzfGVufDF8MXx8fDE3OTgwMTMyNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/IoLlPAXbHmI/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGhlYWx0aHklMjBoaWdoJTIwcHJvdGVpbiUyMHNuYWNrJTIwYm93bCUyMHdpdGglMjB2ZWdldGFibGVzfGVufDF8MXx8fDE3OTgwMTMyNzR8MA",
+      "score": 4
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "NYT Cooking - Whipped Cottage Cheese With Pesto",
+            "url": "https://cooking.nytimes.com/recipes/1024364-whipped-cottage-cheese-with-pesto"
+          },
+          {
+            "name": "EatingWell - Whipped Cottage Cheese Dip",
+            "url": "https://www.eatingwell.com/recipe/8055599/whipped-cottage-cheese-dip/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "created": "2026-12-23"
+}

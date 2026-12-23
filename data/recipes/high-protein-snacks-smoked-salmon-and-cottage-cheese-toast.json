@@ -1,0 +1,237 @@
+{
+  "title": "High Protein Snacks: Smoked Salmon and Cottage Cheese Toast",
+  "description": "This high protein snack features creamy cottage cheese and savory smoked salmon on toasted sourdough. It is a simple, nutrient-dense option that comes together in just 10 minutes.",
+  "cuisine": "American",
+  "category": "Snack",
+  "servings": 1,
+  "protein_g_per_serving": 26,
+  "prep_minutes": 5,
+  "cook_minutes": 5,
+  "total_minutes": 10,
+  "ingredients": [
+    {
+      "qty": "1",
+      "unit": "slice",
+      "item": "sourdough bread",
+      "metric": "50 g"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "low-fat cottage cheese",
+      "metric": "113 g"
+    },
+    {
+      "qty": "2",
+      "unit": "oz",
+      "item": "smoked salmon",
+      "metric": "56 g"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "everything bagel seasoning",
+      "metric": "3 g"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "fresh chives, chopped",
+      "metric": "2 g"
+    }
+  ],
+  "steps": [
+    "Place the sourdough slice in a toaster set to medium-high heat for 3-5 minutes until golden brown and crisp to the touch.",
+    "Spread the cottage cheese evenly over the warm toasted bread.",
+    "Layer the smoked salmon slices over the cottage cheese.",
+    "Sprinkle the everything bagel seasoning and fresh chives over the top before serving immediately."
+  ],
+  "tips": [
+    "Use a high-quality, thick-cut sourdough for better structure.",
+    "If you prefer a smoother texture, pulse the cottage cheese in a food processor for 30 seconds before spreading."
+  ],
+  "storage": "Best enjoyed fresh; not recommended for storage due to bread sogginess.",
+  "tools": [
+    "Toaster",
+    "Butter knife"
+  ],
+  "keywords": [
+    "high protein snacks",
+    "high protein recipes",
+    "high protein breakfast",
+    "easy high protein snacks",
+    "smoked salmon toast",
+    "cottage cheese recipes"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Snacks: Smoked Salmon and Cottage Cheese Toast",
+      "description": "High protein snacks like this smoked salmon and cottage cheese toast provide 26g of protein in just 10 minutes. This savory combination is perfect for a quick post-workout refuel. Save it for your next meal prep.",
+      "overlay": "26g Protein Smoked Salmon Toast",
+      "subline": "Ready in 10 Minutes",
+      "alt_text": "A slice of toasted sourdough topped with cottage cheese, smoked salmon, and everything bagel seasoning."
+    },
+    {
+      "hook_type": "speed",
+      "title": "High Protein Recipes: 10-Minute Smoked Salmon Toast",
+      "description": "High protein recipes don't have to be complicated, and this 10-minute smoked salmon toast delivers 26g of protein per serving. It's an easy way to add more protein to your day using simple ingredients. Save it for your next meal prep.",
+      "overlay": "10-Minute High Protein Toast",
+      "subline": "26g Protein Per Serving",
+      "alt_text": "Close up of smoked salmon on cottage cheese toast with bagel seasoning."
+    },
+    {
+      "hook_type": "how_without",
+      "title": "High Protein Breakfast: Smoked Salmon Cottage Cheese Toast",
+      "description": "High protein breakfast ideas like this smoked salmon toast show how to get 26g of protein without using protein powder. It is a savory, satisfying meal that takes only 10 minutes to assemble. Save it for your next meal prep.",
+      "overlay": "High Protein Without Protein Powder",
+      "subline": "Ready in 10 Minutes",
+      "alt_text": "Smoked salmon toast topped with chives and seasoning on a plate."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Snacks: Easy Smoked Salmon Cottage Cheese Toast",
+      "description": "High protein snacks are essential for hitting your goals, and this 26g protein smoked salmon toast is the perfect solution. It takes only 10 minutes to make for a fast, savory snack. Save it for your next meal prep.",
+      "overlay": "Fuel Your Day With 26g Protein",
+      "subline": "Ready in 10 Minutes",
+      "alt_text": "A rustic piece of toast topped with creamy cottage cheese and smoked salmon."
+    }
+  ],
+  "video_script": {
+    "hook": "Need a quick snack? This toast packs 26 grams of protein.",
+    "steps_short": [
+      "Toast your sourdough until it is golden brown and crispy.",
+      "Spread half a cup of cottage cheese over the warm bread.",
+      "Top with fresh smoked salmon slices.",
+      "Finish with everything bagel seasoning and chopped chives."
+    ],
+    "outro": "The full recipe is on our website. Enjoy your high protein snack!"
+  },
+  "photo_queries": [
+    "smoked salmon cottage cheese toast",
+    "high protein sourdough toast",
+    "everything bagel seasoning salmon toast"
+  ],
+  "must_match": [
+    "salmon",
+    "toast",
+    "protein"
+  ],
+  "board": "High Protein Snacks",
+  "slug": "high-protein-snacks-smoked-salmon-and-cottage-cheese-toast",
+  "protein_g": 26,
+  "photos": [
+    {
+      "id": "u-CmFJ4IzEf7Y",
+      "width": 3456,
+      "height": 4608,
+      "alt": "sliced bread with sliced tomato on brown wooden chopping board Smoked Salmon Toast",
+      "photographer": "Vicky Ng",
+      "photographer_url": "https://unsplash.com/@vickyng?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sliced-bread-with-sliced-tomato-on-brown-wooden-chopping-board-CmFJ4IzEf7Y?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1627308595216-439c00ade0fe?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8c21va2VkJTIwc2FsbW9uJTIwY290dGFnZSUyMGNoZWVzZSUyMHRvYXN0fGVufDF8MXx8fDE3OTgwMTMyODR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1627308595216-439c00ade0fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8c21va2VkJTIwc2FsbW9uJTIwY290dGFnZSUyMGNoZWVzZSUyMHRvYXN0fGVufDF8MXx8fDE3OTgwMTMyODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/CmFJ4IzEf7Y/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8c21va2VkJTIwc2FsbW9uJTIwY290dGFnZSUyMGNoZWVzZSUyMHRvYXN0fGVufDF8MXx8fDE3OTgwMTMyODR8MA",
+      "score": 13
+    },
+    {
+      "id": "u-a2VR3eBd6KI",
+      "width": 4000,
+      "height": 6000,
+      "alt": "sliced bread with meat and vegetable on brown wooden table did i hear salmon toast? ",
+      "photographer": "Tammy Chan",
+      "photographer_url": "https://unsplash.com/@tatamee?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sliced-bread-with-meat-and-vegetable-on-brown-wooden-table-a2VR3eBd6KI?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1630098897265-5c2a3f06209a?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8c21va2VkJTIwc2FsbW9uJTIwY290dGFnZSUyMGNoZWVzZSUyMHRvYXN0fGVufDF8MXx8fDE3OTgwMTMyODR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1630098897265-5c2a3f06209a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8c21va2VkJTIwc2FsbW9uJTIwY290dGFnZSUyMGNoZWVzZSUyMHRvYXN0fGVufDF8MXx8fDE3OTgwMTMyODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/a2VR3eBd6KI/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8c21va2VkJTIwc2FsbW9uJTIwY290dGFnZSUyMGNoZWVzZSUyMHRvYXN0fGVufDF8MXx8fDE3OTgwMTMyODR8MA",
+      "score": 11
+    },
+    {
+      "id": "u-u92BTwMU7_M",
+      "width": 2668,
+      "height": 4000,
+      "alt": "An everything bagel with cream cheese, smoked salmon, cucumber, and dill on a plate Smoked Salmon Bagel and Lox",
+      "photographer": "Chad Montano",
+      "photographer_url": "https://unsplash.com/@briewilly?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/breakfast-bagel-with-smoked-salmon-u92BTwMU7_M?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1790701853579-c4fcb5713a00?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGV2ZXJ5dGhpbmclMjBiYWdlbCUyMHNlYXNvbmluZyUyMHNhbG1vbiUyMHRvYXN0fGVufDF8MXx8fDE3OTgwMTMyODV8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1790701853579-c4fcb5713a00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGV2ZXJ5dGhpbmclMjBiYWdlbCUyMHNlYXNvbmluZyUyMHNhbG1vbiUyMHRvYXN0fGVufDF8MXx8fDE3OTgwMTMyODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/u92BTwMU7_M/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fGV2ZXJ5dGhpbmclMjBiYWdlbCUyMHNlYXNvbmluZyUyMHNhbG1vbiUyMHRvYXN0fGVufDF8MXx8fDE3OTgwMTMyODV8MA",
+      "score": 10
+    },
+    {
+      "id": "u-8eTX4jptbhY",
+      "width": 3456,
+      "height": 4608,
+      "alt": "bread with green leafy vegetable on white ceramic plate Salmon, Green beans, everything bagel toppings.",
+      "photographer": "Yoav Aziz",
+      "photographer_url": "https://unsplash.com/@yoavaziz?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/bread-with-green-leafy-vegetable-on-white-ceramic-plate-8eTX4jptbhY?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1584913855963-e0b0229af61d?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGV2ZXJ5dGhpbmclMjBiYWdlbCUyMHNlYXNvbmluZyUyMHNhbG1vbiUyMHRvYXN0fGVufDF8MXx8fDE3OTgwMTMyODV8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1584913855963-e0b0229af61d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGV2ZXJ5dGhpbmclMjBiYWdlbCUyMHNlYXNvbmluZyUyMHNhbG1vbiUyMHRvYXN0fGVufDF8MXx8fDE3OTgwMTMyODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/8eTX4jptbhY/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fGV2ZXJ5dGhpbmclMjBiYWdlbCUyMHNlYXNvbmluZyUyMHNhbG1vbiUyMHRvYXN0fGVufDF8MXx8fDE3OTgwMTMyODV8MA",
+      "score": 10
+    },
+    {
+      "id": "u-b1K-_QC9pcY",
+      "width": 4480,
+      "height": 6720,
+      "alt": "a close up of a plate of food on a table Vegan Cream Cheese and Carrot Lox Toast by Karolin Baitinger, Bakd&Raw",
+      "photographer": "Bakd&Raw by Karolin Baitinger",
+      "photographer_url": "https://unsplash.com/@bakdandraw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-close-up-of-a-plate-of-food-on-a-table-b1K-_QC9pcY?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1676798088371-858393f11f88?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8c21va2VkJTIwc2FsbW9uJTIwY290dGFnZSUyMGNoZWVzZSUyMHRvYXN0fGVufDF8MXx8fDE3OTgwMTMyODR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1676798088371-858393f11f88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8c21va2VkJTIwc2FsbW9uJTIwY290dGFnZSUyMGNoZWVzZSUyMHRvYXN0fGVufDF8MXx8fDE3OTgwMTMyODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/b1K-_QC9pcY/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8c21va2VkJTIwc2FsbW9uJTIwY290dGFnZSUyMGNoZWVzZSUyMHRvYXN0fGVufDF8MXx8fDE3OTgwMTMyODR8MA",
+      "score": 8
+    },
+    {
+      "id": "u-XRsqsgOPvgA",
+      "width": 4000,
+      "height": 6000,
+      "alt": "Smoked salmon on rye bread with herbs Lachs-Stullen / Salmon Bread",
+      "photographer": "Chris Reyem",
+      "photographer_url": "https://unsplash.com/@chris_reyem?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/smoked-salmon-on-rye-bread-with-herbs-XRsqsgOPvgA?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1762460601808-75f062e3d74c?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjh8fHNtb2tlZCUyMHNhbG1vbiUyMGNvdHRhZ2UlMjBjaGVlc2UlMjB0b2FzdHxlbnwxfDF8fHwxNzk4MDEzMjg0fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1762460601808-75f062e3d74c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjh8fHNtb2tlZCUyMHNhbG1vbiUyMGNvdHRhZ2UlMjBjaGVlc2UlMjB0b2FzdHxlbnwxfDF8fHwxNzk4MDEzMjg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/XRsqsgOPvgA/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjh8fHNtb2tlZCUyMHNhbG1vbiUyMGNvdHRhZ2UlMjBjaGVlc2UlMjB0b2FzdHxlbnwxfDF8fHwxNzk4MDEzMjg0fDA",
+      "score": 8
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "BBC Good Food - Smoked salmon & cottage cheese toast",
+            "url": "https://www.bbcgoodfood.com/recipes/smoked-salmon-cottage-cheese-toast"
+          },
+          {
+            "name": "EatingWell - Smoked Salmon & Cottage Cheese Toast",
+            "url": "https://www.eatingwell.com/recipe/8026605/smoked-salmon-cottage-cheese-toast/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "created": "2026-12-23"
+}
