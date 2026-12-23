@@ -4210,7 +4210,7 @@
     {
       "slot": "2026-12-22#02",
       "due": "2026-12-23T01:13:13+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "high-protein-spinach-and-feta-cottage-cheese-frittata",
         "board": "High Protein Vegetarian",
@@ -4220,7 +4220,8 @@
         "layout": "band",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-23#00",
