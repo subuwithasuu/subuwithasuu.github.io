@@ -6759,5 +6759,25 @@
     "layout": "roundup",
     "palette": 2,
     "protein_g": 30
+  },
+  {
+    "pin_id": "roundup-20261223-22",
+    "via": "rss",
+    "slot": "roundup-20261223-22",
+    "slug": "c/high-protein-meal-prep",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Meal Prep",
+    "title": "High Protein Meal Plan: Full Day of Eating (111g Protein)",
+    "description": "A full day of high protein eating with 111g protein from real food: Savory Cottage Cheese and Avocado Toast, Blended Cottage Cheese Alfredo Pasta with Grilled Chicken, Savory Cottage Cheese and Herb Dip with Crudites, Korean Lean Ground Beef Rice Bowl. Easy recipes with exact amounts. Save this meal plan for next week.",
+    "alt_text": "High protein meal plan collage: Savory Cottage Cheese and Avocado Toast, Blended Cottage Cheese Alfredo Pasta with Grilled Chicken, Savory Cottage Cheese and Herb Dip with Crudites, Korean Lean Ground Beef Rice Bowl",
+    "link": "https://easyproteinkitchen.online/c/high-protein-meal-prep/?pin=roundup-20261223-22",
+    "image": "pins/roundup-20261223-22.jpg",
+    "posted_at": "2026-12-23T22:20:47.192286+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "Full Day of Eating",
+    "layout": "roundup",
+    "palette": 0,
+    "protein_g": 111
   }
 ]
