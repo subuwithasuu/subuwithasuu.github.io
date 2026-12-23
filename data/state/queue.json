@@ -4258,7 +4258,7 @@
     {
       "slot": "2026-12-23#02",
       "due": "2026-12-23T23:15:43+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "high-protein-sheet-pan-lemon-herb-chicken-breast-and-green-beans",
         "board": "30 Minute High Protein Meals",
@@ -4268,7 +4268,8 @@
         "layout": "single",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-23#03",
