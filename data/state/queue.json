@@ -4226,7 +4226,7 @@
     {
       "slot": "2026-12-23#00",
       "due": "2026-12-23T12:53:05+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "sheet-pan-chicken-fajitas-with-bell-peppers-and-onions",
         "board": "High Protein Chicken Recipes",
@@ -4236,7 +4236,8 @@
         "layout": "single",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-23#01",
