@@ -7,6 +7,25 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R31 | comment | r/economics or r/japan (check rules; no links) | status: draft
+Comment: One year into Japan's smartphone act, Japan's Fair Trade Commission reports lower in-app fees and new alternative app stores on iOS. Google Play's in-app commission there fell from 30% to 25% from September 2026. Developers are still asking for clearer fee structures.
+
+## R30 | comment | r/finance or r/investing (check rules; no links) | status: draft
+Comment: Hong Kong fund assets fell 2.3% in Q3 even with US$4.7 billion of net inflows. New money came in, but rising bond yields and mixed equity performance pulled valuations down by more. Not advice.
+
+## R29 | comment | r/science or r/menopause (check rules; no links) | status: draft
+Comment: This study found a neural circuit that may drive hot flashes, but it was in mice. It helps explain a possible pathway. It is not a new treatment, and it still needs to be tested in people.
+
+## R28 | discussion post | r/biology or r/askscience (read sidebar rules first) | status: draft
+Title: A mouse study links an overactive motor cortex to age-related muscle weakness. How much of ageing weakness could start in the brain?
+Body: University of Missouri School of Medicine researchers, studying ageing mice, found that hyperexcitability in the motor cortex is coupled to neuromuscular dysfunction. It suggests a possible future therapy target. How do people in the field weigh brain causes against muscle causes?
+(Mouse study, not medical advice. Source: Dec 2026 medical news.)
+
+## R27 | discussion post | r/genetics or r/askscience (read sidebar rules first) | status: draft
+Title: A USC study attributes the higher prostate cancer risk in Black men in the US to genetic risk factors. What should screening make of that?
+Body: Researchers at the Keck School of Medicine of USC report that genetic risk factors account for higher prostate cancer incidence in Black men compared with white men, and also contribute to higher mortality. How should a finding like this be weighed alongside access to care and screening?
+(Not medical advice. Source: Dec 2026 medical news.)
+
 ## R26 | comment | r/askscience or r/physics (check rules; no links) | status: draft
 Comment: Jilin University physicists report superconductivity at 0 °C in a hydrogen, lanthanum and scandium material, confirmed by two other labs. It needs extremely high pressure, so it is a milestone for high-pressure physics, not a room-condition superconductor.
 
