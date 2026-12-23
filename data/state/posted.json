@@ -6693,5 +6693,31 @@
     "layout": "roundup",
     "palette": 0,
     "protein_g": 30
+  },
+  {
+    "pin_id": "v-ecl-high-protein-chopped-chicken-and-chickpea-salad",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-chopped-chicken-and-chickpea-salad",
+    "board": "30 Minute High Protein Meals",
+    "title": "High Protein Meals: Chopped Chicken and Chickpea Salad",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-chopped-chicken-and-chickpea-salad/?pin=v-ecl-high-protein-chopped-chicken-and-chickpea-salad",
+    "variant": null,
+    "posted_at": "2026-12-23T19:00:00+00:00",
+    "style": "eclipse",
+    "hook_type": "number"
+  },
+  {
+    "pin_id": "v-ecl-high-protein-snacks-smoked-salmon-and-cottage-cheese",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-snacks-smoked-salmon-and-cottage-cheese-toast",
+    "board": "High Protein Snacks",
+    "title": "High Protein Snacks: Smoked Salmon and Cottage Cheese Toast",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-snacks-smoked-salmon-and-cottage-cheese-toast/?pin=v-ecl-high-protein-snacks-smoked-salmon-and-cottage-cheese",
+    "variant": null,
+    "posted_at": "2026-12-23T23:00:00+00:00",
+    "style": "eclipse",
+    "hook_type": "number"
   }
 ]

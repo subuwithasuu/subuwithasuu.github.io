@@ -1457,8 +1457,10 @@
     "link": "https://easyproteinkitchen.online/recipes/high-protein-chopped-chicken-and-chickpea-salad/?pin=v-ecl-high-protein-chopped-chicken-and-chickpea-salad",
     "keywords": "high protein meals, high protein recipes, high protein dinner, high protein meal prep, chicken salad recipe, healthy lunch ideas",
     "file": "v-ecl-high-protein-chopped-chicken-and-chickpea-salad.mp4",
-    "status": "ready",
-    "created": "2026-12-23T13:13:41.843264+00:00"
+    "status": "uploaded",
+    "created": "2026-12-23T13:13:41.843264+00:00",
+    "uploaded_at": "2026-12-23T14:16:09.631250+00:00",
+    "publish_at": "2026-12-23T19:00:00+00:00"
   },
   {
     "id": "v-ecl-high-protein-snacks-smoked-salmon-and-cottage-cheese",
@@ -1471,7 +1473,9 @@
     "link": "https://easyproteinkitchen.online/recipes/high-protein-snacks-smoked-salmon-and-cottage-cheese-toast/?pin=v-ecl-high-protein-snacks-smoked-salmon-and-cottage-cheese",
     "keywords": "high protein snacks, high protein recipes, high protein breakfast, easy high protein snacks, smoked salmon toast, cottage cheese recipes",
     "file": "v-ecl-high-protein-snacks-smoked-salmon-and-cottage-cheese.mp4",
-    "status": "ready",
-    "created": "2026-12-23T13:14:21.592123+00:00"
+    "status": "uploaded",
+    "created": "2026-12-23T13:14:21.592123+00:00",
+    "uploaded_at": "2026-12-23T14:16:09.631250+00:00",
+    "publish_at": "2026-12-23T23:00:00+00:00"
   }
 ]
