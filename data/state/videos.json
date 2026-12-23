@@ -1445,5 +1445,33 @@
     "created": "2026-12-21T01:58:20.488023+00:00",
     "uploaded_at": "2026-12-21T15:54:12.541676+00:00",
     "publish_at": "2026-12-21T19:00:00+00:00"
+  },
+  {
+    "id": "v-ecl-high-protein-chopped-chicken-and-chickpea-salad",
+    "slug": "high-protein-chopped-chicken-and-chickpea-salad",
+    "board": "30 Minute High Protein Meals",
+    "style": "eclipse",
+    "hook_type": "number",
+    "title": "High Protein Meals: Chopped Chicken and Chickpea Salad",
+    "description": "This high protein chopped chicken and chickpea salad provides 35g of protein per serving and takes 25 minutes to prepare. It is a perfect balance of lean protein and fiber-rich legumes for a quick lunch. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-chopped-chicken-and-chickpea-salad/?pin=v-ecl-high-protein-chopped-chicken-and-chickpea-salad",
+    "keywords": "high protein meals, high protein recipes, high protein dinner, high protein meal prep, chicken salad recipe, healthy lunch ideas",
+    "file": "v-ecl-high-protein-chopped-chicken-and-chickpea-salad.mp4",
+    "status": "ready",
+    "created": "2026-12-23T13:13:41.843264+00:00"
+  },
+  {
+    "id": "v-ecl-high-protein-snacks-smoked-salmon-and-cottage-cheese",
+    "slug": "high-protein-snacks-smoked-salmon-and-cottage-cheese-toast",
+    "board": "High Protein Snacks",
+    "style": "eclipse",
+    "hook_type": "number",
+    "title": "High Protein Snacks: Smoked Salmon and Cottage Cheese Toast",
+    "description": "High protein snacks like this smoked salmon and cottage cheese toast provide 26g of protein in just 10 minutes. This savory combination is perfect for a quick post-workout refuel. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-snacks-smoked-salmon-and-cottage-cheese-toast/?pin=v-ecl-high-protein-snacks-smoked-salmon-and-cottage-cheese",
+    "keywords": "high protein snacks, high protein recipes, high protein breakfast, easy high protein snacks, smoked salmon toast, cottage cheese recipes",
+    "file": "v-ecl-high-protein-snacks-smoked-salmon-and-cottage-cheese.mp4",
+    "status": "ready",
+    "created": "2026-12-23T13:14:21.592123+00:00"
   }
 ]
