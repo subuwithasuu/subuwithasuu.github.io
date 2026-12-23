@@ -32,36 +32,36 @@
     "day": "2026-12-18"
   },
   "high-protein-spinach-and-feta-cottage-cheese-frittata": {
-    "hook": "21g Protein Cottage Cheese Frittata",
+    "hook": "21g Protein Spinach Feta Frittata",
     "hook_type": "number",
-    "payoff": "Ready in 25 minutes",
-    "cta": "Save it for later",
+    "payoff": "Bakes in 25 minutes total",
+    "cta": "Save for your next breakfast",
     "source": "gemini",
-    "day": "2026-12-22"
+    "day": "2026-12-23"
   },
   "high-protein-huevos-rancheros-breakfast-skillet": {
-    "hook": "38g Protein Huevos Rancheros Skillet",
-    "hook_type": "number",
-    "payoff": "Ready in 25 minutes",
-    "cta": "Save it for later",
+    "hook": "Cheap High Protein Breakfast Skillet Meal",
+    "hook_type": "budget",
+    "payoff": "Packs 38 grams of protein",
+    "cta": "Save for easy morning prep",
     "source": "gemini",
-    "day": "2026-12-22"
+    "day": "2026-12-23"
   },
   "air-fryer-parmesan-crusted-chicken-breasts": {
-    "hook": "42g Protein Air Fryer Chicken",
+    "hook": "42g Protein Air Fryer Parmesan Chicken",
     "hook_type": "number",
-    "payoff": "Ready in 22 minutes",
-    "cta": "Save it for later",
+    "payoff": "Cooks in 22 minutes total",
+    "cta": "Save this high protein dinner",
     "source": "gemini",
-    "day": "2026-12-22"
+    "day": "2026-12-23"
   },
   "10-minute-cottage-cheese-scrambled-eggs": {
-    "hook": "24g Protein Cottage Cheese Eggs",
-    "hook_type": "number",
-    "payoff": "Ready in 10 minutes",
-    "cta": "Save it for later",
+    "hook": "10 Minute High Protein Scrambled Eggs",
+    "hook_type": "speed",
+    "payoff": "Contains 24 grams of protein",
+    "cta": "Save for your fast breakfast",
     "source": "gemini",
-    "day": "2026-12-22"
+    "day": "2026-12-23"
   },
   "dark-chocolate-chip-cookie-dough-protein-balls": {
     "hook": "11g Protein Cookie Dough Balls",
@@ -72,12 +72,12 @@
     "day": "2026-12-18"
   },
   "high-protein-peanut-butter-chocolate-whey-oatmeal": {
-    "hook": "32g Protein Chocolate Peanut Oatmeal",
+    "hook": "32g Protein Chocolate Peanut Butter Oatmeal",
     "hook_type": "number",
-    "payoff": "Ready in 15 minutes",
-    "cta": "Save it for later",
+    "payoff": "Ready in 15 minutes total",
+    "cta": "Save it for breakfast prep",
     "source": "gemini",
-    "day": "2026-12-22"
+    "day": "2026-12-23"
   },
   "crockpot-shredded-chicken-taco-bowls-with-black-beans": {
     "hook": "42g Protein Crockpot Shredded Chicken Taco Bowls",
@@ -96,20 +96,20 @@
     "day": "2026-12-19"
   },
   "high-protein-sheet-pan-lemon-herb-chicken-breast-and-green-beans": {
-    "hook": "35g Protein Sheet Pan Chicken",
+    "hook": "35g Protein Sheet Pan Lemon Chicken",
     "hook_type": "number",
-    "payoff": "Ready in 25 minutes",
-    "cta": "Save it for later",
+    "payoff": "Ready in 25 minutes total",
+    "cta": "Save it for quick dinner",
     "source": "gemini",
-    "day": "2026-12-22"
+    "day": "2026-12-23"
   },
   "pan-seared-tuna-steaks-with-sesame-garlic-edamame-and-jasmine-rice": {
-    "hook": "42g Protein Pan-Seared Tuna Steaks",
+    "hook": "42g Protein Pan Seared Tuna Rice",
     "hook_type": "number",
-    "payoff": "Ready in 25 minutes",
-    "cta": "Save it for later",
+    "payoff": "Done in 25 minutes total",
+    "cta": "Save this for your dinner",
     "source": "gemini",
-    "day": "2026-12-22"
+    "day": "2026-12-23"
   },
   "savory-everything-bagel-cottage-cheese-and-cucumber-rice-cakes": {
     "hook": "Cheap High Protein Everything Bagel Rice Cakes",
@@ -126,5 +126,13 @@
     "cta": "Save it for later",
     "source": "gemini",
     "day": "2026-12-22"
+  },
+  "high-protein-snacks-whipped-cottage-cheese-and-pesto-dip": {
+    "hook": "5 Minute High Protein Cottage Cheese Dip",
+    "hook_type": "speed",
+    "payoff": "12 grams of protein per serving",
+    "cta": "Save this high protein dip",
+    "source": "gemini",
+    "day": "2026-12-23"
   }
 }
