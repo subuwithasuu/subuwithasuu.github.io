@@ -13,9 +13,6 @@ Comment: Pure battery EVs now make up more than half of total car deliveries in 
 ## R35 | comment | r/LocalLLaMA or r/MachineLearning (check rules; no links) | status: draft
 Comment: Fermion Research says Neutrino-2, a 26.4B parameter reasoning model, fits in 4.8 GB and keeps 98.8% of its release accuracy across nine benchmarks. These are the developer's own numbers, so independent tests would be worth seeing.
 
-## R34 | comment | r/pregnant or r/science (check rules; no links) | status: draft
-Comment: Researchers at University Medical Center Groningen argue that a Danish study on ovarian development does not justify changing current guidance on acetaminophen in pregnancy. Anyone unsure should ask their own doctor.
-
 ## R33 | discussion post | r/electricvehicles or r/economics (read sidebar rules first) | status: draft
 Title: Pure EVs are now over half of car deliveries in China. What would other markets need to copy that?
 Body: Analysts point to mature battery technology and a large charging network. Which of the two do you think matters more where you live?
