@@ -22,7 +22,7 @@ from common import ROOT, read_json, write_json  # noqa: E402
 
 SCHEDULE = ROOT / "data" / "state" / "news_schedule.json"
 UPLOAD = ms.HOME / "upload"
-SLOTS = ["21:00", "05:00"]          # 8 h apart; 05:00 belongs to the next calendar day's early morning
+SLOTS = ["21:00"]                   # owner 25 Dec 2026: one strong post a day (was 21:00 + 05:00)
 
 
 def next_slots(n: int, taken: set[str], now: datetime) -> list[datetime]:
@@ -40,7 +40,7 @@ def next_slots(n: int, taken: set[str], now: datetime) -> list[datetime]:
 def open_slots(plan, days: int, now: datetime) -> int:
     # only posts still ahead count: sent rows keep status "scheduled"
     ahead = sum(1 for p in plan if p["status"] in ("planned", "scheduled") and p["slot"] > f"{now:%FT%H:%M}")
-    return days * 2 - ahead
+    return days * len(SLOTS) - ahead
 
 
 def compress(vid, out, details=()):

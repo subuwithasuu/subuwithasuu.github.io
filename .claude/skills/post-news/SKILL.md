@@ -26,7 +26,7 @@ best US times 10:30 AM ET and 6:30 PM ET. Check `data/state/news_queue.json` for
 
 ## Batch schedule (the normal way: X's own scheduler, posts go out with the Mac off)
 
-The user wants 2 posts a day, 8 h apart (21:00 and 05:00 Mac time = 10:30 AM / 6:30 PM ET), planned 2 weeks ahead, no daily session.
+UPDATE 25 Dec 2026: owner wants ONE strong post a day (21:00 only, best-scored story with a 3D page); X replies cap raised to 10/day. Older text: 2 posts a day, 8 h apart (21:00 and 05:00 Mac time = 10:30 AM / 6:30 PM ET), planned 2 weeks ahead, no daily session.
 1. `git pull`, then `.venv/bin/python scripts/prep_schedule.py --days 14` (renders + compresses each 3D video, writes
    `data/state/news_schedule.json` rows with `slot`, `video`, `text`, status `planned`). It needs the pages deployed (it skips items
    whose page is not live yet; run again later).
