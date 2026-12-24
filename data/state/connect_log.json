@@ -85,6 +85,7 @@
   },
   "2026-12-24": {
     "run1": "Claude in Chrome not connected (retried); no X posting/replies/follows/Pinterest. X buffer ends 2027-01-02T21:00 (~9.8d, below 14d); ready pool 35 so no workflow dispatch; nothing scheduled, needs Chrome. Reddit drafts R27-R31 added. health.json: LinkedIn runway only (parked).",
-    "run2": "Claude in Chrome not connected (retried); no X posting/replies/follows/Pinterest. Fixed prep_schedule.py counting sent posts toward the 14-day buffer; 8 new posts rendered and planned (not yet in X scheduler). Reddit drafts already added today (R27-R31), none added. LinkedIn parked."
+    "run2": "Claude in Chrome not connected (retried); no X posting/replies/follows/Pinterest. Fixed prep_schedule.py counting sent posts toward the 14-day buffer; 8 new posts rendered and planned (not yet in X scheduler). Reddit drafts already added today (R27-R31), none added. LinkedIn parked.",
+    "run3": "Chrome connected but X and Pinterest both SIGNED OUT (login page); owner must sign in. No posting/scheduling/replies/follows/saves. Scheduled through 2027-01-02T21:00, 8 planned rows (to 01-06T21:00) waiting for X scheduler; ready pool 35, no dispatch. Reddit drafts already added today (R27-R31). health.json: LinkedIn runway only (parked)."
   }
 }
