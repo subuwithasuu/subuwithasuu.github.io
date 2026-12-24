@@ -7,6 +7,23 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R36 | comment | r/cars or r/electricvehicles (check rules; no links) | status: draft
+Comment: Pure battery EVs now make up more than half of total car deliveries in China, the world's largest car market. Analysts credit mature battery technology and a wide charging network.
+
+## R35 | comment | r/LocalLLaMA or r/MachineLearning (check rules; no links) | status: draft
+Comment: Fermion Research says Neutrino-2, a 26.4B parameter reasoning model, fits in 4.8 GB and keeps 98.8% of its release accuracy across nine benchmarks. These are the developer's own numbers, so independent tests would be worth seeing.
+
+## R34 | comment | r/pregnant or r/science (check rules; no links) | status: draft
+Comment: Researchers at University Medical Center Groningen argue that a Danish study on ovarian development does not justify changing current guidance on acetaminophen in pregnancy. Anyone unsure should ask their own doctor.
+
+## R33 | discussion post | r/electricvehicles or r/economics (read sidebar rules first) | status: draft
+Title: Pure EVs are now over half of car deliveries in China. What would other markets need to copy that?
+Body: Analysts point to mature battery technology and a large charging network. Which of the two do you think matters more where you live?
+
+## R32 | discussion post | r/LocalLLaMA or r/artificial (read sidebar rules first) | status: draft
+Title: A 26.4B reasoning model in 4.8 GB (developer claim). Has anyone tested a compression this heavy?
+Body: Fermion Research reports Neutrino-2 keeps 98.8% of its release accuracy across nine benchmarks at 11x compression, and runs at up to 102.1 tok/s on a 16 GB M5 MacBook Air. These are vendor figures I have not verified. What would you test first?
+
 ## R31 | comment | r/economics or r/japan (check rules; no links) | status: draft
 Comment: One year into Japan's smartphone act, Japan's Fair Trade Commission reports lower in-app fees and new alternative app stores on iOS. Google Play's in-app commission there fell from 30% to 25% from September 2026. Developers are still asking for clearer fee structures.
 
