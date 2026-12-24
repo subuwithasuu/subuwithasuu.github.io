@@ -6841,5 +6841,25 @@
     "layout": "roundup",
     "palette": 2,
     "protein_g": 20
+  },
+  {
+    "pin_id": "roundup-20261224-19",
+    "via": "rss",
+    "slot": "roundup-20261224-19",
+    "slug": "c/high-protein-meal-prep",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Meal Prep",
+    "title": "8 High Protein Lunch Ideas (25g+ Protein Each)",
+    "description": "8 easy high protein lunch ideas with 25g+ protein per serving: Post-Workout Chocolate Protein Cream of Rice Bowl, Greek Yogurt Chicken Salad Meal Prep Containers, Vanilla Whey & Cream of Rice Berry Bowl, Slow Cooker Cottage Cheese Beef Chili, Chopped Chicken and Chickpea Salad, Lean Ground Beef and Quinoa Power Bowls, Creamy Tuscan Chicken Skillet, Garlic Butter Shrimp and Zucchini Noodles. Real recipes with exact amounts and protein per serving. Save this pin for your next meal plan.",
+    "alt_text": "Collage of 8 high-protein dishes: Post-Workout Chocolate Protein Cream of Rice Bowl, Greek Yogurt Chicken Salad Meal Prep Containers, Vanilla Whey & Cream of Rice Berry Bowl, Slow Cooker Cottage Cheese Beef Chili, Chopped Chicken and Chickpea Salad, Lean Ground Beef and Quinoa Power Bowls, Creamy Tuscan Chicken Skillet, Garlic Butter Shrimp and Zucchini Noodles",
+    "link": "https://easyproteinkitchen.online/c/high-protein-meal-prep/?pin=roundup-20261224-19",
+    "image": "pins/roundup-20261224-19.jpg",
+    "posted_at": "2026-12-24T19:40:27.579669+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "High Protein Lunch Ideas",
+    "layout": "roundup",
+    "palette": 0,
+    "protein_g": 25
   }
 ]
