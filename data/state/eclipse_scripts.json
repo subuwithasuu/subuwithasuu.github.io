@@ -32,36 +32,36 @@
     "day": "2026-12-18"
   },
   "high-protein-spinach-and-feta-cottage-cheese-frittata": {
-    "hook": "21g Protein Spinach Feta Frittata",
+    "hook": "21g Protein Spinach Cottage Cheese Frittata",
     "hook_type": "number",
-    "payoff": "Bakes in 25 minutes total",
-    "cta": "Save for your next breakfast",
+    "payoff": "Takes 25 minutes to make.",
+    "cta": "Save this easy breakfast idea.",
     "source": "gemini",
-    "day": "2026-12-23"
+    "day": "2026-12-24"
   },
   "high-protein-huevos-rancheros-breakfast-skillet": {
-    "hook": "Cheap High Protein Breakfast Skillet Meal",
+    "hook": "Budget High Protein Breakfast Skillet",
     "hook_type": "budget",
-    "payoff": "Packs 38 grams of protein",
-    "cta": "Save for easy morning prep",
+    "payoff": "Contains 38 grams of protein.",
+    "cta": "Save it for easy mornings.",
     "source": "gemini",
-    "day": "2026-12-23"
+    "day": "2026-12-24"
   },
   "air-fryer-parmesan-crusted-chicken-breasts": {
-    "hook": "42g Protein Air Fryer Parmesan Chicken",
+    "hook": "42g Protein Air Fryer Chicken Breasts",
     "hook_type": "number",
-    "payoff": "Cooks in 22 minutes total",
-    "cta": "Save this high protein dinner",
+    "payoff": "Cooks in 22 total minutes.",
+    "cta": "Save for your next meal.",
     "source": "gemini",
-    "day": "2026-12-23"
+    "day": "2026-12-24"
   },
   "10-minute-cottage-cheese-scrambled-eggs": {
-    "hook": "10 Minute High Protein Scrambled Eggs",
+    "hook": "10-Minute High Protein Scrambled Eggs",
     "hook_type": "speed",
-    "payoff": "Contains 24 grams of protein",
-    "cta": "Save for your fast breakfast",
+    "payoff": "Delivers 24 grams of protein.",
+    "cta": "Save for a fast breakfast.",
     "source": "gemini",
-    "day": "2026-12-23"
+    "day": "2026-12-24"
   },
   "dark-chocolate-chip-cookie-dough-protein-balls": {
     "hook": "11g Protein Cookie Dough Balls",
@@ -72,12 +72,12 @@
     "day": "2026-12-18"
   },
   "high-protein-peanut-butter-chocolate-whey-oatmeal": {
-    "hook": "32g Protein Chocolate Peanut Butter Oatmeal",
-    "hook_type": "number",
-    "payoff": "Ready in 15 minutes total",
-    "cta": "Save it for breakfast prep",
+    "hook": "High Protein Meal Prep Chocolate Oatmeal",
+    "hook_type": "outcome",
+    "payoff": "Provides 32 grams of protein.",
+    "cta": "Save it for meal prep.",
     "source": "gemini",
-    "day": "2026-12-23"
+    "day": "2026-12-24"
   },
   "crockpot-shredded-chicken-taco-bowls-with-black-beans": {
     "hook": "42g Protein Crockpot Shredded Chicken Taco Bowls",
@@ -96,20 +96,20 @@
     "day": "2026-12-19"
   },
   "high-protein-sheet-pan-lemon-herb-chicken-breast-and-green-beans": {
-    "hook": "35g Protein Sheet Pan Lemon Chicken",
+    "hook": "35g Protein Sheet Pan Chicken Dinner",
     "hook_type": "number",
-    "payoff": "Ready in 25 minutes total",
-    "cta": "Save it for quick dinner",
+    "payoff": "Ready in just 25 minutes.",
+    "cta": "Save it for your dinner.",
     "source": "gemini",
-    "day": "2026-12-23"
+    "day": "2026-12-24"
   },
   "pan-seared-tuna-steaks-with-sesame-garlic-edamame-and-jasmine-rice": {
-    "hook": "42g Protein Pan Seared Tuna Rice",
+    "hook": "42g Protein Pan Seared Tuna Dinner",
     "hook_type": "number",
-    "payoff": "Done in 25 minutes total",
-    "cta": "Save this for your dinner",
+    "payoff": "Ready in 25 total minutes.",
+    "cta": "Save this for weeknight dinner.",
     "source": "gemini",
-    "day": "2026-12-23"
+    "day": "2026-12-24"
   },
   "savory-everything-bagel-cottage-cheese-and-cucumber-rice-cakes": {
     "hook": "Cheap High Protein Everything Bagel Rice Cakes",
@@ -128,11 +128,11 @@
     "day": "2026-12-22"
   },
   "high-protein-snacks-whipped-cottage-cheese-and-pesto-dip": {
-    "hook": "5 Minute High Protein Cottage Cheese Dip",
+    "hook": "5-Minute High Protein Cottage Cheese Dip",
     "hook_type": "speed",
-    "payoff": "12 grams of protein per serving",
-    "cta": "Save this high protein dip",
+    "payoff": "Packs 12 grams of protein.",
+    "cta": "Save this high protein snack.",
     "source": "gemini",
-    "day": "2026-12-23"
+    "day": "2026-12-24"
   }
 }
