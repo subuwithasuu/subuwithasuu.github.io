@@ -6779,5 +6779,27 @@
     "layout": "roundup",
     "palette": 0,
     "protein_g": 111
+  },
+  {
+    "pin_id": "2026-12-23-03",
+    "via": "rss",
+    "slot": "2026-12-23#03",
+    "slug": "one-skillet-crispy-chicken-thighs-with-black-beans-and-rice",
+    "kind": "image",
+    "variant": 1,
+    "board": "Budget High Protein Meals",
+    "title": "Budget High-Protein Chicken Thighs with Black Beans and Rice",
+    "description": "Cook a delicious, high-protein dinner using budget-friendly staples like black beans, rice, and chicken thighs. Yields 38g of protein per serving with minimal cleanup. Save it for your next meal prep.",
+    "alt_text": "One skillet dinner featuring crispy chicken thighs, red peppers, black beans, and fluffy rice.",
+    "link": "https://easyproteinkitchen.online/recipes/one-skillet-crispy-chicken-thighs-with-black-beans-and-rice/?pin=2026-12-23-03",
+    "image": "pins/2026-12-23-03.jpg",
+    "posted_at": "2026-12-24T01:22:33.185554+00:00",
+    "hook_type": "budget",
+    "overlay": "Budget High Protein Skillet Dinner",
+    "layout": "band",
+    "palette": 3,
+    "category": "Dinner",
+    "protein_g": 38,
+    "total_minutes": 40
   }
 ]
