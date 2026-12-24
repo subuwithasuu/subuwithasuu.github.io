@@ -3302,5 +3302,121 @@
       "date": "23 Dec 2026",
       "disclaimer": "For information only. Not financial advice."
     }
+  },
+  {
+    "id": "n-2026-12-24-1xx",
+    "day": "2026-12-24",
+    "field": "FINANCE",
+    "headline": "Pure EVs Account for Over 50% of Total Car Deliveries in China",
+    "x_text": "Pure electric vehicles now account for over 50% of total car deliveries in China. Analysts attribute the milestone to mature battery technology and an expansive charging infrastructure network in the world's largest EV market.",
+    "li_text": "China has reached a major milestone in electric vehicle adoption.\n\n• Pure electric vehicle sales now account for more than half of all total car deliveries in China.\n• Growth is propelled by mature battery technology and an expansive charging infrastructure network.\n• The surge reflects China's leading position in global e-mobility under Beijing's carbon-neutrality goal.\n\nWhy it matters: China is the world's largest automotive and EV market, and its rapid electrification sets a precedent for global carbon-neutrality efforts.\n\n#China #EVs #Automotive",
+    "link": "https://www.scmp.com/business/china-business/article/3379223/pure-evs-cross-50-milestone-battery-tech-drives-electrification-chinas-roads",
+    "source": "SCMP",
+    "image": "data/news/n-2026-12-24-1xx.png",
+    "status": "ready",
+    "bank": false,
+    "score": 0.93,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "Pure EVs Account for Over 50% of Total Car Deliveries in China",
+      "stat": {
+        "value": ">50%",
+        "label": "of total car deliveries in China are pure electric vehicles"
+      },
+      "facts": [
+        "Pure electric vehicle sales in China now account for more than half of total car deliveries.",
+        "The rise in BEV adoption is buoyed by mature battery tech and a vast charging infrastructure network.",
+        "China remains the world's largest automotive market, driving toward Beijing's carbon-neutrality goal."
+      ],
+      "why": "China's BEV growth shows its leading position in e-mobility, supported by mature battery tech and charging infrastructure.",
+      "kind": "stack",
+      "maker": "Analysts",
+      "parts": [
+        {
+          "name": "Sales Milestone",
+          "detail": "Pure electric vehicle sales in China now account for more than half of total car deliveries.",
+          "art": "<circle cx=\"500\" cy=\"240\" r=\"150\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></circle><circle cx=\"500\" cy=\"240\" r=\"180\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6,12\" fill=\"none\"></circle><path d=\"M 500 240 L 500 90 A 150 150 0 1 1 360 290 Z\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"none\"></path><path d=\"M 500 90 A 150 150 0 1 1 360 290\" stroke=\"currentColor\" stroke-width=\"6\" fill=\"none\"></path><line x1=\"500\" y1=\"50\" x2=\"500\" y2=\"410\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"8,8\"></line><path d=\"M 430 240 C 445 215 465 215 490 215 L 510 215 C 535 215 555 215 570 240 L 585 240 L 585 260 L 415 260 L 415 240 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.25\"></path><circle cx=\"455\" cy=\"260\" r=\"14\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><circle cx=\"545\" cy=\"260\" r=\"14\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><path d=\"M 510 140 L 560 140 L 550 130 M 560 140 L 550 150\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"340\" cy=\"180\" r=\"5\" fill=\"currentColor\" fill-opacity=\"0.8\"></circle><circle cx=\"620\" cy=\"300\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.8\"></circle><circle cx=\"410\" cy=\"380\" r=\"4\" fill=\"currentColor\" fill-opacity=\"0.6\"></circle><text x=\"500\" y=\"475\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">PURE ELECTRIC</text>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Infrastructure & Tech",
+          "detail": "Growth is buoyed by mature battery technology and the country's vast charging infrastructure network.",
+          "art": "<rect x=\"160\" y=\"140\" width=\"220\" height=\"230\" rx=\"16\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><rect x=\"235\" y=\"115\" width=\"70\" height=\"25\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"185\" y=\"165\" width=\"35\" height=\"180\" rx=\"4\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.25\"></rect><rect x=\"235\" y=\"165\" width=\"35\" height=\"180\" rx=\"4\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><rect x=\"285\" y=\"165\" width=\"35\" height=\"180\" rx=\"4\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.25\"></rect><rect x=\"335\" y=\"165\" width=\"35\" height=\"180\" rx=\"4\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><path d=\"M 380 255 L 520 255 L 520 180 L 630 180\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M 380 275 L 500 275 L 500 330 L 630 330\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\" stroke-dasharray=\"8,8\"></path><path d=\"M 450 245 L 465 255 L 450 265\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><line x1=\"630\" y1=\"180\" x2=\"710\" y2=\"255\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"630\" y1=\"330\" x2=\"710\" y2=\"255\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"710\" y1=\"255\" x2=\"790\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"710\" y1=\"255\" x2=\"790\" y2=\"330\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"710\" y1=\"255\" x2=\"840\" y2=\"255\" stroke=\"currentColor\" stroke-width=\"3\"></line><circle cx=\"710\" cy=\"255\" r=\"32\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><circle cx=\"630\" cy=\"180\" r=\"18\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"630\" cy=\"330\" r=\"18\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"790\" cy=\"180\" r=\"18\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"790\" cy=\"330\" r=\"18\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"840\" cy=\"255\" r=\"22\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.25\"></circle><circle cx=\"430\" cy=\"190\" r=\"5\" fill=\"currentColor\" fill-opacity=\"0.8\"></circle><circle cx=\"560\" cy=\"310\" r=\"4\" fill=\"currentColor\" fill-opacity=\"0.8\"></circle><text x=\"270\" y=\"450\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">BATTERY TECHNOLOGY</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Market Leadership",
+          "detail": "China is the world's largest automotive and EV market, accelerating road electrification toward carbon-neutrality goals.",
+          "art": "<circle cx=\"380\" cy=\"230\" r=\"140\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.12\"></circle><ellipse cx=\"380\" cy=\"230\" rx=\"140\" ry=\"55\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></ellipse><ellipse cx=\"380\" cy=\"230\" rx=\"60\" ry=\"140\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></ellipse><line x1=\"240\" y1=\"230\" x2=\"520\" y2=\"230\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"380\" y1=\"90\" x2=\"380\" y2=\"370\" stroke=\"currentColor\" stroke-width=\"3\"></line><path d=\"M 280 330 C 420 460, 720 410, 720 240 C 720 100, 520 80, 440 120\" stroke=\"currentColor\" stroke-width=\"5\" stroke-dasharray=\"14,8\" fill=\"none\"></path><path d=\"M 455 105 L 435 122 L 460 132 Z\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"></path><path d=\"M 720 200 C 760 200 780 220 780 240 C 780 260 760 280 720 280 C 680 280 720 200 720 200 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></path><path d=\"M 720 280 Q 720 240 750 220\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><circle cx=\"600\" cy=\"380\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.8\"></circle><circle cx=\"680\" cy=\"140\" r=\"4\" fill=\"currentColor\" fill-opacity=\"0.8\"></circle><circle cx=\"280\" cy=\"160\" r=\"5\" fill=\"currentColor\" fill-opacity=\"0.6\"></circle><text x=\"500\" y=\"505\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">CARBON-NEUTRALITY</text>",
+          "img": "p2.jpg"
+        }
+      ],
+      "source": "SCMP",
+      "link": "https://www.scmp.com/business/china-business/article/3379223/pure-evs-cross-50-milestone-battery-tech-drives-electrification-chinas-roads",
+      "date": "24 Dec 2026",
+      "disclaimer": "For information only. Not financial advice."
+    }
+  },
+  {
+    "id": "n-2026-12-24-2xx",
+    "day": "2026-12-24",
+    "field": "TECH",
+    "headline": "Neutrino-2 Fits a 26.4B Parameter Reasoning Model into 4.8 GB",
+    "x_text": "Fermion Research released Neutrino-2, a 26.4B parameter reasoning model compressed 11x down to 4.8 GB. It retains 98.8% accuracy across nine benchmarks and runs at 102.1 tok/s on a 16 GB MacBook Air.",
+    "li_text": "High-capacity AI reasoning models no longer require massive server clusters to run efficiently.\n\n• Fermion Research compressed the 26.4B parameter Neutrino-2 model down to 4.8 GB while retaining 98.8% accuracy across nine benchmarks.\n• The model achieves up to 102.1 tok/s sustained speed on a fanless 16 GB M5 MacBook Air and 2,073 tok/s on an H100 GPU.\n• With Fermion-KV cache compression, the full 131,072-token context fits in just 6.3 GB of RAM.\n\nThis brings frontier-class reasoning directly onto consumer hardware without standard quantization performance drops.\n\n#ArtificialIntelligence #MachineLearning #TechResearch",
+    "link": "https://www.fermionresearch.com/research/neutrino-2/",
+    "source": "Hacker News",
+    "image": "data/news/n-2026-12-24-2xx.png",
+    "status": "ready",
+    "bank": false,
+    "score": 1.21,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "Neutrino-2 Fits a 26.4B Parameter Reasoning Model into 4.8 GB",
+      "stat": {
+        "value": "4.8 GB",
+        "label": "Model size for a 26.4B parameter looped reasoning model"
+      },
+      "facts": [
+        "Neutrino-2 keeps 98.8% of its official release accuracy across nine benchmarks at 11x compression.",
+        "It reaches up to 102.1 tok/s sustained generation speed on a fanless 16 GB Apple M5 MacBook Air.",
+        "Fermion-KV compression allows the full 131,072-token context to run in 6.3 GB of RAM."
+      ],
+      "why": "It shows frontier-class reasoning models can run efficiently on consumer laptops without sacrificing accuracy.",
+      "kind": "stack",
+      "maker": "Fermion Research",
+      "parts": [
+        {
+          "name": "Model Compression",
+          "detail": "Neutrino-2 compresses a 26.4B parameter model 11x down to 4.8 GB, achieving an intelligence density of 16.8 points per GB.",
+          "art": "<rect x=\"120\" y=\"140\" width=\"220\" height=\"220\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.12\" rx=\"16\"></rect><path d=\"M 160 190 L 300 190 M 160 250 L 300 250 M 160 310 L 300 310 M 230 150 L 230 350\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 6\"></path><path d=\"M 400 200 L 520 250 L 400 300 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.25\"></path><path d=\"M 360 250 L 400 250\" stroke=\"currentColor\" stroke-width=\"5\"></path><rect x=\"600\" y=\"180\" width=\"140\" height=\"140\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.35\" rx=\"12\"></rect><circle cx=\"670\" cy=\"250\" r=\"35\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"670\" cy=\"250\" r=\"12\" fill=\"currentColor\" fill-opacity=\"0.8\"></circle><circle cx=\"570\" cy=\"210\" r=\"5\" fill=\"currentColor\"></circle><circle cx=\"580\" cy=\"290\" r=\"4\" fill=\"currentColor\"></circle><circle cx=\"770\" cy=\"220\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"760\" cy=\"280\" r=\"5\" fill=\"currentColor\"></circle><text x=\"500\" y=\"80\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">MODEL COMPRESSION</text>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Benchmark Accuracy",
+          "detail": "It retains 98.8% of the official release accuracy across nine benchmarks and ties or beats it on MATH-500, HumanEval+, and BFCL.",
+          "art": "<path d=\"M 150 420 L 850 420\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M 150 150 L 850 150\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"8 8\"></path><rect x=\"200\" y=\"170\" width=\"90\" height=\"250\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\" rx=\"8\"></rect><rect x=\"350\" y=\"160\" width=\"90\" height=\"260\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.25\" rx=\"8\"></rect><rect x=\"500\" y=\"180\" width=\"90\" height=\"240\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\" rx=\"8\"></rect><rect x=\"650\" y=\"155\" width=\"90\" height=\"265\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\" rx=\"8\"></rect><path d=\"M 200 170 L 290 170 M 350 160 L 440 160 M 500 180 L 590 180 M 650 155 L 740 155\" stroke=\"currentColor\" stroke-width=\"5\"></path><circle cx=\"245\" cy=\"170\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"395\" cy=\"160\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"545\" cy=\"180\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"695\" cy=\"155\" r=\"6\" fill=\"currentColor\"></circle><text x=\"500\" y=\"80\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">BENCHMARK ACCURACY</text><text x=\"500\" y=\"480\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">BENCHMARKS</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Fermion-KV Cache",
+          "detail": "With Fermion-KV compression, the model fits a full 131,072-token context inside 6.3 GB of RAM.",
+          "art": "<rect x=\"150\" y=\"180\" width=\"700\" height=\"180\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.12\" rx=\"14\"></rect><rect x=\"190\" y=\"210\" width=\"120\" height=\"120\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.25\" rx=\"6\"></rect><rect x=\"350\" y=\"210\" width=\"120\" height=\"120\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.25\" rx=\"6\"></rect><rect x=\"510\" y=\"210\" width=\"120\" height=\"120\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.25\" rx=\"6\"></rect><rect x=\"670\" y=\"210\" width=\"120\" height=\"120\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.25\" rx=\"6\"></rect><path d=\"M 210 360 L 210 390 M 230 360 L 230 390 M 250 360 L 250 390 M 270 360 L 270 390 M 370 360 L 370 390 M 390 360 L 390 390 M 410 360 L 410 390 M 430 360 L 430 390 M 530 360 L 530 390 M 550 360 L 550 390 M 570 360 L 570 390 M 590 360 L 590 390 M 690 360 L 690 390 M 710 360 L 710 390 M 730 360 L 730 390 M 750 360 L 750 390\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M 80 270 L 140 270 L 130 260 M 140 270 L 130 280\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"90\" cy=\"270\" r=\"5\" fill=\"currentColor\"></circle><circle cx=\"60\" cy=\"270\" r=\"4\" fill=\"currentColor\"></circle><text x=\"500\" y=\"110\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">FERMION KV CACHE</text><text x=\"500\" y=\"460\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">RAM</text>",
+          "img": "p2.jpg"
+        },
+        {
+          "name": "Hardware Inference",
+          "detail": "The model runs at 102.1 tok/s sustained on a fanless 16 GB M5 MacBook Air and 2,073 tok/s on a single NVIDIA H100.",
+          "art": "<rect x=\"340\" y=\"140\" width=\"320\" height=\"320\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\" rx=\"20\"></rect><rect x=\"410\" y=\"210\" width=\"180\" height=\"180\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\" rx=\"10\"></rect><path d=\"M 180 220 L 340 220 M 180 300 L 340 300 M 180 380 L 340 380\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M 660 220 L 820 220 M 660 300 L 820 300 M 660 380 L 820 380\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M 740 300 L 840 300 L 820 285 M 840 300 L 820 315\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><path d=\"M 710 220 L 790 220 L 775 210 M 790 220 L 775 230\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M 710 380 L 790 380 L 775 370 M 790 380 L 775 390\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"860\" cy=\"300\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"810\" cy=\"220\" r=\"4\" fill=\"currentColor\"></circle><circle cx=\"810\" cy=\"380\" r=\"4\" fill=\"currentColor\"></circle><text x=\"500\" y=\"80\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">HARDWARE INFERENCE</text><text x=\"500\" y=\"510\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">MODEL</text>",
+          "img": "p3.jpg"
+        }
+      ],
+      "source": "Hacker News",
+      "link": "https://www.fermionresearch.com/research/neutrino-2/",
+      "date": "24 Dec 2026",
+      "disclaimer": ""
+    }
   }
 ]
