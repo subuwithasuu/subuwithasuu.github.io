@@ -50,6 +50,21 @@
    "date": "2026-12-19",
    "account": "@esa",
    "topic": "Metop-SG weather satellite"
+  },
+  {
+   "date": "2026-12-25",
+   "account": "@NASA",
+   "topic": "ISS cooling loop spacewalk"
+  },
+  {
+   "date": "2026-12-25",
+   "account": "@WHO",
+   "topic": "150 min activity guidance"
+  },
+  {
+   "date": "2026-12-25",
+   "account": "@Reuters",
+   "topic": "pension fund bond yields"
   }
  ],
  "pinterest_saves": [
