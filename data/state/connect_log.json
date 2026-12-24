@@ -1,89 +1,90 @@
 {
- "2026-12-18": {
-  "x_follows": [
-   "NatureBiotech",
-   "IAmBiotech",
-   "GENbio",
-   "BBSRC",
-   "NatureMedicine",
-   "Nature",
-   "NEJM"
-  ],
-  "linkedin": "parked: identity verification required"
- },
- "2026-12-19": {
-  "x_follows": [
-   "Reuters",
-   "NASA",
-   "esa",
-   "WHO",
-   "JAMA_current",
-   "SpaceX",
-   "NASAWebb",
-   "TheLancet",
-   "ScienceMagazine",
-   "federalreserve",
-   "ecb",
-   "OpenAI",
-   "AnthropicAI",
-   "GoogleDeepMind",
-   "CERN"
-  ],
-  "note": "Claude in Chrome not connected during 12:22 IST scheduled run (retried twice); no X actions taken. Video swaps all done; buffer ends 2027-01-01T05:00",
-  "note2": "Run 2 (Chrome connected): scheduled 3 posts Jan1 21:00-Jan2 21:00 with link-reply thread; buffer ends 2027-01-02T21:00. Trends all India politics/sports, nothing in our fields; no X replies/follows this run.",
-  "linkedin": "parked",
-  "run3": "Chrome connected; X news/trends all India politics, nothing in our fields; buffer ends 2027-01-02T21:00 (>14d); no replies/follows this run; Pinterest not touched, health.json only.",
-  "run4": "Chrome extension not connected again; no X posting/replies/follows/Pinterest; buffer ends 2027-01-02T21:00 (~13d), ready pool 27, no workflow dispatched; no new Reddit drafts (R17-R21 still unposted); health.json ok (2026-12-20); LinkedIn parked."
- },
- "x_replies": [
-  {
-   "date": "2026-12-19",
-   "account": "@Nature",
-   "topic": "CO2 / El Nino"
+  "2026-12-18": {
+    "x_follows": [
+      "NatureBiotech",
+      "IAmBiotech",
+      "GENbio",
+      "BBSRC",
+      "NatureMedicine",
+      "Nature",
+      "NEJM"
+    ],
+    "linkedin": "parked: identity verification required"
   },
-  {
-   "date": "2026-12-19",
-   "account": "@NASA",
-   "topic": "dark nebula"
+  "2026-12-19": {
+    "x_follows": [
+      "Reuters",
+      "NASA",
+      "esa",
+      "WHO",
+      "JAMA_current",
+      "SpaceX",
+      "NASAWebb",
+      "TheLancet",
+      "ScienceMagazine",
+      "federalreserve",
+      "ecb",
+      "OpenAI",
+      "AnthropicAI",
+      "GoogleDeepMind",
+      "CERN"
+    ],
+    "note": "Claude in Chrome not connected during 12:22 IST scheduled run (retried twice); no X actions taken. Video swaps all done; buffer ends 2027-01-01T05:00",
+    "note2": "Run 2 (Chrome connected): scheduled 3 posts Jan1 21:00-Jan2 21:00 with link-reply thread; buffer ends 2027-01-02T21:00. Trends all India politics/sports, nothing in our fields; no X replies/follows this run.",
+    "linkedin": "parked",
+    "run3": "Chrome connected; X news/trends all India politics, nothing in our fields; buffer ends 2027-01-02T21:00 (>14d); no replies/follows this run; Pinterest not touched, health.json only.",
+    "run4": "Chrome extension not connected again; no X posting/replies/follows/Pinterest; buffer ends 2027-01-02T21:00 (~13d), ready pool 27, no workflow dispatched; no new Reddit drafts (R17-R21 still unposted); health.json ok (2026-12-20); LinkedIn parked."
   },
-  {
-   "date": "2026-12-19",
-   "account": "@esa",
-   "topic": "Metop-SG weather satellite"
+  "x_replies": [
+    {
+      "date": "2026-12-19",
+      "account": "@Nature",
+      "topic": "CO2 / El Nino"
+    },
+    {
+      "date": "2026-12-19",
+      "account": "@NASA",
+      "topic": "dark nebula"
+    },
+    {
+      "date": "2026-12-19",
+      "account": "@esa",
+      "topic": "Metop-SG weather satellite"
+    }
+  ],
+  "pinterest_saves": [
+    {
+      "date": "2026-12-19",
+      "count": 5,
+      "note": "5 clean saves to High Protein Dinners. Stray save in High Protein Vegetarian was deleted 19 Dec."
+    }
+  ],
+  "pinterest_follows": [
+    {
+      "date": "2026-12-19",
+      "count": 5,
+      "accounts": [
+        "My Tasty Curry",
+        "All Nutritious",
+        "Food For Fitness",
+        "High Protein Vegetarian",
+        "Krista Easy Healthy Recipes"
+      ]
+    }
+  ],
+  "2026-12-20": {
+    "run1": "Chrome connected; X news = India politics/bank breach/Anthropic policy, nothing bigger in our fields; buffer ends 2027-01-02T21:00 (~13.8d, borderline, ready pool 27 so no workflow dispatch yet); no replies/follows this run; Pinterest health.json ok (12-19); LinkedIn parked.",
+    "run2": "Chrome connected; X news all India politics/finance, nothing in our fields; buffer ends 2027-01-02T21:00 (~13.7d, ready pool 27, no workflow dispatched, no scheduling done); no replies/follows; Pinterest health.json ok; Reddit drafts R17-R21 added; LinkedIn parked.",
+    "run3": "Chrome extension not connected; no X posting/replies/follows/Pinterest; buffer ends 2027-01-02T21:00 (~13.5d), ready pool 27, no workflow dispatched; Reddit drafts already added in run2 (R17-R21), none added; health.json ok (12-19); LinkedIn parked.",
+    "run4": "Chrome connected; X news = Deloitte breach/India politics, nothing bigger in our fields; buffer ends 2027-01-02T21:00 (~13.5d, ready pool 29, no workflow dispatched, nothing scheduled); no replies/follows/Pinterest/Reddit this run; health.json ok; LinkedIn parked.",
+    "run5": "Chrome extension not connected; no X posting/replies/follows/Pinterest; buffer unchanged (ends 2027-01-02T21:00), no workflow dispatched; Reddit drafts already added today (R17-R21), none added; LinkedIn parked."
+  },
+  "2026-12-21": {
+    "run1": "Chrome connected; X news = Musk metrics/India politics/trade, nothing in our fields; buffer ends 2027-01-02T21:00 (~12.6d), ready pool 29 so no workflow dispatch; prep_schedule.py ran, 3D render timed out for n-2026-12-19-1xxxx so nothing new planned/scheduled; no replies/follows/Pinterest; Reddit drafts R22-R23 added; health.json shows LinkedIn runway issue (parked); LinkedIn untouched.",
+    "run2": "Chrome extension not connected; no X posting/replies/follows/Pinterest; buffer ends 2027-01-02T21:00 (~12d, ready pool 29, no workflow dispatch, scheduling needs Chrome); Reddit drafts R24-R26 added; LinkedIn parked."
+  },
+  "2026-12-24": {
+    "run1": "Claude in Chrome not connected (retried); no X posting/replies/follows/Pinterest. X buffer ends 2027-01-02T21:00 (~9.8d, below 14d); ready pool 35 so no workflow dispatch; nothing scheduled, needs Chrome. Reddit drafts R27-R31 added. health.json: LinkedIn runway only (parked).",
+    "run2": "Claude in Chrome not connected (retried); no X posting/replies/follows/Pinterest. Fixed prep_schedule.py counting sent posts toward the 14-day buffer; 8 new posts rendered and planned (not yet in X scheduler). Reddit drafts already added today (R27-R31), none added. LinkedIn parked."
   }
- ],
- "pinterest_saves": [
-  {
-   "date": "2026-12-19",
-   "count": 5,
-   "note": "5 clean saves to High Protein Dinners. Stray save in High Protein Vegetarian was deleted 19 Dec."
-  }
- ],
- "pinterest_follows": [
-  {
-   "date": "2026-12-19",
-   "count": 5,
-   "accounts": [
-    "My Tasty Curry",
-    "All Nutritious",
-    "Food For Fitness",
-    "High Protein Vegetarian",
-    "Krista Easy Healthy Recipes"
-   ]
-  }
- ],
- "2026-12-20": {
-  "run1": "Chrome connected; X news = India politics/bank breach/Anthropic policy, nothing bigger in our fields; buffer ends 2027-01-02T21:00 (~13.8d, borderline, ready pool 27 so no workflow dispatch yet); no replies/follows this run; Pinterest health.json ok (12-19); LinkedIn parked.",
-  "run2": "Chrome connected; X news all India politics/finance, nothing in our fields; buffer ends 2027-01-02T21:00 (~13.7d, ready pool 27, no workflow dispatched, no scheduling done); no replies/follows; Pinterest health.json ok; Reddit drafts R17-R21 added; LinkedIn parked.",
-  "run3": "Chrome extension not connected; no X posting/replies/follows/Pinterest; buffer ends 2027-01-02T21:00 (~13.5d), ready pool 27, no workflow dispatched; Reddit drafts already added in run2 (R17-R21), none added; health.json ok (12-19); LinkedIn parked.",
-  "run4": "Chrome connected; X news = Deloitte breach/India politics, nothing bigger in our fields; buffer ends 2027-01-02T21:00 (~13.5d, ready pool 29, no workflow dispatched, nothing scheduled); no replies/follows/Pinterest/Reddit this run; health.json ok; LinkedIn parked.",
-  "run5": "Chrome extension not connected; no X posting/replies/follows/Pinterest; buffer unchanged (ends 2027-01-02T21:00), no workflow dispatched; Reddit drafts already added today (R17-R21), none added; LinkedIn parked."
- },
- "2026-12-21": {
-  "run1": "Chrome connected; X news = Musk metrics/India politics/trade, nothing in our fields; buffer ends 2027-01-02T21:00 (~12.6d), ready pool 29 so no workflow dispatch; prep_schedule.py ran, 3D render timed out for n-2026-12-19-1xxxx so nothing new planned/scheduled; no replies/follows/Pinterest; Reddit drafts R22-R23 added; health.json shows LinkedIn runway issue (parked); LinkedIn untouched.",
-  "run2": "Chrome extension not connected; no X posting/replies/follows/Pinterest; buffer ends 2027-01-02T21:00 (~12d, ready pool 29, no workflow dispatch, scheduling needs Chrome); Reddit drafts R24-R26 added; LinkedIn parked."
- },
- "2026-12-24": {
-  "run1": "Claude in Chrome not connected (retried); no X posting/replies/follows/Pinterest. X buffer ends 2027-01-02T21:00 (~9.8d, below 14d); ready pool 35 so no workflow dispatch; nothing scheduled, needs Chrome. Reddit drafts R27-R31 added. health.json: LinkedIn runway only (parked)."
- }
 }

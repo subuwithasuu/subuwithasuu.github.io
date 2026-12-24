@@ -37,6 +37,12 @@ def next_slots(n: int, taken: set[str], now: datetime) -> list[datetime]:
     return sorted(out)[:n]
 
 
+def open_slots(plan, days: int, now: datetime) -> int:
+    # only posts still ahead count: sent rows keep status "scheduled"
+    ahead = sum(1 for p in plan if p["status"] in ("planned", "scheduled") and p["slot"] > f"{now:%FT%H:%M}")
+    return days * 2 - ahead
+
+
 def compress(vid, out, details=()):
     """720p, small file, with original generated music + effects (src/sound.py; nothing copyrighted)."""
     import tempfile
@@ -57,7 +63,7 @@ def main() -> int:
     queue, plan = read_json(ms.QUEUE, []), read_json(SCHEDULE, [])
     done = {p["id"] for p in plan}
     items = sorted((q for q in queue if q["status"] == "ready" and q["id"] not in done), key=lambda q: q["id"])
-    room = a.days * 2 - sum(1 for p in plan if p["status"] in ("planned", "scheduled"))
+    room = open_slots(plan, a.days, datetime.now())
     items = items[:max(room, 0)]
     slots = next_slots(len(items), {p["slot"] for p in plan}, datetime.now())
     UPLOAD.mkdir(parents=True, exist_ok=True)

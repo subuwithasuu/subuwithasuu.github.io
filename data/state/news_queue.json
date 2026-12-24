@@ -2864,7 +2864,7 @@
     "link": "https://compute.cheap/models/deepseek-v4-1-flash",
     "source": "Hacker News",
     "image": "data/news/n-2026-12-20-1xxxx.png",
-    "status": "ready",
+    "status": "skipped",
     "bank": false,
     "score": 1.19,
     "page": {

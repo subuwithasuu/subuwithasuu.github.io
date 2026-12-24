@@ -277,5 +277,77 @@
     "text": "A Japanese lander has identified a rock on the lunar surface that may be a piece of the Moon's mantle. The rock, named Dalmatian, was analyzed by the SLIM lander using spectroscopy to determine its composition. 3D version: https://easyproteinkitchen.online/n/n-2026-12-20-1xx/",
     "field": "SCIENCE",
     "score": 1.2
+  },
+  {
+    "id": "n-2026-12-19-1xxxx",
+    "slot": "2027-01-03T05:00",
+    "status": "planned",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-19-1xxxx.mp4",
+    "text": "A study published in Thorax found that the asthma drug montelukast (Singulair) increases the risk of sleep disorders in preschool children by 40%, potentially leading to insomnia, nightmares, and sleepwalking. 3D version: https://easyproteinkitchen.online/n/n-2026-12-19-1xxxx/",
+    "field": "MEDICAL",
+    "score": 0.89
+  },
+  {
+    "id": "n-2026-12-19-2xxxx",
+    "slot": "2027-01-03T21:00",
+    "status": "planned",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-19-2xxxx.mp4",
+    "text": "Hong Kong investment firm PAG is actively acquiring income-generating businesses from distressed Chinese developers, with recent control deals involving Wanda, Evergrande, and latest target Agile Group. 3D version: https://easyproteinkitchen.online/n/n-2026-12-19-2xxxx/",
+    "field": "FINANCE",
+    "score": 0.91
+  },
+  {
+    "id": "n-2026-12-20-1xxx",
+    "slot": "2027-01-04T05:00",
+    "status": "planned",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-20-1xxx.mp4",
+    "text": "Geomys is building Magnolia, a free post-quantum certification authority based in Europe. By using Merkle Tree Certificates, it aims to make the transition to post-quantum signatures practical for the global web infrastructure. 3D version: https://easyproteinkitchen.online/n/n-2026-12-20-1xxx/",
+    "field": "TECH",
+    "score": 1.21
+  },
+  {
+    "id": "n-2026-12-20-2x",
+    "slot": "2027-01-04T21:00",
+    "status": "planned",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-20-2x.mp4",
+    "text": "UC Santa Barbara researchers developed cell-free methods to synthesize oxygen-sensitive proteins, cutting required time inside anaerobic chambers from two weeks to under a day. The process successfully produced a key bacterial enzyme. 3D version: https://easyproteinkitchen.online/n/n-2026-12-20-2x/",
+    "field": "SCIENCE",
+    "score": 1.21
+  },
+  {
+    "id": "n-2026-12-20-2xx",
+    "slot": "2027-01-05T05:00",
+    "status": "planned",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-20-2xx.mp4",
+    "text": "Researchers have identified the telltale glint of Earth's oceans as a potential marker for life. By applying this signature to distant planets, astronomers may be able to better identify worlds capable of supporting life. 3D version: https://easyproteinkitchen.online/n/n-2026-12-20-2xx/",
+    "field": "SCIENCE",
+    "score": 1.0
+  },
+  {
+    "id": "n-2026-12-20-2xxx",
+    "slot": "2027-01-05T21:00",
+    "status": "planned",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-20-2xxx.mp4",
+    "text": "A new survey from West Health and Catalyst for Payment Reform finds that 43.7 percent of U.S. health care payments now flow through alternative payment models, marking a slight decline from 2024 and a plateau in recent growth trends. 3D version: https://easyproteinkitchen.online/n/n-2026-12-20-2xxx/",
+    "field": "MEDICAL",
+    "score": 1.0
+  },
+  {
+    "id": "n-2026-12-20-2xxxx",
+    "slot": "2027-01-06T05:00",
+    "status": "planned",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-20-2xxxx.mp4",
+    "text": "An international research team has identified a natural antibiotic that targets tuberculosis bacteria. By deciphering the compound's mechanism of action, researchers have established a potential basis for future drug development. 3D version: https://easyproteinkitchen.online/n/n-2026-12-20-2xxxx/",
+    "field": "MEDICAL",
+    "score": 0.84
+  },
+  {
+    "id": "n-2026-12-21-1x",
+    "slot": "2027-01-06T21:00",
+    "status": "planned",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/upload/n-2026-12-21-1x.mp4",
+    "text": "Anthropic released hundreds of AI-generated biology conjectures and offered up to $100 million in grants to test them. Claude AI agents scoured public genomic data to spot unexpected biological patterns. 3D version: https://easyproteinkitchen.online/n/n-2026-12-21-1x/",
+    "field": "SCIENCE",
+    "score": 1.21
   }
 ]
