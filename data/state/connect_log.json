@@ -104,6 +104,7 @@
   "run3": "Chrome connected but X and Pinterest both SIGNED OUT (login page); owner must sign in. No posting/scheduling/replies/follows/saves. Scheduled through 2027-01-02T21:00, 8 planned rows (to 01-06T21:00) waiting for X scheduler; ready pool 35, no dispatch. Reddit drafts already added today (R27-R31). health.json: LinkedIn runway only (parked)."
  },
  "2026-12-25": {
-  "run1": "Claude in Chrome connected but X and Pinterest both SIGNED OUT; owner must sign in. No posting/scheduling/replies/follows/saves. Scheduled through 2027-01-02T21:00 (~8.7d, below 14d), 8 planned rows (to 01-06T21:00) waiting for X scheduler; ready pool 36, no dispatch. Reddit drafts R32, R33, R35, R36 added (R34 dropped: repeated R24). LinkedIn untouched."
+  "run1": "Claude in Chrome connected but X and Pinterest both SIGNED OUT; owner must sign in. No posting/scheduling/replies/follows/saves. Scheduled through 2027-01-02T21:00 (~8.7d, below 14d), 8 planned rows (to 01-06T21:00) waiting for X scheduler; ready pool 36, no dispatch. Reddit drafts R32, R33, R35, R36 added (R34 dropped: repeated R24). LinkedIn untouched.",
+  "run2": "Claude in Chrome not connected (retried once); no X posting/replies/follows/Pinterest. 8 unscheduled planned rows moved to one-a-day 21:00 (01-03 to 01-10). Scheduled through 2027-01-02T21:00 (~8.5d); ready pool 36, no dispatch. Reddit drafts already added today (R32-R36), none added. LinkedIn untouched."
  }
 }
