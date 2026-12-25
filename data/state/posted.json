@@ -6987,5 +6987,27 @@
     "layout": "roundup",
     "palette": 0,
     "protein_g": 25
+  },
+  {
+    "pin_id": "2026-12-25-01",
+    "via": "rss",
+    "slot": "2026-12-25#01",
+    "slug": "whipped-cottage-cheese-and-honey-bowl-with-almonds",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Snacks",
+    "title": "Whipped Cottage Cheese and Honey Bowl with 28g Protein",
+    "description": "This whipped cottage cheese and honey bowl provides 28g of protein per serving and takes only 5 minutes to prepare. It is the perfect creamy, high-protein snack for busy days. Save it for your next meal prep.",
+    "alt_text": "A bowl of whipped cottage cheese topped with honey and chopped almonds.",
+    "link": "https://easyproteinkitchen.online/recipes/whipped-cottage-cheese-and-honey-bowl-with-almonds/?pin=2026-12-25-01",
+    "image": "pins/2026-12-25-01.jpg",
+    "posted_at": "2026-12-25T17:43:16.250888+00:00",
+    "hook_type": "number",
+    "overlay": "28g Protein Whipped Cottage Cheese Bowl",
+    "layout": "band",
+    "palette": 4,
+    "category": "Snack",
+    "protein_g": 28,
+    "total_minutes": 5
   }
 ]

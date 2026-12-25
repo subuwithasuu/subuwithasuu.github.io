@@ -4378,7 +4378,7 @@
     {
       "slot": "2026-12-25#01",
       "due": "2026-12-25T17:26:43+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "whipped-cottage-cheese-and-honey-bowl-with-almonds",
         "board": "High Protein Snacks",
@@ -4388,7 +4388,10 @@
         "layout": "band",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-25-01",
+      "posted_at": "2026-12-25T17:43:16.250888+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-25#02",
