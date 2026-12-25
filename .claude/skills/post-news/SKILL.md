@@ -56,6 +56,12 @@ Work on `https://x.com/home`; a free account can schedule video posts. Per post,
 Drafts persist across reloads: before typing, cmd+a, Delete in the textbox, or the text doubles.
 Spacing the 3D explode pages: `parts` (3-5), `kind` (injection|stack), `maker` come from news.py; pages live under /n/<id>/.
 
+## Scheduler recipe update (25 Dec 2026, 1395x824 viewport): use this one
+Scheduled threads no longer open for editing when clicked. To move one: schedule a copy in the new slot, check both copies in the scheduled list, then Edit > tick the old one > Delete.
+Per post, start at `https://x.com/compose/post` (empty dialog): schedule icon (592,235); next month arrow (846,290); January 2027 grid columns x=605..842, rows y=370 (1-2), 410 (3-9), 450 (10-16);
+hour field (914,321), type `0900P`; Schedule in picker (974,629); click text (650,208), type the main text; `find` "file input" and use the ref whose context says "Add another post Schedule"; `file_upload`; wait 7;
+"+" at (845,690), type `3D version: <link>`; Schedule (923,689); wait 5. Check the whole list at `/compose/post/unsent/scheduled` at the end.
+
 ## SESSION ROUTINE (user's standing order, 18 Dec 2026): run this whenever the user opens a session / Mac is on
 1. `git pull`. Read `data/state/news_schedule.json` (what is scheduled) and today's fresh queue items (`bank` not true).
 2. **Research now**: scan the user's industries for BIG news of the last 24 h: AI model releases and comparisons, deep tech,

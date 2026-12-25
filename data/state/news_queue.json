@@ -3203,7 +3203,7 @@
     "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Science",
     "image": "data/news/n-2026-12-23-1xx.png",
-    "status": "ready",
+    "status": "posted",
     "bank": false,
     "score": 0.87,
     "page": {
@@ -3246,7 +3246,9 @@
       "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
       "date": "23 Dec 2026",
       "disclaimer": ""
-    }
+    },
+    "posted_local": "2026-12-25T20:33",
+    "posted_via": "chrome"
   },
   {
     "id": "n-2026-12-23-2xx",

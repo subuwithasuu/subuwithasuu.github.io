@@ -7,6 +7,9 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R37 | comment | r/compsci or r/math or r/computerscience (check rules; no links) | status: draft
+Comment: Worth separating theory from practice here. Refuting the exponential time hypothesis means 3SAT has a subexponential algorithm. It does not show P = NP, and the new algorithms are not meant to be run on real inputs. The big effect is on the many hardness results that were proved by assuming the hypothesis.
+
 ## R36 | comment | r/cars or r/electricvehicles (check rules; no links) | status: draft
 Comment: Pure battery EVs now make up more than half of total car deliveries in China, the world's largest car market. Analysts credit mature battery technology and a wide charging network.
 

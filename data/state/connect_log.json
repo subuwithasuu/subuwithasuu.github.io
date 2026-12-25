@@ -65,6 +65,21 @@
    "date": "2026-12-25",
    "account": "@Reuters",
    "topic": "pension fund bond yields"
+  },
+  {
+   "date": "2026-12-25",
+   "account": "@Nature",
+   "topic": "methane enzyme F430 nickel"
+  },
+  {
+   "date": "2026-12-25",
+   "account": "@ScienceMagazine",
+   "topic": "Southern Ocean aragonite"
+  },
+  {
+   "date": "2026-12-25",
+   "account": "@NEJM",
+   "topic": "HER2-mutant lung cancer"
   }
  ],
  "pinterest_saves": [
@@ -72,6 +87,11 @@
    "date": "2026-12-19",
    "count": 5,
    "note": "5 clean saves to High Protein Dinners. Stray save in High Protein Vegetarian was deleted 19 Dec."
+  },
+  {
+   "date": "2026-12-25",
+   "count": 3,
+   "note": "High Protein Dinners: pins by Nutrivibe, Cookrecipes, NutraShiftGuide"
   }
  ],
  "pinterest_follows": [
@@ -106,6 +126,12 @@
  "2026-12-25": {
   "run1": "Claude in Chrome connected but X and Pinterest both SIGNED OUT; owner must sign in. No posting/scheduling/replies/follows/saves. Scheduled through 2027-01-02T21:00 (~8.7d, below 14d), 8 planned rows (to 01-06T21:00) waiting for X scheduler; ready pool 36, no dispatch. Reddit drafts R32, R33, R35, R36 added (R34 dropped: repeated R24). LinkedIn untouched.",
   "run2": "Claude in Chrome not connected (retried once); no X posting/replies/follows/Pinterest. 8 unscheduled planned rows moved to one-a-day 21:00 (01-03 to 01-10). Scheduled through 2027-01-02T21:00 (~8.5d); ready pool 36, no dispatch. Reddit drafts already added today (R32-R36), none added. LinkedIn untouched.",
-  "run3": "Claude in Chrome not connected (Chrome was closed; opened it, extension still did not connect after retries); no X posting/scheduling/replies/follows/Pinterest. X explore not checked; web search found nothing dated 24-25 Dec. Scheduled through 2027-01-02T21:00 (~8.4d, below 14d); 8 planned rows (01-03 to 01-10) wait for X scheduler; no dispatch. Fresh unscheduled candidates to weigh next run: n-2026-12-23-1xx (Starship full recovery), n-2026-12-22-2xx (3SAT/ETH). Reddit drafts already added today, none added. health.json: goatcounter check connection reset, LinkedIn runway (parked). LinkedIn untouched."
+  "run3": "Claude in Chrome not connected (Chrome was closed; opened it, extension still did not connect after retries); no X posting/scheduling/replies/follows/Pinterest. X explore not checked; web search found nothing dated 24-25 Dec. Scheduled through 2027-01-02T21:00 (~8.4d, below 14d); 8 planned rows (01-03 to 01-10) wait for X scheduler; no dispatch. Fresh unscheduled candidates to weigh next run: n-2026-12-23-1xx (Starship full recovery), n-2026-12-22-2xx (3SAT/ETH). Reddit drafts already added today, none added. health.json: goatcounter check connection reset, LinkedIn runway (parked). LinkedIn untouched.",
+  "x_follows": [
+   "statnews",
+   "CellCellPress",
+   "BIS_org"
+  ],
+  "run4": "Chrome connected, X and Pinterest signed in. Posted Starship double catch (n-2026-12-23-1xx) live at 20:33 with link in second post. Bridgewater moved from 12-25 21:00 to 12-26 05:00; SHANK3 gene therapy moved to the end (2027-01-10 21:00). 8 posts scheduled one a day 01-03 to 01-10; X list verified: 24 posts, buffer ends 2027-01-10T21:00 (16 days). Weak planned posts dropped (PAG, payment models). 3 X replies, 3 follows, 3 Pinterest saves, 0 Pinterest follows. No workflow dispatch. Reddit draft R37 added. LinkedIn untouched."
  }
 }
