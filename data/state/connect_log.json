@@ -105,6 +105,7 @@
  },
  "2026-12-25": {
   "run1": "Claude in Chrome connected but X and Pinterest both SIGNED OUT; owner must sign in. No posting/scheduling/replies/follows/saves. Scheduled through 2027-01-02T21:00 (~8.7d, below 14d), 8 planned rows (to 01-06T21:00) waiting for X scheduler; ready pool 36, no dispatch. Reddit drafts R32, R33, R35, R36 added (R34 dropped: repeated R24). LinkedIn untouched.",
-  "run2": "Claude in Chrome not connected (retried once); no X posting/replies/follows/Pinterest. 8 unscheduled planned rows moved to one-a-day 21:00 (01-03 to 01-10). Scheduled through 2027-01-02T21:00 (~8.5d); ready pool 36, no dispatch. Reddit drafts already added today (R32-R36), none added. LinkedIn untouched."
+  "run2": "Claude in Chrome not connected (retried once); no X posting/replies/follows/Pinterest. 8 unscheduled planned rows moved to one-a-day 21:00 (01-03 to 01-10). Scheduled through 2027-01-02T21:00 (~8.5d); ready pool 36, no dispatch. Reddit drafts already added today (R32-R36), none added. LinkedIn untouched.",
+  "run3": "Claude in Chrome not connected (Chrome was closed; opened it, extension still did not connect after retries); no X posting/scheduling/replies/follows/Pinterest. X explore not checked; web search found nothing dated 24-25 Dec. Scheduled through 2027-01-02T21:00 (~8.4d, below 14d); 8 planned rows (01-03 to 01-10) wait for X scheduler; no dispatch. Fresh unscheduled candidates to weigh next run: n-2026-12-23-1xx (Starship full recovery), n-2026-12-22-2xx (3SAT/ETH). Reddit drafts already added today, none added. health.json: goatcounter check connection reset, LinkedIn runway (parked). LinkedIn untouched."
  }
 }
