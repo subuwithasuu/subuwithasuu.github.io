@@ -4342,7 +4342,7 @@
     {
       "slot": "2026-12-24#03",
       "due": "2026-12-25T02:00:14+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "smashed-edamame-and-white-bean-toast-with-feta",
         "board": "High Protein Vegetarian",
@@ -4352,7 +4352,10 @@
         "layout": "single",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-24-03",
+      "posted_at": "2026-12-25T03:02:53.113065+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-25#00",
