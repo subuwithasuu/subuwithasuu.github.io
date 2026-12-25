@@ -4536,6 +4536,66 @@
         "palette": 3
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-28#00",
+      "due": "2026-12-28T12:45:56+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-spinach-and-feta-cottage-cheese-frittata",
+        "board": "High Protein Vegetarian",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "single",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-28#01",
+      "due": "2026-12-28T17:25:21+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "savory-everything-bagel-cottage-cheese-and-cucumber-rice-cakes",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-28#02",
+      "due": "2026-12-28T22:42:24+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-chopped-chicken-and-chickpea-salad",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-28#03",
+      "due": "2026-12-29T00:40:51+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-peanut-butter-chocolate-whey-oatmeal",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "split",
+        "palette": 3
+      },
+      "attempts": 0
     }
   ]
 }
