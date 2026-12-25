@@ -6945,5 +6945,27 @@
     "layout": "roundup",
     "palette": 2,
     "protein_g": 30
+  },
+  {
+    "pin_id": "2026-12-25-00",
+    "via": "rss",
+    "slot": "2026-12-25#00",
+    "slug": "high-protein-sweet-chili-shrimp-and-edamame-stir-fry",
+    "kind": "image",
+    "variant": 3,
+    "board": "30 Minute High Protein Meals",
+    "title": "High-Protein Shrimp Stir-Fry Recipe | Quick Macro Dinner",
+    "description": "Achieve your macro goals with this high protein sweet chili shrimp and edamame stir-fry loaded with 38g of protein. Ready in 25 minutes using just 9 simple ingredients. Save it for your next meal prep.",
+    "alt_text": "Finished sweet chili shrimp and edamame stir-fry served in a bowl with chopsticks.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-sweet-chili-shrimp-and-edamame-stir-fry/?pin=2026-12-25-00",
+    "image": "pins/2026-12-25-00.jpg",
+    "posted_at": "2026-12-25T14:00:48.517769+00:00",
+    "hook_type": "outcome",
+    "overlay": "Easy Macro-Friendly Dinner",
+    "layout": "split",
+    "palette": 2,
+    "category": "Dinner",
+    "protein_g": 38,
+    "total_minutes": 25
   }
 ]
