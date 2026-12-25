@@ -1,8 +1,15 @@
 {
-  "checked": "2026-12-24T23:12:37.867173+00:00",
+  "checked": "2026-12-25T06:01:00.851753+00:00",
   "where": "github",
   "ok": false,
   "issues": [
+    {
+      "id": "check-goatcounter",
+      "who": "auto",
+      "title": "Health check 'goatcounter' crashed",
+      "detail": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "fix": "Claude: look at src/health.py"
+    },
     {
       "id": "news-LinkedIn-runway",
       "who": "you",
