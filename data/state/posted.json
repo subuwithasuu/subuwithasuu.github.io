@@ -7029,5 +7029,25 @@
     "layout": "roundup",
     "palette": 4,
     "protein_g": 30
+  },
+  {
+    "pin_id": "roundup-20261225-22",
+    "via": "rss",
+    "slot": "roundup-20261225-22",
+    "slug": "c/high-protein-meal-prep",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Meal Prep",
+    "title": "High Protein Meal Plan: Full Day of Eating (110g Protein)",
+    "description": "A full day of high protein eating with 110g protein from real food: Peanut Butter Banana Overnight Oats, Chicken Teriyaki Stir-Fry, Savory Cottage Cheese and Herb Dip with Crudites, Korean Lean Ground Beef Rice Bowl. Easy recipes with exact amounts. Save this meal plan for next week.",
+    "alt_text": "High protein meal plan collage: Peanut Butter Banana Overnight Oats, Chicken Teriyaki Stir-Fry, Savory Cottage Cheese and Herb Dip with Crudites, Korean Lean Ground Beef Rice Bowl",
+    "link": "https://easyproteinkitchen.online/c/high-protein-meal-prep/?pin=roundup-20261225-22",
+    "image": "pins/roundup-20261225-22.jpg",
+    "posted_at": "2026-12-25T22:40:30.618809+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "Full Day of Eating",
+    "layout": "roundup",
+    "palette": 2,
+    "protein_g": 110
   }
 ]
