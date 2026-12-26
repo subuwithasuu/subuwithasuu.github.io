@@ -173,7 +173,7 @@ if (!VIDEO) {
   addEventListener('deviceorientation', e => { if (e.gamma != null) { tmx = Math.max(-1, Math.min(1, e.gamma / 30)); tmy = Math.max(-1, Math.min(1, (e.beta - 45) / 30)); } });
   (function loop() { mx += (tmx - mx) * .08; my += (tmy - my) * .08; p += (tp - p) * .1; draw((performance.now() - T0) / 1000); requestAnimationFrame(loop); })();
 } else {
-  // each part stays long enough to READ its sentence (captions carry the explanation, sound is optional); same formula in src/sound.py
+  // each part stays long enough to READ its sentence (captions carry the explanation, sound is optional)
   const slot = p => Math.max(2.4, .6 + p.detail.split(/\s+/).length / 3.3), ST = []; let acc = 4.2;
   parts.forEach(p => { ST.push(acc); acc += slot(p); });
   const DUR = acc + .8; window.__dur = DUR;

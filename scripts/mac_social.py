@@ -16,7 +16,6 @@ import random
 import shutil
 import subprocess
 import sys
-import tempfile
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -31,6 +30,8 @@ PROFILE = HOME / "chrome-profile"
 QUEUE = ROOT / "data" / "state" / "news_queue.json"
 MARK = HOME / "logged_in"
 VIDEOS = HOME / "video"
+SPECS = ROOT / "data" / "news" / "specs"
+STUDIO = ROOT.parent / "social-motion-studio"
 
 
 def page_url(item: dict) -> str:
@@ -38,40 +39,29 @@ def page_url(item: dict) -> str:
 
 
 def render_video(item: dict) -> Path | None:
-    """Record the item's 3D page (src/news.py -> templates/news3d.html) as a 30 fps 4:5 mp4, or None."""
+    """The item's motion post from the sibling project social-motion-studio, or None. The story itself is a small JSON
+    written by the AI of the session (rules: social-motion-studio/AGENTS.md): data/news/specs/<id>.json."""
     import requests
-    from playwright.sync_api import sync_playwright
-    url = page_url(item)
+    spec, out = SPECS / f"{item['id']}.json", VIDEOS / f"{item['id']}.motion.mp4"
     try:
-        if requests.head(url, timeout=20, allow_redirects=True).status_code != 200:
+        if requests.head(page_url(item), timeout=20, allow_redirects=True).status_code != 200:   # the post links to it
+            mv.log(f"{item['id']}: page not live yet")
             return None
-    except requests.RequestException:
+    except requests.RequestException as e:
+        mv.log(f"{item['id']}: page check failed: {str(e)[:100]}")
         return None
+    if not spec.exists():
+        mv.log(f"{item['id']}: needs {spec.relative_to(ROOT)} (write it by {STUDIO}/AGENTS.md)")
+        return None
+    if out.exists() and out.stat().st_mtime >= spec.stat().st_mtime:
+        return out
     VIDEOS.mkdir(parents=True, exist_ok=True)
-    out = VIDEOS / f"{item['id']}.mp4"
-    if out.exists():
-        return out
-    tmp = Path(tempfile.mkdtemp(prefix="news3d-"))
-    try:
-        with sync_playwright() as p:
-            b = p.chromium.launch(channel="chrome", headless=False, args=["--window-position=-2000,0"])
-            pg = b.new_page(viewport={"width": 1080, "height": 1350})
-            pg.goto(url + "?video=1")
-            pg.wait_for_function("window.__ready === true", timeout=60000)
-            n = int(pg.evaluate("window.__dur") * 30)
-            for i in range(n):
-                pg.evaluate(f"window.__frame({i / 30})")
-                pg.screenshot(path=str(tmp / f"f{i:04d}.png"))
-            b.close()
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "30", "-i", str(tmp / "f%04d.png"),
-                        "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20", "-movflags", "+faststart", str(out)],
-                       check=True)
-        return out
-    except Exception as e:
-        mv.log(f"3D video failed, posting the picture instead: {str(e)[:150]}")
+    r = subprocess.run([shutil.which("node") or "/opt/homebrew/bin/node", str(STUDIO / "render.mjs"), "--spec", str(spec),
+                        "--out", str(out)], cwd=STUDIO, capture_output=True, text=True)
+    if r.returncode:
+        mv.log(f"{item['id']}: motion render refused:\n{(r.stderr or r.stdout)[-1200:]}")
         return None
-    finally:
-        shutil.rmtree(tmp, ignore_errors=True)
+    return out
 
 
 def due(queue: list[dict], slots: list[str], now: datetime) -> dict | None:
@@ -130,9 +120,10 @@ def login_flow() -> bool:
 
 def post_x(item: dict, dry: bool) -> bool:
     from playwright.sync_api import sync_playwright
-    media = render_video(item)                 # the 3D motion graphic; the flat picture is only the fallback
-    text = f"{item['x_text']}\n\n" + (f"Explore it in 3D: {page_url(item)}" if media else item["link"])
-    media = media or ROOT / item["image"]
+    media = render_video(item)
+    if not media:
+        return False
+    text = f"{item['x_text']}\n\nExplore it in 3D: {page_url(item)}"
     with sync_playwright() as p:
         ctx = open_browser(p)
         page = ctx.pages[0] if ctx.pages else ctx.new_page()

@@ -1,0 +1,12 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "gold",
+  "format": "square",
+  "kicker": "UK economy",
+  "hook": { "words": ["One", "vote", "decided"], "highlight": 1, "line": "Bank of England holds rates at 4%", "icon": "landmark" },
+  "beats": [
+    { "type": "bars", "title": "Five voted to hold, four did not", "items": [{ "label": "Hold at 4%", "value": 5 }, { "label": "Against", "value": 4 }], "highlight": 0 },
+    { "type": "metric", "value": 5.95, "suffix": "%", "decimals": 2, "label": "the average two-year fixed mortgage today", "icon": "house" }
+  ],
+  "takeaway": { "text": "A rate rise could still come in February", "highlight": "February", "source": "BBC Business, Dec 2026" }
+}

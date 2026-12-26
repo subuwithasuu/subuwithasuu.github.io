@@ -1,0 +1,12 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "cobalt",
+  "format": "square",
+  "kicker": "Tech policy",
+  "hook": { "words": ["Endless", "scroll", "fined"], "highlight": 2, "line": "The EU fines TikTok over addictive design", "icon": "smartphone" },
+  "beats": [
+    { "type": "metric", "value": 1.91, "prefix": "€", "suffix": "bn", "decimals": 2, "label": "fine from the European Commission", "icon": "gavel" },
+    { "type": "points", "title": "What TikTok is ordered to change", "items": [{ "icon": "infinity", "text": "Switch off infinite scroll and autoplay" }, { "icon": "moon", "text": "Add night-time curfews" }, { "icon": "timer", "text": "Add screen-time breaks" }] }
+  ],
+  "takeaway": { "text": "The app may get calmer for 189 million EU users", "highlight": "calmer", "source": "BBC Business, Dec 2026" }
+}

@@ -1,0 +1,11 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "pulse",
+  "format": "square",
+  "kicker": "Brain health",
+  "hook": { "words": ["Inflamed", "body,", "brain risk"], "highlight": 2, "line": "Inflammation is tied to Alzheimer's plaques", "icon": "brain" },
+  "beats": [
+    { "type": "points", "title": "How the chain works", "items": [{ "icon": "flame", "text": "Inflammation in the body rises" }, { "icon": "test-tube", "text": "More of a protein piece, SAA27, is made" }, { "icon": "brain", "text": "Plaques build up faster in the brain" }] }
+  ],
+  "takeaway": { "text": "A green tea compound may help. It is early research", "highlight": "early", "source": "Medical Xpress, Dec 2026" }
+}

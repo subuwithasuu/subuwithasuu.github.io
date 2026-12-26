@@ -3,14 +3,15 @@
   .venv/bin/python scripts/prep_schedule.py --days 14
 
 Takes the ready items of data/state/news_queue.json that are not scheduled yet, gives each a slot (Mac local time,
-two a day 8 h apart: 21:00 = 10:30 AM ET and 05:00 = 6:30 PM ET), renders each 3D video, compresses it under the
-10 MB upload limit, and writes data/state/news_schedule.json. The post-news skill then enters each row in X's
-scheduler and sets status=scheduled. Re-running only adds new items.
+one a day: 21:00 = 10:30 AM ET), renders each motion post with ../social-motion-studio (under the 10 MB upload limit;
+the story JSON data/news/specs/<id>.json must exist, items without one are listed and skipped), and writes
+data/state/news_schedule.json. The post-news skill then enters each row in X's scheduler and sets status=scheduled.
+Re-running only adds new items.
 """
 from __future__ import annotations
 
 import argparse
-import subprocess
+import shutil
 import sys
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -43,19 +44,6 @@ def open_slots(plan, days: int, now: datetime) -> int:
     return days * len(SLOTS) - ahead
 
 
-def compress(vid, out, details=()):
-    """720p, small file, with original generated music + effects (src/sound.py; nothing copyrighted)."""
-    import tempfile
-    import sound
-    dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
-                                         "csv=p=0", str(vid)]).decode().strip() or 0)
-    wav = Path(tempfile.mkdtemp()) / "a.wav"
-    sound.write_wav(wav, sound.make(dur, sound.starts(list(details) or ['x'] * 5)))
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(vid), "-i", str(wav), "-vf", "scale=720:-2",
-                    "-c:v", "libx264", "-crf", "30", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "96k",
-                    "-af", "aecho=0.8:0.6:60:0.25,loudnorm=I=-16:TP=-1.5", "-shortest", "-movflags", "+faststart", str(out)], check=True)
-
-
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=14)
@@ -70,10 +58,10 @@ def main() -> int:
     for q, slot in zip(items, slots):
         vid = ms.render_video(q)
         if not vid:
-            print(f"skip {q['id']}: page not live yet / render failed")
+            print(f"skip {q['id']}: see the reason above")
             continue
         out = UPLOAD / f"{q['id']}.mp4"
-        compress(vid, out, [x['detail'] for x in (q.get('page') or {}).get('parts') or []])
+        shutil.copyfile(vid, out)
         text = f"{q['x_text']} 3D version: {ms.page_url(q)}"
         plan.append({"id": q["id"], "slot": f"{slot:%FT%H:%M}", "status": "planned", "video": str(out), "text": text,
                      "field": q["field"], "score": q.get("score")})

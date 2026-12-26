@@ -1,0 +1,11 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "tide",
+  "format": "square",
+  "kicker": "Genetics",
+  "hook": { "words": ["DNA", "repair", "misfires"], "highlight": 2, "line": "A common mutation pattern is explained", "icon": "dna" },
+  "beats": [
+    { "type": "points", "title": "Where the SBS5 pattern comes from", "items": [{ "icon": "zap", "text": "Many kinds of damage hit our DNA" }, { "icon": "wrench", "text": "The cell repairs the damaged spot" }, { "icon": "crosshair", "text": "New mutations form close to that spot" }] }
+  ],
+  "takeaway": { "text": "Many causes can leave one and the same scar in our DNA", "highlight": "scar", "source": "Nature, Dec 2026" }
+}

@@ -14,9 +14,11 @@ best US times 10:30 AM ET and 6:30 PM ET. Check `data/state/news_queue.json` for
    of posting filler. Research quality is the product: one strong post beats two weak ones.
 2. **Text.** Use `x_text` from the queue; improve it only with facts from `page.facts` (never new numbers). Append
    ` 3D version: https://easyproteinkitchen.online/n/<id>/` (check that the URL returns 200). Keep under 280 chars (link counts 23).
-3. **Video.** `~/Library/Application Support/EasySocial/video/<id>.mp4` (render with `scripts/mac_social.py`'s `render_video(item)` if
-   missing; needs the live page). The file_upload tool limit is 10 MB, so compress first:
-   `ffmpeg -y -i in.mp4 -vf scale=720:-2 -c:v libx264 -crf 30 -pix_fmt yuv420p -movflags +faststart out.mp4` into the scratchpad.
+3. **Video (new engine, owner 26 Dec 2026).** Write the story as JSON in `data/news/specs/<id>.json`, following
+   `../social-motion-studio/AGENTS.md` (facts only from `page.facts`, `page.parts` and the source article). Check it from that folder with
+   `node render.mjs --spec "<full path>" --check`, look at the `sheet.jpg` it prints, fix, then get the video with
+   `scripts/mac_social.py`'s `render_video(item)`: `~/Library/Application Support/EasySocial/video/<id>.motion.mp4`, already under 10 MB
+   and with sound. Copy it into the scratchpad for `file_upload`. Never post an old `<id>.mp4` (35 s page recording): the owner rejected that look.
 4. **Compose on `https://x.com/home`** (the inline box at the top; `/compose/post` opens a second empty dialog). `find` the
    "What's happening?" textbox and the file input, click the textbox, type, `file_upload` the video, wait ~5 s, screenshot.
    Counter must not be red. Click Post (screenshot coordinates are 0.6 scale: divide by 0.6).
@@ -27,7 +29,7 @@ best US times 10:30 AM ET and 6:30 PM ET. Check `data/state/news_queue.json` for
 ## Batch schedule (the normal way: X's own scheduler, posts go out with the Mac off)
 
 UPDATE 25 Dec 2026: owner wants ONE strong post a day (21:00 only, best-scored story with a 3D page); X replies cap raised to 10/day. Older text: 2 posts a day, 8 h apart (21:00 and 05:00 Mac time = 10:30 AM / 6:30 PM ET), planned 2 weeks ahead, no daily session.
-1. `git pull`, then `.venv/bin/python scripts/prep_schedule.py --days 14` (renders + compresses each 3D video, writes
+1. `git pull`, write the spec JSON for each story that will be scheduled (step 3 above), then `.venv/bin/python scripts/prep_schedule.py --days 14` (renders each motion post, lists stories that still need a spec, writes
    `data/state/news_schedule.json` rows with `slot`, `video`, `text`, status `planned`). It needs the pages deployed (it skips items
    whose page is not live yet; run again later).
 2. For each `planned` row: on `https://x.com/home` click the "What's happening?" box, type `text`, `file_upload` the `video`,
@@ -72,8 +74,8 @@ hour field (914,321), type `0900P`; Schedule in picker (974,629); click text (65
    Posts), and re-schedule that same story at the END of the schedule (the slot after the last one). Never leave a gap in 2/day.
 4. **Keep a 2-week buffer**: if fewer than 14 days are scheduled, run `news.yml` with `bank_days`, `scripts/prep_schedule.py`,
    then schedule the new ones with the recipe above.
-5. **Improve the craft a little each session**: one concrete upgrade to the 3D pages / motion (templates/news3d.html): e.g. real
-   free product photos (CC0 only) as the front layer, sound/voice, better part labels. Check the result on a rendered frame.
+5. **Vary the posts**: never the same theme twice in a row, and prefer a story with a real number (`bars`, `line` or `metric` beat).
+   Do not edit the engine in a routine run; note a design wish for the owner instead.
 6. LinkedIn comes only after X runs smoothly (needs the user's LinkedIn app Client ID).
 
 ## LinkedIn (same routine, own file)
@@ -86,7 +88,7 @@ LinkedIn limit (18 Dec): the account hit "You've reached today's posting limit. 
 LinkedIn is PARKED (identity verification asked, 18 Dec): do not touch it until the user says "verify". X follows: search `x.com/search?q=<one word>&f=user`, `find` the Follow buttons, click one by one with a wait; log in data/state/connect_log.json.
 
 ## Swap an old scheduled video for the new one IN PLACE (do this, not delete + recreate)
-List: `data/state/video_swap.json` (rows `done:false` are still the old silent video; `.new.mp4` files are made by a background render, if one is missing run `scripts/prep_schedule.py`-style `ms.render_video` + `ps.compress` for that id, and copy the file into the scratchpad because `file_upload` needs a readable folder).
+List: `data/state/video_swap.json` (rows `done:false` are still the old silent video; `.new.mp4` files are made by a background render, if one is missing write its spec and run `ms.render_video` for that id, and copy the file into the scratchpad because `file_upload` needs a readable folder).
 Per post: `https://x.com/compose/post/unsent/scheduled` -> click the item (list is in slot order) -> `find` "Remove <name>.mp4" and click it -> `find` `file-input in "@Shubk27065 Will send on"` and `file_upload` the new mp4 (separate call) -> wait 6, scroll the dialog down, check the duration is the new one (about 23-30 s), click Schedule (923,662) -> reopen the list and check there is still ONE post for the slot. Set `done:true`, commit. Posts whose slot has already passed: skip.
 
 
