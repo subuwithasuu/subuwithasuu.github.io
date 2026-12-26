@@ -3542,5 +3542,118 @@
     },
     "posted_local": "2026-12-26T10:09",
     "posted_via": "chrome"
+  },
+  {
+    "id": "n-2026-12-26-1x",
+    "day": "2026-12-26",
+    "field": "TECH",
+    "headline": "Thin Niobium Phosphide Wires Outperform Copper in Computer Chips",
+    "x_text": "Stanford researchers found that thin niobium phosphide wires outperform copper in computer chips. Unlike copper, niobium phosphide's electrical resistivity decreases as its nanoribbons shrink down to 5–6 nanometers wide.",
+    "li_text": "Shrinking copper wires inside computer chips creates electrical friction, but niobium phosphide solves this bottleneck.\n\n• Researchers fabricated flat nanoribbons as small as 5–6 nanometers wide and 1.5 nanometers thick.\n• Niobium phosphide's electrical resistivity decreases as the nanoribbons become narrower.\n• The material operates effectively at room temperature using standard manufacturing techniques.\n\nThis provides a scalable platform for high-density nanoscale wires in future nanoelectronics without supercooling.\n\n#Nanotechnology #Semiconductors #ElectricalEngineering",
+    "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+    "source": "Hacker News",
+    "image": "data/news/n-2026-12-26-1x.png",
+    "status": "ready",
+    "bank": false,
+    "score": 0.92,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "Thin Niobium Phosphide Wires Outperform Copper in Computer Chips",
+      "stat": {
+        "value": "5–6 nm",
+        "label": "Width of flat nanoribbons tested in the study"
+      },
+      "facts": [
+        "As copper wires shrink to nanoscale sizes, surface roughness impedes the flow of electricity.",
+        "Niobium phosphide nanoribbons become better conductors of electricity as they get skinnier.",
+        "The material operates at room temperature and can use industry-standard fabrication techniques."
+      ],
+      "why": "It offers a viable platform for high-density nanoscale interconnects in future electronics without supercooling.",
+      "kind": "stack",
+      "maker": "Stanford University",
+      "parts": [
+        {
+          "name": "Niobium Phosphide",
+          "detail": "A semimetal material whose wall surfaces are electrically more slippery at small scales than copper.",
+          "art": "<rect x=\"150\" y=\"90\" width=\"700\" height=\"80\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"150\" y=\"390\" width=\"700\" height=\"80\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"150\" y=\"170\" width=\"700\" height=\"220\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"none\"></rect><line x1=\"150\" y1=\"170\" x2=\"850\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"5\" stroke-dasharray=\"16 10\"></line><line x1=\"150\" y1=\"390\" x2=\"850\" y2=\"390\" stroke=\"currentColor\" stroke-width=\"5\" stroke-dasharray=\"16 10\"></line><path d=\"M 180,210 C 350,195 550,195 820,210\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><path d=\"M 180,280 L 820,280\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"12 12\" fill=\"none\"></path><path d=\"M 180,350 C 350,365 550,365 820,350\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><circle cx=\"280\" cy=\"203\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.85\"></circle><circle cx=\"580\" cy=\"203\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.85\"></circle><circle cx=\"380\" cy=\"280\" r=\"12\" fill=\"currentColor\" fill-opacity=\"0.95\"></circle><circle cx=\"680\" cy=\"280\" r=\"12\" fill=\"currentColor\" fill-opacity=\"0.95\"></circle><circle cx=\"320\" cy=\"357\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.85\"></circle><circle cx=\"620\" cy=\"357\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.85\"></circle><path d=\"M 810,203 L 835,210 L 815,220\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M 810,273 L 835,280 L 815,290\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M 810,343 L 835,350 L 815,360\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"></path><text x=\"500\" y=\"60\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Niobium Phosphide</text><text x=\"500\" y=\"515\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Wall Surfaces</text>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Narrow Nanoribbons",
+          "detail": "Researchers created flat nanoribbons as small as 5–6 nanometers wide and about 1.5 nanometers thick.",
+          "art": "<polygon points=\"180,250 480,150 820,230 520,330\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"4\"></polygon><polygon points=\"180,250 520,330 520,350 180,270\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"4\"></polygon><polygon points=\"520,330 820,230 820,250 520,350\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"4\"></polygon><line x1=\"280\" y1=\"217\" x2=\"620\" y2=\"297\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" opacity=\"0.5\"></line><line x1=\"380\" y1=\"183\" x2=\"720\" y2=\"263\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" opacity=\"0.5\"></line><line x1=\"280\" y1=\"217\" x2=\"380\" y2=\"283\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" opacity=\"0.5\"></line><line x1=\"380\" y1=\"183\" x2=\"480\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" opacity=\"0.5\"></line><line x1=\"480\" y1=\"150\" x2=\"580\" y2=\"217\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" opacity=\"0.5\"></line><line x1=\"580\" y1=\"177\" x2=\"680\" y2=\"243\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\" opacity=\"0.5\"></line><line x1=\"150\" y1=\"230\" x2=\"450\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"6 6\"></line><path d=\"M 155,235 L 145,230 L 155,220 M 445,135 L 455,130 L 445,125\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><line x1=\"140\" y1=\"250\" x2=\"140\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"2\"></line><line x1=\"130\" y1=\"260\" x2=\"150\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"2\"></line><circle cx=\"180\" cy=\"250\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.9\"></circle><circle cx=\"480\" cy=\"150\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.9\"></circle><circle cx=\"820\" cy=\"230\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.9\"></circle><circle cx=\"520\" cy=\"330\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.9\"></circle><text x=\"500\" y=\"75\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Narrow Nanoribbons</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Decreased Resistivity",
+          "detail": "Niobium phosphide's electrical resistivity decreases as these nanoribbons become skinnier.",
+          "art": "<polygon points=\"120,150 880,230 880,330 120,410\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></polygon><line x1=\"120\" y1=\"150\" x2=\"880\" y2=\"230\" stroke=\"currentColor\" stroke-width=\"5\"></line><line x1=\"120\" y1=\"410\" x2=\"880\" y2=\"330\" stroke=\"currentColor\" stroke-width=\"5\"></line><ellipse cx=\"120\" cy=\"280\" rx=\"35\" ry=\"130\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"4\"></ellipse><ellipse cx=\"880\" cy=\"280\" rx=\"14\" ry=\"50\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"4\"></ellipse><path d=\"M 120,230 C 400,245 600,265 860,272\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"12 6\" fill=\"none\"></path><path d=\"M 120,280 L 860,280\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><path d=\"M 120,330 C 400,315 600,295 860,288\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"12 6\" fill=\"none\"></path><path d=\"M 850,267 L 875,272 L 855,277\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M 850,275 L 875,280 L 855,285\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M 850,283 L 875,288 L 855,293\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"></path><circle cx=\"220\" cy=\"245\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.85\"></circle><circle cx=\"380\" cy=\"280\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.85\"></circle><circle cx=\"540\" cy=\"277\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.85\"></circle><circle cx=\"700\" cy=\"280\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.85\"></circle><circle cx=\"820\" cy=\"280\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.95\"></circle>",
+          "img": "p2.jpg"
+        }
+      ],
+      "source": "Hacker News",
+      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "date": "26 Dec 2026",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2026-12-26-2x",
+    "day": "2026-12-26",
+    "field": "MEDICAL",
+    "headline": "CRISPR Gene Editing Delivers Years of Relief from Severe Sickle Cell Crises",
+    "x_text": "CRISPR gene editing delivers years of relief from severe sickle cell crises. The genetic disorder deforms red blood cells into rigid shapes that block blood flow, causing severe pain, anemia, and progressive organ damage.",
+    "li_text": "CRISPR gene editing is transforming long-term care for individuals living with sickle cell disease.\n\n• Sickle cell disease stems from abnormal hemoglobin that turns red blood cells into rigid, crescent shapes.\n• Misshapen cells block normal blood flow, leading to extreme pain attacks, anemia, and potential organ damage.\n• Gene editing treatment delivers years of sustained relief from severe pain crises caused by the disorder.\n\nWhy it matters: This gene-editing approach offers a lasting way to prevent painful crises and protect patients from long-term organ damage.\n\n#GeneEditing #SickleCell #MedicalResearch",
+    "link": "https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html",
+    "source": "Medical Xpress",
+    "image": "data/news/n-2026-12-26-2x.png",
+    "status": "ready",
+    "bank": false,
+    "score": 0.7,
+    "page": {
+      "field": "MEDICAL",
+      "accent": "#F472B6",
+      "headline": "CRISPR Gene Editing Delivers Years of Relief from Severe Sickle Cell Crises",
+      "stat": null,
+      "facts": [
+        "Sickle cell disease involves an abnormal form of hemoglobin that deforms red blood cells.",
+        "Rigid, sickle-shaped blood cells block blood flow and cause recurrent, severe pain attacks.",
+        "Blocked blood flow from sickle cell disease can cause anemia and progressive organ damage over time."
+      ],
+      "why": "CRISPR gene editing provides years of relief from the severe pain and complications of sickle cell disease.",
+      "kind": "injection",
+      "maker": "",
+      "parts": [
+        {
+          "name": "CRISPR Gene Editing",
+          "detail": "CRISPR gene editing delivers years of relief from severe sickle cell crises.",
+          "art": "<path d=\"M 100,280 C 180,180 260,380 340,280 C 420,180 500,380 580,280 C 660,180 740,380 820,280 C 900,180 940,280 940,280\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M 100,280 C 180,380 260,180 340,280 C 420,380 500,180 580,280 C 660,380 740,180 820,280 C 900,380 940,280 940,280\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><line x1=\"180\" y1=\"230\" x2=\"180\" y2=\"330\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"260\" y1=\"330\" x2=\"260\" y2=\"230\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"340\" y1=\"280\" x2=\"340\" y2=\"280\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"420\" y1=\"230\" x2=\"420\" y2=\"330\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"500\" y1=\"330\" x2=\"500\" y2=\"230\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"660\" y1=\"230\" x2=\"660\" y2=\"330\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"740\" y1=\"330\" x2=\"740\" y2=\"230\" stroke=\"currentColor\" stroke-width=\"3\"></line><path d=\"M 480,180 C 420,210 400,350 490,390 C 570,420 710,410 740,340 C 770,270 730,170 630,170 C 560,170 510,160 480,180 Z\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><circle cx=\"580\" cy=\"280\" r=\"55\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.25\"></circle><path d=\"M 550,250 L 580,280 L 550,310\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M 610,250 L 580,280 L 610,310\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"440\" cy=\"200\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"720\" cy=\"380\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"380\" cy=\"350\" r=\"5\" fill=\"currentColor\"></circle><text x=\"500\" y=\"480\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">SICKLE CELL RELIEF</text>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Abnormal Hemoglobin",
+          "detail": "The genetic blood disorder involves an abnormal form of hemoglobin that causes red blood cells to deform.",
+          "art": "<g transform=\"translate(-40, 0)\"><ellipse cx=\"320\" cy=\"280\" rx=\"120\" ry=\"95\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></ellipse><ellipse cx=\"320\" cy=\"280\" rx=\"55\" ry=\"40\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.25\"></ellipse></g><path d=\"M 440,280 L 560,280 M 540,260 L 570,280 L 540,300\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><g transform=\"translate(50, 0)\"><path d=\"M 620,180 C 760,160 840,240 820,330 C 800,390 700,420 630,380 C 730,360 770,310 740,250 C 710,190 640,200 620,180 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.25\"></path><line x1=\"660\" y1=\"210\" x2=\"760\" y2=\"340\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"680\" y1=\"200\" x2=\"780\" y2=\"320\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"640\" y1=\"230\" x2=\"730\" y2=\"360\" stroke=\"currentColor\" stroke-width=\"3\"></line></g><circle cx=\"220\" cy=\"250\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"720\" cy=\"240\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"760\" cy=\"290\" r=\"5\" fill=\"currentColor\"></circle>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Vascular Blockage",
+          "detail": "Misshapen cells, which are often rigid, can block blood flow, causing recurrent, severe pain attacks and anemia.",
+          "art": "<text x=\"500\" y=\"80\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">VASCULAR BLOCKAGE</text><path d=\"M 80,120 L 920,120 L 920,170 Q 550,150 80,170 Z\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M 80,440 L 920,440 L 920,390 Q 550,410 80,390 Z\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M 80,170 Q 550,150 920,170\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><path d=\"M 80,390 Q 550,410 920,390\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><path d=\"M 120,280 L 260,280 M 240,260 L 270,280 L 240,300\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><ellipse cx=\"180\" cy=\"230\" rx=\"35\" ry=\"25\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></ellipse><ellipse cx=\"320\" cy=\"320\" rx=\"38\" ry=\"26\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></ellipse><ellipse cx=\"360\" cy=\"220\" rx=\"35\" ry=\"25\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></ellipse><g transform=\"translate(80,0)\"><path d=\"M 480,220 C 540,210 580,240 560,300 C 540,340 480,360 460,330 C 510,320 530,290 510,250 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.35\"></path><path d=\"M 510,250 C 570,260 590,310 550,370 C 510,400 460,380 470,340 C 510,360 540,330 530,280 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.35\"></path><path d=\"M 440,200 C 510,190 550,220 530,270 C 510,300 450,310 440,280 C 480,270 490,240 470,220 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.35\"></path></g><circle cx=\"580\" cy=\"285\" r=\"85\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 6\" fill=\"none\"></circle><path d=\"M 740,280 L 800,280\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"4 4\" fill=\"none\"></path><text x=\"500\" y=\"490\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">RIGID CELLS BLOCK </text>",
+          "img": "p2.jpg"
+        },
+        {
+          "name": "Organ Damage Risk",
+          "detail": "In the long run, blocked blood flow can even cause progressive organ damage.",
+          "art": "<text x=\"500\" y=\"80\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">ORGAN DAMAGE RISK</text><path d=\"M 450,140 C 650,120 760,190 760,290 C 760,390 640,440 470,430 C 350,420 310,360 370,290 C 420,240 370,160 450,140 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></path><path d=\"M 180,290 Q 320,290 380,280\" stroke=\"currentColor\" stroke-width=\"6\" fill=\"none\"></path><path d=\"M 380,280 C 430,240 500,210 580,200\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M 580,200 C 620,190 660,180 700,210\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><path d=\"M 380,280 C 430,320 480,350 540,360\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M 540,360 C 580,370 610,400 660,390\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"5 5\" fill=\"none\"></path><path d=\"M 520,330 C 600,310 680,350 670,410 C 610,440 530,420 500,370 Z\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.35\"></path><line x1=\"510\" y1=\"350\" x2=\"530\" y2=\"370\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"530\" y1=\"350\" x2=\"510\" y2=\"370\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"520\" y1=\"360\" x2=\"500\" y2=\"360\" stroke=\"currentColor\" stroke-width=\"4\"></line><circle cx=\"240\" cy=\"290\" r=\"5\" fill=\"currentColor\"></circle><circle cx=\"630\" cy=\"200\" r=\"4\" fill=\"currentColor\"></circle><circle cx=\"670\" cy=\"220\" r=\"4\" fill=\"currentColor\"></circle><text x=\"500\" y=\"490\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">BLOCKED BLOOD FLOW</text>",
+          "img": "p3.jpg"
+        }
+      ],
+      "source": "Medical Xpress",
+      "link": "https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html",
+      "date": "25 Dec 2026",
+      "disclaimer": "General information only. Not medical advice."
+    }
   }
 ]
