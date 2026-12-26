@@ -1,0 +1,41 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "pulse",
+  "format": "square",
+  "kicker": "Tuberculosis",
+  "hook": {
+    "words": [
+      "TB has a",
+      "new weak",
+      "spot"
+    ],
+    "highlight": 1,
+    "line": "A natural antibiotic hits a site nobody knew",
+    "icon": "target"
+  },
+  "beats": [
+    {
+      "type": "points",
+      "title": "How the compound saskemycin works",
+      "items": [
+        {
+          "icon": "leaf",
+          "text": "Streptomyces bacteria make it naturally"
+        },
+        {
+          "icon": "crosshair",
+          "text": "It grips a new spot on TB's protein maker"
+        },
+        {
+          "icon": "ban",
+          "text": "The bacteria can no longer build proteins"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "A new lead against the deadliest bacterial disease",
+    "highlight": "deadliest",
+    "source": "Medical Xpress, Dec 2026"
+  }
+}

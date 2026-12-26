@@ -1,0 +1,48 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "cobalt",
+  "format": "square",
+  "kicker": "Robotics",
+  "hook": {
+    "words": [
+      "Robots",
+      "learn",
+      "cheaper"
+    ],
+    "highlight": 2,
+    "line": "A new method cuts the training bill by 80%",
+    "icon": "bot"
+  },
+  "beats": [
+    {
+      "type": "metric",
+      "value": 80,
+      "label": "lower training cost on a standard robot test",
+      "icon": "coins",
+      "suffix": "%"
+    },
+    {
+      "type": "points",
+      "title": "How it saves money",
+      "items": [
+        {
+          "icon": "list-checks",
+          "text": "Splits jobs into short, checkable steps"
+        },
+        {
+          "icon": "brain",
+          "text": "Rewards success without overthinking"
+        },
+        {
+          "icon": "trash-2",
+          "text": "Forgets the steps already finished"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "The model, code and data are open to everyone",
+    "highlight": "open",
+    "source": "PEAR-Go paper, Dec 2026"
+  }
+}

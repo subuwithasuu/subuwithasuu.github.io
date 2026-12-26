@@ -1,0 +1,48 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "pulse",
+  "format": "square",
+  "kicker": "Child health",
+  "hook": {
+    "words": [
+      "Asthma",
+      "pill, bad",
+      "dreams"
+    ],
+    "highlight": 2,
+    "line": "Montelukast is linked to poor sleep in kids",
+    "icon": "pill"
+  },
+  "beats": [
+    {
+      "type": "metric",
+      "value": 40,
+      "label": "higher risk of sleep disorders in preschool children",
+      "icon": "bed",
+      "suffix": "%"
+    },
+    {
+      "type": "points",
+      "title": "The sleep problems in the study",
+      "items": [
+        {
+          "icon": "eye",
+          "text": "Insomnia"
+        },
+        {
+          "icon": "cloud-lightning",
+          "text": "Nightmares"
+        },
+        {
+          "icon": "footprints",
+          "text": "Sleepwalking"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "Never stop a medicine alone. Ask a doctor first",
+    "highlight": "doctor",
+    "source": "Medical Xpress, Dec 2026"
+  }
+}

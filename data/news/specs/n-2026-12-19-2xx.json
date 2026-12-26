@@ -1,0 +1,41 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "pulse",
+  "format": "square",
+  "kicker": "Pregnancy health",
+  "hook": {
+    "words": [
+      "Vitamins",
+      "help",
+      "babies"
+    ],
+    "highlight": 2,
+    "line": "Fewer are likely born too small, review finds",
+    "icon": "baby"
+  },
+  "beats": [
+    {
+      "type": "points",
+      "title": "What the Cochrane review compared",
+      "items": [
+        {
+          "icon": "pill",
+          "text": "Usual: iron, with or without folic acid"
+        },
+        {
+          "icon": "tablets",
+          "text": "New: many vitamins and minerals together"
+        },
+        {
+          "icon": "globe",
+          "text": "Where: low- and middle-income countries"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "Ask your doctor which pregnancy vitamins fit you",
+    "highlight": "doctor",
+    "source": "Medical Xpress, Dec 2026"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "tide",
+  "format": "square",
+  "kicker": "Gene therapy",
+  "hook": {
+    "words": [
+      "One dose,",
+      "better",
+      "brains"
+    ],
+    "highlight": 0,
+    "line": "It worked in mice and marmosets so far",
+    "icon": "syringe"
+  },
+  "beats": [
+    {
+      "type": "points",
+      "title": "What the autism gene study did",
+      "items": [
+        {
+          "icon": "dna",
+          "text": "Target: SHANK3, a gene linked to autism"
+        },
+        {
+          "icon": "syringe",
+          "text": "Treatment: a single dose"
+        },
+        {
+          "icon": "brain",
+          "text": "Result: better brain function and behavior"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "Promising in animals, not yet a treatment",
+    "highlight": "animals",
+    "source": "Nature, Dec 2026"
+  }
+}

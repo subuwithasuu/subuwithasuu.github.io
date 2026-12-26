@@ -1,0 +1,58 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "gold",
+  "format": "square",
+  "kicker": "US economy",
+  "hook": {
+    "words": [
+      "AI heats",
+      "prices",
+      "up"
+    ],
+    "highlight": 0,
+    "line": "A Fed official blames the data center boom",
+    "icon": "server"
+  },
+  "beats": [
+    {
+      "type": "points",
+      "title": "Why this inflation worries him",
+      "items": [
+        {
+          "icon": "server",
+          "text": "AI data centers push demand up"
+        },
+        {
+          "icon": "trending-up",
+          "text": "Price rises now spread to other sectors"
+        },
+        {
+          "icon": "hourglass",
+          "text": "This kind of inflation tends to last"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Core inflation against the Fed's goal",
+      "items": [
+        {
+          "label": "Fed goal",
+          "value": 2
+        },
+        {
+          "label": "Could reach",
+          "value": 3.4
+        }
+      ],
+      "highlight": 1,
+      "suffix": "%",
+      "decimals": 1
+    }
+  ],
+  "takeaway": {
+    "text": "Electronics prices are the next thing to watch",
+    "highlight": "Electronics",
+    "source": "CNBC, Dec 2026"
+  }
+}

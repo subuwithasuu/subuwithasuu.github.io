@@ -1,0 +1,47 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "volt",
+  "format": "square",
+  "kicker": "AI research",
+  "hook": {
+    "words": [
+      "AI builds",
+      "whole",
+      "worlds"
+    ],
+    "highlight": 2,
+    "line": "Now one test can compare them all",
+    "icon": "globe"
+  },
+  "beats": [
+    {
+      "type": "metric",
+      "value": 44,
+      "label": "AI models and versions put through the same test",
+      "icon": "bot"
+    },
+    {
+      "type": "points",
+      "title": "What the test looks for",
+      "items": [
+        {
+          "icon": "eye",
+          "text": "Does the world look good?"
+        },
+        {
+          "icon": "atom",
+          "text": "Does it obey physics?"
+        },
+        {
+          "icon": "brain",
+          "text": "Does it remember what was there?"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "You can now compare AI worlds side by side",
+    "highlight": "compare",
+    "source": "WorldAtlas paper, Dec 2026"
+  }
+}

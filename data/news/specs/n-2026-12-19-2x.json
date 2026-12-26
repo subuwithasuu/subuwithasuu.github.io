@@ -1,0 +1,50 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "volt",
+  "format": "square",
+  "kicker": "Chip stocks",
+  "hook": {
+    "words": [
+      "713 times",
+      "too",
+      "popular"
+    ],
+    "highlight": 0,
+    "line": "A memory chip maker's Hong Kong debut",
+    "icon": "memory-stick"
+  },
+  "beats": [
+    {
+      "type": "bars",
+      "title": "First-day share price, in HK$",
+      "items": [
+        {
+          "label": "Offer",
+          "value": 218
+        },
+        {
+          "label": "Close",
+          "value": 313
+        },
+        {
+          "label": "Peak",
+          "value": 334
+        }
+      ],
+      "highlight": 1
+    },
+    {
+      "type": "metric",
+      "value": 43.6,
+      "label": "gain at the close of the first day",
+      "icon": "chart-line",
+      "suffix": "%",
+      "decimals": 1
+    }
+  ],
+  "takeaway": {
+    "text": "One strong day is not a trend. Not investment advice",
+    "highlight": "trend",
+    "source": "SCMP, Dec 2026"
+  }
+}

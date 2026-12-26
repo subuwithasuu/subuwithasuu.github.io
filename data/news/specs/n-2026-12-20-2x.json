@@ -1,0 +1,56 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "tide",
+  "format": "square",
+  "kicker": "Lab science",
+  "hook": {
+    "words": [
+      "2 weeks",
+      "cut to",
+      "1 day"
+    ],
+    "highlight": 2,
+    "line": "A faster way to make oxygen-shy proteins",
+    "icon": "flask-conical"
+  },
+  "beats": [
+    {
+      "type": "bars",
+      "title": "Days inside the oxygen-free chamber",
+      "items": [
+        {
+          "label": "Old way",
+          "value": 14
+        },
+        {
+          "label": "New way, max",
+          "value": 1
+        }
+      ],
+      "highlight": 1
+    },
+    {
+      "type": "points",
+      "title": "How the trick works",
+      "items": [
+        {
+          "icon": "wind",
+          "text": "Mix the ingredients in normal air"
+        },
+        {
+          "icon": "snowflake",
+          "text": "Freeze-dry them to remove the oxygen"
+        },
+        {
+          "icon": "droplets",
+          "text": "Add oxygen-free water, make the protein"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "Faster lab work can help the hunt for antibiotics",
+    "highlight": "Faster",
+    "source": "Nature, Dec 2026"
+  }
+}

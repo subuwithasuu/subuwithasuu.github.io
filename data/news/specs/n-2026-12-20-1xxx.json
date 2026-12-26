@@ -1,0 +1,58 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "cobalt",
+  "format": "square",
+  "kicker": "Web security",
+  "hook": {
+    "words": [
+      "Quantum",
+      "safe",
+      "websites"
+    ],
+    "highlight": 1,
+    "line": "Magnolia will give out free certificates",
+    "icon": "shield-check"
+  },
+  "beats": [
+    {
+      "type": "bars",
+      "title": "Size of one website ID check, in KB",
+      "items": [
+        {
+          "label": "Direct swap",
+          "value": 13.3
+        },
+        {
+          "label": "Magnolia type",
+          "value": 2.3
+        }
+      ],
+      "highlight": 1,
+      "suffix": " KB",
+      "decimals": 1
+    },
+    {
+      "type": "points",
+      "title": "What Magnolia promises",
+      "items": [
+        {
+          "icon": "gift",
+          "text": "Free forever, with no extra sign-up"
+        },
+        {
+          "icon": "globe",
+          "text": "Run from Europe, open to the world"
+        },
+        {
+          "icon": "flask-conical",
+          "text": "Developers can test it today"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "Future-proof websites without heavier pages",
+    "highlight": "heavier",
+    "source": "Geomys, Dec 2026"
+  }
+}

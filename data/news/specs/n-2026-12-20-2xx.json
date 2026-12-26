@@ -1,0 +1,41 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "ember",
+  "format": "square",
+  "kicker": "Space",
+  "hook": {
+    "words": [
+      "Look for",
+      "the ocean",
+      "sparkle"
+    ],
+    "highlight": 2,
+    "line": "How to spot a livable planet from far away",
+    "icon": "telescope"
+  },
+  "beats": [
+    {
+      "type": "points",
+      "title": "How the idea works",
+      "items": [
+        {
+          "icon": "globe",
+          "text": "Researchers viewed Earth as a far planet"
+        },
+        {
+          "icon": "sun",
+          "text": "Its ocean reflects a flash of sunlight"
+        },
+        {
+          "icon": "telescope",
+          "text": "That flash may show from light years away"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "A sparkle could point to water on another world",
+    "highlight": "water",
+    "source": "Nature, Dec 2026"
+  }
+}

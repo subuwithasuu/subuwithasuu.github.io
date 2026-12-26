@@ -1,0 +1,48 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "gold",
+  "format": "square",
+  "kicker": "Japan economy",
+  "hook": {
+    "words": [
+      "Highest",
+      "since",
+      "1995"
+    ],
+    "highlight": 2,
+    "line": "Japan lifts its key interest rate to 1.5%",
+    "icon": "landmark"
+  },
+  "beats": [
+    {
+      "type": "bars",
+      "title": "Core inflation is above the target",
+      "items": [
+        {
+          "label": "Target",
+          "value": 2
+        },
+        {
+          "label": "November",
+          "value": 2.6
+        }
+      ],
+      "highlight": 1,
+      "suffix": "%",
+      "decimals": 1
+    },
+    {
+      "type": "metric",
+      "value": 0.8,
+      "label": "yearly pace at which Japan's economy shrank in summer",
+      "icon": "trending-down",
+      "suffix": "%",
+      "decimals": 1
+    }
+  ],
+  "takeaway": {
+    "text": "Borrowing costs more while the economy shrinks",
+    "highlight": "shrinks",
+    "source": "Al Jazeera, Dec 2026"
+  }
+}

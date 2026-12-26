@@ -1,0 +1,47 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "gold",
+  "format": "square",
+  "kicker": "Asia finance",
+  "hook": {
+    "words": [
+      "Asia",
+      "borrows",
+      "bigger"
+    ],
+    "highlight": 2,
+    "line": "AIIB plans a record US$15 billion for 2027",
+    "icon": "landmark"
+  },
+  "beats": [
+    {
+      "type": "bars",
+      "title": "Money the bank raises, in US$ billion",
+      "items": [
+        {
+          "label": "2026",
+          "value": 11
+        },
+        {
+          "label": "2027 plan",
+          "value": 15
+        }
+      ],
+      "highlight": 1,
+      "prefix": "$",
+      "suffix": "B"
+    },
+    {
+      "type": "metric",
+      "value": 36,
+      "label": "more than this year's record amount",
+      "icon": "trending-up",
+      "suffix": "%"
+    }
+  ],
+  "takeaway": {
+    "text": "More loans for countries that struggle to borrow",
+    "highlight": "loans",
+    "source": "SCMP, Dec 2026"
+  }
+}

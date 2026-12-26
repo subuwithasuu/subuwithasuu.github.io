@@ -1,0 +1,41 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "volt",
+  "format": "square",
+  "kicker": "AI and maths",
+  "hook": {
+    "words": [
+      "AI proves",
+      "experts",
+      "wrong"
+    ],
+    "highlight": 2,
+    "line": "A core belief about hard problems has fallen",
+    "icon": "brain-circuit"
+  },
+  "beats": [
+    {
+      "type": "points",
+      "title": "The puzzle is called 3SAT",
+      "items": [
+        {
+          "icon": "toggle-left",
+          "text": "It works like a wall of on/off switches"
+        },
+        {
+          "icon": "list-checks",
+          "text": "Belief: you must check every solution"
+        },
+        {
+          "icon": "zap",
+          "text": "AI showed a faster way exists, in theory"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "Some hard problems are easier than experts believed",
+    "highlight": "easier",
+    "source": "Quanta Magazine, Dec 2026"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "volt",
+  "format": "square",
+  "kicker": "AI and biology",
+  "hook": {
+    "words": [
+      "AI asks,",
+      "labs",
+      "answer"
+    ],
+    "highlight": 0,
+    "line": "Up to $100M to test AI ideas in biology",
+    "icon": "microscope"
+  },
+  "beats": [
+    {
+      "type": "metric",
+      "value": 100,
+      "label": "offered by Anthropic, at most, to labs that test them",
+      "icon": "coins",
+      "prefix": "$",
+      "suffix": "M"
+    },
+    {
+      "type": "points",
+      "title": "What the AI agents point to",
+      "items": [
+        {
+          "icon": "dna",
+          "text": "New gene editors similar to CRISPR"
+        },
+        {
+          "icon": "fish",
+          "text": "A missed family of smell sensors in sharks"
+        },
+        {
+          "icon": "test-tube",
+          "text": "Some passed lab tests, none in organisms"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "AI can guess, but people still have to prove it",
+    "highlight": "prove",
+    "source": "Nature, Dec 2026"
+  }
+}

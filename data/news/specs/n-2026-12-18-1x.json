@@ -1,0 +1,41 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "tide",
+  "format": "square",
+  "kicker": "Animal science",
+  "hook": {
+    "words": [
+      "Breathing",
+      "through",
+      "skin"
+    ],
+    "highlight": 2,
+    "line": "Newborn naked mole rats can really do it",
+    "icon": "rat"
+  },
+  "beats": [
+    {
+      "type": "points",
+      "title": "How they cope deep underground",
+      "items": [
+        {
+          "icon": "wind",
+          "text": "Fresh air is scarce in a deep burrow"
+        },
+        {
+          "icon": "rat",
+          "text": "A newborn's skin has almost no hair"
+        },
+        {
+          "icon": "droplets",
+          "text": "A lot of oxygen flows right through it"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "Skin can do part of the work of lungs",
+    "highlight": "lungs",
+    "source": "Nature, Dec 2026"
+  }
+}

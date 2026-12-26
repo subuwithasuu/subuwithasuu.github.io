@@ -1,0 +1,49 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "volt",
+  "format": "square",
+  "kicker": "AI models",
+  "hook": {
+    "words": [
+      "Small AI,",
+      "15 times",
+      "faster"
+    ],
+    "highlight": 1,
+    "line": "Mistral's open model Nano runs on one GPU",
+    "icon": "cpu"
+  },
+  "beats": [
+    {
+      "type": "bars",
+      "title": "Size in billions (leaders: over 1,000)",
+      "items": [
+        {
+          "label": "Nano",
+          "value": 95
+        },
+        {
+          "label": "Flash",
+          "value": 422
+        },
+        {
+          "label": "Leaders",
+          "value": 1000
+        }
+      ],
+      "highlight": 0
+    },
+    {
+      "type": "metric",
+      "value": 77,
+      "label": "of 200 real coding tasks solved by the Flash model",
+      "icon": "code",
+      "suffix": "%"
+    }
+  ],
+  "takeaway": {
+    "text": "Strong AI can now come in a smaller size",
+    "highlight": "smaller",
+    "source": "Mistral AI, Dec 2026"
+  }
+}

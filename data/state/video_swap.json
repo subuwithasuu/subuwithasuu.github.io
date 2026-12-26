@@ -1,128 +1,304 @@
 [
- {
-  "id": "n-2026-12-18-2",
-  "slot": "2026-12-18T21:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-18-2.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-19-1",
-  "slot": "2026-12-19T05:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-19-1.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-19-2",
-  "slot": "2026-12-19T21:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-19-2.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-20-2",
-  "slot": "2026-12-20T05:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-20-2.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-21-1",
-  "slot": "2026-12-20T21:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-21-1.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-21-2",
-  "slot": "2026-12-21T05:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-21-2.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-22-1",
-  "slot": "2026-12-21T21:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-22-1.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-22-2",
-  "slot": "2026-12-22T05:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-22-2.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-23-1",
-  "slot": "2026-12-22T21:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-23-1.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-23-2",
-  "slot": "2026-12-23T05:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-23-2.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-24-1",
-  "slot": "2026-12-23T21:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-24-1.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-25-1",
-  "slot": "2026-12-24T05:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-25-1.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-25-2",
-  "slot": "2026-12-24T21:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-25-2.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-26-1",
-  "slot": "2026-12-25T05:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-26-1.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-26-2",
-  "slot": "2026-12-25T21:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-26-2.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-27-1",
-  "slot": "2026-12-26T05:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-27-1.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-28-2",
-  "slot": "2026-12-26T21:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-28-2.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-29-1",
-  "slot": "2026-12-27T05:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-29-1.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-30-2",
-  "slot": "2026-12-27T21:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-30-2.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-31-1",
-  "slot": "2026-12-28T05:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-31-1.new.mp4",
-  "done": true
- },
- {
-  "id": "n-2026-12-31-2",
-  "slot": "2026-12-28T21:00",
-  "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-31-2.new.mp4",
-  "done": true
- }
+  {
+    "id": "n-2026-12-18-2",
+    "slot": "2026-12-18T21:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-18-2.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-19-1",
+    "slot": "2026-12-19T05:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-19-1.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-19-2",
+    "slot": "2026-12-19T21:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-19-2.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-20-2",
+    "slot": "2026-12-20T05:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-20-2.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-21-1",
+    "slot": "2026-12-20T21:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-21-1.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-21-2",
+    "slot": "2026-12-21T05:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-21-2.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-22-1",
+    "slot": "2026-12-21T21:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-22-1.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-22-2",
+    "slot": "2026-12-22T05:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-22-2.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-23-1",
+    "slot": "2026-12-22T21:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-23-1.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-23-2",
+    "slot": "2026-12-23T05:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-23-2.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-24-1",
+    "slot": "2026-12-23T21:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-24-1.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-25-1",
+    "slot": "2026-12-24T05:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-25-1.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-25-2",
+    "slot": "2026-12-24T21:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-25-2.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-26-1",
+    "slot": "2026-12-25T05:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-26-1.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-26-2",
+    "slot": "2026-12-25T21:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-26-2.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-27-1",
+    "slot": "2026-12-26T05:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-27-1.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-28-2",
+    "slot": "2026-12-26T21:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-28-2.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-29-1",
+    "slot": "2026-12-27T05:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-29-1.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-30-2",
+    "slot": "2026-12-27T21:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-30-2.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-31-1",
+    "slot": "2026-12-28T05:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-31-1.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-31-2",
+    "slot": "2026-12-28T21:00",
+    "file": "~/Library/Application Support/EasySocial/upload/n-2026-12-31-2.new.mp4",
+    "done": true
+  },
+  {
+    "id": "n-2026-12-29-1",
+    "slot": "2026-12-27T05:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-29-1.motion.mp4",
+    "new_copy": true,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-30-2",
+    "slot": "2026-12-27T21:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-30-2.motion.mp4",
+    "new_copy": true,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-31-1",
+    "slot": "2026-12-28T05:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-31-1.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-31-2",
+    "slot": "2026-12-28T21:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-31-2.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-18-1x",
+    "slot": "2026-12-29T05:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-18-1x.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-18-2x",
+    "slot": "2026-12-29T21:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-18-2x.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-19-1x",
+    "slot": "2026-12-30T05:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-19-1x.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-19-1xx",
+    "slot": "2026-12-30T21:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-19-1xx.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-19-1xxx",
+    "slot": "2026-12-31T05:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-19-1xxx.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-19-2x",
+    "slot": "2026-12-31T21:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-19-2x.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-19-2xx",
+    "slot": "2027-01-01T05:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-19-2xx.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-19-2xxx",
+    "slot": "2027-01-01T21:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-19-2xxx.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-20-1x",
+    "slot": "2027-01-02T05:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-20-1x.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-20-1xx",
+    "slot": "2027-01-02T21:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-20-1xx.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-22-2xx",
+    "slot": "2027-01-03T21:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-22-2xx.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-20-2x",
+    "slot": "2027-01-04T21:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-20-2x.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-20-1xxx",
+    "slot": "2027-01-05T21:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-20-1xxx.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-21-1x",
+    "slot": "2027-01-06T21:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-21-1x.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-19-1xxxx",
+    "slot": "2027-01-07T21:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-19-1xxxx.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-20-2xx",
+    "slot": "2027-01-08T21:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-20-2xx.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-20-2xxxx",
+    "slot": "2027-01-09T21:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-20-2xxxx.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  },
+  {
+    "id": "n-2026-12-27-1",
+    "slot": "2027-01-10T21:00",
+    "file": "~/Library/Application Support/EasySocial/video/n-2026-12-27-1.motion.mp4",
+    "new_copy": false,
+    "old_deleted": false,
+    "done": false
+  }
 ]

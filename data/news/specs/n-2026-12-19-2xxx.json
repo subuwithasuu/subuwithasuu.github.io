@@ -1,0 +1,41 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "tide",
+  "format": "square",
+  "kicker": "New antibiotic",
+  "hook": {
+    "words": [
+      "Old dirt,",
+      "new",
+      "medicine"
+    ],
+    "highlight": 2,
+    "line": "A 20-year-old soil sample hid an antibiotic",
+    "icon": "shovel"
+  },
+  "beats": [
+    {
+      "type": "points",
+      "title": "How it fights tuberculosis",
+      "items": [
+        {
+          "icon": "factory",
+          "text": "It jams the bacteria's protein factory"
+        },
+        {
+          "icon": "flask-conical",
+          "text": "The team tweaked its structure"
+        },
+        {
+          "icon": "shield-check",
+          "text": "Then it hit drug-resistant species too"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "Old samples in storage may hide new medicines",
+    "highlight": "hide",
+    "source": "Nature, Dec 2026"
+  }
+}

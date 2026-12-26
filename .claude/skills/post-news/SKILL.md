@@ -87,10 +87,17 @@ Connections: Connect (LinkedIn) / Follow (X) to field-relevant people only, 10-1
 LinkedIn limit (18 Dec): the account hit "You've reached today's posting limit. Verify now..." after 5 scheduled posts. Only the user can verify (ID). Schedule 5/day max; after each Schedule click wait 10 s and screenshot for the "Post scheduled" toast BEFORE navigating (navigating early silently drops the post).
 LinkedIn is PARKED (identity verification asked, 18 Dec): do not touch it until the user says "verify". X follows: search `x.com/search?q=<one word>&f=user`, `find` the Follow buttons, click one by one with a wait; log in data/state/connect_log.json.
 
-## Swap an old scheduled video for the new one IN PLACE (do this, not delete + recreate)
-List: `data/state/video_swap.json` (rows `done:false` are still the old silent video; `.new.mp4` files are made by a background render, if one is missing write its spec and run `ms.render_video` for that id, and copy the file into the scratchpad because `file_upload` needs a readable folder).
-Per post: `https://x.com/compose/post/unsent/scheduled` -> click the item (list is in slot order) -> `find` "Remove <name>.mp4" and click it -> `find` `file-input in "@Shubk27065 Will send on"` and `file_upload` the new mp4 (separate call) -> wait 6, scroll the dialog down, check the duration is the new one (about 23-30 s), click Schedule (923,662) -> reopen the list and check there is still ONE post for the slot. Set `done:true`, commit. Posts whose slot has already passed: skip.
-
+## Swap the old scheduled videos (owner asked 26 Dec 2026: "Swap all 22")
+Scheduled threads cannot be opened for editing any more, so a swap = schedule a new copy in the same slot, check it is in the list, then delete the OLD copy.
+List: `data/state/video_swap.json`, rows with `new_copy` (true = the new copy is already in X), `old_deleted`, `done`. Earliest slot first, skip passed slots.
+DELETING THE OLD COPIES: owner OK NOT GIVEN YET (asked 26 Dec). Until this line says it is given, make no new copies and delete nothing: two slots
+(27 Dec 05:00 and 21:00) show the same post twice on purpose. In the list the old copy has the dark thumbnail with stacked plates, the new one big letters.
+DAILY LIMIT: on 26 Dec at about 10:55 X said "You have reached your daily limit for this action. Please add a phone to your account to remove the limit."
+Stop at once when it appears, never retry or work around it; continue the next day. A new big-news post has priority over swaps.
+Recipe (1200 px wide window; the height changes by about 20 px when Chrome shows a bar, these points work for both): `x.com/compose/post`, wait 4; schedule icon (494,197);
+date (Dec 27..31 = x 508,547,587,626,666, y 492; January: next-month arrow (748,252), screenshot first); hour field (815,282), type `0900P`; Schedule in picker (877,591);
+click text (450,169), type the main text; screenshot: the text must be in the box before going on; `find` "file-input" and use the one next to "Add another post Schedule";
+`file_upload` from the scratchpad; wait 15; "+" (748,651), type `3D version: <link>`; Schedule (826,651); wait 3 and look for the toast "Your post will be sent on ...".
 
 ## Move the link into a self-reply (reach fix, 19 Dec 2026)
 X shows link posts to fewer people. Priority 0b after the video swap: for each row in `data/state/link_reply.json` with `done:false`, earliest slot first (skip passed slots, up to 6 per run):

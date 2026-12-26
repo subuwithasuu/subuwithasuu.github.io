@@ -1,0 +1,48 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "ember",
+  "format": "square",
+  "kicker": "Space",
+  "hook": {
+    "words": [
+      "A piece",
+      "of inner",
+      "Moon"
+    ],
+    "highlight": 2,
+    "line": "Japan's lander may have found mantle rock",
+    "icon": "moon"
+  },
+  "beats": [
+    {
+      "type": "metric",
+      "value": 30,
+      "label": "wide: the moon rock nicknamed Dalmatian",
+      "icon": "ruler",
+      "suffix": " cm"
+    },
+    {
+      "type": "points",
+      "title": "Why it may come from deep inside",
+      "items": [
+        {
+          "icon": "gem",
+          "text": "Big olivine crystals: it cooled slowly"
+        },
+        {
+          "icon": "circle-x",
+          "text": "A common crust mineral is missing"
+        },
+        {
+          "icon": "rocket",
+          "text": "Only a sample on Earth can prove it"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "It could show how the Moon was born",
+    "highlight": "born",
+    "source": "Nature, Dec 2026"
+  }
+}
