@@ -7071,5 +7071,27 @@
     "category": "Dinner",
     "protein_g": 35,
     "total_minutes": 375
+  },
+  {
+    "pin_id": "2026-12-25-03",
+    "via": "rss",
+    "slot": "2026-12-25#03",
+    "slug": "slow-cooker-cottage-cheese-beef-chili",
+    "kind": "image",
+    "variant": 3,
+    "board": "High Protein Meal Prep",
+    "title": "High Protein Meal Prep Chili | Creamy Beef Recipe",
+    "description": "Achieve your nutrition goals with slow cooker cottage cheese beef chili featuring 34g of protein per serving and 6 hours of cook time. This high-protein meal prep recipe delivers rich flavor and creamy texture using blended cottage cheese. Save it for your next meal prep.",
+    "alt_text": "Overhead view of a comforting bowl of beef chili ready to eat.",
+    "link": "https://easyproteinkitchen.online/recipes/slow-cooker-cottage-cheese-beef-chili/?pin=2026-12-25-03",
+    "image": "pins/2026-12-25-03.jpg",
+    "posted_at": "2026-12-26T01:43:12.182404+00:00",
+    "hook_type": "outcome",
+    "overlay": "Creamy High Protein Chili",
+    "layout": "single",
+    "palette": 4,
+    "category": "Dinner",
+    "protein_g": 34,
+    "total_minutes": 380
   }
 ]

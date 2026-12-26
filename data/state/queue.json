@@ -4414,7 +4414,7 @@
     {
       "slot": "2026-12-25#03",
       "due": "2026-12-26T00:51:38+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "slow-cooker-cottage-cheese-beef-chili",
         "board": "High Protein Meal Prep",
@@ -4424,7 +4424,10 @@
         "layout": "single",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-25-03",
+      "posted_at": "2026-12-26T01:43:12.182404+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-26#00",
