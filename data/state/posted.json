@@ -7049,5 +7049,27 @@
     "layout": "roundup",
     "palette": 2,
     "protein_g": 110
+  },
+  {
+    "pin_id": "2026-12-25-02",
+    "via": "rss",
+    "slot": "2026-12-25#02",
+    "slug": "slow-cooker-high-protein-chicken-and-creamy-mashed-potatoes",
+    "kind": "image",
+    "variant": 1,
+    "board": "High Protein Dinners",
+    "title": "Slow Cooker Chicken and Potatoes: High-Protein Comfort Food",
+    "description": "Make wholesome slow cooker chicken and creamy mashed potatoes using simple pantry ingredients. Delivering 35g of protein per serving, this set-and-forget meal is ready in 375 minutes total. Save it for your next meal prep.",
+    "alt_text": "Close-up of shredded chicken and mashed potatoes with a fork",
+    "link": "https://easyproteinkitchen.online/recipes/slow-cooker-high-protein-chicken-and-creamy-mashed-potatoes/?pin=2026-12-25-02",
+    "image": "pins/2026-12-25-02.jpg",
+    "posted_at": "2026-12-26T00:42:47.578478+00:00",
+    "hook_type": "budget",
+    "overlay": "Simple 8-Ingredient Protein Dinner",
+    "layout": "split",
+    "palette": 3,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 375
   }
 ]
