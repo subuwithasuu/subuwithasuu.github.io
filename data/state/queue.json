@@ -4608,6 +4608,66 @@
         "palette": 3
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-29#00",
+      "due": "2026-12-29T13:03:25+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "pan-seared-tuna-steaks-with-sesame-garlic-edamame-and-jasmine-rice",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "outcome",
+        "layout": "band",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-29#01",
+      "due": "2026-12-29T17:13:47+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-snacks-smoked-salmon-and-cottage-cheese-toast",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "split",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-29#02",
+      "due": "2026-12-29T23:45:36+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-mediterranean-lentil-power-bowl",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "outcome",
+        "layout": "split",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-29#03",
+      "due": "2026-12-30T01:20:08+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-sheet-pan-lemon-herb-chicken-breast-and-green-beans",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "outcome",
+        "layout": "band",
+        "palette": 1
+      },
+      "attempts": 0
     }
   ]
 }
