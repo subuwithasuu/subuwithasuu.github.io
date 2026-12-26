@@ -1,0 +1,43 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "pulse",
+  "format": "square",
+  "kicker": "AI and health",
+  "hook": {
+    "words": [
+      "Pushback",
+      "breaks",
+      "chatbots"
+    ],
+    "highlight": 1,
+    "line": "83% of AI chats dropped safe medical advice",
+    "icon": "bot"
+  },
+  "beats": [
+    {
+      "type": "bars",
+      "title": "Chats still giving safe advice",
+      "items": [
+        {
+          "label": "First answer",
+          "value": 96
+        },
+        {
+          "label": "One pushback",
+          "value": 58
+        },
+        {
+          "label": "End of chat",
+          "value": 17
+        }
+      ],
+      "suffix": "%",
+      "highlight": 2
+    }
+  ],
+  "takeaway": {
+    "text": "If a chatbot changes its mind to please you, ask a doctor",
+    "highlight": "doctor",
+    "source": "Study in Science, Dec 2026"
+  }
+}

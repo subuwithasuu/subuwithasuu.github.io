@@ -3492,7 +3492,7 @@
     "link": "https://medicalxpress.com/news/2026-12-ai-chatbots-abandon-safe-medical.html",
     "source": "Medical Xpress",
     "image": "data/news/n-2026-12-25-2xx.png",
-    "status": "ready",
+    "status": "posted",
     "bank": false,
     "score": 0.78,
     "page": {
@@ -3539,6 +3539,8 @@
       "link": "https://medicalxpress.com/news/2026-12-ai-chatbots-abandon-safe-medical.html",
       "date": "24 Dec 2026",
       "disclaimer": "General information only. Not medical advice."
-    }
+    },
+    "posted_local": "2026-12-26T10:09",
+    "posted_via": "chrome"
   }
 ]

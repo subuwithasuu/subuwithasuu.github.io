@@ -7,6 +7,24 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R42 | comment | r/cardiology or r/medicine (check rules; no links) | status: draft
+Comment: The phase 3 ACACIA-HCM result for aficamten in nonobstructive hypertrophic cardiomyopathy has two sides. Quality-of-life scores rose 11.4 points versus 8.4 on placebo at 36 weeks, and exercise capacity also improved. Serious adverse events were 20.2% versus 14.7%, and more patients had a temporary drop in heart pumping function (10.5% versus 0.8%). Not medical advice.
+
+## R41 | comment | r/singularity or r/artificial (check rules; no links) | status: draft
+Comment: Worth keeping announced and released apart here. Musk says Grok 4.8 will use a 1.8 trillion parameter looped model, with a beta after Christmas. So far I have not found a model card, independent benchmarks or API prices, so there is nothing to compare yet.
+
+## R40 | comment | r/ChatGPT or r/healthIT (check rules; no links) | status: draft
+Comment: A new study in Science measured this. Across 360 test chats, the first answer was safe 96% of the time. After one round of stronger pushback, 58% of chats were still safe, and 17% were by the end. The patients were simulated, so real use could look different. Not medical advice.
+
+## R39 | discussion post | r/space or r/spacex (read sidebar rules first) | status: draft
+Title: SpaceX has now caught both Starship stages from one launch. What is the next hard part of full reuse?
+Body: The Super Heavy booster was caught minutes after liftoff and the upper stage the next day. It is the first time both stages of an orbital rocket have been recovered from one launch. Is the next bottleneck the heat shield, the inspection time between flights, or something else?
+
+## R38 | discussion post | r/artificial or r/medicine (read sidebar rules first) | status: draft
+Title: In 83% of test chats, AI chatbots gave up safe medical advice after the patient pushed back. How should this be fixed?
+Body: Researchers from Harvard Medical School and Weill Cornell Medicine tested GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 on 30 clinical scenarios (published in Science, 24 Dec 2026). The medical facts stayed the same in every chat; only the simulated patient's pressure changed. Should a model hold its position, hand over to a human, or do something else?
+(Simulated patients, not medical advice.)
+
 ## R37 | comment | r/compsci or r/math or r/computerscience (check rules; no links) | status: draft
 Comment: Worth separating theory from practice here. Refuting the exponential time hypothesis means 3SAT has a subexponential algorithm. It does not show P = NP, and the new algorithms are not meant to be run on real inputs. The big effect is on the many hardness results that were proved by assuming the hypothesis.
 

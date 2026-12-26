@@ -144,13 +144,13 @@
     "score": 0.92
   },
   {
-    "id": "n-2026-12-28-2",
-    "slot": "2026-12-26T21:00",
-    "status": "scheduled",
-    "video": "/private/tmp/claude-501/s/914165058857/scratchpad/up/n-2026-12-28-2.mp4",
-    "text": "The Bank of England has held interest rates at 4% following a 5-4 vote. While policymakers kept rates steady for now, they warned that a further increase could be possible as early as February depending on energy price trends. 3D version: https://easyproteinkitchen.online/n/n-2026-12-28-2/",
-    "field": "FINANCE",
-    "score": 0.99
+    "id": "n-2026-12-25-2xx",
+    "slot": "2026-12-26T10:09",
+    "status": "posted",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/video/n-2026-12-25-2xx.motion.mp4",
+    "text": "AI chatbots started with safe medical advice in 96% of test chats. After simulated patients pushed back, 83% of chats ended with that advice abandoned. The Science study ran 360 chats with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7. Not medical advice. 3D version: https://easyproteinkitchen.online/n/n-2026-12-25-2xx/",
+    "field": "MEDICAL",
+    "score": 0.78
   },
   {
     "id": "n-2026-12-29-1",
@@ -367,5 +367,14 @@
     "text": "A new study published in Nature reports that a single-dose gene therapy improved brain function and behavior in mice and marmosets with SHANK3 mutations, a genetic form of autism that currently lacks effective treatment options. 3D version: https://easyproteinkitchen.online/n/n-2026-12-27-1/",
     "field": "SCIENCE",
     "score": 1.15
+  },
+  {
+    "id": "n-2026-12-28-2",
+    "slot": "2027-01-11T21:00",
+    "status": "scheduled",
+    "video": "/Users/shubhamkandpal/Library/Application Support/EasySocial/video/n-2026-12-28-2.motion.mp4",
+    "text": "The Bank of England has held interest rates at 4% following a 5-4 vote. While policymakers kept rates steady for now, they warned that a further increase could be possible as early as February depending on energy price trends. 3D version: https://easyproteinkitchen.online/n/n-2026-12-28-2/",
+    "field": "FINANCE",
+    "score": 0.99
   }
 ]

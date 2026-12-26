@@ -80,6 +80,21 @@
    "date": "2026-12-25",
    "account": "@NEJM",
    "topic": "HER2-mutant lung cancer"
+  },
+  {
+   "date": "2026-12-26",
+   "account": "@NASA",
+   "topic": "NGC 2264 star ages"
+  },
+  {
+   "date": "2026-12-26",
+   "account": "@NEJM",
+   "topic": "aficamten vs mavacamten nonobstructive HCM"
+  },
+  {
+   "date": "2026-12-26",
+   "account": "@CellCellPress",
+   "topic": "plant immunity NPR1 energy budget"
   }
  ],
  "pinterest_saves": [
@@ -92,6 +107,11 @@
    "date": "2026-12-25",
    "count": 3,
    "note": "High Protein Dinners: pins by Nutrivibe, Cookrecipes, NutraShiftGuide"
+  },
+  {
+   "date": "2026-12-26",
+   "count": 3,
+   "note": "High Protein Dinners: pins by Cookleaf, Nora Lane, Lindsey Eats"
   }
  ],
  "pinterest_follows": [
@@ -104,6 +124,13 @@
     "Food For Fitness",
     "High Protein Vegetarian",
     "Krista Easy Healthy Recipes"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "count": 1,
+   "accounts": [
+    "Lindsey Eats"
    ]
   }
  ],
@@ -133,5 +160,14 @@
    "BIS_org"
   ],
   "run4": "Chrome connected, X and Pinterest signed in. Posted Starship double catch (n-2026-12-23-1xx) live at 20:33 with link in second post. Bridgewater moved from 12-25 21:00 to 12-26 05:00; SHANK3 gene therapy moved to the end (2027-01-10 21:00). 8 posts scheduled one a day 01-03 to 01-10; X list verified: 24 posts, buffer ends 2027-01-10T21:00 (16 days). Weak planned posts dropped (PAG, payment models). 3 X replies, 3 follows, 3 Pinterest saves, 0 Pinterest follows. No workflow dispatch. Reddit draft R37 added. LinkedIn untouched."
+ },
+ "2026-12-26": {
+  "x_follows": [
+   "chandraxray",
+   "QuantaMagazine",
+   "EricTopol",
+   "CIDRAP"
+  ],
+  "run1": "Chrome was closed; opened it, X and Pinterest signed in. Posted chatbot safe-advice study (n-2026-12-25-2xx, Science) live about 10:09 with the new motion video, link in second post. Bank of England post moved from 12-26 21:00 to 2027-01-11 21:00 with its new motion video. X list verified: 23 posts, buffer ends 2027-01-11T21:00 (16 days), no workflow dispatch for news. Grok 4.8 (1.8T) not posted: announced only, no release or benchmarks. 3 X replies, 4 X follows, 3 Pinterest saves, 1 Pinterest follow. Reddit drafts R38-R42 added. health.json: LinkedIn runway only (parked). LinkedIn untouched. Note: do not use x.com/intent/post?in_reply_to for replies, it opens no composer; use the reply box on the post page."
  }
 }
