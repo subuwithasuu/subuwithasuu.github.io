@@ -1,0 +1,254 @@
+{
+  "title": "High Protein Snacks: Greek Yogurt Chocolate Chip Protein Dip",
+  "description": "This High Protein Snacks recipe features a creamy Greek yogurt chocolate chip dip that provides 11g of protein per serving in just 10 minutes. It is a satisfying, quick snack perfect for pairing with crisp apple slices for a balanced treat. Save it for your next meal prep.",
+  "cuisine": "American",
+  "category": "Snack",
+  "servings": 4,
+  "protein_g_per_serving": 12,
+  "prep_minutes": 10,
+  "cook_minutes": 0,
+  "total_minutes": 10,
+  "ingredients": [
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "plain non-fat Greek yogurt",
+      "metric": "450 g",
+      "note": "strained"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "natural almond butter",
+      "metric": "32 g",
+      "note": "creamy style"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "maple syrup",
+      "metric": "20 g",
+      "note": "pure"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "vanilla extract",
+      "metric": "2 g",
+      "note": "pure"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "mini dark chocolate chips",
+      "metric": "45 g",
+      "note": "60% cocoa or higher"
+    },
+    {
+      "qty": "4",
+      "unit": "large",
+      "item": "crisp apples",
+      "metric": "720 g",
+      "note": "sliced into wedges"
+    }
+  ],
+  "steps": [
+    "In a medium mixing bowl, combine the Greek yogurt, almond butter, maple syrup, and vanilla extract.",
+    "Whisk the mixture vigorously for 2 minutes until it reaches a smooth, uniform, and creamy consistency.",
+    "Gently fold in the mini dark chocolate chips using a spatula until they are evenly distributed throughout the dip.",
+    "Serve the dip immediately in a bowl alongside the freshly sliced apple wedges for dipping."
+  ],
+  "tips": [
+    "Use a thicker Greek yogurt like Fage or a strained variety for a dip that holds its shape better.",
+    "If preparing ahead, store the dip in an airtight container for up to 3 days, but slice the apples fresh to prevent browning.",
+    "For extra crunch, sprinkle a tablespoon of hemp seeds or chia seeds on top before serving."
+  ],
+  "storage": "Store the dip in an airtight container in the refrigerator for up to 3 days.",
+  "tools": [
+    "medium mixing bowl",
+    "whisk",
+    "silicone spatula",
+    "chef's knife"
+  ],
+  "keywords": [
+    "high protein snacks",
+    "protein snacks",
+    "high protein recipes",
+    "greek yogurt dip",
+    "healthy snacks",
+    "easy protein snacks",
+    "snack ideas"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Snacks: Greek Yogurt Chocolate Chip Protein Dip",
+      "description": "High Protein Snacks like this Greek Yogurt Chocolate Chip Protein Dip deliver 11g of protein per serving in just 10 minutes. This creamy, satisfying dip pairs perfectly with crisp apple slices for a quick snack. Save it for your next meal prep.",
+      "overlay": "11g Protein Greek Yogurt Dip",
+      "subline": "Ready in 10 minutes",
+      "alt_text": "A bowl of creamy Greek yogurt chocolate chip dip served with fresh apple slices on a wooden board."
+    },
+    {
+      "hook_type": "speed",
+      "title": "High Protein Snacks: Greek Yogurt Chocolate Chip Protein Dip",
+      "description": "High Protein Snacks don't get faster than this 10-minute Greek Yogurt Chocolate Chip Protein Dip with 11g of protein. It is a simple, delicious way to fuel your day with real ingredients. Save it for your next meal prep.",
+      "overlay": "10-Minute High Protein Snack",
+      "subline": "11g protein per serving",
+      "alt_text": "Close up of an apple slice being dipped into a creamy chocolate chip Greek yogurt dip."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "High Protein Snacks: Greek Yogurt Chocolate Chip Protein Dip",
+      "description": "High Protein Snacks are easy to master with this Greek Yogurt Chocolate Chip Protein Dip, providing 11g of protein in 10 minutes. Learn the secret to a perfectly smooth, creamy base using just a few pantry staples. Save it for your next meal prep.",
+      "overlay": "The Secret to Creamy Protein Dip",
+      "subline": "Ready in 10 minutes",
+      "alt_text": "Top-down view of a bowl of protein dip surrounded by fresh apple wedges."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Snacks: Greek Yogurt Chocolate Chip Protein Dip",
+      "description": "High Protein Snacks like this Greek Yogurt Chocolate Chip Protein Dip provide 11g of protein to keep you fueled, all in 10 minutes. It is the perfect solution for a sweet, satisfying, and balanced snack at home. Save it for your next meal prep.",
+      "overlay": "Satisfy Cravings with 11g Protein",
+      "subline": "Ready in 10 minutes",
+      "alt_text": "A bowl of yogurt dip with chocolate chips next to a pile of sliced apples."
+    }
+  ],
+  "video_script": {
+    "hook": "Need high protein snacks? This dip packs 11 grams of protein.",
+    "steps_short": [
+      "Combine Greek yogurt, almond butter, maple syrup, and vanilla in a bowl.",
+      "Whisk everything together until the mixture is perfectly smooth and creamy.",
+      "Fold in your mini dark chocolate chips until they are evenly distributed.",
+      "Serve immediately with crisp apple slices for the perfect high protein snack."
+    ],
+    "outro": "Find the full recipe for this protein dip on our website."
+  },
+  "photo_queries": [
+    "greek yogurt chocolate chip dip with apples",
+    "high protein yogurt snack bowl",
+    "healthy apple dip with chocolate chips"
+  ],
+  "must_match": [
+    "yogurt",
+    "dip",
+    "apple",
+    "protein"
+  ],
+  "board": "High Protein Snacks",
+  "slug": "high-protein-snacks-greek-yogurt-chocolate-chip-protein-dip",
+  "protein_g": 11,
+  "photos": [
+    {
+      "id": "u-TV4XlG4Q6MQ",
+      "width": 3024,
+      "height": 4032,
+      "alt": "a wooden cutting board topped with sliced apples",
+      "photographer": "Ana Achim",
+      "photographer_url": "https://unsplash.com/@anachim?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-wooden-cutting-board-topped-with-sliced-apples-TV4XlG4Q6MQ?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1713553554296-ac1f469af464?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Z3JlZWslMjB5b2d1cnQlMjBjaG9jb2xhdGUlMjBjaGlwJTIwZGlwJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk4MjY4ODk4fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1713553554296-ac1f469af464?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Z3JlZWslMjB5b2d1cnQlMjBjaG9jb2xhdGUlMjBjaGlwJTIwZGlwJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk4MjY4ODk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/TV4XlG4Q6MQ/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8Z3JlZWslMjB5b2d1cnQlMjBjaG9jb2xhdGUlMjBjaGlwJTIwZGlwJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk4MjY4ODk4fDA",
+      "score": 6
+    },
+    {
+      "id": "u-Je5GDog2ebE",
+      "width": 3024,
+      "height": 4032,
+      "alt": "a wooden cutting board topped with sliced apples",
+      "photographer": "Ana Achim",
+      "photographer_url": "https://unsplash.com/@anachim?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-wooden-cutting-board-topped-with-sliced-apples-Je5GDog2ebE?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1713553554472-b16c38cfd1ab?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8Z3JlZWslMjB5b2d1cnQlMjBjaG9jb2xhdGUlMjBjaGlwJTIwZGlwJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk4MjY4ODk4fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1713553554472-b16c38cfd1ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8Z3JlZWslMjB5b2d1cnQlMjBjaG9jb2xhdGUlMjBjaGlwJTIwZGlwJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk4MjY4ODk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/Je5GDog2ebE/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mnx8Z3JlZWslMjB5b2d1cnQlMjBjaG9jb2xhdGUlMjBjaGlwJTIwZGlwJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk4MjY4ODk4fDA",
+      "score": 6
+    },
+    {
+      "id": "u-_9Jj4a-K6u8",
+      "width": 2848,
+      "height": 4228,
+      "alt": "Sliced green apples sprinkled with cinnamon Green Granny Smith apple slices sprinkled with cinnamon powder",
+      "photographer": "Ksenia Pixelesse",
+      "photographer_url": "https://unsplash.com/@pixelesse?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sliced-green-apples-sprinkled-with-cinnamon-_9Jj4a-K6u8?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1744028982703-b143467bdaa3?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8Z3JlZWslMjB5b2d1cnQlMjBjaG9jb2xhdGUlMjBjaGlwJTIwZGlwJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk4MjY4ODk4fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1744028982703-b143467bdaa3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8Z3JlZWslMjB5b2d1cnQlMjBjaG9jb2xhdGUlMjBjaGlwJTIwZGlwJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk4MjY4ODk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/_9Jj4a-K6u8/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8Z3JlZWslMjB5b2d1cnQlMjBjaG9jb2xhdGUlMjBjaGlwJTIwZGlwJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk4MjY4ODk4fDA",
+      "score": 6
+    },
+    {
+      "id": "u-5e1DAjU_sqE",
+      "width": 3188,
+      "height": 4782,
+      "alt": "red apple fruit beside white ceramic bowl with brown liquid Breakfast at home.",
+      "photographer": "Gaby Yerden",
+      "photographer_url": "https://unsplash.com/@gbyz13?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/red-apple-fruit-beside-white-ceramic-bowl-with-brown-liquid-5e1DAjU_sqE?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1603199477330-8e324b8b7e13?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Z3JlZWslMjB5b2d1cnQlMjBjaG9jb2xhdGUlMjBjaGlwJTIwZGlwJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk4MjY4ODk4fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1603199477330-8e324b8b7e13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Z3JlZWslMjB5b2d1cnQlMjBjaG9jb2xhdGUlMjBjaGlwJTIwZGlwJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk4MjY4ODk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/5e1DAjU_sqE/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8Z3JlZWslMjB5b2d1cnQlMjBjaG9jb2xhdGUlMjBjaGlwJTIwZGlwJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk4MjY4ODk4fDA",
+      "score": 6
+    },
+    {
+      "id": "u-MFQp9-0yjTA",
+      "width": 4149,
+      "height": 5186,
+      "alt": "a table topped with apples and blackberries next to a bird cage Mahalo Coffee Roasters - washed Geisha coffee from Cafe 1959 in Colombia // https://www.mahalocoffeeroasters.com/",
+      "photographer": "Jake Johnson",
+      "photographer_url": "https://unsplash.com/@heyjakejohnson?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-table-topped-with-apples-and-blackberries-next-to-a-bird-cage-MFQp9-0yjTA?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1648062166309-cd1b19ea3785?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Z3JlZWslMjB5b2d1cnQlMjBjaG9jb2xhdGUlMjBjaGlwJTIwZGlwJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk4MjY4ODk4fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1648062166309-cd1b19ea3785?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Z3JlZWslMjB5b2d1cnQlMjBjaG9jb2xhdGUlMjBjaGlwJTIwZGlwJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk4MjY4ODk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/MFQp9-0yjTA/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8Z3JlZWslMjB5b2d1cnQlMjBjaG9jb2xhdGUlMjBjaGlwJTIwZGlwJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk4MjY4ODk4fDA",
+      "score": 6
+    },
+    {
+      "id": "u-NnRtuCY9LMQ",
+      "width": 2966,
+      "height": 3707,
+      "alt": "an apple, blackberries, and whipped cream in a jar Mahalo Coffee Roasters - washed Geisha coffee from Cafe 1959 in Colombia // https://www.mahalocoffeeroasters.com/",
+      "photographer": "Jake Johnson",
+      "photographer_url": "https://unsplash.com/@heyjakejohnson?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/an-apple-blackberries-and-whipped-cream-in-a-jar-NnRtuCY9LMQ?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1648062164644-8c9742e9e8d2?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OHx8Z3JlZWslMjB5b2d1cnQlMjBjaG9jb2xhdGUlMjBjaGlwJTIwZGlwJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk4MjY4ODk4fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1648062164644-8c9742e9e8d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OHx8Z3JlZWslMjB5b2d1cnQlMjBjaG9jb2xhdGUlMjBjaGlwJTIwZGlwJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk4MjY4ODk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/NnRtuCY9LMQ/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OHx8Z3JlZWslMjB5b2d1cnQlMjBjaG9jb2xhdGUlMjBjaGlwJTIwZGlwJTIwd2l0aCUyMGFwcGxlc3xlbnwxfDF8fHwxNzk4MjY4ODk4fDA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "EatingWell - Greek Yogurt Fruit Dip",
+            "url": "https://www.eatingwell.com/recipe/269557/greek-yogurt-fruit-dip/"
+          },
+          {
+            "name": "The Kitchn - 3-Ingredient Greek Yogurt Fruit Dip",
+            "url": "https://www.thekitchn.com/greek-yogurt-fruit-dip-recipe-23005578"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-12-26"
+}

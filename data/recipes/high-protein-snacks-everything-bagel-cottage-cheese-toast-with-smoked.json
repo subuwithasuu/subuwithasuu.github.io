@@ -1,0 +1,245 @@
+{
+  "title": "High Protein Snacks: Everything Bagel Cottage Cheese Toast with Smoked Salmon",
+  "description": "Start your day with this creamy, savory toast packed with protein from cottage cheese and smoked salmon. Ready in just 10 minutes with minimal effort.",
+  "cuisine": "American",
+  "category": "Snack",
+  "servings": 4,
+  "protein_g_per_serving": 18,
+  "prep_minutes": 10,
+  "cook_minutes": 0,
+  "total_minutes": 10,
+  "ingredients": [
+    {
+      "qty": "4",
+      "unit": "slices",
+      "item": "whole grain bread",
+      "metric": "140 g",
+      "note": "toasted"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "low-fat cottage cheese",
+      "metric": "226 g",
+      "note": "blended or whole"
+    },
+    {
+      "qty": "115",
+      "unit": "g",
+      "item": "smoked salmon",
+      "metric": "115 g",
+      "note": "flaked or sliced"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "everything bagel seasoning",
+      "metric": "8 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "fresh dill",
+      "metric": "4 g",
+      "note": "chopped"
+    }
+  ],
+  "steps": [
+    "Place the whole grain bread slices into a toaster and toast on medium-high heat for 3 to 4 minutes until golden brown and firm to the touch.",
+    "Spread 1/4 cup (about 56 g) of cottage cheese evenly over each slice of toasted bread.",
+    "Layer each slice with an equal portion of smoked salmon (about 28 g) on top of the cottage cheese.",
+    "Sprinkle each piece of toast with a quarter of the everything bagel seasoning and freshly chopped dill before serving immediately."
+  ],
+  "tips": [
+    "Blend the cottage cheese in a food processor beforehand for a smooth, whipped texture.",
+    "Use gluten-free bread if preferred.",
+    "Assemble just before eating to prevent the toast from getting soggy."
+  ],
+  "storage": "Best enjoyed immediately. Ingredients can be stored separately in the refrigerator for up to 3 days.",
+  "tools": [
+    "Toaster",
+    "Butter knife",
+    "Measuring spoons"
+  ],
+  "keywords": [
+    "high protein snacks",
+    "protein snacks",
+    "cottage cheese toast",
+    "smoked salmon toast",
+    "high protein breakfast",
+    "easy high protein recipes",
+    "savory protein snacks"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Snacks: Everything Bagel Cottage Cheese Toast with Smoked Salmon",
+      "description": "These high protein snacks deliver 14g of protein per serving in just 10 minutes. Enjoy creamy cottage cheese and savory smoked salmon on crunchy toast. Save it for your next meal prep.",
+      "overlay": "14g Protein Salmon Toast",
+      "subline": "Ready in 10 Minutes",
+      "alt_text": "Toasted bread topped with creamy cottage cheese, smoked salmon, and everything bagel seasoning."
+    },
+    {
+      "hook_type": "speed",
+      "title": "High Protein Snacks: Quick Cottage Cheese Toast Recipe",
+      "description": "Make these fast high protein snacks in only 10 minutes with simple ingredients like smoked salmon and cottage cheese. This savory toast satisfies cravings instantly. Save it for your next meal prep.",
+      "overlay": "10-Minute Salmon Toast",
+      "subline": "High Protein Snack",
+      "alt_text": "Close-up of everything bagel seasoning sprinkled over smoked salmon and cottage cheese toast."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Snacks: Smoked Salmon Cottage Cheese Toast",
+      "description": "Achieve your daily nutrition goals with these high protein snacks featuring smoked salmon and whipped cottage cheese. A delicious and satisfying bite ready in 10 minutes. Save it for your next meal prep.",
+      "overlay": "Creamy Salmon Toast",
+      "subline": "14g Protein Per Serving",
+      "alt_text": "A plate of artisan toast topped with cottage cheese, pink smoked salmon, and fresh dill."
+    },
+    {
+      "hook_type": "contrarian",
+      "title": "High Protein Snacks: Savory Cottage Cheese Toast",
+      "description": "Skip the sweet bowls and make savory high protein snacks with cottage cheese, smoked salmon, and seasoning. Ready in 10 minutes with 14g of protein. Save it for your next meal prep.",
+      "overlay": "Skip Sweet Bowls for Salmon Toast",
+      "subline": "14g Protein",
+      "alt_text": "Overhead view of savory smoked salmon toast with everything bagel seasoning."
+    }
+  ],
+  "video_script": {
+    "hook": "Make these 14 gram protein snacks in just 10 minutes.",
+    "steps_short": [
+      "Toast four slices of whole grain bread until golden brown.",
+      "Spread quarter cup of cottage cheese onto each slice.",
+      "Top with smoked salmon and everything bagel seasoning.",
+      "Garnish with fresh dill and serve immediately."
+    ],
+    "outro": "Find the full recipe on the website today."
+  },
+  "photo_queries": [
+    "cottage cheese toast with smoked salmon",
+    "smoked salmon toast everything bagel seasoning",
+    "high protein salmon toast snack"
+  ],
+  "must_match": [
+    "salmon",
+    "toast",
+    "cheese"
+  ],
+  "board": "High Protein Snacks",
+  "slug": "high-protein-snacks-everything-bagel-cottage-cheese-toast-with-smoked",
+  "protein_g": 14,
+  "photos": [
+    {
+      "id": "u-0LKUimXXeCs",
+      "width": 2153,
+      "height": 2871,
+      "alt": "Avocado toast with grapefruit, orange, and sprouts Smoked mackerel avocado toast with citrus and microgreens",
+      "photographer": "sheri silver",
+      "photographer_url": "https://unsplash.com/@sheri_silver?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/avocado-toast-with-grapefruit-orange-and-sprouts-0LKUimXXeCs?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1765200073099-6cc35a49143e?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fHNtb2tlZCUyMHNhbG1vbiUyMHRvYXN0JTIwZXZlcnl0aGluZyUyMGJhZ2VsJTIwc2Vhc29uaW5nfGVufDF8MXx8fDE3OTgyNjg4MzJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1765200073099-6cc35a49143e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fHNtb2tlZCUyMHNhbG1vbiUyMHRvYXN0JTIwZXZlcnl0aGluZyUyMGJhZ2VsJTIwc2Vhc29uaW5nfGVufDF8MXx8fDE3OTgyNjg4MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/0LKUimXXeCs/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fHNtb2tlZCUyMHNhbG1vbiUyMHRvYXN0JTIwZXZlcnl0aGluZyUyMGJhZ2VsJTIwc2Vhc29uaW5nfGVufDF8MXx8fDE3OTgyNjg4MzJ8MA",
+      "score": 8
+    },
+    {
+      "id": "u-ue-3fsJ4Otk",
+      "width": 3680,
+      "height": 5520,
+      "alt": "sliced bread with tomato and cheese on white ceramic plate",
+      "photographer": "Margaret Jaszowska",
+      "photographer_url": "https://unsplash.com/@margaret_jaszowska?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sliced-bread-with-tomato-and-cheese-on-white-ceramic-plate-ue-3fsJ4Otk?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1617460183253-efa93bd63a10?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGNvdHRhZ2UlMjBjaGVlc2UlMjB0b2FzdCUyMHdpdGglMjBzbW9rZWQlMjBzYWxtb258ZW58MXwxfHx8MTc5ODI2ODgzMnww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1617460183253-efa93bd63a10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGNvdHRhZ2UlMjBjaGVlc2UlMjB0b2FzdCUyMHdpdGglMjBzbW9rZWQlMjBzYWxtb258ZW58MXwxfHx8MTc5ODI2ODgzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/ue-3fsJ4Otk/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTJ8fGNvdHRhZ2UlMjBjaGVlc2UlMjB0b2FzdCUyMHdpdGglMjBzbW9rZWQlMjBzYWxtb258ZW58MXwxfHx8MTc5ODI2ODgzMnww",
+      "score": 6
+    },
+    {
+      "id": "u-m7JmPGurxls",
+      "width": 3500,
+      "height": 5244,
+      "alt": "Three gourmet toasts topped with sprouts and edible flowers",
+      "photographer": "Diego Arenas de Rodrigo",
+      "photographer_url": "https://unsplash.com/@diegoarenasderodrigo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/three-gourmet-toasts-topped-with-sprouts-and-edible-flowers-m7JmPGurxls?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1774806266956-dda4457a9b91?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fHNtb2tlZCUyMHNhbG1vbiUyMHRvYXN0JTIwZXZlcnl0aGluZyUyMGJhZ2VsJTIwc2Vhc29uaW5nfGVufDF8MXx8fDE3OTgyNjg4MzJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1774806266956-dda4457a9b91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fHNtb2tlZCUyMHNhbG1vbiUyMHRvYXN0JTIwZXZlcnl0aGluZyUyMGJhZ2VsJTIwc2Vhc29uaW5nfGVufDF8MXx8fDE3OTgyNjg4MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/m7JmPGurxls/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fHNtb2tlZCUyMHNhbG1vbiUyMHRvYXN0JTIwZXZlcnl0aGluZyUyMGJhZ2VsJTIwc2Vhc29uaW5nfGVufDF8MXx8fDE3OTgyNjg4MzJ8MA",
+      "score": 6
+    },
+    {
+      "id": "u-KVgnu1zo9-k",
+      "width": 3500,
+      "height": 5244,
+      "alt": "Three gourmet toasts topped with sprouts and edible flowers",
+      "photographer": "Diego Arenas de Rodrigo",
+      "photographer_url": "https://unsplash.com/@diegoarenasderodrigo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/three-gourmet-toasts-topped-with-sprouts-and-edible-flowers-KVgnu1zo9-k?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1774806266558-07354853a2f1?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fHNtb2tlZCUyMHNhbG1vbiUyMHRvYXN0JTIwZXZlcnl0aGluZyUyMGJhZ2VsJTIwc2Vhc29uaW5nfGVufDF8MXx8fDE3OTgyNjg4MzJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1774806266558-07354853a2f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fHNtb2tlZCUyMHNhbG1vbiUyMHRvYXN0JTIwZXZlcnl0aGluZyUyMGJhZ2VsJTIwc2Vhc29uaW5nfGVufDF8MXx8fDE3OTgyNjg4MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/KVgnu1zo9-k/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjJ8fHNtb2tlZCUyMHNhbG1vbiUyMHRvYXN0JTIwZXZlcnl0aGluZyUyMGJhZ2VsJTIwc2Vhc29uaW5nfGVufDF8MXx8fDE3OTgyNjg4MzJ8MA",
+      "score": 6
+    },
+    {
+      "id": "u-kp2Se9X15ZM",
+      "width": 2160,
+      "height": 3232,
+      "alt": "sliced bread with tomato and green vegetable on top Bread/Fazer and salmon",
+      "photographer": "Max Griss",
+      "photographer_url": "https://unsplash.com/@grissphoto?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sliced-bread-with-tomato-and-green-vegetable-on-top-kp2Se9X15ZM?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1606852095944-e2b6baa0f1c4?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MzB8fHNtb2tlZCUyMHNhbG1vbiUyMHRvYXN0JTIwZXZlcnl0aGluZyUyMGJhZ2VsJTIwc2Vhc29uaW5nfGVufDF8MXx8fDE3OTgyNjg4MzJ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1606852095944-e2b6baa0f1c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MzB8fHNtb2tlZCUyMHNhbG1vbiUyMHRvYXN0JTIwZXZlcnl0aGluZyUyMGJhZ2VsJTIwc2Vhc29uaW5nfGVufDF8MXx8fDE3OTgyNjg4MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/kp2Se9X15ZM/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MzB8fHNtb2tlZCUyMHNhbG1vbiUyMHRvYXN0JTIwZXZlcnl0aGluZyUyMGJhZ2VsJTIwc2Vhc29uaW5nfGVufDF8MXx8fDE3OTgyNjg4MzJ8MA",
+      "score": 6
+    },
+    {
+      "id": "u-07LpUpC5sXs",
+      "width": 4000,
+      "height": 6000,
+      "alt": "a plate of food on a table with a glass of wine a sandwich with salmon and avocado for lunch",
+      "photographer": "Anna Keibalo",
+      "photographer_url": "https://unsplash.com/@anyutakejbalo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-plate-of-food-on-a-table-with-a-glass-of-wine-07LpUpC5sXs?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1692708639901-39d48198448d?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fGhpZ2glMjBwcm90ZWluJTIwc2FsbW9uJTIwdG9hc3QlMjBzbmFja3xlbnwxfDF8fHwxNzk4MjY4ODMzfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1692708639901-39d48198448d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fGhpZ2glMjBwcm90ZWluJTIwc2FsbW9uJTIwdG9hc3QlMjBzbmFja3xlbnwxfDF8fHwxNzk4MjY4ODMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/07LpUpC5sXs/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjd8fGhpZ2glMjBwcm90ZWluJTIwc2FsbW9uJTIwdG9hc3QlMjBzbmFja3xlbnwxfDF8fHwxNzk4MjY4ODMzfDA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "BBC Good Food - Smoked salmon & cottage cheese toast",
+            "url": "https://www.bbcgoodfood.com"
+          },
+          {
+            "name": "New York Times Cooking - Cottage Cheese Toast With Smoked Salmon",
+            "url": "https://cooking.nytimes.com"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-12-26"
+}

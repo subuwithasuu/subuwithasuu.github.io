@@ -9513,5 +9513,382 @@
       ]
     },
     "date": "2026-12-23"
+  },
+  {
+    "title": "High-Protein Three-Bean and Quinoa Chili",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Uncooked quinoa absorbs significant liquid while cooking. Using only 2 cups of vegetable broth plus one can of diced tomatoes for 1/2 cup of dry quinoa and three cans of beans will result in the quinoa absorbing almost all the liquid and scorching on the bottom of the pot during a 15-minute simmer. Standard recipes require at least 3 to 4 cups of total liquid (broth/tomatoes) for 1/2 cup quinoa and 3 cans of beans.",
+            "A 15-minute simmer is too short for uncooked quinoa to fully tenderize and hydrate in a thick chili base, often leaving it with a crunchy center. Standard simmer time for quinoa in chili is 20 to 25 minutes."
+          ],
+          "sources": [
+            {
+              "name": "Cookie and Kate - Vegetarian Quinoa Chili",
+              "url": "https://cookieandkate.com/vegetarian-quinoa-chili-recipe/"
+            },
+            {
+              "name": "Ambitious Kitchen - Sweet Potato Black Bean Quinoa Chili",
+              "url": "https://www.ambitiouskitchen.com/sweet-potato-black-bean-quinoa-chili/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Liquid-to-quinoa ratio is too low. 1/2 cup (90g) of uncooked quinoa absorbs about 1 to 1.5 cups of liquid while cooking. Using 3 cups of broth plus a 14.5 oz can of tomatoes (approx. 470ml liquid) means there is nearly 1.2 liters of liquid for only 90g of quinoa and canned beans, resulting in an extremely watery soup rather than a thick chili.",
+            "Cooking time for the quinoa is too short. 20 to 25 minutes of simmering is appropriate, but given the massive amount of excess liquid, the quinoa will not properly hydrate and thicken the chili within that timeframe without reducing uncovered."
+          ],
+          "sources": [
+            {
+              "name": "Cookie and Kate - Vegetarian Quinoa Chili",
+              "url": "https://cookieandkate.com/vegetarian-quinoa-chili-recipe/"
+            },
+            {
+              "name": "Ambitious Kitchen - Sweet Potato Black Bean Quinoa Chili",
+              "url": "https://ambitiouskitchen.com/sweet-potato-black-bean-quinoa-chili/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-26"
+  },
+  {
+    "title": "Lemon Herb Chicken and Sweet Potato Meal Prep Containers",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "1-inch sweet potato cubes will not soften in just 10 minutes of initial roasting plus 15 minutes of joint baking; they require about 25-30 minutes total roasting time at 400°F.",
+            "Adding broccoli at the same time as bite-sized chicken pieces for 12-15 minutes will overcook and burn the broccoli; broccoli florets only need about 10-12 minutes to cook.",
+            "Total cook time stated as 15 minutes is insufficient for cooking raw sweet potatoes and chicken simultaneously; total cook time should be increased to 25-30 minutes."
+          ],
+          "sources": [
+            {
+              "name": "Allrecipes - Sheet Pan Lemon Herb Chicken and Veggies",
+              "url": "https://www.allrecipes.com/"
+            },
+            {
+              "name": "Budget Bytes - One Pan Roasted Lemon Herb Chicken and Vegetables",
+              "url": "https://www.budgetbytes.com/"
+            },
+            {
+              "name": "Damn Delicious - Sheet Pan Lemon Herb Chicken",
+              "url": "https://damndelicious.net/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Crowded baking sheet: 24 oz chicken, 400g sweet potatoes, and 4 cups of broccoli will severely overcrowd a single standard baking sheet, causing the ingredients to steam rather than roast, preventing proper browning.",
+            "Broccoli cook time: Adding delicate broccoli florets for the final 12-15 minutes of a 400°F roast alongside dense, bite-sized chicken and potatoes will result in completely overcooked, mushy, and scorched broccoli.",
+            "Salt level: 1/2 tsp of salt for 680g of chicken, 400g sweet potatoes, and 360g broccoli is under-seasoned. Standard ratios suggest closer to 1 to 1.25 tsp total for this volume of food."
+          ],
+          "sources": [
+            {
+              "name": "RecipeTin Eats - One Pan Lemon Herb Chicken and Veggies",
+              "url": "https://www.recipetineats.com/one-pan-lemon-herb-chicken-and-vegetables/"
+            },
+            {
+              "name": "Budget Bytes - Sheet Pan Lemon Herb Chicken and Vegetables",
+              "url": "https://www.budgetbytes.com/sheet-pan-lemon-herb-chicken-and-vegetables/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-26"
+  },
+  {
+    "title": "Massaged Kale and Edamame Protein Crunch Salad",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 28g, ingredients give ~15g",
+        "only ~15g protein per serving (board needs 25g+)"
+      ]
+    },
+    "date": "2026-12-26"
+  },
+  {
+    "title": "Spiced Crispy Chickpea and Lentil Meal Prep Bowls",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Roasting cooked lentils at 400°F (200°C) for 20 minutes alongside chickpeas will completely dry them out, burn them, and turn them into hard, unpalatable pebbles. Lentils should not be roasted at high heat for that duration; they should be added warm or unroasted to the bowls, or crisped separately for a much shorter time.",
+            "Only 1 tablespoon of olive oil divided across 2 cans of chickpeas and lentils is insufficient for proper roasting and crisping.",
+            "Total salt (5g pinch) is inadequate for 4 servings containing 1 cup of dry quinoa, 2 cans of chickpeas, and lentils, leading to a bland flavor profile."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Roasted Chickpeas",
+              "url": "https://www.seriouseats.com/crispy-roasted-chickpeas-recipe"
+            },
+            {
+              "name": "Minimalist Baker - Mediterranean Quinoa Bowls with Roasted Chickpeas",
+              "url": "https://minimalistbaker.com/mediterranean-quinoa-bowls-with-roasted-chickpeas/"
+            },
+            {
+              "name": "Cookie and Kate - Roasted Chickpea Quinoa Bowls",
+              "url": "https://cookieandkate.com/roasted-chickpea-quinoa-bowls-recipe/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Roasting two cans of chickpeas (820g) with only 2 tablespoons of oil and placing them on parchment paper at 400°F will not yield properly crisp chickpeas; standard ratio is at least 1.5 to 2 tablespoons of oil per single 15oz can, and parchment paper traps steam, preventing optimal crispness.",
+            "The title and ingredient list mention lentils, but the ingredients listed 'cooked brown lentils' without explaining how to prep them, and the steps fail to incorporate or heat them properly in the meal prep assembly."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Roasted Chickpeas",
+              "url": "https://www.seriouseats.com/crispy-roasted-chickpeas-recipe"
+            },
+            {
+              "name": "Cookie and Kate - Mediterranean Quinoa Bowls",
+              "url": "https://cookieandkate.com/mediterranean-quinoa-bowl-recipe/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-26"
+  },
+  {
+    "title": "Turkey Taco and Black Bean Meal Prep Bowls",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "rules": [
+        "poultry recipe must state internal temp 165°F (74°C)",
+        "protein overclaimed: says 38g, ingredients give ~30g"
+      ]
+    },
+    "date": "2026-12-26"
+  },
+  {
+    "title": "White Bean and Spinach High-Protein Skillet Bake",
+    "board": "High Protein Meal Prep",
+    "reason": {
+      "rules": [
+        "variant 0: claims 25 Minutes but recipe takes 30 min",
+        "variant 1: claims 25-Minute but recipe takes 30 min",
+        "variant 1: claims 25-Minute but recipe takes 30 min",
+        "variant 1: number 25 in pin text is not a fact of this recipe",
+        "variant 1: number 25 in pin text is not a fact of this recipe"
+      ]
+    },
+    "date": "2026-12-26"
+  },
+  {
+    "title": "High-Protein Three-Bean and Quinoa Chili",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 35g, ingredients give ~25g",
+        "variant 0: claims 30 Minutes but recipe takes 35 min",
+        "variant 1: claims 30-Minute but recipe takes 35 min",
+        "variant 1: claims 30-Minute but recipe takes 35 min",
+        "variant 1: number 30 in pin text is not a fact of this recipe",
+        "variant 1: number 30 in pin text is not a fact of this recipe",
+        "variant 3: claims 30 Minutes but recipe takes 35 min"
+      ]
+    },
+    "date": "2026-12-26"
+  },
+  {
+    "title": "Spiced Crispy Chickpea and Lentil Meal Prep Bowls",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Canned lentils cannot be successfully roasted to a crispy texture alongside chickpeas in 15 minutes; they are too wet and will steam instead of crisping. Standard meal prep bowl recipes either keep canned lentils soft/unroasted or require significantly longer roasting/dehydration, or advise using only chickpeas for roasting while keeping lentils separate.",
+            "Quinoa liquid ratio: 1 cup of dry quinoa typically requires 1.75 to 2 cups of water, but combining it with the rest of the recipe's timeline, the cooking instructions are functional though water amount should be explicitly stated as 1.75 or 2 cups (2 cups is standard).",
+            "Meal prep safety: Dressing the spinach and bowls with high-moisture tahini sauce 4 days in advance will cause the spinach to wilt and become soggy. Tahini dressing should be stored separately or advised to add just before eating."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Roasted Chickpeas",
+              "url": "https://www.seriouseats.com/crispy-roasted-chickpeas-recipe"
+            },
+            {
+              "name": "Minimalist Baker - Mediterranean Quinoa Bowls with Roasted Chickpeas",
+              "url": "https://minimalistbaker.com/mediterranean-quinoa-bowls-with-roasted-chickpeas/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Canned lentils mixed directly with dry roasted chickpeas and quinoa will add excess moisture, making the meal prep containers soggy. Lentils should also be seasoned or warmed properly.",
+            "Only 1 tablespoon of oil is used for the chickpeas, but adding the lentils to the baking sheet or roasting them together is standard practice for roasted chickpea and lentil bowls to ensure proper texture."
+          ],
+          "sources": [
+            {
+              "name": "Minimalist Baker - Crispy Chickpea Quinoa Bowl",
+              "url": "https://minimalistbaker.com/crispy-chickpea-quinoa-bowl-with-creamy-tahini-sauce/"
+            },
+            {
+              "name": "Cookie and Kate - Roasted Chickpea Avocado Salad",
+              "url": "https://cookieandkate.com/roasted-chickpea-avocado-salad-recipe/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-26"
+  },
+  {
+    "title": "High-Protein Greek Yogurt Buffalo Bean Dip",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "rules": [
+        "only ~18g protein per serving (board needs 20g+)"
+      ]
+    },
+    "date": "2026-12-26"
+  },
+  {
+    "title": "Crispy Air Fryer Tempeh and Edamame Grain Bowls",
+    "board": "High Protein Vegetarian",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The recipe calls for 1 tbsp total of sesame oil divided, but the marinade step instructs to use 'half of the sesame oil' and the sauce step instructs to use 'remaining sesame oil', leaving no oil for the rest of the sauce or creating conflicting quantities.",
+            "Step 2 uses 1 tbsp soy sauce and half of the garlic powder, but leaves no soy sauce for the peanut sauce which later calls for 'remaining soy sauce' (implying another portion should have been reserved)."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Air Fryer Tofu and Edamame Grain Bowl Method",
+              "url": "https://www.seriouseats.com"
+            },
+            {
+              "name": "BBC Good Food - Tempeh and Grain Bowl Recipes",
+              "url": "https://www.bbcgoodfood.com"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Air frying edamame at 380°F for 12 minutes without covering will cause the edamame to dry out completely, shrivel, and potentially pop or burn. Edamame cooks much faster than tempeh or needs less harsh direct heat.",
+            "The recipe steps mention using 'half of the garlic powder' in the marinade, but the ingredient note states 'divided (1 tsp for tempeh/edamame, 2 tbsp for the sauce)' which conflicts and misses that the sauce doesn't use garlic powder in the steps."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Crispy Air Fryer Tofu and Grain Bowls",
+              "url": "https://www.seriouseats.com"
+            },
+            {
+              "name": "Cookie and Kate - Peanut Tofu & Edamame Bowl",
+              "url": "https://cookieandkate.com"
+            },
+            {
+              "name": "BBC Good Food - Tempeh Grain Bowl",
+              "url": "https://www.bbcgoodfood.com"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-26"
+  },
+  {
+    "title": "High-Protein Charcuterie Nachos with Turkey Pepperoni",
+    "board": "High Protein Snacks",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "The ingredient list is missing the names of the ingredients for the mozzarella, turkey pepperoni, tomatoes, and olives.",
+            "The cooking time for the second bake is slightly long for pre-toasted chips, risking burning the pita edges before the cheese is fully melted."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Homemade Pita Chips",
+              "url": "https://www.seriouseats.com/homemade-pita-chips-recipe"
+            },
+            {
+              "name": "Allrecipes - Easy Pita Nachos",
+              "url": "https://www.allrecipes.com/recipe/236688/pita-nachos/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "The pita chips will likely become soggy or burn if baked for 6-8 minutes then an additional 3-5 minutes with toppings. The total time is excessive for thin pita triangles.",
+            "The recipe lacks a fat source (olive oil) to ensure the pita chips crisp properly rather than just drying out.",
+            "The ingredient ratio of cheese to pita is low; 1 cup of cheese for 4 pitas (approx 32 chips) will result in very sparse coverage."
+          ],
+          "sources": [
+            {
+              "name": "Serious Eats - Homemade Pita Chips",
+              "url": "https://www.seriouseats.com/homemade-pita-chips-recipe"
+            },
+            {
+              "name": "BBC Good Food - Loaded Nachos",
+              "url": "https://www.bbcgoodfood.com/recipes/loaded-nachos"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-26"
+  },
+  {
+    "title": "Vanilla Protein Power Balls with Chia Seeds",
+    "board": "High Protein Snacks",
+    "reason": {
+      "rules": [
+        "only ~9g protein per serving (board needs 10g+)"
+      ]
+    },
+    "date": "2026-12-26"
+  },
+  {
+    "title": "Hard-Boiled Egg and Avocado Protein Snack Plate",
+    "board": "High Protein Snacks",
+    "reason": "write failed: gemini-3.7-flash: HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+    "date": "2026-12-26"
+  },
+  {
+    "title": "Whipped Cottage Cheese Bowl with Raspberries and Honey",
+    "board": "High Protein Snacks",
+    "reason": "write failed: gemini-3.6-flash: HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+    "date": "2026-12-26"
   }
 ]

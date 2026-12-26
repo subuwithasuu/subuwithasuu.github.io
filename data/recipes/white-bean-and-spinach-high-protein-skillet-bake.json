@@ -1,0 +1,267 @@
+{
+  "title": "White Bean and Spinach High-Protein Skillet Bake",
+  "description": "A cozy skillet bake packed with creamy cannellini beans, fresh spinach, and melted mozzarella. Quick to assemble and easy to reheat for busy weekdays.",
+  "cuisine": "American",
+  "category": "Dinner",
+  "servings": 4,
+  "protein_g_per_serving": 24,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "ingredients": [
+    {
+      "qty": "3",
+      "unit": "cans",
+      "item": "cannellini beans, rinsed and drained",
+      "metric": "1200 g",
+      "note": "or great northern beans"
+    },
+    {
+      "qty": "5",
+      "unit": "cups",
+      "item": "fresh baby spinach",
+      "metric": "150 g",
+      "note": "loosely packed"
+    },
+    {
+      "qty": "2 1/2",
+      "unit": "cups",
+      "item": "marinara sauce",
+      "metric": "625 ml",
+      "note": "your favorite brand"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "shredded mozzarella cheese",
+      "metric": "112 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "grated parmesan cheese",
+      "metric": "50 g",
+      "note": "freshly grated"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "olive oil",
+      "metric": "30 ml",
+      "note": "divided"
+    },
+    {
+      "qty": "3",
+      "unit": "cloves",
+      "item": "garlic, minced",
+      "metric": "9 g",
+      "note": "about 1 tablespoon"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "dried oregano",
+      "metric": "3 g",
+      "note": "crushed"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "red pepper flakes",
+      "metric": "1 g",
+      "note": "optional"
+    },
+    {
+      "qty": "3/4",
+      "unit": "tsp",
+      "item": "kosher salt",
+      "metric": "4 g",
+      "note": "or to taste"
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "1 g",
+      "note": "freshly ground"
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 400°F (200°C).",
+    "Heat 1 tablespoon of olive oil in a 10-inch oven-safe skillet over medium-high heat for 2 minutes until shimmering.",
+    "Add the minced garlic, dried oregano, and red pepper flakes, stirring constantly for 30 seconds until fragrant and lightly golden.",
+    "Add the fresh baby spinach and cook over medium heat for 2 minutes, stirring frequently until completely wilted and reduced in volume.",
+    "Stir in the rinsed cannellini beans, marinara sauce, salt, and black pepper, bringing the mixture to a gentle simmer over medium heat for 5 minutes until heated through and slightly thickened.",
+    "Remove the skillet from the heat and stir in half of the mozzarella cheese and all of the parmesan cheese until melted and incorporated.",
+    "Sprinkle the remaining mozzarella cheese evenly over the top of the bean mixture.",
+    "Transfer the skillet to the preheated oven and bake at 400°F (200°C) for 10 minutes until the cheese is melted, bubbly, and lightly browned at the edges."
+  ],
+  "tips": [
+    "Swap cannellini beans for great northern or butter beans if preferred.",
+    "Store leftovers in an airtight container in the refrigerator for up to 4 days.",
+    "Reheat single portions in the microwave for 90 seconds until hot."
+  ],
+  "storage": "Keeps well in an airtight container in the refrigerator for up to 4 days. Freezing is not recommended due to the texture of the beans.",
+  "tools": [
+    "10-inch oven-safe skillet",
+    "wooden spoon",
+    "measuring cups",
+    "can opener"
+  ],
+  "keywords": [
+    "high protein meals",
+    "high protein dinner",
+    "high protein vegetarian recipes",
+    "white bean skillet bake",
+    "vegetarian high protein dinner",
+    "easy high protein meal prep",
+    "high protein low calorie meals",
+    "high protein recipes"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Meals: White Bean and Spinach Skillet Bake",
+      "description": "Looking for high protein meals? This white bean and spinach skillet bake delivers 24g of protein per serving and comes together in just 30 minutes. Loaded with beans, spinach, and melted cheese, it is an easy vegetarian dinner. Save it for your next meal prep.",
+      "overlay": "24g Protein White Bean Skillet",
+      "subline": "Ready in 30 Minutes",
+      "alt_text": "A warm iron skillet filled with creamy white beans, melted mozzarella, and fresh spinach in marinara sauce."
+    },
+    {
+      "hook_type": "speed",
+      "title": "High Protein Dinner: 30-Minute White Bean Bake",
+      "description": "Make a quick high protein dinner with this 30-minute white bean and spinach skillet bake packed with 24g of protein per serving. Simple ingredients come together for a cozy meatless meal. Save it for your next meal prep.",
+      "overlay": "30-Minute High Protein Dinner",
+      "subline": "24g Protein Per Serving",
+      "alt_text": "Close-up of cheesy baked white beans and spinach in a cast iron pan."
+    },
+    {
+      "hook_type": "budget",
+      "title": "High Protein Recipes: Cheesy White Bean Skillet",
+      "description": "Enjoy easy high protein recipes like this cheesy white bean and spinach skillet bake featuring 24g of protein and a 30-minute cook time. Pantry-friendly beans make this a budget-friendly dinner option. Save it for your next meal prep.",
+      "overlay": "Budget-Friendly White Bean Bake",
+      "subline": "Simple Pantry Ingredients",
+      "alt_text": "Spoon lifting a portion of cheesy white bean and spinach bake from a skillet."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Meal Prep: Vegetarian White Bean Bake",
+      "description": "Master high protein meal prep with this vegetarian white bean and spinach skillet bake offering 24g of protein in every 30-minute serving. A comforting dish loaded with wholesome plant protein and melted cheese. Save it for your next meal prep.",
+      "overlay": "Prep Once, Eat High Protein",
+      "subline": "Vegetarian Skillet Bake",
+      "alt_text": "Overhead shot of a bubbling white bean and spinach bake with golden melted cheese on top."
+    }
+  ],
+  "video_script": {
+    "hook": "Make this cheesy white bean skillet with 24 grams of protein.",
+    "steps_short": [
+      "Sauté garlic, oregano, and red pepper flakes in a skillet.",
+      "Add fresh baby spinach and stir until fully wilted.",
+      "Stir in drained cannellini beans and rich marinara sauce.",
+      "Top with mozzarella and parmesan cheese, then bake until bubbly."
+    ],
+    "outro": "Get the full recipe on the website."
+  },
+  "photo_queries": [
+    "white bean spinach skillet bake in cast iron pan",
+    "cheesy baked white beans with spinach",
+    "vegetarian high protein skillet dinner"
+  ],
+  "must_match": [
+    "bean",
+    "spinach",
+    "skillet",
+    "cheese"
+  ],
+  "board": "High Protein Vegetarian",
+  "slug": "white-bean-and-spinach-high-protein-skillet-bake",
+  "protein_g": 24,
+  "photos": [
+    {
+      "id": "u-avoA6dZXjyw",
+      "width": 2657,
+      "height": 3543,
+      "alt": "A baked casserole with spinach, tomatoes, and crumbled cheese in a glass dish Homemade Spinach Lasagna",
+      "photographer": "Dimitris Asproloupos",
+      "photographer_url": "https://unsplash.com/@dimaspros?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/baked-spinach-and-cheese-casserole-avoA6dZXjyw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1788464730134-333936411dc2?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGNoZWVzeSUyMGJha2VkJTIwd2hpdGUlMjBiZWFucyUyMHdpdGglMjBzcGluYWNofGVufDF8MXx8fDE3OTgyNjg3NjN8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1788464730134-333936411dc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGNoZWVzeSUyMGJha2VkJTIwd2hpdGUlMjBiZWFucyUyMHdpdGglMjBzcGluYWNofGVufDF8MXx8fDE3OTgyNjg3NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/avoA6dZXjyw/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fGNoZWVzeSUyMGJha2VkJTIwd2hpdGUlMjBiZWFucyUyMHdpdGglMjBzcGluYWNofGVufDF8MXx8fDE3OTgyNjg3NjN8MA",
+      "score": 11
+    },
+    {
+      "id": "u-482Mnalhsjs",
+      "width": 3648,
+      "height": 5472,
+      "alt": "A close up of a plate of food on a table a beautiful delicious looking plate of fries with cheese and herbs sitting on a table in a restaurant with beautiful lighting",
+      "photographer": "Umer Shahid",
+      "photographer_url": "https://unsplash.com/@popcornhead101?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-close-up-of-a-plate-of-food-on-a-table-482Mnalhsjs?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1734399763029-ef03728648b0?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGNoZWVzeSUyMGJha2VkJTIwd2hpdGUlMjBiZWFucyUyMHdpdGglMjBzcGluYWNofGVufDF8MXx8fDE3OTgyNjg3NjN8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1734399763029-ef03728648b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGNoZWVzeSUyMGJha2VkJTIwd2hpdGUlMjBiZWFucyUyMHdpdGglMjBzcGluYWNofGVufDF8MXx8fDE3OTgyNjg3NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/482Mnalhsjs/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGNoZWVzeSUyMGJha2VkJTIwd2hpdGUlMjBiZWFucyUyMHdpdGglMjBzcGluYWNofGVufDF8MXx8fDE3OTgyNjg3NjN8MA",
+      "score": 4
+    },
+    {
+      "id": "u-gg_PV3EvCaM",
+      "width": 3648,
+      "height": 5472,
+      "alt": "A bowl of mushroom risotto topped with fresh parsley and shredded parmesan cheese",
+      "photographer": "khloe arledge",
+      "photographer_url": "https://unsplash.com/@khloephoto?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/mushroom-risotto-dinner-with-parmesan-gg_PV3EvCaM?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1572424075298-e17403e6f3bf?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fHZlZ2V0YXJpYW4lMjBoaWdoJTIwcHJvdGVpbiUyMHNraWxsZXQlMjBkaW5uZXJ8ZW58MXwxfHx8MTc5ODI2ODc2NHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1572424075298-e17403e6f3bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fHZlZ2V0YXJpYW4lMjBoaWdoJTIwcHJvdGVpbiUyMHNraWxsZXQlMjBkaW5uZXJ8ZW58MXwxfHx8MTc5ODI2ODc2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/gg_PV3EvCaM/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTV8fHZlZ2V0YXJpYW4lMjBoaWdoJTIwcHJvdGVpbiUyMHNraWxsZXQlMjBkaW5uZXJ8ZW58MXwxfHx8MTc5ODI2ODc2NHww",
+      "score": 4
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "fix",
+        "issues": [
+          "Three 15-ounce cans of beans (1200g total) combined with only 1 cup of marinara sauce is heavily unbalanced; standard ratios for bean bakes require at least 2 to 2.5 cups of sauce/liquid for 3 cans of beans to prevent the dish from being overly dry and pasty.",
+          "Missing salt and black pepper seasoning in the ingredient list, which will lead to a bland dish given the large volume of unseasoned beans."
+        ],
+        "sources": [
+          {
+            "name": "Serious Eats - Baked White Beans with Tomatoes and Garlic",
+            "url": "https://www.seriouseats.com/"
+          },
+          {
+            "name": "NYT Cooking - Baked Cannellini Beans With Tomatoes and Parmesan",
+            "url": "https://cooking.nytimes.com/"
+          }
+        ],
+        "grounded": false
+      },
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Baked White Beans with Tomatoes and Garlic",
+            "url": "https://www.seriouseats.com/baked-white-beans-tomatoes-garlic-recipe"
+          },
+          {
+            "name": "NYT Cooking - Baked White Beans With Parmesan and Breadcrumbs",
+            "url": "https://cooking.nytimes.com/recipes/1020815-baked-white-beans-with-parmesan-and-breadcrumbs"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.6-flash"
+  },
+  "created": "2026-12-26"
+}
