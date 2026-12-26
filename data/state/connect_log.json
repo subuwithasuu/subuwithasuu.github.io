@@ -125,6 +125,21 @@
    "date": "2026-12-26",
    "account": "@ScienceMagazine",
    "topic": "Hinagu Fault 2016 Kumamoto sequence"
+  },
+  {
+   "date": "2026-12-27",
+   "account": "@QuantaMagazine",
+   "topic": "presolar grain ages"
+  },
+  {
+   "date": "2026-12-27",
+   "account": "@NEJM",
+   "topic": "STREAM statin discontinuation"
+  },
+  {
+   "date": "2026-12-27",
+   "account": "@TheEconomist",
+   "topic": "first index fund 1976"
   }
  ],
  "pinterest_saves": [
@@ -147,6 +162,11 @@
    "date": "2026-12-26",
    "count": 2,
    "note": "High Protein Dinners: pins by recipe for lunch and dinner, TheMarbledSpoon (5 of 5 for the day)"
+  },
+  {
+   "date": "2026-12-27",
+   "count": 2,
+   "note": "High Protein Dinners: 15 High-Protein Healthy Dinners (creator not shown), 4 High Protein Chicken Dinners by Cookrecipes (2 of 5 for the day)"
   }
  ],
  "pinterest_follows": [
@@ -212,5 +232,13 @@
   "run1": "Chrome was closed; opened it, X and Pinterest signed in. Posted chatbot safe-advice study (n-2026-12-25-2xx, Science) live about 10:09 with the new motion video, link in second post. Bank of England post moved from 12-26 21:00 to 2027-01-11 21:00 with its new motion video. X list verified: 23 posts, buffer ends 2027-01-11T21:00 (16 days), no workflow dispatch for news. Grok 4.8 (1.8T) not posted: announced only, no release or benchmarks. 3 X replies, 4 X follows, 3 Pinterest saves, 1 Pinterest follow. Reddit drafts R38-R42 added. health.json: LinkedIn runway only (parked). LinkedIn untouched. Note: do not use x.com/intent/post?in_reply_to for replies, it opens no composer; use the reply box on the post page.",
   "run2": "Chrome was closed; opened it, X and Pinterest signed in. No new X post: X news = SpaceX (already posted), politics, crime; Grok 4.8 still unreleased; fresh queue items (NbP wires, CRISPR sickle cell) not bigger than the schedule. X list verified: 23 slots, buffer ends 2027-01-11T21:00 (16 days), no dispatch, nothing scheduled. 3 X replies (6 today), 2 X follows (6 today), 2 Pinterest saves (5 today), 0 Pinterest follows. Reddit drafts already added today (R38-R42), none added. health.json: LinkedIn runway only (parked). LinkedIn untouched.",
   "run3": "Chrome was closed; opened it, X signed in. No new X post: X news = SpaceX (already posted), politics; GLM-5.4 open weights (23 Dec) has no published benchmark scores, not bigger than the schedule. X list verified: 23 slots plus the known duplicates on 12-27 05:00 and 21:00 (left alone, owner decides), buffer ends 2027-01-11T21:00 (16 days), no dispatch, nothing scheduled. 3 X replies (9 today), 4 X follows (10 today). Pinterest not opened (5 of 5 saves already done today). Reddit drafts already added today (R38-R42), none added. health.json: LinkedIn runway only (parked). LinkedIn untouched."
+ },
+ "2026-12-27": {
+  "x_follows": [
+   "TheEconomist",
+   "bmj_latest",
+   "AnnalsofIM"
+  ],
+  "run1": "About 04:25. Chrome connected, X and Pinterest signed in. No new X post: X news = politics, sport, TV; Grok 4.8 still unreleased; web search found no field story dated 26-27 Dec; fresh queue items (NbP wires, CRISPR sickle cell) not bigger than the schedule. X list verified: 23 slots plus the known duplicates on 12-27 05:00 and 21:00 (left alone, owner decides), buffer ends 2027-01-11T21:00 (15.7 days), no dispatch, nothing scheduled. 3 X replies (3 of 10 today), 3 X follows (3 of 15 today), 2 Pinterest saves (2 of 5 today), 0 Pinterest follows. Reddit drafts R43-R47 added. health.json: LinkedIn runway only (parked). LinkedIn untouched."
  }
 }

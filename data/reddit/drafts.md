@@ -7,6 +7,25 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R47 | comment | r/hardware or r/materials (check rules; no links) | status: draft
+Comment: The odd part is the direction of the effect. Copper wires conduct worse as they get very thin, because surface roughness gets in the way of the current. The Stanford team found the opposite in niobium phosphide ribbons: resistivity fell as they shrank to 5-6 nanometers wide, at room temperature. It is a lab result, not a shipping chip.
+
+## R46 | comment | r/space or r/astronomy (check rules; no links) | status: draft
+Comment: Some of these grains are older than the Sun. In a 2020 study of 40 grains from the Murchison meteorite, about 60% formed 4.6 to 4.9 billion years ago. The oldest may be around 7 billion years old, but the margin of error is wide.
+
+## R45 | comment | r/medicine or r/cardiology (check rules; no links) | status: draft
+Comment: Noninferior does not mean identical here. In STREAM, 12.7% of people who stopped their statin had a primary-outcome event over a median of 103 weeks, versus 9.2% of those who continued. These were older adults with at least two chronic conditions and no known atherosclerotic cardiovascular disease. Not medical advice.
+
+## R44 | discussion post | r/Bogleheads or r/investing (read sidebar rules first) | status: draft
+Title: The first index fund for ordinary investors raised $11.3 million against a $150 million target. What made people come round to it?
+Body: Vanguard's fund launched in August 1976 and turned 50 this year. The money was too little to buy all 500 stocks in the index, and critics called it "Bogle's folly". Was it low fees, the performance record, or something else that changed minds?
+(Not investment advice.)
+
+## R43 | discussion post | r/medicine or r/AskDocs (read sidebar rules first) | status: draft
+Title: STREAM found stopping statins noninferior in some older adults, yet the event counts were 12.7% vs 9.2%. How would you explain that to a patient?
+Body: The trial (NEJM, presented at AHA 2026) covered older adults with at least two chronic conditions and no known atherosclerotic cardiovascular disease. Median follow-up was 103 weeks. The difference in event-free survival at 2 years was about 2 weeks, in favour of continuing. How do you weigh that against taking one less pill?
+(Not medical advice.)
+
 ## R42 | comment | r/cardiology or r/medicine (check rules; no links) | status: draft
 Comment: The phase 3 ACACIA-HCM result for aficamten in nonobstructive hypertrophic cardiomyopathy has two sides. Quality-of-life scores rose 11.4 points versus 8.4 on placebo at 36 weeks, and exercise capacity also improved. Serious adverse events were 20.2% versus 14.7%, and more patients had a temporary drop in heart pumping function (10.5% versus 0.8%). Not medical advice.
 
