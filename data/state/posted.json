@@ -7195,5 +7195,27 @@
     "layout": "roundup",
     "palette": 0,
     "protein_g": 107
+  },
+  {
+    "pin_id": "2026-12-26-02",
+    "via": "rss",
+    "slot": "2026-12-26#02",
+    "slug": "high-protein-greek-yogurt-caesar-chicken-salad-cups",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Snacks",
+    "title": "High Protein Snacks: Greek Yogurt Caesar Chicken Salad Cups",
+    "description": "Make high protein snacks fast with these Greek Yogurt Caesar Chicken Salad Cups delivering 29g protein in just 25 minutes. Creamy dressing coats tender chicken inside crisp romaine cups. Save it for your next meal prep.",
+    "alt_text": "Diced chicken mixed with creamy Greek yogurt dressing served inside crisp green romaine lettuce leaves.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-greek-yogurt-caesar-chicken-salad-cups/?pin=2026-12-26-02",
+    "image": "pins/2026-12-26-02.jpg",
+    "posted_at": "2026-12-26T23:05:28.341959+00:00",
+    "hook_type": "number",
+    "overlay": "29g Protein Caesar Chicken Cups",
+    "layout": "split",
+    "palette": 1,
+    "category": "Snack",
+    "protein_g": 29,
+    "total_minutes": 25
   }
 ]
