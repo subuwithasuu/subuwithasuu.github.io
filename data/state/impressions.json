@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T04:14:14.071893+00:00",
+  "updated": "2026-12-26T04:24:16.635276+00:00",
   "daily": {
     "2026-11-25": 0,
     "2026-11-26": 0,
@@ -29,13 +29,14 @@
     "2026-12-20": 99,
     "2026-12-21": 5,
     "2026-12-22": 3,
-    "2026-12-23": 1,
+    "2026-12-23": 2,
     "2026-12-24": 34,
-    "2026-12-25": 0
+    "2026-12-25": 0,
+    "2026-12-26": 1
   },
   "boards_30d": {
     "https://www.pinterest.com/theeasyproteinkitchen/30-minute-high-protein-meals/": {
-      "Impressions": 105,
+      "Impressions": 106,
       "Engagement": 2,
       "Pin clicks": 0,
       "Outbound clicks": 0,
@@ -63,7 +64,7 @@
       "Saves": 1
     },
     "https://www.pinterest.com/theeasyproteinkitchen/high-protein-dinners/": {
-      "Impressions": 56,
+      "Impressions": 57,
       "Engagement": 1,
       "Pin clicks": 1,
       "Outbound clicks": 0,
@@ -93,7 +94,7 @@
   },
   "pins_30d": {
     "https://www.pinterest.com/pin/275915914668866014/": {
-      "Impressions": 68
+      "Impressions": 69
     },
     "https://www.pinterest.com/pin/275915914668953216/": {
       "Impressions": 16
@@ -137,6 +138,9 @@
     "https://www.pinterest.com/pin/275915914669025791/": {
       "Impressions": 6
     },
+    "https://www.pinterest.com/pin/275915914669080828/": {
+      "Impressions": 6
+    },
     "https://www.pinterest.com/pin/275915914668866003/": {
       "Impressions": 6
     },
@@ -154,9 +158,6 @@
     },
     "https://www.pinterest.com/pin/275915914669025978/": {
       "Impressions": 6
-    },
-    "https://www.pinterest.com/pin/275915914669080828/": {
-      "Impressions": 5
     },
     "https://www.pinterest.com/pin/275915914669127775/": {
       "Impressions": 5
