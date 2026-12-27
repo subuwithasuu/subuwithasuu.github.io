@@ -7230,5 +7230,27 @@
     "posted_at": "2026-12-27T13:00:00+00:00",
     "style": "eclipse",
     "hook_type": "number"
+  },
+  {
+    "pin_id": "2026-12-26-03",
+    "via": "rss",
+    "slot": "2026-12-26#03",
+    "slug": "vanilla-whey-cream-of-rice-berry-bowl",
+    "kind": "image",
+    "variant": 3,
+    "board": "30 Minute High Protein Meals",
+    "title": "Vanilla Whey & Cream of Rice Berry Bowl for Muscle Recovery",
+    "description": "Fuel your morning with this Vanilla Whey and Cream of Rice Berry Bowl, featuring 28g of protein in a 10-minute recipe. It is designed for those who need a fast, effective meal. Save it for your next meal prep.",
+    "alt_text": "A clean, high-protein breakfast bowl served in a modern kitchen setting.",
+    "link": "https://easyproteinkitchen.online/recipes/vanilla-whey-cream-of-rice-berry-bowl/?pin=2026-12-26-03",
+    "image": "pins/2026-12-26-03.jpg",
+    "posted_at": "2026-12-27T02:02:07.030595+00:00",
+    "hook_type": "outcome",
+    "overlay": "Build Muscle With 28g Protein",
+    "layout": "band",
+    "palette": 2,
+    "category": "Breakfast",
+    "protein_g": 28,
+    "total_minutes": 10
   }
 ]
