@@ -1,0 +1,47 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "volt",
+  "format": "square",
+  "kicker": "AI and maths",
+  "hook": {
+    "words": [
+      "AI claims",
+      "the whole",
+      "proof"
+    ],
+    "highlight": 1,
+    "line": "OpenAI says it solved a famous maths puzzle",
+    "icon": "brain-circuit"
+  },
+  "beats": [
+    {
+      "type": "metric",
+      "value": 8,
+      "label": "new papers fill the gap left by last week's proof",
+      "icon": "file-text"
+    },
+    {
+      "type": "points",
+      "title": "What we know so far",
+      "items": [
+        {
+          "icon": "sigma",
+          "text": "It links prime numbers to fractions"
+        },
+        {
+          "icon": "cpu",
+          "text": "OpenAI posted a computer-checked proof"
+        },
+        {
+          "icon": "users",
+          "text": "Experts still have to review it"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "The proof is out. Now humans have to understand it",
+    "highlight": "understand",
+    "source": "OpenAI maths repository, Dec 2026"
+  }
+}

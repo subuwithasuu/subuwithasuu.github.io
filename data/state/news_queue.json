@@ -3777,5 +3777,63 @@
       "date": "26 Dec 2026",
       "disclaimer": "General information only. Not medical advice."
     }
+  },
+  {
+    "id": "n-2026-12-27-3",
+    "day": "2026-12-27",
+    "field": "SCIENCE",
+    "headline": "OpenAI Claims a Full Proof of the Birch and Swinnerton-Dyer Conjecture",
+    "x_text": "OpenAI says its AI has now proved the full Birch and Swinnerton-Dyer conjecture. Eight new papers add the exact formula its 19 December proof left open. A computer-checked version is posted too, but experts have yet to review it.",
+    "li_text": "OpenAI says its AI has now proved the full Birch and Swinnerton-Dyer conjecture. Eight new papers add the exact formula its 19 December proof left open. A computer-checked version is posted too, but experts have yet to review it.",
+    "link": "https://github.com/openai/math/blob/main/history.md",
+    "source": "OpenAI",
+    "image": "data/news/n-2026-12-27-3.png",
+    "status": "ready",
+    "bank": false,
+    "score": 1.6,
+    "page": {
+      "field": "SCIENCE",
+      "accent": "#FBBF24",
+      "headline": "OpenAI Claims a Full Proof of the Birch and Swinnerton-Dyer Conjecture",
+      "stat": {
+        "value": "8",
+        "label": "New papers posted by OpenAI"
+      },
+      "facts": [
+        "OpenAI's first proof, posted 19 December, left an exact formula open in general.",
+        "Eight new papers claim that formula for every abelian variety over a number field.",
+        "OpenAI also posted Lean code so a computer can check the main result.",
+        "The new papers have not been peer reviewed."
+      ],
+      "why": "It links prime numbers to fraction solutions of equations, a central puzzle in number theory.",
+      "kind": "stack",
+      "maker": "OpenAI",
+      "parts": [
+        {
+          "name": "The Curve",
+          "detail": "An elliptic curve is a simple equation. Some have endless fraction solutions, some only a few.",
+          "art": "<path d=\"M330 280 C330 170 470 170 470 280 C470 390 330 390 330 280 Z\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.15\"></path><path d=\"M760 80 C600 160 560 220 560 280 C560 340 600 400 760 480\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><line x1=\"220\" y1=\"280\" x2=\"800\" y2=\"280\" stroke=\"currentColor\" stroke-width=\"2\"></line><circle cx=\"400\" cy=\"198\" r=\"9\" fill=\"currentColor\"></circle><circle cx=\"640\" cy=\"155\" r=\"9\" fill=\"currentColor\"></circle><text x=\"500\" y=\"540\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"30\">The Curve</text>"
+        },
+        {
+          "name": "The Prediction",
+          "detail": "Birch and Swinnerton-Dyer said counting solutions with prime numbers reveals how many fraction solutions exist.",
+          "art": "<rect x=\"200\" y=\"160\" width=\"200\" height=\"220\" rx=\"16\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><rect x=\"600\" y=\"160\" width=\"200\" height=\"220\" rx=\"16\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><circle cx=\"260\" cy=\"220\" r=\"12\" fill=\"currentColor\"></circle><circle cx=\"340\" cy=\"260\" r=\"12\" fill=\"currentColor\"></circle><circle cx=\"280\" cy=\"320\" r=\"12\" fill=\"currentColor\"></circle><line x1=\"640\" y1=\"270\" x2=\"760\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"5\"></line><path d=\"M420 270 H580 M560 250 L580 270 L560 290\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><text x=\"300\" y=\"430\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">prime numbers</text><text x=\"700\" y=\"430\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">fraction solutions</text>"
+        },
+        {
+          "name": "The Missing Formula",
+          "detail": "The 19 December proof left an exact formula open in general. The new papers claim to supply it.",
+          "art": "<rect x=\"250\" y=\"200\" width=\"150\" height=\"150\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"425\" y=\"200\" width=\"150\" height=\"150\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"600\" y=\"200\" width=\"150\" height=\"150\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"12,10\" fill=\"none\"></rect><path d=\"M675 90 V180 M655 160 L675 180 L695 160\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><text x=\"675\" y=\"400\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">exact formula</text>"
+        },
+        {
+          "name": "The Check",
+          "detail": "OpenAI posted Lean code that lets a computer check the main result. Experts have yet to review the papers.",
+          "art": "<rect x=\"280\" y=\"110\" width=\"440\" height=\"280\" rx=\"18\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.12\"></rect><line x1=\"330\" y1=\"180\" x2=\"560\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"330\" y1=\"230\" x2=\"600\" y2=\"230\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"330\" y1=\"280\" x2=\"520\" y2=\"280\" stroke=\"currentColor\" stroke-width=\"4\"></line><path d=\"M600 310 L630 340 L685 270\" stroke=\"currentColor\" stroke-width=\"7\" fill=\"none\"></path><path d=\"M440 390 V440 H560 V390\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">computer check</text>"
+        }
+      ],
+      "source": "OpenAI",
+      "link": "https://github.com/openai/math/blob/main/history.md",
+      "date": "27 Dec 2026",
+      "disclaimer": ""
+    }
   }
 ]
