@@ -7336,5 +7336,25 @@
     "category": "Breakfast",
     "protein_g": 20,
     "total_minutes": 15
+  },
+  {
+    "pin_id": "roundup-20261227-19",
+    "via": "rss",
+    "slot": "roundup-20261227-19",
+    "slug": "c/high-protein-snacks",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Snacks",
+    "title": "8 High Protein Snacks (10g+ Protein Each)",
+    "description": "8 easy high protein snacks with 10g+ protein per serving: Snacks: Everything Bagel Cottage Cheese Toast with Smoked Salmon, Savory Cottage Cheese Bowl with Soft Boiled Eggs, Greek Yogurt Caesar Chicken Salad Cups, No-Bake Peanut Butter Oatmeal Protein Balls, Savory Cottage Cheese and Herb Dip with Vegetable Crudites, Greek Yogurt Berry Parfait Bowl, Snacks: Greek Yogurt Chocolate Chip Protein Dip, Whipped Cottage Cheese and Honey Bowl with Almonds. Real recipes with exact amounts and protein per",
+    "alt_text": "Collage of 8 high-protein dishes: Snacks: Everything Bagel Cottage Cheese Toast with Smoked Salmon, Savory Cottage Cheese Bowl with Soft Boiled Eggs, Greek Yogurt Caesar Chicken Salad Cups, No-Bake Peanut Butter Oatmeal Protein Balls, Savory Cottage Cheese and Herb Dip with Vegetable Crudites, Greek Yogurt Berry Parfait Bowl, Snacks: Greek Yogurt Chocolate Chip Protein Dip, Whipped Cottage Cheese and Honey Bowl with Almonds",
+    "link": "https://easyproteinkitchen.online/c/high-protein-snacks/?pin=roundup-20261227-19",
+    "image": "pins/roundup-20261227-19.jpg",
+    "posted_at": "2026-12-27T19:39:23.629377+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "High Protein Snacks",
+    "layout": "roundup",
+    "palette": 0,
+    "protein_g": 10
   }
 ]
