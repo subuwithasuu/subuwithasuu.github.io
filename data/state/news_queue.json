@@ -3655,5 +3655,127 @@
       "date": "25 Dec 2026",
       "disclaimer": "General information only. Not medical advice."
     }
+  },
+  {
+    "id": "n-2026-12-27-1x",
+    "day": "2026-12-27",
+    "field": "TECH",
+    "headline": "Small Open AI Models Lag Behind the Frontier by About 11 Months",
+    "x_text": "Open-weight AI models under 40B parameters trail the frontier by an average of 11.2 months. While lagging 28 months on factual recall, they remain just 5 to 7 months behind on agentic coding and STEM reasoning benchmarks.",
+    "li_text": "Laptop-sized open-weight AI models are catching up to frontier capabilities faster in technical reasoning than factual recall.\n\n• Small open models under 40B parameters lag the overall frontier by an average of 11.2 months.\n• Coding and STEM reasoning trail by 5 to 7 months, while offline factual recall lags by roughly 28 months.\n• Tested on a 48GB MacBook Pro, top models achieved generation speeds up to 157.4 tokens per second.\n\nWhy it matters: Local workflows on standard developer hardware are becoming increasingly practical for complex coding tasks.\n\n#ArtificialIntelligence #MachineLearning #TechNews",
+    "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "source": "Hacker News",
+    "image": "data/news/n-2026-12-27-1x.png",
+    "status": "ready",
+    "bank": false,
+    "score": 1.12,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "Small Open AI Models Lag Behind the Frontier by About 11 Months",
+      "stat": {
+        "value": "11.2 mos",
+        "label": "Average delay of under-40B open models behind the frontier"
+      },
+      "facts": [
+        "Under-40B parameter open models improve at ~13.5 ECI points per year compared to 17.2 for the frontier.",
+        "Small open models are 5-7 months behind on coding benchmarks, but lag ~28 months on factual recall.",
+        "Testing on a 48GB MacBook Pro confirmed a usable context window of at least 256,000 tokens."
+      ],
+      "why": "Developers can run strong coding and reasoning models locally on laptops, with Claude Fable 5 levels projected for mid-2027.",
+      "kind": "stack",
+      "maker": "Epoch AI",
+      "parts": [
+        {
+          "name": "Muse Glimmer 1.5",
+          "detail": "Meta's 30-billion model set an under-40-billion record with an ECI score of 156.3 on December 18, 2026.",
+          "art": "<g stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"><circle cx=\"500\" cy=\"240\" r=\"160\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke-dasharray=\"8 8\"></circle><circle cx=\"500\" cy=\"240\" r=\"100\" fill=\"currentColor\" fill-opacity=\"0.25\"></circle><circle cx=\"500\" cy=\"240\" r=\"40\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><path d=\"M500 40 L500 440 M300 240 L700 240 M358 98 L642 382 M358 382 L642 98\" stroke-width=\"2\" stroke-dasharray=\"4 6\"></path><path d=\"M220 380 L340 380 L420 280 L500 310 L600 160 L780 160\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"600\" cy=\"160\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"780\" cy=\"160\" r=\"8\" fill=\"currentColor\"></circle><path d=\"M780 130 L780 190 M750 160 L810 160\" stroke-width=\"3\"></path><circle cx=\"350\" cy=\"240\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"650\" cy=\"240\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"90\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"390\" r=\"6\" fill=\"currentColor\"></circle><polygon points=\"500,40 490,60 510,60\" fill=\"currentColor\"></polygon></g><text x=\"500\" y=\"480\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Muse Glimmer</text><text x=\"500\" y=\"520\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">ECI score</text>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Laptop Test Rig",
+          "detail": "Epoch verified models on a 48GB MacBook Pro with room for a 256,000-token context window during coding tasks.",
+          "art": "<g stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"><path d=\"M250 360 L750 360 L800 420 L200 420 Z\" fill=\"currentColor\" fill-opacity=\"0.15\"></path><rect x=\"280\" y=\"160\" width=\"440\" height=\"180\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.12\"></rect><rect x=\"430\" y=\"220\" width=\"140\" height=\"70\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.35\"></rect><rect x=\"160\" y=\"60\" width=\"680\" height=\"70\" rx=\"8\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke-dasharray=\"6 6\"></rect><rect x=\"180\" y=\"75\" width=\"60\" height=\"40\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"250\" y=\"75\" width=\"60\" height=\"40\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"320\" y=\"75\" width=\"60\" height=\"40\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"390\" y=\"75\" width=\"60\" height=\"40\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"460\" y=\"75\" width=\"60\" height=\"40\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"530\" y=\"75\" width=\"60\" height=\"40\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"600\" y=\"75\" width=\"60\" height=\"40\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"670\" y=\"75\" width=\"60\" height=\"40\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"740\" y=\"75\" width=\"80\" height=\"40\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><path d=\"M500 160 L500 130\" stroke-width=\"4\"></path><polygon points=\"500,130 493,142 507,142\" fill=\"currentColor\"></polygon><circle cx=\"350\" cy=\"255\" r=\"4\" fill=\"currentColor\"></circle><circle cx=\"370\" cy=\"255\" r=\"4\" fill=\"currentColor\"></circle><circle cx=\"390\" cy=\"255\" r=\"4\" fill=\"currentColor\"></circle></g><text x=\"500\" y=\"475\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Laptop Test Rig</text><text x=\"500\" y=\"515\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">context window</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Benchmark Divergence",
+          "detail": "Small open models are 5 to 7 months behind on coding and STEM reasoning, but lag 28 months on factual recall.",
+          "art": "<g stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"><path d=\"M120 400 L880 400\" stroke-width=\"3\" stroke-dasharray=\"8 8\"></path><path d=\"M150 250 L350 250 C450 250 480 160 600 160 L850 160\" stroke-width=\"5\"></path><path d=\"M150 250 L350 250 C450 250 500 330 650 330 L850 330\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.15\"></path><circle cx=\"150\" cy=\"250\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"850\" cy=\"160\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"850\" cy=\"330\" r=\"10\" fill=\"currentColor\"></circle><path d=\"M600 130 L600 190 M850 130 L850 190 M600 160 L850 160\" stroke-width=\"3\"></path><path d=\"M650 300 L650 360 M850 300 L850 360 M650 330 L850 330\" stroke-width=\"3\"></path><rect x=\"600\" y=\"140\" width=\"250\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"none\"></rect><rect x=\"350\" y=\"310\" width=\"500\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"none\"></rect><path d=\"M350 230 L350 270\" stroke-width=\"3\"></path><path d=\"M480 380 L480 420\" stroke-width=\"2\"></path><path d=\"M750 380 L750 420\" stroke-width=\"2\"></path></g><text x=\"725\" y=\"115\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">coding</text><text x=\"600\" y=\"480\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">factual recall</text>",
+          "img": "p2.jpg"
+        },
+        {
+          "name": "Execution Throughput",
+          "detail": "Across local test runs, generation speeds ranged from 38.3 to 157.4 tokens per second across top small models.",
+          "art": "<g stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"><path d=\"M100 180 L900 180 M100 340 L900 340\" stroke-width=\"4\"></path><rect x=\"120\" y=\"180\" width=\"760\" height=\"160\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"none\"></rect><rect x=\"150\" y=\"210\" width=\"50\" height=\"100\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"250\" y=\"210\" width=\"50\" height=\"100\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"370\" y=\"210\" width=\"40\" height=\"100\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"470\" y=\"210\" width=\"35\" height=\"100\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"550\" y=\"210\" width=\"30\" height=\"100\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"610\" y=\"210\" width=\"25\" height=\"100\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"660\" y=\"210\" width=\"20\" height=\"100\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"700\" y=\"210\" width=\"18\" height=\"100\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"735\" y=\"210\" width=\"15\" height=\"100\" rx=\"3\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"765\" y=\"210\" width=\"12\" height=\"100\" rx=\"3\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><path d=\"M810 260 L870 260 M850 240 L870 260 L850 280\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"200\" cy=\"260\" r=\"4\" fill=\"currentColor\"></circle><circle cx=\"320\" cy=\"260\" r=\"4\" fill=\"currentColor\"></circle><path d=\"M150 380 L870 380\" stroke-width=\"3\" stroke-dasharray=\"6 6\"></path><path d=\"M150 370 L150 390 M870 370 L870 390\" stroke-width=\"3\"></path></g><text x=\"500\" y=\"475\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">tokens per second</text>",
+          "img": "p3.jpg"
+        }
+      ],
+      "source": "Hacker News",
+      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "date": "26 Dec 2026",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2026-12-27-2x",
+    "day": "2026-12-27",
+    "field": "MEDICAL",
+    "headline": "New Machine Learning Stool Test Detects 90% of Colorectal Cancer Cases",
+    "x_text": "University of Geneva researchers developed a machine learning tool that analyzes gut bacterial subspecies in stool samples to detect 90% of colorectal cancer cases, offering a cheaper, non-invasive screening alternative.",
+    "li_text": "A simple stool test may soon detect colorectal cancer nearly as accurately as a colonoscopy.\n\n• Researchers at UNIGE created a catalog of gut bacterial subspecies to spot cancer signatures.\n• Machine learning analyzed stool samples and successfully detected 90% of cancer cases.\n• The non-invasive method serves as a preliminary screen to identify who needs a colonoscopy.\n\nThis approach could make early screening far more accessible as colorectal cancer cases rise.\n\n#MedicalResearch #CancerScreening #Biotech",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "source": "ScienceDaily Health",
+    "image": "data/news/n-2026-12-27-2x.png",
+    "status": "ready",
+    "bank": false,
+    "score": 0.71,
+    "page": {
+      "field": "MEDICAL",
+      "accent": "#F472B6",
+      "headline": "New Machine Learning Stool Test Detects 90% of Colorectal Cancer Cases",
+      "stat": {
+        "value": "90%",
+        "label": "Colorectal cancer cases detected by new stool test AI tool"
+      },
+      "facts": [
+        "Researchers focused on gut bacterial subspecies to capture functional differences linked to disease.",
+        "The AI model detected 90% of colorectal cancer cases, compared to 94% achieved by colonoscopy.",
+        "Colorectal cancer is the second leading cause of cancer death worldwide, with rising youth cases."
+      ],
+      "why": "Non-invasive stool testing makes early cancer screening cheaper and more accessible without requiring immediate colonoscopy.",
+      "kind": "stack",
+      "maker": "University of Geneva",
+      "parts": [
+        {
+          "name": "Subspecies Analysis",
+          "detail": "Researchers targeted bacterial subspecies to capture disease-related functional differences across diverse patient populations.",
+          "art": "<circle cx=\"500\" cy=\"270\" r=\"220\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.12\"></circle><circle cx=\"500\" cy=\"270\" r=\"180\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\" stroke-dasharray=\"8 8\"></circle><rect x=\"340\" y=\"190\" width=\"130\" height=\"50\" rx=\"25\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.25\"></rect><path d=\"M 340 215 Q 310 200 290 220 M 340 215 Q 310 230 290 210\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><rect x=\"530\" y=\"220\" width=\"150\" height=\"55\" rx=\"27\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.25\"></rect><circle cx=\"560\" cy=\"220\" r=\"6\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><circle cx=\"610\" cy=\"220\" r=\"6\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><circle cx=\"650\" cy=\"247\" r=\"6\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><rect x=\"400\" y=\"300\" width=\"180\" height=\"60\" rx=\"30\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><path d=\"M 430 300 L 430 285 M 470 300 L 470 285 M 510 300 L 510 285 M 550 300 L 550 285\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><circle cx=\"430\" cy=\"280\" r=\"5\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><circle cx=\"470\" cy=\"280\" r=\"5\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><circle cx=\"510\" cy=\"280\" r=\"5\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><circle cx=\"550\" cy=\"280\" r=\"5\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><circle cx=\"270\" cy=\"180\" r=\"8\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"710\" cy=\"320\" r=\"12\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><path d=\"M 470 170 L 470 140 M 460 148 L 470 140 L 480 148\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Machine Learning Model",
+          "detail": "AI algorithms processed vast biological data to create a comprehensive catalog of human gut microbiota and identify cancer signatures.",
+          "art": "<rect x=\"150\" y=\"160\" width=\"120\" height=\"180\" rx=\"15\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><line x1=\"180\" y1=\"200\" x2=\"240\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"180\" y1=\"230\" x2=\"240\" y2=\"230\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"180\" y1=\"260\" x2=\"240\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"180\" y1=\"290\" x2=\"220\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"4\"></line><circle cx=\"420\" cy=\"160\" r=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.25\"></circle><circle cx=\"420\" cy=\"250\" r=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.25\"></circle><circle cx=\"420\" cy=\"340\" r=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.25\"></circle><circle cx=\"580\" cy=\"205\" r=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><circle cx=\"580\" cy=\"295\" r=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><polygon points=\"760,200 810,230 810,270 760,300 710,270 710,230\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.35\"></polygon><path d=\"M 270 250 L 400 160 M 270 250 L 400 250 M 270 250 L 400 340\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><path d=\"M 440 160 L 560 205 M 440 160 L 560 295 M 440 250 L 560 205 M 440 250 L 560 295 M 440 340 L 560 205 M 440 340 L 560 295\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><path d=\"M 600 205 L 710 250 M 600 295 L 710 250\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><circle cx=\"335\" cy=\"205\" r=\"5\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"250\" r=\"5\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\"></circle><circle cx=\"655\" cy=\"227\" r=\"5\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\"></circle><text x=\"210\" y=\"100\" text-anchor=\"middle\" font-size=\"30\" fill=\"#ffffff\">BIOLOGICAL DATA</text><text x=\"500\" y=\"440\" text-anchor=\"middle\" font-size=\"30\" fill=\"#ffffff\">AI ALGORITHMS</text><text x=\"760\" y=\"100\" text-anchor=\"middle\" font-size=\"30\" fill=\"#ffffff\">CANCER SIGNATURES</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Stool Sample Screening",
+          "detail": "The non-invasive method detected 90% of cancer cases, outperforming existing non-invasive screening options in studies.",
+          "art": "<rect x=\"220\" y=\"170\" width=\"140\" height=\"230\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.12\"></rect><path d=\"M 240 240 Q 290 230 340 240 L 340 380 Q 290 390 240 380 Z\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.25\"></path><line x1=\"200\" y1=\"170\" x2=\"380\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"5\"></line><circle cx=\"280\" cy=\"290\" r=\"8\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\"></circle><circle cx=\"310\" cy=\"330\" r=\"6\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\"></circle><circle cx=\"260\" cy=\"340\" r=\"10\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><path d=\"M 400 150 L 520 400\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"10 8\"></path><path d=\"M 440 150 L 560 400\" stroke=\"currentColor\" stroke-width=\"4\" stroke-opacity=\"0.5\"></path><path d=\"M 480 275 L 620 275\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M 605 260 L 625 275 L 605 290\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"730\" cy=\"275\" r=\"80\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><circle cx=\"730\" cy=\"275\" r=\"50\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.25\"></circle><path d=\"M 700 275 L 722 297 L 765 255\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><text x=\"290\" y=\"100\" text-anchor=\"middle\" font-size=\"30\" fill=\"#ffffff\">SAMPLE</text><text x=\"500\" y=\"100\" text-anchor=\"middle\" font-size=\"30\" fill=\"#ffffff\">SCREENING</text>",
+          "img": "p2.jpg"
+        },
+        {
+          "name": "Clinical Validation",
+          "detail": "A clinical trial with Geneva University Hospitals is evaluating which cancer stages and tissue lesions the test reliably identifies.",
+          "art": "<path d=\"M 120 220 Q 300 260 500 210 T 880 230\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M 120 300 Q 300 340 500 290 T 880 310\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></path><path d=\"M 120 380 Q 300 420 500 370 T 880 390\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.25\"></path><path d=\"M 450 280 C 430 250 470 210 520 230 C 560 240 550 290 500 300 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.35\"></path><circle cx=\"490\" cy=\"260\" r=\"70\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 6\" fill=\"none\"></circle><circle cx=\"490\" cy=\"260\" r=\"90\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></circle><line x1=\"490\" y1=\"150\" x2=\"490\" y2=\"185\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"490\" y1=\"335\" x2=\"490\" y2=\"370\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"380\" y1=\"260\" x2=\"415\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"565\" y1=\"260\" x2=\"600\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"4\"></line><circle cx=\"470\" cy=\"250\" r=\"6\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\"></circle><circle cx=\"510\" cy=\"275\" r=\"5\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\"></circle><text x=\"490\" y=\"90\" text-anchor=\"middle\" font-size=\"30\" fill=\"#ffffff\">TISSUE LESIONS</text><text x=\"250\" y=\"480\" text-anchor=\"middle\" font-size=\"30\" fill=\"#ffffff\">CANCER STAGES</text><text x=\"750\" y=\"480\" text-anchor=\"middle\" font-size=\"30\" fill=\"#ffffff\">CLINICAL TRIAL</text>",
+          "img": "p3.jpg"
+        }
+      ],
+      "source": "ScienceDaily Health",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "date": "26 Dec 2026",
+      "disclaimer": "General information only. Not medical advice."
+    }
   }
 ]
