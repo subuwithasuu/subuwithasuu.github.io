@@ -4502,7 +4502,7 @@
     {
       "slot": "2026-12-27#00",
       "due": "2026-12-27T12:34:46+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "one-pan-honey-mustard-salmon-and-asparagus-quick-dinner",
         "board": "High Protein Dinners",
@@ -4512,7 +4512,10 @@
         "layout": "band",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-27-00",
+      "posted_at": "2026-12-27T13:23:41.049114+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-27#01",
