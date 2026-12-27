@@ -175,6 +175,21 @@
    "date": "2026-12-27",
    "account": "@CellCellPress",
    "topic": "ferroptosis, iron-dependent cell death 2012"
+  },
+  {
+   "date": "2026-12-28",
+   "account": "@NEJM",
+   "topic": "INTerpath-001 melanoma mRNA vaccine"
+  },
+  {
+   "date": "2026-12-28",
+   "account": "@ScienceMagazine",
+   "topic": "Vampyrocamelus diet and sex differences"
+  },
+  {
+   "date": "2026-12-28",
+   "account": "@newscientist",
+   "topic": "2025 octopus bloom landings"
   }
  ],
  "pinterest_saves": [
@@ -207,6 +222,11 @@
    "date": "2026-12-27",
    "count": 3,
    "note": "High Protein Dinners: 21 High Protein Creamy Chicken Dinners, Chicken Dinner High Protein Easy, 7 High-Protein Chicken Dinners (creators not shown; 5 of 5 for the day)"
+  },
+  {
+   "date": "2026-12-28",
+   "count": 2,
+   "note": "High Protein Dinners: High Protein Turkey Meatloaf Meal Prep, One-Pot Turkey Pasta (creators not shown; 2 of 5 for the day)"
   }
  ],
  "pinterest_follows": [
@@ -292,5 +312,13 @@
   "run2": "About 15:45. Chrome was closed; opened it, X and Pinterest signed in. No new X post: X news = politics, entertainment; Grok 4.8 still unreleased; web search found no field story dated 26-27 Dec bigger than the schedule. X list verified: 22 slots plus the known duplicate on 12-27 21:00 (left alone, owner decides), buffer ends 2027-01-11T21:00 (15.2 days), no dispatch, nothing scheduled. 3 X replies (6 of 10 today), 4 X follows (7 of 15 today), 3 Pinterest saves (5 of 5 today), 0 Pinterest follows. Reddit drafts already added today (R43-R47), none added. health.json: LinkedIn runway only (parked). LinkedIn untouched.",
   "run3": "About 16:25. Chrome connected, X signed in. No new X post: X news = politics, sport, entertainment; web search found no field story dated 26-27 Dec bigger than the schedule. X list verified: 22 slots plus the known duplicate on 12-27 21:00 (left alone, owner decides), buffer ends 2027-01-11T21:00 (15.2 days), no dispatch, nothing scheduled. 3 X replies (9 of 10 today), 3 X follows (10 of 15 today). Pinterest not opened (5 of 5 saves already done today). Reddit drafts already added today (R43-R47), none added. health.json: LinkedIn runway only (parked). LinkedIn untouched.",
   "run4": "About 20:42. Chrome was closed; opened it, X signed in. Big news: OpenAI's 8 papers claiming the full Birch and Swinnerton-Dyer conjecture (repo commit 27 Dec). Posted live about 20:51 (n-2026-12-27-3) with new motion video, link in second post. Displaced post n-2026-12-31-1 (28 Dec 05:00): new copy scheduled for 2027-01-12T21:00, but the old one was NOT deleted (X says it cannot be undone, and the owner's 26 Dec note says delete no old scheduled post), so it is scheduled twice; the owner decides which to delete. Known duplicate on 12-27 21:00 left alone. X buffer ends 2027-01-12T21:00, no dispatch. 1 X reply (10 of 10 today), 2 X follows (12 of 15 today). Pinterest not opened (5 of 5 saves done today). Reddit drafts already added today (R43-R47), none added. health.json: LinkedIn runway only (parked). LinkedIn untouched."
+ },
+ "2026-12-28": {
+  "x_follows": [
+   "bankofengland",
+   "NatureNeuro",
+   "IMFNews"
+  ],
+  "run1": "About 00:25. Chrome connected, X and Pinterest signed in. No new X post: X news = politics, crime, weather; Grok 4.8 still unreleased (only scores are from Musk's own chart); web search found no field story dated 27-28 Dec bigger than the schedule. X list verified: 22 slots, buffer ends 2027-01-12T21:00 (15.9 days), no dispatch, nothing scheduled. n-2026-12-31-1 is still scheduled twice (12-28 05:00 and 2027-01-12 21:00); left alone, owner decides. 3 X replies (3 of 10 today), 3 X follows (3 of 15 today), 2 Pinterest saves (2 of 5 today), 0 Pinterest follows. Reddit drafts R48-R52 added. health.json: LinkedIn runway only (parked). LinkedIn untouched."
  }
 }

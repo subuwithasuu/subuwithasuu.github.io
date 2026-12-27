@@ -7,6 +7,24 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R52 | comment | r/melanoma or r/medicine or r/biotech (read sidebar rules first; no links) | status: draft
+Comment: The timing in INTerpath-001 is interesting. Over a median of 24.6 months, adding the personalized mRNA vaccine to pembrolizumab cut the risk of recurrence or death by 42% (HR 0.58). In the first six months the two groups looked about the same (HR 0.99), so the gap opened later. Not medical advice.
+
+## R51 | comment | r/marinebiology or r/Cornwall (read sidebar rules first; no links) | status: draft
+Comment: The scale is hard to picture without numbers. UK octopus landings passed 400 tonnes in May 2025 alone, when a single month had rarely topped 75 tonnes before. ScienceAlert lists earlier explosions off the south-west coast in 1900 and 1950, so it is rare but not new.
+
+## R50 | comment | r/singularity or r/grok (read sidebar rules first; no links) | status: draft
+Comment: One caution on the Grok 4.8 score. The 56.8 on the Artificial Analysis index comes from a chart Musk posted, and I have not found it published by the testing firm yet. The model was also not released as of 27 December, so nobody outside can check it.
+
+## R49 | discussion post | r/LocalLLaMA or r/LocalLLM (read sidebar rules first) | status: draft
+Title: Epoch AI puts small open models about 11 months behind the frontier, but 28 months behind on factual recall. Does that match your use?
+Body: The figures are for open-weight models under 40B parameters. On coding and STEM reasoning the gap is only 5 to 7 months. Epoch tested on a 48GB MacBook Pro. If recall is the weak spot, do you pair a small model with search or local documents, or switch to a hosted model for those questions?
+
+## R48 | discussion post | r/medicine or r/publichealth (read sidebar rules first) | status: draft
+Title: A stool test using gut bacteria and machine learning found 90% of colorectal cancers, versus 94% for colonoscopy. Where would it fit in screening?
+Body: The University of Geneva team looked at bacterial subspecies rather than whole species. They describe it as a first screen to decide who needs a colonoscopy, not a replacement for one. What would you want to see before using it: false positive rates, early-stage detection, or a trial in a general screening population?
+(Not medical advice.)
+
 ## R47 | comment | r/hardware or r/materials (check rules; no links) | status: draft
 Comment: The odd part is the direction of the effect. Copper wires conduct worse as they get very thin, because surface roughness gets in the way of the current. The Stanford team found the opposite in niobium phosphide ribbons: resistivity fell as they shrank to 5-6 nanometers wide, at room temperature. It is a lab result, not a shipping chip.
 
