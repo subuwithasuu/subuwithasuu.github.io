@@ -4678,6 +4678,51 @@
         "palette": 1
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-30#00",
+      "due": "2026-12-30T13:33:22+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "white-bean-and-spinach-high-protein-skillet-bake",
+        "board": "High Protein Vegetarian",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-30#01",
+      "due": "2026-12-30T17:46:25+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "crockpot-shredded-chicken-taco-bowls-with-black-beans",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "budget",
+        "layout": "band",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-30#02",
+      "due": "2026-12-31T00:10:34+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-snacks-whipped-cottage-cheese-and-pesto-dip",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "split",
+        "palette": 0
+      },
+      "attempts": 0
     }
   ]
 }
