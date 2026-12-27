@@ -7356,5 +7356,25 @@
     "layout": "roundup",
     "palette": 0,
     "protein_g": 10
+  },
+  {
+    "pin_id": "roundup-20261227-22",
+    "via": "rss",
+    "slot": "roundup-20261227-22",
+    "slug": "c/high-protein-meal-prep",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Meal Prep",
+    "title": "High Protein Meal Plan: Full Day of Eating (109g Protein)",
+    "description": "A full day of high protein eating with 109g protein from real food: Cottage Cheese Scrambled Eggs, Garlic Butter Shrimp and Zucchini Noodles, No-Bake Peanut Butter Oatmeal Protein Balls, Honey Garlic Glazed Chicken Thighs. Easy recipes with exact amounts. Save this meal plan for next week.",
+    "alt_text": "High protein meal plan collage: Cottage Cheese Scrambled Eggs, Garlic Butter Shrimp and Zucchini Noodles, No-Bake Peanut Butter Oatmeal Protein Balls, Honey Garlic Glazed Chicken Thighs",
+    "link": "https://easyproteinkitchen.online/c/high-protein-meal-prep/?pin=roundup-20261227-22",
+    "image": "pins/roundup-20261227-22.jpg",
+    "posted_at": "2026-12-27T22:00:29.215168+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "Full Day of Eating",
+    "layout": "roundup",
+    "palette": 4,
+    "protein_g": 109
   }
 ]
