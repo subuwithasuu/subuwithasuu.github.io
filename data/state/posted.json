@@ -7314,5 +7314,27 @@
     "layout": "roundup",
     "palette": 2,
     "protein_g": 30
+  },
+  {
+    "pin_id": "2026-12-27-01",
+    "via": "rss",
+    "slot": "2026-12-27#01",
+    "slug": "jennifer-aniston-style-protein-egg-white-oatmeal-fluffy-creamy",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Breakfast",
+    "title": "15-Minute High Protein Egg White Oatmeal Recipe",
+    "description": "Whip up a fast 15-minute high protein breakfast with this egg white oatmeal recipe that delivers 20g protein. Simple stovetop instructions create an amazingly fluffy texture. Save it for busy weekday mornings.",
+    "alt_text": "A spoon lifting a bite of creamy oatmeal loaded with blueberries.",
+    "link": "https://easyproteinkitchen.online/recipes/jennifer-aniston-style-protein-egg-white-oatmeal-fluffy-creamy/?pin=2026-12-27-01",
+    "image": "pins/2026-12-27-01.jpg",
+    "posted_at": "2026-12-27T17:40:58.842211+00:00",
+    "hook_type": "speed",
+    "overlay": "15-Minute Protein Breakfast",
+    "layout": "split",
+    "palette": 1,
+    "category": "Breakfast",
+    "protein_g": 20,
+    "total_minutes": 15
   }
 ]
