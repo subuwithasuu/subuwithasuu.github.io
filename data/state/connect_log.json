@@ -140,6 +140,21 @@
    "date": "2026-12-27",
    "account": "@TheEconomist",
    "topic": "first index fund 1976"
+  },
+  {
+   "date": "2026-12-27",
+   "account": "@Nature",
+   "topic": "exercise snacks / VILPA study"
+  },
+  {
+   "date": "2026-12-27",
+   "account": "@newscientist",
+   "topic": "vertical pupils 2015 study"
+  },
+  {
+   "date": "2026-12-27",
+   "account": "@ScienceMagazine",
+   "topic": "EBV and multiple sclerosis"
   }
  ],
  "pinterest_saves": [
@@ -167,6 +182,11 @@
    "date": "2026-12-27",
    "count": 2,
    "note": "High Protein Dinners: 15 High-Protein Healthy Dinners (creator not shown), 4 High Protein Chicken Dinners by Cookrecipes (2 of 5 for the day)"
+  },
+  {
+   "date": "2026-12-27",
+   "count": 3,
+   "note": "High Protein Dinners: 21 High Protein Creamy Chicken Dinners, Chicken Dinner High Protein Easy, 7 High-Protein Chicken Dinners (creators not shown; 5 of 5 for the day)"
   }
  ],
  "pinterest_follows": [
@@ -237,8 +257,13 @@
   "x_follows": [
    "TheEconomist",
    "bmj_latest",
-   "AnnalsofIM"
+   "AnnalsofIM",
+   "ReutersScience",
+   "sciam",
+   "PopSci",
+   "SciImmunology"
   ],
-  "run1": "About 04:25. Chrome connected, X and Pinterest signed in. No new X post: X news = politics, sport, TV; Grok 4.8 still unreleased; web search found no field story dated 26-27 Dec; fresh queue items (NbP wires, CRISPR sickle cell) not bigger than the schedule. X list verified: 23 slots plus the known duplicates on 12-27 05:00 and 21:00 (left alone, owner decides), buffer ends 2027-01-11T21:00 (15.7 days), no dispatch, nothing scheduled. 3 X replies (3 of 10 today), 3 X follows (3 of 15 today), 2 Pinterest saves (2 of 5 today), 0 Pinterest follows. Reddit drafts R43-R47 added. health.json: LinkedIn runway only (parked). LinkedIn untouched."
+  "run1": "About 04:25. Chrome connected, X and Pinterest signed in. No new X post: X news = politics, sport, TV; Grok 4.8 still unreleased; web search found no field story dated 26-27 Dec; fresh queue items (NbP wires, CRISPR sickle cell) not bigger than the schedule. X list verified: 23 slots plus the known duplicates on 12-27 05:00 and 21:00 (left alone, owner decides), buffer ends 2027-01-11T21:00 (15.7 days), no dispatch, nothing scheduled. 3 X replies (3 of 10 today), 3 X follows (3 of 15 today), 2 Pinterest saves (2 of 5 today), 0 Pinterest follows. Reddit drafts R43-R47 added. health.json: LinkedIn runway only (parked). LinkedIn untouched.",
+  "run2": "About 15:45. Chrome was closed; opened it, X and Pinterest signed in. No new X post: X news = politics, entertainment; Grok 4.8 still unreleased; web search found no field story dated 26-27 Dec bigger than the schedule. X list verified: 22 slots plus the known duplicate on 12-27 21:00 (left alone, owner decides), buffer ends 2027-01-11T21:00 (15.2 days), no dispatch, nothing scheduled. 3 X replies (6 of 10 today), 4 X follows (7 of 15 today), 3 Pinterest saves (5 of 5 today), 0 Pinterest follows. Reddit drafts already added today (R43-R47), none added. health.json: LinkedIn runway only (parked). LinkedIn untouched."
  }
 }
