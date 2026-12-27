@@ -7217,5 +7217,18 @@
     "category": "Snack",
     "protein_g": 29,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "v-ecl-high-protein-snacks-everything-bagel-cottage-cheese-",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-snacks-everything-bagel-cottage-cheese-toast-with-smoked",
+    "board": "High Protein Snacks",
+    "title": "High Protein Snacks: Everything Bagel Cottage Cheese Toast with Smoked Salmon",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-snacks-everything-bagel-cottage-cheese-toast-with-smoked/?pin=v-ecl-high-protein-snacks-everything-bagel-cottage-cheese-",
+    "variant": null,
+    "posted_at": "2026-12-27T13:00:00+00:00",
+    "style": "eclipse",
+    "hook_type": "number"
   }
 ]
