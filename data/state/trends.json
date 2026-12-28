@@ -1,95 +1,84 @@
 {
-  "updated": "2026-12-28T09:03:56.063221+00:00",
+  "updated": "2026-12-28T19:27:13.188214+00:00",
   "source": "news headlines",
   "trends": [
     {
-      "trend": "High-Protein Party Appetizers & Game-Day Finger Foods",
-      "why_now": "Pinterest searches for protein appetizers are up +90% as hosts prepare for high-protein New Year's Eve hosting and Super Bowl game day snacks.",
+      "trend": "High-Protein Fiber-Rich Salads",
+      "why_now": "Food & Wine notes that a high-protein, high-fiber salad is taking over the internet and is incredibly easy to make.",
       "dish_ideas": [
-        "Whipped Cottage Cheese & Buffalo Chicken Dip",
-        "Air Fryer Greek Yogurt Chicken Tender Bites",
-        "High-Protein White Bean & Feta Dip with Pita Chips"
+        "Mediterranean Chickpea & Chicken Chopped Salad",
+        "High-Protein White Bean and Tuna Greens Bowl"
       ],
       "boards": [
-        "High Protein Snacks",
-        "30 Minute High Protein Meals",
-        "High Protein Chicken Recipes"
-      ],
-      "source": "50 Easy Finger Food Appetizers Everyone Will Love - PureWow"
-    },
-    {
-      "trend": "High-Protein & Fiber Bean-Based Meal Prep",
-      "why_now": "Google searches for high-protein vegetarian meal prep surged +500% alongside Pinterest naming beans and high-fiber foods the top food trend for 2027.",
-      "dish_ideas": [
-        "Mediterranean White Bean & Tuna High-Protein Salad",
-        "Crispy Roasted Chickpea & Cottage Cheese Grain Bowl",
-        "Spicy Black Bean & Edamame Meal Prep Salad"
-      ],
-      "boards": [
-        "High Protein Vegetarian",
-        "High Protein Meal Prep",
-        "Budget High Protein Meals"
-      ],
-      "source": "This High-Protein, High-Fiber Favorite Is the 2027 Food of the Year, According to Pinterest - Real Simple"
-    },
-    {
-      "trend": "Cozy High-Protein Soups & Winter Meal Prep",
-      "why_now": "Search interest for high-protein broccoli cheddar soup (+150%) and meal prep recipes (+120%) is surging for the winter reset.",
-      "dish_ideas": [
-        "High-Protein Broccoli Cheddar Chicken Soup",
-        "Blended Cottage Cheese & Roasted Tomato Basil Soup",
-        "Creamy Greek Yogurt & Turkey Chili"
-      ],
-      "boards": [
-        "High Protein Meal Prep",
         "High Protein Dinners",
-        "High Protein Chicken Recipes"
+        "30 Minute High Protein Meals"
       ],
-      "source": "7 Simple Ways to Make Any Soup a More Satisfying and Filling Meal - Real Simple"
+      "source": "https://www.foodandwine.com/high-protein-high-fiber-salad-trend-8742299"
     },
     {
-      "trend": "Viral Cottage Cheese Desserts & Sweet Snacks",
-      "why_now": "FoodTok creators and mainstream media continue driving massive engagement around cottage cheese transformational dessert hacks.",
+      "trend": "Cottage Cheese Sweet Treats & Toast",
+      "why_now": "Verywell Health highlights viral cottage cheese toast and TikTok-favorite sweet upgrades, paired with broader 'protein-maxxing' search behavior.",
       "dish_ideas": [
-        "High-Protein Blended Cottage Cheese Cookie Dough",
-        "Cottage Cheese Peanut Butter Chocolate Mousse",
-        "High-Protein Cottage Cheese Berry Cheesecake Bowl"
-      ],
-      "boards": [
-        "High Protein Snacks",
-        "High Protein Breakfast"
-      ],
-      "source": "Cottage cheese cookie dough recipe: How to make the viral TikTok treat - ABC News - Breaking News, Latest News and Videos"
-    },
-    {
-      "trend": "Egg-Free High-Protein Breakfasts",
-      "why_now": "High-protein breakfast searches are up +70% as home cooks seek egg-free protein options for quick weekday morning routines.",
-      "dish_ideas": [
-        "High-Protein Greek Yogurt & Chia Seed Overnight Oats",
-        "Savory Tofu Scramble Breakfast Burrito Bowl",
-        "Cottage Cheese & Whey Protein Powder Waffles"
+        "Viral Cottage Cheese Cookie Dough",
+        "Savory Everything Bagel Cottage Cheese Toast with Tomatoes"
       ],
       "boards": [
         "High Protein Breakfast",
-        "High Protein Vegetarian",
-        "30 Minute High Protein Meals"
+        "High Protein Snacks"
       ],
-      "source": "14 High-Protein Breakfast Ideas Without Eggs, According to a Nutritionist - Martha Stewart"
+      "source": "https://www.verywellhealth.com/cottage-cheese-toast-viral-trend-8740123"
     },
     {
-      "trend": "At-Home Fast Food High-Protein Remakes",
-      "why_now": "Search demand for high-protein Taco Bell (+70%) and Chick-fil-A (+50%) orders is driving creators to make quick 30-minute macro-friendly versions at home.",
+      "trend": "Beanmania & Plant-Based High-Protein Staples",
+      "why_now": "Pinterest Predicts and Green Queen note that dry beans and plant-based protein favorites ('Beanmania') are a top 2027 food trend.",
       "dish_ideas": [
-        "Copycat High-Protein Chicken Cheesy Gordita Crunch",
-        "Air Fryer High-Protein Chick-fil-A Chicken Nuggets",
-        "High-Protein Egg McMuffin Breakfast Bake"
+        "High-Protein Creamy White Bean Soup",
+        "Crispy Roasted Chickpea and Black Bean Meal Prep Bowls"
       ],
       "boards": [
-        "30 Minute High Protein Meals",
-        "High Protein Chicken Recipes",
+        "High Protein Vegetarian",
         "High Protein Meal Prep"
       ],
-      "source": "Conagra targets protein, GLP-1 trends with new meals - meat+poultry"
+      "source": "https://www.farms.com/canadian-dry-bean-farmers-take-note-beans-could-be-a-top-food-trend-in-2027-says-pinterest"
+    },
+    {
+      "trend": "Protein-Maxxing Snacks and Bars",
+      "why_now": "Major CPG acquisitions like Hershey buying Built Brands coincide with widespread 'protein-maxxing' and functional snack trends reported across news outlets.",
+      "dish_ideas": [
+        "Homemade Peanut Butter Protein Energy Balls",
+        "No-Bake Chocolate Chip Protein Snack Bars"
+      ],
+      "boards": [
+        "High Protein Snacks",
+        "Budget High Protein Meals"
+      ],
+      "source": "https://www.reuters.com/markets/deals/hershey-expand-protein-bar-market-share-with-28-billion-built-brands-acquisition-2026-12-28/"
+    },
+    {
+      "trend": "Sunday High-Protein Meal Prep Lunches",
+      "why_now": "Google search interest shows massive spikes for high protein meal prep (+90%) and BuzzFeed highlights 24 high-protein lunches to prep on Sunday.",
+      "dish_ideas": [
+        "Lemon Herb Chicken and Quinoa Meal Prep Containers",
+        "Turkey Meatball and Brown Rice Prep Bowls"
+      ],
+      "boards": [
+        "High Protein Meal Prep",
+        "30 Minute High Protein Meals"
+      ],
+      "source": "https://www.buzzfeed.com/high-protein-lunches-meal-prep-sunday"
+    },
+    {
+      "trend": "High-Protein Appetizers for Holiday & New Year Hosting",
+      "why_now": "Pinterest data shows a +90% surge in protein appetizers as users prep for New Year's Eve and upcoming game day hosting moments.",
+      "dish_ideas": [
+        "Buffalo Chicken Dip with Greek Yogurt",
+        "Bacon-Wrapped High-Protein Turkey Meatballs"
+      ],
+      "boards": [
+        "High Protein Dinners",
+        "High Protein Snacks"
+      ],
+      "source": "https://news.pinterest.com/"
     }
   ]
 }
