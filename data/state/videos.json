@@ -1493,5 +1493,19 @@
     "created": "2026-12-27T00:20:11.377181+00:00",
     "uploaded_at": "2026-12-27T01:20:37.218145+00:00",
     "publish_at": "2026-12-27T13:00:00+00:00"
+  },
+  {
+    "id": "v-ecl-high-protein-snacks-greek-yogurt-chocolate-chip-prot",
+    "slug": "high-protein-snacks-greek-yogurt-chocolate-chip-protein-dip",
+    "board": "High Protein Snacks",
+    "style": "eclipse",
+    "hook_type": "number",
+    "title": "High Protein Snacks: Greek Yogurt Chocolate Chip Protein Dip",
+    "description": "High Protein Snacks like this Greek Yogurt Chocolate Chip Protein Dip deliver 11g of protein per serving in just 10 minutes. This creamy, satisfying dip pairs perfectly with crisp apple slices for a quick snack. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-snacks-greek-yogurt-chocolate-chip-protein-dip/?pin=v-ecl-high-protein-snacks-greek-yogurt-chocolate-chip-prot",
+    "keywords": "high protein snacks, protein snacks, high protein recipes, greek yogurt dip, healthy snacks, easy protein snacks, snack ideas",
+    "file": "v-ecl-high-protein-snacks-greek-yogurt-chocolate-chip-prot.mp4",
+    "status": "ready",
+    "created": "2026-12-28T07:52:13.216256+00:00"
   }
 ]
