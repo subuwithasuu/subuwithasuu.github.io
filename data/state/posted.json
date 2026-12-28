@@ -7491,5 +7491,27 @@
     "layout": "roundup",
     "palette": 2,
     "protein_g": 113
+  },
+  {
+    "pin_id": "2026-12-28-02",
+    "via": "rss",
+    "slot": "2026-12-28#02",
+    "slug": "high-protein-chopped-chicken-and-chickpea-salad",
+    "kind": "image",
+    "variant": 0,
+    "board": "30 Minute High Protein Meals",
+    "title": "High Protein Meals: Chopped Chicken and Chickpea Salad",
+    "description": "This high protein chopped chicken and chickpea salad provides 35g of protein per serving and takes 25 minutes to prepare. It is a perfect balance of lean protein and fiber-rich legumes for a quick lunch. Save it for your next meal prep.",
+    "alt_text": "A colorful chopped chicken and chickpea salad in a bowl with lemon-tahini dressing.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-chopped-chicken-and-chickpea-salad/?pin=2026-12-28-02",
+    "image": "pins/2026-12-28-02.jpg",
+    "posted_at": "2026-12-28T23:00:41.387742+00:00",
+    "hook_type": "number",
+    "overlay": "35g Protein Chopped Chicken Salad",
+    "layout": "single",
+    "palette": 4,
+    "category": "Lunch",
+    "protein_g": 35,
+    "total_minutes": 25
   }
 ]

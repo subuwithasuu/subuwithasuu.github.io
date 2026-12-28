@@ -4604,7 +4604,7 @@
     {
       "slot": "2026-12-28#02",
       "due": "2026-12-28T22:42:24+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-chopped-chicken-and-chickpea-salad",
         "board": "30 Minute High Protein Meals",
@@ -4614,7 +4614,10 @@
         "layout": "single",
         "palette": 4
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-28-02",
+      "posted_at": "2026-12-28T23:00:41.387742+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-28#03",
