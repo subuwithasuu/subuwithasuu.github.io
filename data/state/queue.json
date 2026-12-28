@@ -4588,7 +4588,7 @@
     {
       "slot": "2026-12-28#01",
       "due": "2026-12-28T17:25:21+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "savory-everything-bagel-cottage-cheese-and-cucumber-rice-cakes",
         "board": "High Protein Snacks",
@@ -4598,7 +4598,8 @@
         "layout": "band",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-28#02",
