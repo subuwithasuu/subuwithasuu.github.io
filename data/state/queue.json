@@ -4733,6 +4733,66 @@
         "palette": 0
       },
       "attempts": 0
+    },
+    {
+      "slot": "2026-12-31#00",
+      "due": "2026-12-31T13:29:59+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "slow-cooker-high-protein-chicken-and-creamy-mashed-potatoes",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "split",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-31#01",
+      "due": "2026-12-31T17:19:23+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "post-workout-chocolate-protein-cream-of-rice-bowl",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "speed",
+        "layout": "single",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-31#02",
+      "due": "2026-12-31T23:27:17+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-huevos-rancheros-breakfast-skillet",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "speed",
+        "layout": "band",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2026-12-31#03",
+      "due": "2027-01-01T01:19:45+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-snacks-everything-bagel-cottage-cheese-toast-with-smoked",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "split",
+        "palette": 3
+      },
+      "attempts": 0
     }
   ]
 }
