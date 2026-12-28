@@ -1,94 +1,95 @@
 {
-  "updated": "2026-12-21T18:13:41.088866+00:00",
+  "updated": "2026-12-28T09:03:56.063221+00:00",
   "source": "news headlines",
   "trends": [
     {
-      "trend": "Protein-Maxxing High-Fiber Salads",
-      "why_now": "Food & Wine and Healthline report that high-protein, high-fiber internet salads are taking over social feeds alongside the broader 'protein-maxxing' movement.",
+      "trend": "High-Protein Party Appetizers & Game-Day Finger Foods",
+      "why_now": "Pinterest searches for protein appetizers are up +90% as hosts prepare for high-protein New Year's Eve hosting and Super Bowl game day snacks.",
       "dish_ideas": [
-        "High-Protein Chopped Chicken and Chickpea Salad",
-        "Massaged Kale and Edamame Protein Crunch Salad",
-        "Quinoa and Tuna Power Bowl with Lemon-Tahini Dressing"
+        "Whipped Cottage Cheese & Buffalo Chicken Dip",
+        "Air Fryer Greek Yogurt Chicken Tender Bites",
+        "High-Protein White Bean & Feta Dip with Pita Chips"
       ],
       "boards": [
-        "High Protein Dinners",
-        "30 Minute High Protein Meals",
-        "High Protein Meal Prep"
-      ],
-      "source": "https://www.foodandwine.com"
-    },
-    {
-      "trend": "Viral Cottage Cheese Upgrades & Toasts",
-      "why_now": "Verywell Health highlights cottage cheese toast as a top dietitian-approved food trend, backed by taste-test demand for creamy, craveable tubs reported across media.",
-      "dish_ideas": [
-        "Everything Bagel Cottage Cheese Toast with Smoked Salmon",
-        "Whipped Cottage Cheese Bowl with Berries and Honey",
-        "Savory Cottage Cheese Toast with Sliced Avocado and Seeds"
-      ],
-      "boards": [
-        "High Protein Breakfast",
         "High Protein Snacks",
-        "30 Minute High Protein Meals"
+        "30 Minute High Protein Meals",
+        "High Protein Chicken Recipes"
       ],
-      "source": "https://www.verywellhealth.com"
+      "source": "50 Easy Finger Food Appetizers Everyone Will Love - PureWow"
     },
     {
-      "trend": "Beanmania & Plant-Based Protein Prep",
-      "why_now": "Pinterest Predicts 2027 and Green Queen cite beans and plant-based proteins as a massive rising trend, matching search spikes for high-protein vegetarian meal prep.",
+      "trend": "High-Protein & Fiber Bean-Based Meal Prep",
+      "why_now": "Google searches for high-protein vegetarian meal prep surged +500% alongside Pinterest naming beans and high-fiber foods the top food trend for 2027.",
       "dish_ideas": [
-        "High-Protein Three-Bean and Quinoa Chili",
-        "Spiced Crispy Chickpea and Lentil Meal Prep Bowls",
-        "White Bean and Spinach High-Protein Skillet Bake"
+        "Mediterranean White Bean & Tuna High-Protein Salad",
+        "Crispy Roasted Chickpea & Cottage Cheese Grain Bowl",
+        "Spicy Black Bean & Edamame Meal Prep Salad"
       ],
       "boards": [
         "High Protein Vegetarian",
         "High Protein Meal Prep",
         "Budget High Protein Meals"
       ],
-      "source": "https://www.greenqueen.com.media"
+      "source": "This High-Protein, High-Fiber Favorite Is the 2027 Food of the Year, According to Pinterest - Real Simple"
     },
     {
-      "trend": "High-Protein Breakfast Upgrades (No Eggs)",
-      "why_now": "Martha Stewart highlights non-egg high-protein breakfast ideas meeting surging Google search interest for quick morning protein hits.",
+      "trend": "Cozy High-Protein Soups & Winter Meal Prep",
+      "why_now": "Search interest for high-protein broccoli cheddar soup (+150%) and meal prep recipes (+120%) is surging for the winter reset.",
       "dish_ideas": [
-        "Greek Yogurt and Chia Seed Protein Power Bowl",
-        "Jennifer Aniston-Style Protein-Boosted Oatmeal with Almond Butter",
-        "Cottage Cheese and Berry Protein Smoothie"
-      ],
-      "boards": [
-        "High Protein Breakfast",
-        "30 Minute High Protein Meals"
-      ],
-      "source": "https://www.marthastewart.com"
-    },
-    {
-      "trend": "High-Protein Holiday Party Snacks & Appetizers",
-      "why_now": "Pinterest Predicts and seasonal planning for Christmas and New Year's Eve drive massive interest in party-friendly high-protein bites and snacks.",
-      "dish_ideas": [
-        "High-Protein Charcuterie Nachos with Turkey Pepperoni",
-        "Whipped Feta and Greek Yogurt Dip with Crudités",
-        "Balsamic Glazed Chicken Meatball Skewers"
-      ],
-      "boards": [
-        "High Protein Snacks",
-        "High Protein Dinners"
-      ],
-      "source": "https://www.news.pinterest.com"
-    },
-    {
-      "trend": "High-Protein Sunday Meal Prep Lunches",
-      "why_now": "BuzzFeed highlights 24 high-protein lunches to prep on Sunday, aligning directly with strong Google search surges for high-protein meal prep ideas.",
-      "dish_ideas": [
-        "Lemon Herb Chicken and Sweet Potato Meal Prep Containers",
-        "Greek Chicken and Quinoa Salad Meal Prep Boxes",
-        "Turkey Taco and Black Bean Meal Prep Bowls"
+        "High-Protein Broccoli Cheddar Chicken Soup",
+        "Blended Cottage Cheese & Roasted Tomato Basil Soup",
+        "Creamy Greek Yogurt & Turkey Chili"
       ],
       "boards": [
         "High Protein Meal Prep",
-        "High Protein Chicken Recipes",
+        "High Protein Dinners",
+        "High Protein Chicken Recipes"
+      ],
+      "source": "7 Simple Ways to Make Any Soup a More Satisfying and Filling Meal - Real Simple"
+    },
+    {
+      "trend": "Viral Cottage Cheese Desserts & Sweet Snacks",
+      "why_now": "FoodTok creators and mainstream media continue driving massive engagement around cottage cheese transformational dessert hacks.",
+      "dish_ideas": [
+        "High-Protein Blended Cottage Cheese Cookie Dough",
+        "Cottage Cheese Peanut Butter Chocolate Mousse",
+        "High-Protein Cottage Cheese Berry Cheesecake Bowl"
+      ],
+      "boards": [
+        "High Protein Snacks",
+        "High Protein Breakfast"
+      ],
+      "source": "Cottage cheese cookie dough recipe: How to make the viral TikTok treat - ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "trend": "Egg-Free High-Protein Breakfasts",
+      "why_now": "High-protein breakfast searches are up +70% as home cooks seek egg-free protein options for quick weekday morning routines.",
+      "dish_ideas": [
+        "High-Protein Greek Yogurt & Chia Seed Overnight Oats",
+        "Savory Tofu Scramble Breakfast Burrito Bowl",
+        "Cottage Cheese & Whey Protein Powder Waffles"
+      ],
+      "boards": [
+        "High Protein Breakfast",
+        "High Protein Vegetarian",
         "30 Minute High Protein Meals"
       ],
-      "source": "https://www.buzzfeed.com"
+      "source": "14 High-Protein Breakfast Ideas Without Eggs, According to a Nutritionist - Martha Stewart"
+    },
+    {
+      "trend": "At-Home Fast Food High-Protein Remakes",
+      "why_now": "Search demand for high-protein Taco Bell (+70%) and Chick-fil-A (+50%) orders is driving creators to make quick 30-minute macro-friendly versions at home.",
+      "dish_ideas": [
+        "Copycat High-Protein Chicken Cheesy Gordita Crunch",
+        "Air Fryer High-Protein Chick-fil-A Chicken Nuggets",
+        "High-Protein Egg McMuffin Breakfast Bake"
+      ],
+      "boards": [
+        "30 Minute High Protein Meals",
+        "High Protein Chicken Recipes",
+        "High Protein Meal Prep"
+      ],
+      "source": "Conagra targets protein, GLP-1 trends with new meals - meat+poultry"
     }
   ]
 }
