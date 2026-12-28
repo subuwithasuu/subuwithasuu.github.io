@@ -7376,5 +7376,27 @@
     "layout": "roundup",
     "palette": 4,
     "protein_g": 109
+  },
+  {
+    "pin_id": "2026-12-27-02",
+    "via": "rss",
+    "slot": "2026-12-27#02",
+    "slug": "meal-prep-turkey-sausage-and-spinach-egg-muffins",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Meal Prep",
+    "title": "Meal Prep High Protein Turkey Sausage Egg Muffins",
+    "description": "Prep breakfast once and enjoy 31g of protein every morning with these turkey sausage and spinach egg muffins. Simple, macro-friendly, and delicious. Save it for your next meal prep.",
+    "alt_text": "Three meal prep egg muffins stacked neatly on a plate next to fresh spinach.",
+    "link": "https://easyproteinkitchen.online/recipes/meal-prep-turkey-sausage-and-spinach-egg-muffins/?pin=2026-12-27-02",
+    "image": "pins/2026-12-27-02.jpg",
+    "posted_at": "2026-12-28T00:02:49.404766+00:00",
+    "hook_type": "outcome",
+    "overlay": "Prep High Protein Breakfast All Week",
+    "layout": "single",
+    "palette": 3,
+    "category": "Breakfast",
+    "protein_g": 31,
+    "total_minutes": 40
   }
 ]
