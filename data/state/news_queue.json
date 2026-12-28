@@ -3837,5 +3837,127 @@
     },
     "posted_local": "2026-12-27 20:51",
     "posted_via": "chrome"
+  },
+  {
+    "id": "n-2026-12-28-1x",
+    "day": "2026-12-28",
+    "field": "FINANCE",
+    "headline": "BYD Rollout of Self-Driving Software Upgrade Reaches 3 Million Vehicles",
+    "x_text": "Electric vehicle maker BYD is rolling out an over-the-air software update to 3 million cars in China, enabling independent city street navigation via its God's Eye C system, with plans for hands-off vehicles by 2028.",
+    "li_text": "BYD is pushing self-driving software updates to 3 million vehicles across China.\n\n• The over-the-air update deploys BYD's God's Eye C advanced driver-assistance system.\n• Upgraded vehicles will be capable of navigating Chinese city streets independently.\n• BYD aims to achieve mass production of fully hands-off autonomous vehicles by 2028.\n\nThis technological expansion highlights how leading EV manufacturers are utilizing software updates to drive vehicle adoption.\n\n#ElectricVehicles #AutonomousDriving #BYD",
+    "link": "https://www.scmp.com/business/china-evs/article/3379532/byd-software-update-gives-3-million-cars-independent-navigation-chinese-streets",
+    "source": "SCMP",
+    "image": "data/news/n-2026-12-28-1x.png",
+    "status": "ready",
+    "bank": false,
+    "score": 0.93,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "BYD Rollout of Self-Driving Software Upgrade Reaches 3 Million Vehicles",
+      "stat": {
+        "value": "3 Million",
+        "label": "BYD cars in China receiving upgraded self-driving software"
+      },
+      "facts": [
+        "BYD is deploying an over-the-air update for its God's Eye C advanced driver-assistance system.",
+        "The software upgrade enables vehicles to independently navigate city streets across China.",
+        "BYD expects to begin mass-producing hands-off autonomous vehicles by 2028."
+      ],
+      "why": "Automaker BYD is leveraging advanced driver-assist software updates across millions of EVs to spur sales in China.",
+      "kind": "stack",
+      "maker": "BYD",
+      "parts": [
+        {
+          "name": "God's Eye C ADAS",
+          "detail": "BYD is rolling out an over-the-air update for its God's Eye C advanced driver-assistance system within about three months.",
+          "art": "<polygon points=\"500,120 250,380 750,380\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"none\"></polygon><path d=\"M 440 90 A 60 60 0 0 1 560 90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M 410 65 A 100 100 0 0 1 590 65\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M 380 40 A 140 140 0 0 1 620 40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"500\" cy=\"110\" r=\"12\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"4\"></circle><path d=\"M 500 130 L 500 370\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"8,8\"></path><path d=\"M 490 350 L 500 370 L 510 350\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M 280 430 Q 320 380 400 370 L 600 370 Q 680 380 720 430 Z\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"370\" cy=\"430\" r=\"28\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"4\"></circle><circle cx=\"630\" cy=\"430\" r=\"28\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"4\"></circle><circle cx=\"500\" cy=\"240\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"470\" cy=\"180\" r=\"4\" fill=\"currentColor\"></circle><circle cx=\"530\" cy=\"300\" r=\"5\" fill=\"currentColor\"></circle><text x=\"500\" y=\"495\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">God's Eye C</text>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "City Navigation",
+          "detail": "The upgraded software enables 3 million vehicles to independently navigate city streets in China.",
+          "art": "<rect x=\"120\" y=\"100\" width=\"220\" height=\"140\" rx=\"12\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"400\" y=\"100\" width=\"200\" height=\"140\" rx=\"12\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"660\" y=\"100\" width=\"220\" height=\"140\" rx=\"12\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"120\" y=\"320\" width=\"220\" height=\"140\" rx=\"12\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"660\" y=\"320\" width=\"220\" height=\"140\" rx=\"12\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></rect><path d=\"M 60 280 L 940 280\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"10,10\"></path><path d=\"M 370 60 L 370 500\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"10,10\"></path><path d=\"M 630 60 L 630 500\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"10,10\"></path><path d=\"M 80 280 L 370 280 L 370 470 L 900 470\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M 350 280 L 370 280 L 370 300\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M 600 470 L 620 460 L 620 480 Z\" fill=\"currentColor\"></path><circle cx=\"370\" cy=\"280\" r=\"16\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"4\"></circle><circle cx=\"370\" cy=\"470\" r=\"16\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"4\"></circle><circle cx=\"200\" cy=\"280\" r=\"7\" fill=\"currentColor\"></circle><circle cx=\"370\" cy=\"380\" r=\"7\" fill=\"currentColor\"></circle><circle cx=\"700\" cy=\"470\" r=\"7\" fill=\"currentColor\"></circle><text x=\"500\" y=\"220\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">City Navigation</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Hands-Off Production",
+          "detail": "BYD expects to begin mass-producing hands-off vehicles in 2028, according to executive Yang Dongsheng.",
+          "art": "<line x1=\"100\" y1=\"420\" x2=\"900\" y2=\"420\" stroke=\"currentColor\" stroke-width=\"5\"></line><rect x=\"420\" y=\"420\" width=\"160\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"3\"></rect><path d=\"M 300 380 C 350 330, 420 310, 500 310 C 580 310, 650 330, 700 380 Z\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"4\"></path><circle cx=\"360\" cy=\"380\" r=\"22\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"4\"></circle><circle cx=\"640\" cy=\"380\" r=\"22\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"4\"></circle><path d=\"M 160 420 L 220 280 L 330 250 L 380 290\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\"></path><circle cx=\"220\" cy=\"280\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"3\"></circle><circle cx=\"330\" cy=\"250\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"3\"></circle><path d=\"M 840 420 L 780 280 L 670 250 L 620 290\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\"></path><circle cx=\"780\" cy=\"280\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"3\"></circle><circle cx=\"670\" cy=\"250\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"3\"></circle><line x1=\"380\" y1=\"290\" x2=\"430\" y2=\"330\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6,6\"></line><line x1=\"620\" y1=\"290\" x2=\"570\" y2=\"330\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6,6\"></line><circle cx=\"500\" cy=\"180\" r=\"50\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></circle><circle cx=\"500\" cy=\"180\" r=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"></circle><line x1=\"450\" y1=\"230\" x2=\"550\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"4\"></line><circle cx=\"430\" cy=\"330\" r=\"5\" fill=\"currentColor\"></circle><circle cx=\"570\" cy=\"330\" r=\"5\" fill=\"currentColor\"></circle>",
+          "img": "p2.jpg"
+        }
+      ],
+      "source": "SCMP",
+      "link": "https://www.scmp.com/business/china-evs/article/3379532/byd-software-update-gives-3-million-cars-independent-navigation-chinese-streets",
+      "date": "28 Dec 2026",
+      "disclaimer": "For information only. Not financial advice."
+    }
+  },
+  {
+    "id": "n-2026-12-28-2x",
+    "day": "2026-12-28",
+    "field": "TECH",
+    "headline": "Researchers Demonstrate Practical Collision Attacks on 37- and 38-Step SHA-512",
+    "x_text": "Researchers presented the first practical standard-IV collision attacks on 37- and 38-step SHA-512, reducing complexity to 2^52.39 and 2^53.58 compressions, while improving theoretical attacks on 39-step SHA-512 to 2^93.01.",
+    "li_text": "Researchers have broken new ground by executing the first practical standard-IV collision attacks on 37- and 38-step SHA-512.\n\n• Reduced 37-step collision search complexity to 2^52.39 compressions using early-abort filtering.\n• Achieved 38-step collisions at 2^53.58 compressions with cache-grouped window-bitmap matching.\n• Lowered theoretical 39-step attack complexity to 2^93.01 compressions with 40 MiB memory.\n\nEvaluating step-reduced hash functions helps reveal the remaining security margin of SHA-512.\n\n#CyberSecurity #Cryptography #TechResearch",
+    "link": "https://eprint.iacr.org/2026/3595",
+    "source": "Hacker News",
+    "image": "data/news/n-2026-12-28-2x.png",
+    "status": "ready",
+    "bank": false,
+    "score": 0.98,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "Researchers Demonstrate Practical Collision Attacks on 37- and 38-Step SHA-512",
+      "stat": {
+        "value": "2^52.39",
+        "label": "compressions needed for practical 37-step SHA-512 collision"
+      },
+      "facts": [
+        "Previous practical standard-IV collision attacks on SHA-512 were limited to 36 steps.",
+        "37-step collision complexity was reduced to 2^52.39 compressions using early-abort filtering on CV[0].",
+        "38-step attack complexity dropped to 2^53.58 compressions via cache-grouped window-bitmap matching."
+      ],
+      "why": "Evaluating collision resistance on step-reduced SHA-512 is essential for understanding its remaining security margin.",
+      "kind": "stack",
+      "maker": "Paper Authors",
+      "parts": [
+        {
+          "name": "Message Difference",
+          "detail": "Researchers constructed new message-difference structures that end one step earlier than previous work.",
+          "art": "<g ><rect x=\"100\" y=\"120\" width=\"120\" height=\"70\" rx=\"8\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"240\" y=\"120\" width=\"120\" height=\"70\" rx=\"8\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"380\" y=\"120\" width=\"120\" height=\"70\" rx=\"8\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"520\" y=\"120\" width=\"120\" height=\"70\" rx=\"8\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"660\" y=\"120\" width=\"120\" height=\"70\" rx=\"8\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></rect><path d=\"M 220 155 L 240 155 M 360 155 L 380 155 M 500 155 L 520 155 M 640 155 L 660 155\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"4 4\"></path><rect x=\"100\" y=\"320\" width=\"120\" height=\"70\" rx=\"8\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"240\" y=\"320\" width=\"120\" height=\"70\" rx=\"8\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"380\" y=\"320\" width=\"120\" height=\"70\" rx=\"8\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"520\" y=\"320\" width=\"120\" height=\"70\" rx=\"8\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"4\"></rect><path d=\"M 220 355 L 240 355 M 360 355 L 380 355 M 500 355 L 520 355\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M 660 290 L 660 420\" stroke=\"currentColor\" stroke-width=\"5\" stroke-dasharray=\"6 6\"></path><circle cx=\"660\" cy=\"355\" r=\"18\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"4\"></circle><path d=\"M 650 345 L 670 365 M 670 345 L 650 365\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M 780 155 L 830 155 M 820 145 L 830 155 L 820 165\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"160\" cy=\"155\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"300\" cy=\"155\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"440\" cy=\"155\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"160\" cy=\"355\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"300\" cy=\"355\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"440\" cy=\"355\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"580\" cy=\"355\" r=\"6\" fill=\"currentColor\"></circle><text x=\"440\" y=\"75\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">PREVIOUS WORK</text><text x=\"330\" y=\"465\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">MESSAGE DIFFERENCE</text><text x=\"780\" y=\"465\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">ONE STEP EARLIER</text></g>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "SAT Search Strategy",
+          "detail": "A SAT-based characteristic search fixes early A-word differences to zero and controls step-12 to 17 conditions at 38 steps.",
+          "art": "<g ><rect x=\"100\" y=\"180\" width=\"220\" height=\"180\" rx=\"12\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></rect><circle cx=\"210\" cy=\"270\" r=\"40\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"4\"></circle><path d=\"M 195 270 L 225 270\" stroke=\"currentColor\" stroke-width=\"5\"></path><polygon points=\"430,150 570,150 620,270 570,390 430,390 380,270\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"4\"></polygon><circle cx=\"500\" cy=\"270\" r=\"25\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"4\"></circle><rect x=\"680\" y=\"180\" width=\"220\" height=\"180\" rx=\"12\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></rect><path d=\"M 710 230 L 870 230 M 710 270 L 870 270 M 710 310 L 870 310\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"5 5\"></path><circle cx=\"750\" cy=\"230\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"810\" cy=\"270\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"780\" cy=\"310\" r=\"8\" fill=\"currentColor\"></circle><path d=\"M 320 270 L 380 270 M 370 260 L 380 270 L 370 280\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M 620 270 L 680 270 M 670 260 L 680 270 L 670 280\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><text x=\"210\" y=\"120\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">EARLY A-WORD</text><text x=\"500\" y=\"460\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">SAT SEARCH</text><text x=\"790\" y=\"120\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">ZERO DIFFERENCES</text></g>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "37-Step Attack Engine",
+          "detail": "Fast early-abort filtering on CV[0] reduces collision search complexity to 2^52.39 compressions using 99.29 MiB.",
+          "art": "<g ><path d=\"M 120 130 L 380 200 L 380 360 L 120 430 Z\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></path><rect x=\"380\" y=\"200\" width=\"200\" height=\"160\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"4\"></rect><path d=\"M 480 360 L 480 470 M 470 460 L 480 470 L 490 460\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"6 6\" fill=\"none\"></path><circle cx=\"480\" cy=\"420\" r=\"6\" fill=\"currentColor\"></circle><path d=\"M 580 280 L 820 280 M 810 270 L 820 280 L 810 290\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><rect x=\"820\" y=\"230\" width=\"100\" height=\"100\" rx=\"8\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"4\"></rect><circle cx=\"200\" cy=\"250\" r=\"7\" fill=\"currentColor\"></circle><circle cx=\"230\" cy=\"310\" r=\"5\" fill=\"currentColor\"></circle><circle cx=\"280\" cy=\"270\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"650\" cy=\"280\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"730\" cy=\"280\" r=\"6\" fill=\"currentColor\"></circle><text x=\"730\" y=\"360\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">COLLISION SEARCH</text></g>",
+          "img": "p2.jpg"
+        },
+        {
+          "name": "38-Step Attack Engine",
+          "detail": "Cache-grouped window-bitmap matching reduces collision search complexity to 2^53.58 compressions requiring 7.06 GiB.",
+          "art": "<g ><rect x=\"100\" y=\"160\" width=\"240\" height=\"240\" rx=\"12\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"140\" y=\"210\" width=\"160\" height=\"140\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"6 6\"></rect><g ><rect x=\"450\" y=\"120\" width=\"80\" height=\"70\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"3\"></rect><rect x=\"540\" y=\"120\" width=\"80\" height=\"70\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"3\"></rect><rect x=\"630\" y=\"120\" width=\"80\" height=\"70\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"720\" y=\"120\" width=\"80\" height=\"70\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"3\"></rect><rect x=\"450\" y=\"200\" width=\"80\" height=\"70\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"540\" y=\"200\" width=\"80\" height=\"70\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"3\"></rect><rect x=\"630\" y=\"200\" width=\"80\" height=\"70\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"3\"></rect><rect x=\"720\" y=\"200\" width=\"80\" height=\"70\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"450\" y=\"280\" width=\"80\" height=\"70\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"3\"></rect><rect x=\"540\" y=\"280\" width=\"80\" height=\"70\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"630\" y=\"280\" width=\"80\" height=\"70\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"3\"></rect><rect x=\"720\" y=\"280\" width=\"80\" height=\"70\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"3\"></rect><rect x=\"450\" y=\"360\" width=\"80\" height=\"70\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"3\"></rect><rect x=\"540\" y=\"360\" width=\"80\" height=\"70\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"3\"></rect><rect x=\"630\" y=\"360\" width=\"80\" height=\"70\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"720\" y=\"360\" width=\"80\" height=\"70\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"3\"></rect></g><path d=\"M 340 280 L 450 200 M 340 280 L 450 280 M 340 280 L 450 360\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"4 4\"></path><text x=\"220\" y=\"100\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">WINDOW-BITMAP</text><text x=\"625\" y=\"80\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">CACHE-GROUPED</text><text x=\"625\" y=\"480\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">MATCHING</text></g>",
+          "img": "p3.jpg"
+        },
+        {
+          "name": "39-Step Pinning",
+          "detail": "Extending two-word pinning to 64-bit words via SAT search and bucketed bit-by-bit search cuts complexity to 2^93.01.",
+          "art": "<g ><rect x=\"120\" y=\"130\" width=\"760\" height=\"55\" rx=\"8\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"120\" y=\"230\" width=\"760\" height=\"55\" rx=\"8\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"4\"></rect><path d=\"M 240 130 L 240 185 M 360 130 L 360 185 M 480 130 L 480 185 M 600 130 L 600 185 M 720 130 L 720 185\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"3 3\"></path><path d=\"M 240 230 L 240 285 M 360 230 L 360 285 M 480 230 L 480 285 M 600 230 L 600 285 M 720 230 L 720 285\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"3 3\"></path><line x1=\"240\" y1=\"185\" x2=\"240\" y2=\"230\" stroke=\"currentColor\" stroke-width=\"4\"></line><circle cx=\"240\" cy=\"207.5\" r=\"8\" fill=\"currentColor\"></circle><line x1=\"480\" y1=\"185\" x2=\"480\" y2=\"230\" stroke=\"currentColor\" stroke-width=\"4\"></line><circle cx=\"480\" cy=\"207.5\" r=\"8\" fill=\"currentColor\"></circle><line x1=\"720\" y1=\"185\" x2=\"720\" y2=\"230\" stroke=\"currentColor\" stroke-width=\"4\"></line><circle cx=\"720\" cy=\"207.5\" r=\"8\" fill=\"currentColor\"></circle><path d=\"M 200 340 L 200 450 L 300 450 L 300 340\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M 450 340 L 450 450 L 550 450 L 550 340\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M 700 340 L 700 450 L 800 450 L 800 340\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M 250 285 L 250 340 M 500 285 L 500 340 M 750 285 L 750 340\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"4 4\"></path><circle cx=\"250\" cy=\"390\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"250\" cy=\"420\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"410\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"750\" cy=\"380\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"750\" cy=\"420\" r=\"6\" fill=\"currentColor\"></circle><text x=\"500\" y=\"220\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">TWO-WORD PINNING</text></g>",
+          "img": "p4.jpg"
+        }
+      ],
+      "source": "Hacker News",
+      "link": "https://eprint.iacr.org/2026/3595",
+      "date": "27 Dec 2026",
+      "disclaimer": ""
+    }
   }
 ]
