@@ -7398,5 +7398,18 @@
     "category": "Breakfast",
     "protein_g": 31,
     "total_minutes": 40
+  },
+  {
+    "pin_id": "v-ecl-high-protein-snacks-greek-yogurt-chocolate-chip-prot",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-snacks-greek-yogurt-chocolate-chip-protein-dip",
+    "board": "High Protein Snacks",
+    "title": "High Protein Snacks: Greek Yogurt Chocolate Chip Protein Dip",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-snacks-greek-yogurt-chocolate-chip-protein-dip/?pin=v-ecl-high-protein-snacks-greek-yogurt-chocolate-chip-prot",
+    "variant": null,
+    "posted_at": "2026-12-28T13:00:00+00:00",
+    "style": "eclipse",
+    "hook_type": "number"
   }
 ]
