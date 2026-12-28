@@ -4556,7 +4556,7 @@
     {
       "slot": "2026-12-27#03",
       "due": "2026-12-28T01:37:35+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "high-protein-ground-turkey-shepherd-s-pie",
         "board": "Budget High Protein Meals",
@@ -4566,7 +4566,8 @@
         "layout": "band",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-28#00",
