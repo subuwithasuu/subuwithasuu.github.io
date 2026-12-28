@@ -7471,5 +7471,25 @@
     "layout": "roundup",
     "palette": 4,
     "protein_g": 30
+  },
+  {
+    "pin_id": "roundup-20261228-22",
+    "via": "rss",
+    "slot": "roundup-20261228-22",
+    "slug": "c/high-protein-meal-prep",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Meal Prep",
+    "title": "High Protein Meal Plan: Full Day of Eating (113g Protein)",
+    "description": "A full day of high protein eating with 113g protein from real food: Peanut Butter Banana Overnight Oats, Garlic Butter Shrimp and Zucchini Noodles, No-Bake Peanut Butter Oatmeal Protein Balls, Air Fryer Buffalo Chicken Breast Tenders with Greek Yogurt Ranch. Easy recipes with exact amounts. Save this meal plan for next week.",
+    "alt_text": "High protein meal plan collage: Peanut Butter Banana Overnight Oats, Garlic Butter Shrimp and Zucchini Noodles, No-Bake Peanut Butter Oatmeal Protein Balls, Air Fryer Buffalo Chicken Breast Tenders with Greek Yogurt Ranch",
+    "link": "https://easyproteinkitchen.online/c/high-protein-meal-prep/?pin=roundup-20261228-22",
+    "image": "pins/roundup-20261228-22.jpg",
+    "posted_at": "2026-12-28T22:00:32.223070+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "Full Day of Eating",
+    "layout": "roundup",
+    "palette": 2,
+    "protein_g": 113
   }
 ]
