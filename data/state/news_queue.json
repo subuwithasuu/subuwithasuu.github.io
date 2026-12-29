@@ -3959,5 +3959,112 @@
       "date": "27 Dec 2026",
       "disclaimer": ""
     }
+  },
+  {
+    "id": "n-2026-12-29-1x",
+    "day": "2026-12-29",
+    "field": "TECH",
+    "headline": "Inside the Mind of a DeepSeek Kernel Engineer",
+    "x_text": "DeepSeek researcher Liu Shengyu reflects on the AI race, open-source models, and building technology that renders his own kernel optimization expertise obsolete.",
+    "li_text": "A rare reflection from inside DeepSeek reveals how top AI engineers view the race toward human obsolescence and open-source models.\n\n• Liu Shengyu joined DeepSeek in April 2025 to work on kernel development and optimization\n• He pushed tensor unit utilization on Huawei platforms to over 98 percent\n• He chose to stay at DeepSeek to help improve ordinary people quality of life through AI\n\nUnderstanding these perspectives provides insight into the geopolitical and technical dynamics shaping modern artificial intelligence.\n\n#ArtificialIntelligence #DeepSeek #TechNews",
+    "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "source": "Hacker News",
+    "image": "data/news/n-2026-12-29-1x.png",
+    "status": "ready",
+    "bank": false,
+    "score": 1.17,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "Inside the Mind of a DeepSeek Kernel Engineer",
+      "stat": {
+        "value": "98%",
+        "label": "Tensor unit utilization on Huawei platforms"
+      },
+      "facts": [
+        "Liu Shengyu joined DeepSeek in April 2025 and delivered the primary attention kernel for DeepSeek V4.1.",
+        "Liu warned that a technological monopoly by closed-source AI companies could usher in a dystopian society.",
+        "He believes recursive self-improvement will gradually remove humans from the AI development process."
+      ],
+      "why": "It offers a rare look at how Chinese AI engineers view open-source models, the US-China AI race, and human obsolescence.",
+      "kind": "stack",
+      "maker": "DeepSeek",
+      "parts": [
+        {
+          "name": "Kernel Development",
+          "detail": "Liu Shengyu is a researcher at DeepSeek specializing in kernel development and optimization.",
+          "art": "<rect x=\"300\" y=\"180\" width=\"400\" height=\"200\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><path d=\"M350 230 L650 230 M350 280 L650 280 M350 330 L650 330\" stroke=\"currentColor\" stroke-width=\"3\"></path><circle cx=\"400\" cy=\"230\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"600\" cy=\"330\" r=\"10\" fill=\"currentColor\"></circle><text x=\"500\" y=\"420\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Kernel Development</text>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Attention Kernels",
+          "detail": "He was responsible for delivering the primary attention kernel for DeepSeek V4.1.",
+          "art": "<path d=\"M300 280 Q500 100 700 280\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M300 280 Q500 460 700 280\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"500\" cy=\"280\" r=\"40\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><circle cx=\"500\" cy=\"280\" r=\"15\" fill=\"currentColor\"></circle><path d=\"M450 230 L550 330\" stroke=\"currentColor\" stroke-width=\"2\"></path><path d=\"M550 230 L450 330\" stroke=\"currentColor\" stroke-width=\"2\"></path><text x=\"500\" y=\"420\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Attention Kernels</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Performance Metric",
+          "detail": "He managed to push tensor unit utilization in the Attention kernel he wrote for Huawei platforms to over 98%.",
+          "art": "<rect x=\"200\" y=\"150\" width=\"600\" height=\"260\" rx=\"10\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></rect><rect x=\"220\" y=\"170\" width=\"560\" height=\"220\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><path d=\"M220 390 L780 390\" stroke=\"currentColor\" stroke-width=\"6\"></path><path d=\"M220 390 L220 100\" stroke=\"currentColor\" stroke-width=\"6\"></path><path d=\"M220 120 L750 120\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linecap=\"round\"></path><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Performance Metric</text>",
+          "img": "p2.jpg"
+        }
+      ],
+      "source": "Hacker News",
+      "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "date": "28 Dec 2026",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2026-12-29-2x",
+    "day": "2026-12-29",
+    "field": "FINANCE",
+    "headline": "Tianqi Lithium Increases Supply Cap for Albemarle Germany",
+    "x_text": "Tianqi Lithium has raised its annual sales volume cap for Albemarle Germany to 1.07 million tonnes of lithium concentrates for 2027 through 2029 as China moves to tighten capacity controls across the domestic battery industry.",
+    "li_text": "Major shifts are occurring in the global lithium supply chain as industry leaders adjust to new regulatory environments. Tianqi Lithium, the world's largest producer of mined hard-rock lithium, has officially raised its annual sales volume cap for Albemarle Germany for the next three years. This decision arrives at a pivotal moment as Beijing prepares to implement stricter capacity controls to address overcapacity within the domestic battery industry.\n\n• Tianqi Lithium set the new transaction volume cap at 1.07 million tonnes of lithium concentrates annually.\n• The agreement covers the period from 2027 to 2029.\n• Albemarle Germany is a subsidiary of the US speciality chemicals and mining giant Albemarle Corporation.\n\nThis development highlights how global mining firms are recalibrating their supply agreements in response to China's evolving industrial policy and market oversight. \n\n#Lithium #BatteryIndustry #GlobalTrade",
+    "link": "https://www.scmp.com/business/climate-and-energy/article/3379639/tianqi-lithium-raises-albemarle-supply-cap-china-battles-battery-industry-overcapacity",
+    "source": "SCMP",
+    "image": "data/news/n-2026-12-29-2x.png",
+    "status": "ready",
+    "bank": false,
+    "score": 0.94,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "Tianqi Lithium Increases Supply Cap for Albemarle Germany",
+      "stat": {
+        "value": "1.07M t",
+        "label": "Annual lithium concentrate supply cap (2027-2029)"
+      },
+      "facts": [
+        "Tianqi Lithium is the world's largest producer of mined hard-rock lithium.",
+        "The new supply cap applies to Albemarle Germany, a subsidiary of the US-based Albemarle Corporation.",
+        "The adjustment comes as Beijing works to implement tighter capacity controls in the battery industry."
+      ],
+      "why": "The move reflects strategic adjustments by major players amid ongoing efforts to manage overcapacity in China's battery sector.",
+      "kind": "stack",
+      "maker": "Tianqi Lithium",
+      "parts": [
+        {
+          "name": "Supply Agreement",
+          "detail": "Tianqi Lithium raised its annual sales volume cap for Albemarle Germany for the next three years.",
+          "art": "<path d=\"M200 280 L800 280\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M200 280 L350 150 L650 150 L800 280 Z\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"3\"></path><circle cx=\"300\" cy=\"280\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"280\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"700\" cy=\"280\" r=\"15\" fill=\"currentColor\"></circle><text x=\"500\" y=\"120\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Supply Agreement</text>"
+        },
+        {
+          "name": "Volume Cap",
+          "detail": "The projected transaction volume is set at no more than 1.07 million tonnes of lithium concentrates per year.",
+          "art": "<rect x=\"200\" y=\"150\" width=\"600\" height=\"260\" rx=\"20\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"4\"></rect><path d=\"M250 350 L750 350\" stroke=\"currentColor\" stroke-width=\"5\" stroke-dasharray=\"15 15\"></path><path d=\"M300 350 L300 200\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M500 350 L500 200\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M700 350 L700 200\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Volume Cap</text>"
+        },
+        {
+          "name": "Market Context",
+          "detail": "The move occurs as Beijing prepares to tighten capacity controls in the domestic battery industry.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"150\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"3\"></circle><path d=\"M400 280 L600 280\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M500 180 L500 380\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M350 130 L650 430\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"10 10\"></path><path d=\"M650 130 L350 430\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"10 10\"></path><text x=\"500\" y=\"500\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">Market Context</text>"
+        }
+      ],
+      "source": "SCMP",
+      "link": "https://www.scmp.com/business/climate-and-energy/article/3379639/tianqi-lithium-raises-albemarle-supply-cap-china-battles-battery-industry-overcapacity",
+      "date": "29 Dec 2026",
+      "disclaimer": "For information only. Not financial advice."
+    }
   }
 ]
