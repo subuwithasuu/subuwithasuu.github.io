@@ -7623,5 +7623,25 @@
     "category": "Snack",
     "protein_g": 26,
     "total_minutes": 10
+  },
+  {
+    "pin_id": "roundup-20261229-19",
+    "via": "rss",
+    "slot": "roundup-20261229-19",
+    "slug": "c/budget-high-protein-meals",
+    "kind": "image",
+    "variant": 0,
+    "board": "Budget High Protein Meals",
+    "title": "8 Cheap High Protein Meal Prep (25g+ Protein Each)",
+    "description": "8 easy cheap high protein meal prep with 25g+ protein per serving: Turkey and Bean Chili, Sheet Pan Chicken Thighs with Roasted Sweet Potatoes, One-Skillet Crispy Chicken Thighs with Black Beans and Rice, Huevos Rancheros Breakfast Skillet, Shakshuka with Eggs and White Beans, One-Skillet Honey Soy Chicken Thighs with Steamed Edamame, Mediterranean Lentil Power Bowl, Crispy Ground Turkey Taco Bowl with Black Beans. Real recipes with exact amounts and protein per serving. Save this pin for your n",
+    "alt_text": "Collage of 8 high-protein dishes: Turkey and Bean Chili, Sheet Pan Chicken Thighs with Roasted Sweet Potatoes, One-Skillet Crispy Chicken Thighs with Black Beans and Rice, Huevos Rancheros Breakfast Skillet, Shakshuka with Eggs and White Beans, One-Skillet Honey Soy Chicken Thighs with Steamed Edamame, Mediterranean Lentil Power Bowl, Crispy Ground Turkey Taco Bowl with Black Beans",
+    "link": "https://easyproteinkitchen.online/c/budget-high-protein-meals/?pin=roundup-20261229-19",
+    "image": "pins/roundup-20261229-19.jpg",
+    "posted_at": "2026-12-29T19:00:30.027041+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "Cheap High Protein Meal Prep",
+    "layout": "roundup",
+    "palette": 2,
+    "protein_g": 25
   }
 ]
