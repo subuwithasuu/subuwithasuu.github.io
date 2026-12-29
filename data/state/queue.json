@@ -4801,6 +4801,51 @@
         "palette": 3
       },
       "attempts": 0
+    },
+    {
+      "slot": "2027-01-01#00",
+      "due": "2027-01-01T13:50:22+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "slow-cooker-cottage-cheese-beef-chili",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "budget",
+        "layout": "single",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2027-01-01#01",
+      "due": "2027-01-01T17:36:16+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "jennifer-aniston-style-protein-egg-white-oatmeal-fluffy-creamy",
+        "board": "High Protein Breakfast",
+        "kind": "image",
+        "variant": 3,
+        "hook_type": "teacher",
+        "layout": "single",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2027-01-01#02",
+      "due": "2027-01-02T00:39:00+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "pan-seared-salmon-with-lemon-herb-quinoa",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "outcome",
+        "layout": "split",
+        "palette": 4
+      },
+      "attempts": 0
     }
   ]
 }
