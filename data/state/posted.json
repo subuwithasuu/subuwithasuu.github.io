@@ -7535,5 +7535,25 @@
     "category": "Breakfast",
     "protein_g": 32,
     "total_minutes": 15
+  },
+  {
+    "pin_id": "roundup-20261229-13",
+    "via": "rss",
+    "slot": "roundup-20261229-13",
+    "slug": "c/30-minute-high-protein-meals",
+    "kind": "image",
+    "variant": 0,
+    "board": "30 Minute High Protein Meals",
+    "title": "8 30 Minute High Protein Meals (25g+ Protein Each)",
+    "description": "8 easy 30 minute high protein meals with 25g+ protein per serving: Vanilla Whey & Cream of Rice Berry Bowl, Chicken Teriyaki Stir-Fry, Blended Cottage Cheese Alfredo Pasta with Grilled Chicken, Lemon Garlic Shrimp and White Bean Skillet, Post-Workout Chocolate Protein Cream of Rice Bowl, Sweet Chili Shrimp and Edamame Stir-Fry, Blended Cottage Cheese Alfredo Pasta with Shrimp, Garlic Butter Shrimp and Zucchini Noodles. Real recipes with exact amounts and protein per serving. Save this pin for yo",
+    "alt_text": "Collage of 8 high-protein dishes: Vanilla Whey & Cream of Rice Berry Bowl, Chicken Teriyaki Stir-Fry, Blended Cottage Cheese Alfredo Pasta with Grilled Chicken, Lemon Garlic Shrimp and White Bean Skillet, Post-Workout Chocolate Protein Cream of Rice Bowl, Sweet Chili Shrimp and Edamame Stir-Fry, Blended Cottage Cheese Alfredo Pasta with Shrimp, Garlic Butter Shrimp and Zucchini Noodles",
+    "link": "https://easyproteinkitchen.online/c/30-minute-high-protein-meals/?pin=roundup-20261229-13",
+    "image": "pins/roundup-20261229-13.jpg",
+    "posted_at": "2026-12-29T13:00:34.987656+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "30 Minute High Protein Meals",
+    "layout": "roundup",
+    "palette": 0,
+    "protein_g": 25
   }
 ]
