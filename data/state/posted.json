@@ -7581,5 +7581,25 @@
     "posted_at": "2026-12-29T23:00:00+00:00",
     "style": "eclipse",
     "hook_type": "number"
+  },
+  {
+    "pin_id": "roundup-20261229-16",
+    "via": "rss",
+    "slot": "roundup-20261229-16",
+    "slug": "c/high-protein-meal-prep",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Meal Prep",
+    "title": "8 High Protein Meal Prep Recipes (25g+ Protein Each)",
+    "description": "8 easy high protein meal prep recipes with 25g+ protein per serving: Peanut Butter Chocolate Whey Oatmeal, Slow Cooker Cottage Cheese Beef Chili, Meal Prep Turkey Sausage and Spinach Egg Muffins, Crispy Roasted Chickpea and Black Bean Meal Prep Bowls, Lean Ground Beef and Quinoa Power Bowls, Greek Lemon Herb Chicken and Quinoa Meal Prep Bowls, Baked Turkey Meatball and Brown Rice Meal Prep Bowls, Greek Yogurt Chicken Salad Meal Prep Containers. Real recipes with exact amounts and protein per ser",
+    "alt_text": "Collage of 8 high-protein dishes: Peanut Butter Chocolate Whey Oatmeal, Slow Cooker Cottage Cheese Beef Chili, Meal Prep Turkey Sausage and Spinach Egg Muffins, Crispy Roasted Chickpea and Black Bean Meal Prep Bowls, Lean Ground Beef and Quinoa Power Bowls, Greek Lemon Herb Chicken and Quinoa Meal Prep Bowls, Baked Turkey Meatball and Brown Rice Meal Prep Bowls, Greek Yogurt Chicken Salad Meal Prep Containers",
+    "link": "https://easyproteinkitchen.online/c/high-protein-meal-prep/?pin=roundup-20261229-16",
+    "image": "pins/roundup-20261229-16.jpg",
+    "posted_at": "2026-12-29T16:00:29.864034+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "High Protein Meal Prep Recipes",
+    "layout": "roundup",
+    "palette": 4,
+    "protein_g": 25
   }
 ]
