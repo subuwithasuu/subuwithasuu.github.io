@@ -1509,5 +1509,33 @@
     "created": "2026-12-28T07:52:13.216256+00:00",
     "uploaded_at": "2026-12-28T10:46:36.878513+00:00",
     "publish_at": "2026-12-28T13:00:00+00:00"
+  },
+  {
+    "id": "v-ecl-baked-turkey-meatball-and-brown-rice-meal-prep-bowls",
+    "slug": "baked-turkey-meatball-and-brown-rice-meal-prep-bowls",
+    "board": "High Protein Meal Prep",
+    "style": "eclipse",
+    "hook_type": "number",
+    "title": "High Protein Meal Prep Turkey Meatball Bowls",
+    "description": "High protein meal prep makes clean eating simple with 38g protein per serving. Baked lean turkey meatballs, nutty brown rice, and roasted broccoli ready in 55 minutes. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/baked-turkey-meatball-and-brown-rice-meal-prep-bowls/?pin=v-ecl-baked-turkey-meatball-and-brown-rice-meal-prep-bowls",
+    "keywords": "high protein meal prep, high protein meals, high protein dinner, high protein recipes, turkey meatball meal prep, baked turkey meatballs, ground turkey meal prep bowls, sheet pan turkey meatballs",
+    "file": "v-ecl-baked-turkey-meatball-and-brown-rice-meal-prep-bowls.mp4",
+    "status": "ready",
+    "created": "2026-12-29T11:04:37.491079+00:00"
+  },
+  {
+    "id": "v-ecl-high-protein-dinner-high-protein-creamy-garlic-parme",
+    "slug": "high-protein-dinner-high-protein-creamy-garlic-parmesan-shrimp-pasta",
+    "board": "High Protein Dinners",
+    "style": "eclipse",
+    "hook_type": "number",
+    "title": "High Protein Dinner Creamy Garlic Parmesan Shrimp Pasta",
+    "description": "High-protein creamy garlic parmesan shrimp pasta delivers 35g of protein per serving and comes together in just 25 minutes. This satisfying weeknight meal pairs tender shrimp with a protein-boosted creamy parmesan sauce and high-protein pasta. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-dinner-high-protein-creamy-garlic-parmesan-shrimp-pasta/?pin=v-ecl-high-protein-dinner-high-protein-creamy-garlic-parme",
+    "keywords": "high protein dinner, high protein meals, protein meals, high protein shrimp pasta, garlic parmesan shrimp pasta, high protein pasta recipe, easy high protein dinner",
+    "file": "v-ecl-high-protein-dinner-high-protein-creamy-garlic-parme.mp4",
+    "status": "ready",
+    "created": "2026-12-29T11:05:15.036420+00:00"
   }
 ]
