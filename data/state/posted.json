@@ -7555,5 +7555,31 @@
     "layout": "roundup",
     "palette": 0,
     "protein_g": 25
+  },
+  {
+    "pin_id": "v-ecl-baked-turkey-meatball-and-brown-rice-meal-prep-bowls",
+    "via": "csv",
+    "kind": "video",
+    "slug": "baked-turkey-meatball-and-brown-rice-meal-prep-bowls",
+    "board": "High Protein Meal Prep",
+    "title": "High Protein Meal Prep Turkey Meatball Bowls",
+    "link": "https://easyproteinkitchen.online/recipes/baked-turkey-meatball-and-brown-rice-meal-prep-bowls/?pin=v-ecl-baked-turkey-meatball-and-brown-rice-meal-prep-bowls",
+    "variant": null,
+    "posted_at": "2026-12-29T19:00:00+00:00",
+    "style": "eclipse",
+    "hook_type": "number"
+  },
+  {
+    "pin_id": "v-ecl-high-protein-dinner-high-protein-creamy-garlic-parme",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-dinner-high-protein-creamy-garlic-parmesan-shrimp-pasta",
+    "board": "High Protein Dinners",
+    "title": "High Protein Dinner Creamy Garlic Parmesan Shrimp Pasta",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-dinner-high-protein-creamy-garlic-parmesan-shrimp-pasta/?pin=v-ecl-high-protein-dinner-high-protein-creamy-garlic-parme",
+    "variant": null,
+    "posted_at": "2026-12-29T23:00:00+00:00",
+    "style": "eclipse",
+    "hook_type": "number"
   }
 ]
