@@ -4622,7 +4622,7 @@
     {
       "slot": "2026-12-28#03",
       "due": "2026-12-29T00:40:51+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-peanut-butter-chocolate-whey-oatmeal",
         "board": "High Protein Meal Prep",
@@ -4632,7 +4632,10 @@
         "layout": "split",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-28-03",
+      "posted_at": "2026-12-29T01:01:58.801289+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-29#00",
