@@ -7601,5 +7601,27 @@
     "layout": "roundup",
     "palette": 4,
     "protein_g": 25
+  },
+  {
+    "pin_id": "2026-12-29-01",
+    "via": "rss",
+    "slot": "2026-12-29#01",
+    "slug": "high-protein-snacks-smoked-salmon-and-cottage-cheese-toast",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Snacks",
+    "title": "High Protein Snacks: Smoked Salmon and Cottage Cheese Toast",
+    "description": "High protein snacks like this smoked salmon and cottage cheese toast provide 26g of protein in just 10 minutes. This savory combination is perfect for a quick post-workout refuel. Save it for your next meal prep.",
+    "alt_text": "A slice of toasted sourdough topped with cottage cheese, smoked salmon, and everything bagel seasoning.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-snacks-smoked-salmon-and-cottage-cheese-toast/?pin=2026-12-29-01",
+    "image": "pins/2026-12-29-01.jpg",
+    "posted_at": "2026-12-29T18:01:54.763942+00:00",
+    "hook_type": "number",
+    "overlay": "26g Protein Smoked Salmon Toast",
+    "layout": "split",
+    "palette": 3,
+    "category": "Snack",
+    "protein_g": 26,
+    "total_minutes": 10
   }
 ]

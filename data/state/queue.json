@@ -4656,7 +4656,7 @@
     {
       "slot": "2026-12-29#01",
       "due": "2026-12-29T17:13:47+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-snacks-smoked-salmon-and-cottage-cheese-toast",
         "board": "High Protein Snacks",
@@ -4666,7 +4666,10 @@
         "layout": "split",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-29-01",
+      "posted_at": "2026-12-29T18:01:54.763942+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-29#02",
