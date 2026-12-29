@@ -7643,5 +7643,25 @@
     "layout": "roundup",
     "palette": 2,
     "protein_g": 25
+  },
+  {
+    "pin_id": "roundup-20261229-22",
+    "via": "rss",
+    "slot": "roundup-20261229-22",
+    "slug": "c/high-protein-meal-prep",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Meal Prep",
+    "title": "High Protein Meal Plan: Full Day of Eating (115g Protein)",
+    "description": "A full day of high protein eating with 115g protein from real food: Cottage Cheese Scrambled Eggs, Blended Cottage Cheese Alfredo Pasta with Shrimp, Dark Chocolate Chip Cookie Dough Protein Balls, Air Fryer Parmesan Crusted Chicken Breasts. Easy recipes with exact amounts. Save this meal plan for next week.",
+    "alt_text": "High protein meal plan collage: Cottage Cheese Scrambled Eggs, Blended Cottage Cheese Alfredo Pasta with Shrimp, Dark Chocolate Chip Cookie Dough Protein Balls, Air Fryer Parmesan Crusted Chicken Breasts",
+    "link": "https://easyproteinkitchen.online/c/high-protein-meal-prep/?pin=roundup-20261229-22",
+    "image": "pins/roundup-20261229-22.jpg",
+    "posted_at": "2026-12-29T22:00:32.433994+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "Full Day of Eating",
+    "layout": "roundup",
+    "palette": 0,
+    "protein_g": 115
   }
 ]
