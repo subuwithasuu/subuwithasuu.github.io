@@ -1,0 +1,289 @@
+{
+  "title": "High-Protein Steak and Edamame Grain Bowl",
+  "description": "Tender flank steak and protein-packed edamame top a base of hearty quinoa and brown rice in this 25-minute bowl that delivers 38g of protein per serving. Tossed with a savory ginger-soy dressing and fresh greens, it is an easy and satisfying dinner.",
+  "cuisine": "Asian-Inspired",
+  "category": "Dinner",
+  "servings": 4,
+  "protein_g_per_serving": 38,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "1",
+      "unit": "lb",
+      "item": "flank steak",
+      "metric": "450 g",
+      "note": "trimmed of excess fat"
+    },
+    {
+      "qty": "1 1/2",
+      "unit": "cups",
+      "item": "cooked brown rice and quinoa blend",
+      "metric": "280 g",
+      "note": "warm"
+    },
+    {
+      "qty": "1 1/2",
+      "unit": "cups",
+      "item": "shelled edamame",
+      "metric": "225 g",
+      "note": "thawed if frozen"
+    },
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "baby spinach",
+      "metric": "60 g",
+      "note": "fresh"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "low-sodium soy sauce",
+      "metric": "30 ml",
+      "note": "divided"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "sesame oil",
+      "metric": "15 ml",
+      "note": "divided"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "fresh ginger",
+      "metric": "5 g",
+      "note": "minced"
+    },
+    {
+      "qty": "1",
+      "unit": "clove",
+      "item": "garlic",
+      "metric": "3 g",
+      "note": "minced"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "rice vinegar",
+      "metric": "15 ml",
+      "note": "for dressing"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "honey",
+      "metric": "7 g",
+      "note": "for dressing"
+    }
+  ],
+  "steps": [
+    "Pat the flank steak dry with paper towels, rub with 1 tablespoon of soy sauce and half of the sesame oil, and season with black pepper.",
+    "Heat a 12-inch cast-iron skillet over medium-high heat for 3 minutes until very hot. Add the steak and sear for 4 minutes on the first side until a deep brown crust forms, then flip and cook for another 3 to 4 minutes until the internal temperature reaches 130°F to 135°F for medium-rare.",
+    "Transfer the steak to a cutting board and let it rest for 5 minutes before slicing it thinly across the grain.",
+    "In a small bowl, whisk together the remaining soy sauce, remaining sesame oil, minced ginger, minced garlic, rice vinegar, and honey to create the dressing.",
+    "Steam the shelled edamame in a small saucepan with a splash of water over medium heat for 3 minutes until tender and hot.",
+    "Divide the warm brown rice and quinoa blend evenly among 4 bowls, top with baby spinach, warm edamame, and sliced steak, then drizzle the dressing over each bowl before serving."
+  ],
+  "tips": [
+    "Slice the steak strictly against the grain to ensure tender bites.",
+    "Make ahead by prepping the grains and dressing in advance; store the cooked steak separately and reheat gently before assembling.",
+    "Substitute flank steak with skirt steak or sirloin if preferred."
+  ],
+  "storage": "Store leftover assembled bowls in an airtight container in the refrigerator for up to 3 days.",
+  "tools": [
+    "12-inch cast-iron skillet",
+    "Cutting board",
+    "Chef knife",
+    "Whisk",
+    "Small saucepan"
+  ],
+  "keywords": [
+    "high protein dinner",
+    "high protein meals",
+    "high protein meal prep",
+    "steak grain bowl",
+    "edamame beef bowl",
+    "healthy high protein dinner",
+    "gym meal prep ideas"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Dinner: Steak and Edamame Grain Bowl",
+      "description": "Get 38g of protein in this high protein dinner featuring tender steak and edamame over grains in just 25 minutes. Quick, savory, and macros-friendly. Save it for your next meal prep.",
+      "overlay": "38g Protein Steak Grain Bowl",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "Sliced flank steak and bright green edamame served over brown rice and quinoa in a bowl."
+    },
+    {
+      "hook_type": "speed",
+      "title": "High Protein Meals: 25-Minute Steak and Edamame Bowl",
+      "description": "Make these high protein meals fast with a 25-minute steak and edamame grain bowl packing 38g of protein per serving. Fresh ingredients and easy cooking steps. Save it for your next meal prep.",
+      "overlay": "25-Minute Steak Grain Bowl",
+      "subline": "38g Protein Per Serving",
+      "alt_text": "A close-up shot of a high-protein steak bowl with edamame and a savory dressing."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Meal Prep: Steak and Edamame Bowls",
+      "description": "Master your high protein meal prep with this flavorful steak and edamame grain bowl that yields 38g of protein in 25 minutes. Simple ingredients for macro tracking. Save it for your next meal prep.",
+      "overlay": "Easy High-Protein Meal Prep",
+      "subline": "Macros-Friendly Recipe",
+      "alt_text": "Freshly sliced steak, quinoa, and edamame arranged in meal prep containers."
+    },
+    {
+      "hook_type": "how_without",
+      "title": "High Protein Dinner: Steak Bowl Without Protein Powder",
+      "description": "Learn how to make a high protein dinner without protein powder using real food like steak and edamame for 38g of protein in 25 minutes. Delicious and filling. Save it for your next meal prep.",
+      "overlay": "Real Food High-Protein Bowl",
+      "subline": "38g Protein From Steak",
+      "alt_text": "Bowl of sliced flank steak, baby spinach, and edamame over quinoa."
+    }
+  ],
+  "video_script": {
+    "hook": "This steak and edamame grain bowl packs 38 grams of protein.",
+    "steps_short": [
+      "Sear the seasoned flank steak in a hot skillet for 4 minutes per side.",
+      "Let the steak rest for 5 minutes before slicing thinly.",
+      "Whisk together the ginger soy dressing in a small bowl.",
+      "Warm the edamame and assemble the bowls with quinoa and spinach.",
+      "Top with sliced steak and drizzle with the savory dressing."
+    ],
+    "outro": "Get the full recipe on our website and save this for meal prep."
+  },
+  "photo_queries": [
+    "steak grain bowl with edamame",
+    "high protein beef and quinoa bowl",
+    "sliced flank steak over grains"
+  ],
+  "must_match": [
+    "steak",
+    "bowl",
+    "edamame"
+  ],
+  "board": "High Protein Dinners",
+  "slug": "high-protein-steak-and-edamame-grain-bowl",
+  "protein_g": 38,
+  "photos": [
+    {
+      "id": "u-GQUaxuzvsBo",
+      "width": 4000,
+      "height": 5000,
+      "alt": "Savory rice dish topped with sliced steak and rosemary Arroz con chuletón",
+      "photographer": "Alberto Gasco",
+      "photographer_url": "https://unsplash.com/@alberto_gasco?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/savory-rice-dish-topped-with-sliced-steak-and-rosemary-GQUaxuzvsBo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1779798238708-57b49234d633?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fHNsaWNlZCUyMGZsYW5rJTIwc3RlYWslMjBvdmVyJTIwZ3JhaW5zfGVufDF8MXx8fDE3OTg1MzYzMzF8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1779798238708-57b49234d633?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fHNsaWNlZCUyMGZsYW5rJTIwc3RlYWslMjBvdmVyJTIwZ3JhaW5zfGVufDF8MXx8fDE3OTg1MzYzMzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/GQUaxuzvsBo/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTF8fHNsaWNlZCUyMGZsYW5rJTIwc3RlYWslMjBvdmVyJTIwZ3JhaW5zfGVufDF8MXx8fDE3OTg1MzYzMzF8MA",
+      "score": 8
+    },
+    {
+      "id": "u-5lIoNp2wUB0",
+      "width": 3296,
+      "height": 4691,
+      "alt": "A couple of bowls filled with different types of food Healthy Vegan Rainbow Bowls",
+      "photographer": "Anna Pelzer",
+      "photographer_url": "https://unsplash.com/@annapelzer?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-couple-of-bowls-filled-with-different-types-of-food-5lIoNp2wUB0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1719677775416-1dd6a93f1a73?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8c3RlYWslMjBncmFpbiUyMGJvd2wlMjB3aXRoJTIwZWRhbWFtZXxlbnwxfDF8fHwxNzk4NTM2MzMwfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1719677775416-1dd6a93f1a73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8c3RlYWslMjBncmFpbiUyMGJvd2wlMjB3aXRoJTIwZWRhbWFtZXxlbnwxfDF8fHwxNzk4NTM2MzMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/5lIoNp2wUB0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8c3RlYWslMjBncmFpbiUyMGJvd2wlMjB3aXRoJTIwZWRhbWFtZXxlbnwxfDF8fHwxNzk4NTM2MzMwfDA",
+      "score": 6
+    },
+    {
+      "id": "u-LGoNeKM1dvI",
+      "width": 4000,
+      "height": 6000,
+      "alt": "A colorful bowl of food with chopsticks on a table",
+      "photographer": "Omar Ramadan",
+      "photographer_url": "https://unsplash.com/@omarvellous14?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-colorful-bowl-of-food-with-chopsticks-on-a-table-LGoNeKM1dvI?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1780805663486-9847dd15e3d5?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8c3RlYWslMjBncmFpbiUyMGJvd2wlMjB3aXRoJTIwZWRhbWFtZXxlbnwxfDF8fHwxNzk4NTM2MzMwfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1780805663486-9847dd15e3d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8c3RlYWslMjBncmFpbiUyMGJvd2wlMjB3aXRoJTIwZWRhbWFtZXxlbnwxfDF8fHwxNzk4NTM2MzMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/LGoNeKM1dvI/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NXx8c3RlYWslMjBncmFpbiUyMGJvd2wlMjB3aXRoJTIwZWRhbWFtZXxlbnwxfDF8fHwxNzk4NTM2MzMwfDA",
+      "score": 6
+    },
+    {
+      "id": "u-mQBusHfK12Q",
+      "width": 3830,
+      "height": 4787,
+      "alt": "A wooden table topped with jars filled with green beans Ramekin of Edamame on a wooden table.",
+      "photographer": "Kat",
+      "photographer_url": "https://unsplash.com/@northernpaws?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-wooden-table-topped-with-jars-filled-with-green-beans-mQBusHfK12Q?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1730596140741-6cc4963ad816?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8c3RlYWslMjBncmFpbiUyMGJvd2wlMjB3aXRoJTIwZWRhbWFtZXxlbnwxfDF8fHwxNzk4NTM2MzMwfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1730596140741-6cc4963ad816?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8c3RlYWslMjBncmFpbiUyMGJvd2wlMjB3aXRoJTIwZWRhbWFtZXxlbnwxfDF8fHwxNzk4NTM2MzMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/mQBusHfK12Q/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8N3x8c3RlYWslMjBncmFpbiUyMGJvd2wlMjB3aXRoJTIwZWRhbWFtZXxlbnwxfDF8fHwxNzk4NTM2MzMwfDA",
+      "score": 6
+    },
+    {
+      "id": "u-Pqt1yIF-Fw0",
+      "width": 4912,
+      "height": 7360,
+      "alt": "a bowl filled with vegetables and dressing next to a glass of milk",
+      "photographer": "Caroline Green",
+      "photographer_url": "https://unsplash.com/@cbw15?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-filled-with-vegetables-and-dressing-next-to-a-glass-of-milk-Pqt1yIF-Fw0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1631311695255-8dde6bf96cb5?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8aGlnaCUyMHByb3RlaW4lMjBiZWVmJTIwYW5kJTIwcXVpbm9hJTIwYm93bHxlbnwxfDF8fHwxNzk4NTM2MzMwfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1631311695255-8dde6bf96cb5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8aGlnaCUyMHByb3RlaW4lMjBiZWVmJTIwYW5kJTIwcXVpbm9hJTIwYm93bHxlbnwxfDF8fHwxNzk4NTM2MzMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/Pqt1yIF-Fw0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MXx8aGlnaCUyMHByb3RlaW4lMjBiZWVmJTIwYW5kJTIwcXVpbm9hJTIwYm93bHxlbnwxfDF8fHwxNzk4NTM2MzMwfDA",
+      "score": 6
+    },
+    {
+      "id": "u-5c70TCRS98s",
+      "width": 4160,
+      "height": 5200,
+      "alt": "a blue bowl filled with vegetables and rice @herbedandhungry\nwww.herbedandhungry.com",
+      "photographer": "Sonny Mauricio",
+      "photographer_url": "https://unsplash.com/@northernstatemedia?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-blue-bowl-filled-with-vegetables-and-rice-5c70TCRS98s?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1623428188474-b1d532c5e560?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8aGlnaCUyMHByb3RlaW4lMjBiZWVmJTIwYW5kJTIwcXVpbm9hJTIwYm93bHxlbnwxfDF8fHwxNzk4NTM2MzMwfDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1623428188474-b1d532c5e560?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8aGlnaCUyMHByb3RlaW4lMjBiZWVmJTIwYW5kJTIwcXVpbm9hJTIwYm93bHxlbnwxfDF8fHwxNzk4NTM2MzMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/5c70TCRS98s/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8aGlnaCUyMHByb3RlaW4lMjBiZWVmJTIwYW5kJTIwcXVpbm9hJTIwYm93bHxlbnwxfDF8fHwxNzk4NTM2MzMwfDA",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Seared Flank Steak with Asian-Inspired Grain Bowls",
+            "url": "https://www.seriouseats.com"
+          },
+          {
+            "name": "BBC Good Food - Beef and Edamame Grain Bowl",
+            "url": "https://www.bbcgoodfood.com"
+          },
+          {
+            "name": "Cookie and Kate - Edamame Grain Bowl",
+            "url": "https://cookieandkate.com"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "created": "2026-12-29"
+}

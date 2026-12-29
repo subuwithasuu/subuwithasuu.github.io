@@ -1,0 +1,307 @@
+{
+  "title": "Baked Turkey Meatball and Brown Rice Meal Prep Bowls",
+  "description": "Savory baked Italian-style turkey meatballs paired with nutty brown rice and roasted broccoli florets. Prepped on a single sheet pan with balanced portions for four days of satisfying weekday meals.",
+  "cuisine": "American",
+  "category": "Lunch",
+  "servings": 4,
+  "protein_g_per_serving": 41,
+  "prep_minutes": 15,
+  "cook_minutes": 40,
+  "total_minutes": 55,
+  "ingredients": [
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "brown rice",
+      "metric": "190 g",
+      "note": "dry, rinsed"
+    },
+    {
+      "qty": "2",
+      "unit": "cups",
+      "item": "water",
+      "metric": "480 ml",
+      "note": "for cooking rice"
+    },
+    {
+      "qty": "1 1/2",
+      "unit": "lbs",
+      "item": "93% lean ground turkey",
+      "metric": "680 g",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "large",
+      "item": "egg",
+      "metric": "50 g",
+      "note": "beaten"
+    },
+    {
+      "qty": "1/3",
+      "unit": "cup",
+      "item": "plain panko breadcrumbs",
+      "metric": "20 g",
+      "note": ""
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "grated Parmesan cheese",
+      "metric": "25 g",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "garlic powder",
+      "metric": "3 g",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "onion powder",
+      "metric": "3 g",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "dried Italian seasoning",
+      "metric": "1 g",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "fine sea salt",
+      "metric": "6 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "1 g",
+      "note": "divided"
+    },
+    {
+      "qty": "4",
+      "unit": "cups",
+      "item": "broccoli florets",
+      "metric": "360 g",
+      "note": "cut into bite-sized pieces"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "olive oil",
+      "metric": "15 ml",
+      "note": ""
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "marinara sauce",
+      "metric": "125 g",
+      "note": "warmed"
+    }
+  ],
+  "steps": [
+    "Combine rinsed brown rice, 2 cups (480 ml) water, and 1/4 teaspoon salt in a medium saucepan over high heat; bring to a rolling boil, then cover with a tight lid, reduce heat to low, and simmer undisturbed for 40 minutes until tender and all water is absorbed.",
+    "Remove saucepan from heat and leave covered to rest for 5 minutes, then fluff the rice with a fork.",
+    "While rice cooks, preheat oven to 400°F (200°C) and line a large 18x13-inch rimmed baking sheet with parchment paper.",
+    "In a large bowl, gently mix ground turkey, egg, panko breadcrumbs, Parmesan cheese, garlic powder, onion powder, Italian seasoning, 1/2 teaspoon salt, and 1/4 teaspoon black pepper with clean hands until just combined; roll mixture into 16 evenly sized meatballs (about 1.5 inches each).",
+    "In a separate bowl, toss broccoli florets with olive oil, the remaining 1/4 teaspoon salt, and the remaining 1/4 teaspoon black pepper until evenly coated.",
+    "Arrange the meatballs on one half of the prepared baking sheet and spread the broccoli florets in an even single layer on the other half.",
+    "Bake at 400°F (200°C) for 18 to 20 minutes until the broccoli is tender-crisp with browned edges and an instant-read thermometer inserted into the center of the meatballs registers 165°F (74°C).",
+    "Set out four airtight meal prep containers; distribute about 3/4 cup cooked brown rice, 4 meatballs, and one-quarter of the roasted broccoli into each, then spoon 2 tablespoons warm marinara sauce over each portion of meatballs."
+  ],
+  "tips": [
+    "Do not overmix the raw turkey mixture; handling it lightly keeps the baked meatballs tender rather than dense.",
+    "Let the assembled bowls cool completely with lids off for 20 minutes before sealing to prevent excess condensation.",
+    "Reheat bowls loosely covered in the microwave for 90 to 120 seconds with a splash of water over the rice to restore moisture."
+  ],
+  "storage": "Store sealed containers in the refrigerator for up to 4 days. Freeze without marinara sauce for up to 2 months.",
+  "tools": [
+    "Medium saucepan with tight-fitting lid",
+    "18x13-inch rimmed baking sheet",
+    "Parchment paper",
+    "Digital instant-read food thermometer",
+    "4 glass meal prep containers"
+  ],
+  "keywords": [
+    "high protein meal prep",
+    "high protein meals",
+    "high protein dinner",
+    "high protein recipes",
+    "turkey meatball meal prep",
+    "baked turkey meatballs",
+    "ground turkey meal prep bowls",
+    "sheet pan turkey meatballs"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Meal Prep Turkey Meatball Bowls",
+      "description": "High protein meal prep makes clean eating simple with 38g protein per serving. Baked lean turkey meatballs, nutty brown rice, and roasted broccoli ready in 55 minutes. Save it for your next meal prep.",
+      "overlay": "38g Protein Turkey Meatball Bowls",
+      "subline": "4 Easy Meal Prep Lunches",
+      "alt_text": "Four meal prep containers loaded with baked turkey meatballs, brown rice, and roasted broccoli topped with marinara."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Meals Turkey Meatball and Rice Prep",
+      "description": "Prep once and set up your high protein meals for the whole work week. Tender sheet pan turkey meatballs deliver 38g protein with brown rice and broccoli in 55 minutes. Save it for your next meal prep.",
+      "overlay": "High Protein Lunch All Week",
+      "subline": "4 Days of Balanced Lunches",
+      "alt_text": "Glass lunch containers holding four cooked turkey meatballs beside brown rice and charred green broccoli florets."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "High Protein Dinner Baked Turkey Meatball Bowls",
+      "description": "The secret to juicy turkey meatballs is baking them at 400°F directly alongside your vegetables. Each complete bowl packs 38g protein with brown rice in 55 minutes total. Save it for your next meal prep.",
+      "overlay": "The Secret to Juicy Turkey Meatballs",
+      "subline": "Easy Sheet Pan Method",
+      "alt_text": "Close-up of golden baked turkey meatballs glazed with red marinara sauce on a bed of fluffy brown rice."
+    },
+    {
+      "hook_type": "speed",
+      "title": "High Protein Recipes Baked Turkey Meatball Bowls",
+      "description": "These high protein recipes make batch cooking effortless in 55 minutes flat. Enjoy savory baked turkey meatballs, broccoli, and wholesome brown rice packing 38g protein. Save it for your next meal prep.",
+      "overlay": "55-Minute High Protein Meal Prep",
+      "subline": "Sheet Pan Turkey Meatballs",
+      "alt_text": "Sheet pan turkey meatballs freshly baked beside roasted broccoli florets and prepped brown rice bowls."
+    }
+  ],
+  "video_script": {
+    "hook": "Pack 38 grams of protein with these turkey meatball meal prep bowls.",
+    "steps_short": [
+      "Simmer brown rice in water over low heat for 40 minutes until tender.",
+      "Mix ground turkey, egg, breadcrumbs, and seasoning, then roll into 16 meatballs.",
+      "Toss broccoli florets in olive oil, salt, and pepper.",
+      "Bake meatballs and broccoli together at 400 degrees until turkey reaches 165 degrees.",
+      "Divide rice, roasted broccoli, four meatballs, and marinara into four containers."
+    ],
+    "outro": "Find the full recipe and nutrition breakdown on the website."
+  },
+  "photo_queries": [
+    "turkey meatballs brown rice meal prep containers",
+    "baked turkey meatballs roasted broccoli meal prep",
+    "ground turkey meatball bowls with brown rice"
+  ],
+  "must_match": [
+    "meatball",
+    "meatballs",
+    "turkey"
+  ],
+  "board": "High Protein Meal Prep",
+  "slug": "baked-turkey-meatball-and-brown-rice-meal-prep-bowls",
+  "protein_g": 38,
+  "photos": [
+    {
+      "id": "u-5L-vA1CZL0A",
+      "width": 3279,
+      "height": 6000,
+      "alt": "a bowl of spaghetti with meatballs and tomatoes",
+      "photographer": "fatemeh habibyar",
+      "photographer_url": "https://unsplash.com/@atinaw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-bowl-of-spaghetti-with-meatballs-and-tomatoes-5L-vA1CZL0A?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1677139599932-af17943d8218?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fGdyb3VuZCUyMHR1cmtleSUyMG1lYXRiYWxsJTIwYm93bHMlMjB3aXRoJTIwYnJvd24lMjByaWNlfGVufDF8MXx8fDE3OTg1MzY5MTB8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1677139599932-af17943d8218?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fGdyb3VuZCUyMHR1cmtleSUyMG1lYXRiYWxsJTIwYm93bHMlMjB3aXRoJTIwYnJvd24lMjByaWNlfGVufDF8MXx8fDE3OTg1MzY5MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/5L-vA1CZL0A/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTl8fGdyb3VuZCUyMHR1cmtleSUyMG1lYXRiYWxsJTIwYm93bHMlMjB3aXRoJTIwYnJvd24lMjByaWNlfGVufDF8MXx8fDE3OTg1MzY5MTB8MA",
+      "score": 8
+    },
+    {
+      "id": "u-7mlh0A-klsU",
+      "width": 3744,
+      "height": 5616,
+      "alt": "two hands holding a bowl of spaghetti and meatballs plant based lentil meatball spaghetti ",
+      "photographer": "roam in color",
+      "photographer_url": "https://unsplash.com/@roamincolor?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/two-hands-holding-a-bowl-of-spaghetti-and-meatballs-7mlh0A-klsU?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1647918515467-50668313e213?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjF8fGdyb3VuZCUyMHR1cmtleSUyMG1lYXRiYWxsJTIwYm93bHMlMjB3aXRoJTIwYnJvd24lMjByaWNlfGVufDF8MXx8fDE3OTg1MzY5MTB8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1647918515467-50668313e213?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjF8fGdyb3VuZCUyMHR1cmtleSUyMG1lYXRiYWxsJTIwYm93bHMlMjB3aXRoJTIwYnJvd24lMjByaWNlfGVufDF8MXx8fDE3OTg1MzY5MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/7mlh0A-klsU/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjF8fGdyb3VuZCUyMHR1cmtleSUyMG1lYXRiYWxsJTIwYm93bHMlMjB3aXRoJTIwYnJvd24lMjByaWNlfGVufDF8MXx8fDE3OTg1MzY5MTB8MA",
+      "score": 8
+    },
+    {
+      "id": "u-f6yb230QsF0",
+      "width": 3819,
+      "height": 4933,
+      "alt": "a plate of spaghetti with meatballs and tomatoes",
+      "photographer": "fatemeh habibyar",
+      "photographer_url": "https://unsplash.com/@atinaw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-plate-of-spaghetti-with-meatballs-and-tomatoes-f6yb230QsF0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1677139599937-4ff6b3747353?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjN8fGJha2VkJTIwdHVya2V5JTIwbWVhdGJhbGxzJTIwcm9hc3RlZCUyMGJyb2Njb2xpJTIwbWVhbCUyMHByZXB8ZW58MXwxfHx8MTc5ODUzNjkwOXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1677139599937-4ff6b3747353?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjN8fGJha2VkJTIwdHVya2V5JTIwbWVhdGJhbGxzJTIwcm9hc3RlZCUyMGJyb2Njb2xpJTIwbWVhbCUyMHByZXB8ZW58MXwxfHx8MTc5ODUzNjkwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/f6yb230QsF0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjN8fGJha2VkJTIwdHVya2V5JTIwbWVhdGJhbGxzJTIwcm9hc3RlZCUyMGJyb2Njb2xpJTIwbWVhbCUyMHByZXB8ZW58MXwxfHx8MTc5ODUzNjkwOXww",
+      "score": 6
+    },
+    {
+      "id": "u-vRMyLOFkrRc",
+      "width": 3840,
+      "height": 5760,
+      "alt": "cooked food Meatball.",
+      "photographer": "Bruce Tang",
+      "photographer_url": "https://unsplash.com/@brucetml?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/cooked-food-vRMyLOFkrRc?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1572141619956-3af324e62ddc?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGJha2VkJTIwdHVya2V5JTIwbWVhdGJhbGxzJTIwcm9hc3RlZCUyMGJyb2Njb2xpJTIwbWVhbCUyMHByZXB8ZW58MXwxfHx8MTc5ODUzNjkwOXww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1572141619956-3af324e62ddc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGJha2VkJTIwdHVya2V5JTIwbWVhdGJhbGxzJTIwcm9hc3RlZCUyMGJyb2Njb2xpJTIwbWVhbCUyMHByZXB8ZW58MXwxfHx8MTc5ODUzNjkwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/vRMyLOFkrRc/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGJha2VkJTIwdHVya2V5JTIwbWVhdGJhbGxzJTIwcm9hc3RlZCUyMGJyb2Njb2xpJTIwbWVhbCUyMHByZXB8ZW58MXwxfHx8MTc5ODUzNjkwOXww",
+      "score": 6
+    },
+    {
+      "id": "u-gsmVrUEPH5c",
+      "width": 4000,
+      "height": 6000,
+      "alt": "a plate of spaghetti with meatballs and tomatoes",
+      "photographer": "fatemeh habibyar",
+      "photographer_url": "https://unsplash.com/@atinaw?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-plate-of-spaghetti-with-meatballs-and-tomatoes-gsmVrUEPH5c?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1677139599935-67eb22b12bb1?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8Z3JvdW5kJTIwdHVya2V5JTIwbWVhdGJhbGwlMjBib3dscyUyMHdpdGglMjBicm93biUyMHJpY2V8ZW58MXwxfHx8MTc5ODUzNjkxMHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1677139599935-67eb22b12bb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8Z3JvdW5kJTIwdHVya2V5JTIwbWVhdGJhbGwlMjBib3dscyUyMHdpdGglMjBicm93biUyMHJpY2V8ZW58MXwxfHx8MTc5ODUzNjkxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/gsmVrUEPH5c/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OXx8Z3JvdW5kJTIwdHVya2V5JTIwbWVhdGJhbGwlMjBib3dscyUyMHdpdGglMjBicm93biUyMHJpY2V8ZW58MXwxfHx8MTc5ODUzNjkxMHww",
+      "score": 6
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Skinnytaste - Meal Prep Turkey Meatballs with Zucchini and Rice",
+            "url": "https://www.skinnytaste.com/meal-prep-turkey-meatballs/"
+          },
+          {
+            "name": "RecipeTin Eats - Juicy Italian Turkey Meatballs",
+            "url": "https://www.recipetineats.com/juicy-italian-turkey-meatballs/"
+          },
+          {
+            "name": "Budget Bytes - Sheet Pan Turkey Meatballs and Roasted Vegetables",
+            "url": "https://www.budgetbytes.com/sheet-pan-bbq-meatballs/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [
+      "total time 55 min is above the 45 min target"
+    ],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "created": "2026-12-29"
+}

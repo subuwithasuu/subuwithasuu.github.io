@@ -1,0 +1,319 @@
+{
+  "title": "High Protein Dinner Mediterranean Chickpea and Grilled Chicken Chopped Salad",
+  "description": "This Mediterranean chickpea and grilled chicken chopped salad packs 31 grams of protein and comes together in just 25 minutes. Tossed with a bright lemon herb dressing, it makes an ideal lunch or post-workout meal. Save it for your next meal prep.",
+  "cuisine": "Mediterranean",
+  "category": "Dinner",
+  "servings": 4,
+  "protein_g_per_serving": 35,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "1",
+      "unit": "lb",
+      "item": "boneless skinless chicken breasts",
+      "metric": "454 g",
+      "note": "trimmed"
+    },
+    {
+      "qty": "1",
+      "unit": "can (15 oz)",
+      "item": "chickpeas",
+      "metric": "250 g",
+      "note": "rinsed and drained"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "olive oil",
+      "metric": "15 ml",
+      "note": "for the chicken"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "dried oregano",
+      "metric": "3 g",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "garlic powder",
+      "metric": "3 g",
+      "note": ""
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "salt",
+      "metric": "3 g",
+      "note": ""
+    },
+    {
+      "qty": "1/4",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "1 g",
+      "note": ""
+    },
+    {
+      "qty": "1",
+      "unit": "head",
+      "item": "romaine lettuce",
+      "metric": "300 g",
+      "note": "chopped"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "cucumber",
+      "metric": "130 g",
+      "note": "diced"
+    },
+    {
+      "qty": "1",
+      "unit": "cup",
+      "item": "cherry tomatoes",
+      "metric": "150 g",
+      "note": "halved"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "feta cheese",
+      "metric": "75 g",
+      "note": "crumbled"
+    },
+    {
+      "qty": "1/4",
+      "unit": "cup",
+      "item": "kalamata olives",
+      "metric": "45 g",
+      "note": "pitted and sliced"
+    },
+    {
+      "qty": "3",
+      "unit": "tbsp",
+      "item": "extra virgin olive oil",
+      "metric": "45 ml",
+      "note": "for the dressing"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "lemon juice",
+      "metric": "30 ml",
+      "note": "freshly squeezed"
+    }
+  ],
+  "steps": [
+    "Season the boneless skinless chicken breasts with 1 tablespoon olive oil, dried oregano, garlic powder, salt, and black pepper.",
+    "Preheat a grill pan over medium-high heat for 3 minutes until hot. Add the chicken and cook for 6 to 7 minutes per side, until the internal temperature reaches 165°F (74°C) and grill marks form.",
+    "Transfer the cooked chicken to a cutting board, let rest for 5 minutes, then dice into bite-sized pieces.",
+    "In a small bowl, whisk together 3 tablespoons extra virgin olive oil and lemon juice to create the dressing.",
+    "In a large salad bowl, combine the chopped romaine lettuce, diced cucumber, halved cherry tomatoes, rinsed chickpeas, crumbled feta cheese, and sliced kalamata olives.",
+    "Add the diced grilled chicken to the bowl, pour the lemon dressing over the salad, and toss thoroughly until well combined and coated."
+  ],
+  "tips": [
+    "For meal prep, store the dressing separately and add it just before eating to keep the greens crisp.",
+    "Substitute white beans or lentils for the chickpeas if preferred.",
+    "Use a meat thermometer to ensure the chicken reaches exactly 165°F (74°C) without drying out."
+  ],
+  "storage": "Store in an airtight container in the refrigerator for up to 3 days without the dressing.",
+  "tools": [
+    "12-inch grill pan",
+    "Meat thermometer",
+    "Large salad bowl",
+    "Whisk"
+  ],
+  "keywords": [
+    "high protein meals",
+    "high protein dinner",
+    "high protein meal prep",
+    "chicken chickpea salad",
+    "mediterranean chicken salad",
+    "healthy high protein lunch",
+    "easy macro friendly dinners"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Dinner Mediterranean Chickpea and Grilled Chicken Salad",
+      "description": "Get 31g of protein in this vibrant Mediterranean chickpea and grilled chicken chopped salad ready in 25 minutes. Tossed with a tangy lemon herb dressing, it makes a satisfying dinner or meal prep. Save it for your next meal prep.",
+      "overlay": "31g Protein Mediterranean Chicken Salad",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "A chopped Mediterranean salad in a bowl with grilled chicken, chickpeas, tomatoes, cucumbers, and feta cheese."
+    },
+    {
+      "hook_type": "speed",
+      "title": "High Protein Meals 25-Minute Chicken Chickpea Chopped Salad",
+      "description": "Make this 25-minute Mediterranean chickpea and grilled chicken chopped salad packed with 31g of protein. Fresh vegetables, crispy greens, and a simple lemon dressing make this a quick dinner. Save it for your next meal prep.",
+      "overlay": "25-Minute High Protein Chicken Salad",
+      "subline": "31g Protein Per Serving",
+      "alt_text": "Freshly sliced grilled chicken breast over a bed of chopped lettuce, chickpeas, and feta cheese."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Meal Prep Mediterranean Chicken and Chickpea Salad",
+      "description": "Prep once and enjoy a flavorful Mediterranean chickpea and grilled chicken chopped salad delivering 31g of protein. It stays crisp and satisfying for days in the fridge. Save it for your next meal prep.",
+      "overlay": "The Ultimate High Protein Meal Prep Salad",
+      "subline": "Easy 25-Minute Recipe",
+      "alt_text": "A large glass bowl filled with a colorful Mediterranean chopped salad with grilled chicken and chickpeas."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "High Protein Dinner Juicy Grilled Chicken Chopped Salad",
+      "description": "Learn how to grill chicken breasts to 165°F (74°C) for the ultimate Mediterranean chickpea and grilled chicken chopped salad with 31g of protein. Ready in 25 minutes from start to finish. Save it for your next meal prep.",
+      "overlay": "How to Build a High Protein Chopped Salad",
+      "subline": "Juicy Chicken & Crisp Greens",
+      "alt_text": "Close up of seasoned chicken grilling in a pan with grill marks forming."
+    }
+  ],
+  "video_script": {
+    "hook": "Want 31 grams of protein? Make this Mediterranean chicken salad.",
+    "steps_short": [
+      "Season the chicken with oregano, garlic, salt, and pepper.",
+      "Grill over medium-high heat until it reaches 165°F (74°C).",
+      "Whisk olive oil and lemon juice for a quick dressing.",
+      "Chop romaine, cucumbers, tomatoes, olives, and feta.",
+      "Toss everything together with chickpeas and grilled chicken."
+    ],
+    "outro": "Find the full recipe and macros on our website."
+  },
+  "photo_queries": [
+    "mediterranean chicken salad bowl",
+    "grilled chicken chopped salad",
+    "high protein chickpea salad"
+  ],
+  "must_match": [
+    "chicken",
+    "salad",
+    "chickpea",
+    "feta"
+  ],
+  "board": "High Protein Dinners",
+  "slug": "high-protein-dinner-mediterranean-chickpea-and-grilled-chicken-chopped",
+  "protein_g": 31,
+  "photos": [
+    {
+      "id": "u-sr18nRcaGT0",
+      "width": 3744,
+      "height": 5616,
+      "alt": "vegetable salad with sliced fried chicken in square black bowl Food",
+      "photographer": "FAYYAZ KH",
+      "photographer_url": "https://unsplash.com/@fayyazkh?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/vegetable-salad-with-sliced-fried-chicken-in-square-black-bowl-sr18nRcaGT0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1575829640198-9665e4ee0c38?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fG1lZGl0ZXJyYW5lYW4lMjBjaGlja2VuJTIwc2FsYWQlMjBib3dsfGVufDF8MXx8fDE3OTg1MzYxNzR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1575829640198-9665e4ee0c38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fG1lZGl0ZXJyYW5lYW4lMjBjaGlja2VuJTIwc2FsYWQlMjBib3dsfGVufDF8MXx8fDE3OTg1MzYxNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/sr18nRcaGT0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTB8fG1lZGl0ZXJyYW5lYW4lMjBjaGlja2VuJTIwc2FsYWQlMjBib3dsfGVufDF8MXx8fDE3OTg1MzYxNzR8MA",
+      "score": 13
+    },
+    {
+      "id": "u-3f4KbOE9M1w",
+      "width": 4000,
+      "height": 5333,
+      "alt": "Sliced grilled chicken breast with rice and salad",
+      "photographer": "joe boshra",
+      "photographer_url": "https://unsplash.com/@joestudios?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sliced-grilled-chicken-breast-with-rice-and-salad-3f4KbOE9M1w?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1762631383520-df106b252f6a?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fG1lZGl0ZXJyYW5lYW4lMjBjaGlja2VuJTIwc2FsYWQlMjBib3dsfGVufDF8MXx8fDE3OTg1MzYxNzR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1762631383520-df106b252f6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fG1lZGl0ZXJyYW5lYW4lMjBjaGlja2VuJTIwc2FsYWQlMjBib3dsfGVufDF8MXx8fDE3OTg1MzYxNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/3f4KbOE9M1w/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fG1lZGl0ZXJyYW5lYW4lMjBjaGlja2VuJTIwc2FsYWQlMjBib3dsfGVufDF8MXx8fDE3OTg1MzYxNzR8MA",
+      "score": 11
+    },
+    {
+      "id": "u-21YGCSy7yRI",
+      "width": 3500,
+      "height": 4666,
+      "alt": "a plate of food on a table next to a vase with a flower Chicken Salad.",
+      "photographer": "AH S.",
+      "photographer_url": "https://unsplash.com/@ahshamza?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-plate-of-food-on-a-table-next-to-a-vase-with-a-flower-21YGCSy7yRI?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1684581557697-c811b5267185?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGdyaWxsZWQlMjBjaGlja2VuJTIwY2hvcHBlZCUyMHNhbGFkfGVufDF8MXx8fDE3OTg1MzYxNzR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1684581557697-c811b5267185?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGdyaWxsZWQlMjBjaGlja2VuJTIwY2hvcHBlZCUyMHNhbGFkfGVufDF8MXx8fDE3OTg1MzYxNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/21YGCSy7yRI/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTR8fGdyaWxsZWQlMjBjaGlja2VuJTIwY2hvcHBlZCUyMHNhbGFkfGVufDF8MXx8fDE3OTg1MzYxNzR8MA",
+      "score": 11
+    },
+    {
+      "id": "u-Gh6SP1klqlA",
+      "width": 6144,
+      "height": 8192,
+      "alt": "Fresh and vibrant salad with chicken and apple Roasted chicken salad in honey sauce",
+      "photographer": "Famery Fialiwan",
+      "photographer_url": "https://unsplash.com/@yllea_126?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/fresh-and-vibrant-salad-with-chicken-and-apple-Gh6SP1klqlA?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1748982990045-d74bf48ccdcb?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGdyaWxsZWQlMjBjaGlja2VuJTIwY2hvcHBlZCUyMHNhbGFkfGVufDF8MXx8fDE3OTg1MzYxNzR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1748982990045-d74bf48ccdcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGdyaWxsZWQlMjBjaGlja2VuJTIwY2hvcHBlZCUyMHNhbGFkfGVufDF8MXx8fDE3OTg1MzYxNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/Gh6SP1klqlA/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8Mjl8fGdyaWxsZWQlMjBjaGlja2VuJTIwY2hvcHBlZCUyMHNhbGFkfGVufDF8MXx8fDE3OTg1MzYxNzR8MA",
+      "score": 11
+    },
+    {
+      "id": "u-55zb9e_KcvM",
+      "width": 3767,
+      "height": 5023,
+      "alt": "vegetable salad in white ceramic bowl",
+      "photographer": "Hanxiao Xu",
+      "photographer_url": "https://unsplash.com/@hanxiaoyaaaaa?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/vegetable-salad-in-white-ceramic-bowl-55zb9e_KcvM?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1598235494070-a291e5fea420?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8bWVkaXRlcnJhbmVhbiUyMGNoaWNrZW4lMjBzYWxhZCUyMGJvd2x8ZW58MXwxfHx8MTc5ODUzNjE3NHww&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1598235494070-a291e5fea420?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8bWVkaXRlcnJhbmVhbiUyMGNoaWNrZW4lMjBzYWxhZCUyMGJvd2x8ZW58MXwxfHx8MTc5ODUzNjE3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/55zb9e_KcvM/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8M3x8bWVkaXRlcnJhbmVhbiUyMGNoaWNrZW4lMjBzYWxhZCUyMGJvd2x8ZW58MXwxfHx8MTc5ODUzNjE3NHww",
+      "score": 8
+    },
+    {
+      "id": "u-3X7SVgAxKU8",
+      "width": 4250,
+      "height": 5313,
+      "alt": "salad dish in bowl",
+      "photographer": "Peter Dawn",
+      "photographer_url": "https://unsplash.com/@fifthlane?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/salad-dish-in-bowl-3X7SVgAxKU8?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1571805341302-f857308690e3?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fG1lZGl0ZXJyYW5lYW4lMjBjaGlja2VuJTIwc2FsYWQlMjBib3dsfGVufDF8MXx8fDE3OTg1MzYxNzR8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1571805341302-f857308690e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fG1lZGl0ZXJyYW5lYW4lMjBjaGlja2VuJTIwc2FsYWQlMjBib3dsfGVufDF8MXx8fDE3OTg1MzYxNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/3X7SVgAxKU8/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fG1lZGl0ZXJyYW5lYW4lMjBjaGlja2VuJTIwc2FsYWQlMjBib3dsfGVufDF8MXx8fDE3OTg1MzYxNzR8MA",
+      "score": 8
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Greek Salad with Grilled Chicken",
+            "url": "https://www.seriouseats.com/"
+          },
+          {
+            "name": "Cookie and Kate - Mediterranean Chickpea Salad",
+            "url": "https://cookieandkate.com/"
+          },
+          {
+            "name": "NYT Cooking - Greek Chopped Salad with Chicken",
+            "url": "https://cooking.nytimes.com/"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [
+      "unusual unit 'can (15 oz)' for 'chickpeas'"
+    ],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "created": "2026-12-29"
+}

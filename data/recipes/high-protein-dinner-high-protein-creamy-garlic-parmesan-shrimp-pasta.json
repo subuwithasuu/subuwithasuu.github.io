@@ -1,0 +1,294 @@
+{
+  "title": "High Protein Dinner High-Protein Creamy Garlic Parmesan Shrimp Pasta",
+  "description": "High-protein creamy garlic parmesan shrimp pasta delivers 35g of protein per serving and comes together in just 25 minutes. This satisfying weeknight meal pairs tender shrimp with a protein-boosted creamy parmesan sauce and high-protein pasta. Save it for your next meal prep.",
+  "cuisine": "Italian-American",
+  "category": "Dinner",
+  "servings": 4,
+  "protein_g_per_serving": 35,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "ingredients": [
+    {
+      "qty": "12",
+      "unit": "oz",
+      "item": "high-protein chickpea or lentil penne or spaghetti",
+      "metric": "340 g",
+      "note": "or standard protein pasta"
+    },
+    {
+      "qty": "1",
+      "unit": "lb",
+      "item": "large shrimp",
+      "metric": "454 g",
+      "note": "peeled and deveined"
+    },
+    {
+      "qty": "1",
+      "unit": "tsp",
+      "item": "salt",
+      "metric": "6 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1/2",
+      "unit": "tsp",
+      "item": "black pepper",
+      "metric": "2 g",
+      "note": "divided"
+    },
+    {
+      "qty": "1",
+      "unit": "tbsp",
+      "item": "olive oil",
+      "metric": "15 ml",
+      "note": "for searing"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "unsalted butter",
+      "metric": "28 g",
+      "note": "divided"
+    },
+    {
+      "qty": "4",
+      "unit": "cloves",
+      "item": "garlic",
+      "metric": "12 g",
+      "note": "minced"
+    },
+    {
+      "qty": "3/4",
+      "unit": "cup",
+      "item": "plain non-fat Greek yogurt",
+      "metric": "180 g",
+      "note": "at room temperature"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "grated parmesan cheese",
+      "metric": "50 g",
+      "note": "freshly grated"
+    },
+    {
+      "qty": "1/2",
+      "unit": "cup",
+      "item": "low-sodium chicken broth",
+      "metric": "120 ml",
+      "note": "warm"
+    },
+    {
+      "qty": "2",
+      "unit": "tbsp",
+      "item": "fresh parsley",
+      "metric": "8 g",
+      "note": "chopped"
+    }
+  ],
+  "steps": [
+    "Bring a large pot of salted water to a rolling boil over high heat. Add the high-protein pasta and cook according to package directions until al dente, about 8 to 10 minutes. Reserve 1/2 cup of pasta water before draining.",
+    "Pat the shrimp dry with paper towels and season evenly with half of the salt and half of the black pepper.",
+    "Heat the olive oil and 1 tablespoon of butter in a large skillet over medium-high heat until shimmering. Add the shrimp in a single layer and cook for 2 minutes without moving, then flip and cook for 1 to 2 minutes more until opaque and pink throughout. Transfer the shrimp to a clean plate.",
+    "Reduce the heat to medium-low. Add the remaining 1 tablespoon of butter and the minced garlic to the same skillet, stirring constantly for 30 to 45 seconds until fragrant and lightly golden, being careful not to burn it.",
+    "Whisk the warm chicken broth, plain non-fat Greek yogurt, and grated parmesan cheese together in a bowl, then pour the mixture into the skillet over medium-low heat. Stir continuously for 2 minutes until the sauce is smooth and gently steaming; do not let it boil or the yogurt may curdle.",
+    "Add the drained pasta, cooked shrimp, and chopped parsley directly into the skillet, tossing gently to coat. If the sauce is too thick, splash in a little of the reserved pasta water until glossy and creamy, then serve immediately."
+  ],
+  "tips": [
+    "Bring the Greek yogurt to room temperature before whisking it into the warm broth to prevent curdling in the pan.",
+    "High-protein pasta can foam up while boiling; leave the lid partially off and stir frequently.",
+    "Store leftovers in an airtight container in the refrigerator for up to 3 days."
+  ],
+  "storage": "Keeps well in an airtight container in the refrigerator for up to 3 days. Reheat gently on the stovetop over low heat with a splash of water or broth.",
+  "tools": [
+    "large pot",
+    "colander",
+    "measuring cups and spoons",
+    "large skillet",
+    "whisk",
+    "wooden spoon",
+    "chef's knife"
+  ],
+  "keywords": [
+    "high protein dinner",
+    "high protein meals",
+    "protein meals",
+    "high protein shrimp pasta",
+    "garlic parmesan shrimp pasta",
+    "high protein pasta recipe",
+    "easy high protein dinner"
+  ],
+  "pin_variants": [
+    {
+      "hook_type": "number",
+      "title": "High Protein Dinner Creamy Garlic Parmesan Shrimp Pasta",
+      "description": "High-protein creamy garlic parmesan shrimp pasta delivers 35g of protein per serving and comes together in just 25 minutes. This satisfying weeknight meal pairs tender shrimp with a protein-boosted creamy parmesan sauce and high-protein pasta. Save it for your next meal prep.",
+      "overlay": "35g Protein Garlic Shrimp Pasta",
+      "subline": "Ready in 25 Minutes",
+      "alt_text": "A bowl of high-protein creamy garlic parmesan shrimp pasta topped with fresh parsley."
+    },
+    {
+      "hook_type": "speed",
+      "title": "High Protein Dinners 25-Minute Creamy Shrimp Pasta",
+      "description": "High-protein creamy garlic parmesan shrimp pasta delivers 35g of protein per serving and comes together in just 25 minutes. This satisfying weeknight meal pairs tender shrimp with a protein-boosted creamy parmesan sauce and high-protein pasta. Save it for your next meal prep.",
+      "overlay": "25-Minute Shrimp Pasta Dinner",
+      "subline": "35g Protein Per Serving",
+      "alt_text": "Close-up of garlic parmesan shrimp pasta garnished with chopped parsley in a skillet."
+    },
+    {
+      "hook_type": "outcome",
+      "title": "High Protein Meals Creamy Shrimp Pasta for Dinner",
+      "description": "High-protein creamy garlic parmesan shrimp pasta delivers 35g of protein per serving and comes together in just 25 minutes. This satisfying weeknight meal pairs tender shrimp with a protein-boosted creamy parmesan sauce and high-protein pasta. Save it for your next meal prep.",
+      "overlay": "High-Protein Creamy Shrimp Pasta",
+      "subline": "Quick & Easy Dinner",
+      "alt_text": "Bowl of high-protein shrimp pasta with a rich garlic parmesan sauce."
+    },
+    {
+      "hook_type": "teacher",
+      "title": "High Protein Dinner Secret to Creamy Yogurt Pasta Sauce",
+      "description": "High-protein creamy garlic parmesan shrimp pasta delivers 35g of protein per serving and comes together in just 25 minutes. This satisfying weeknight meal pairs tender shrimp with a protein-boosted creamy parmesan sauce and high-protein pasta. Save it for your next meal prep.",
+      "overlay": "The Secret to Yogurt Pasta Sauce",
+      "subline": "35g Protein Easy Meal",
+      "alt_text": "A skillet filled with high-protein garlic parmesan shrimp pasta."
+    }
+  ],
+  "video_script": {
+    "hook": "Make this creamy garlic parmesan shrimp pasta with 35 grams of protein.",
+    "steps_short": [
+      "Boil your high-protein pasta until al dente.",
+      "Sear the seasoned shrimp until pink and opaque.",
+      "Sauté minced garlic in butter until fragrant.",
+      "Whisk Greek yogurt, broth, and parmesan into a creamy sauce.",
+      "Toss the pasta and shrimp into the sauce to combine."
+    ],
+    "outro": "Find the full recipe on the website."
+  },
+  "photo_queries": [
+    "garlic parmesan shrimp pasta in bowl",
+    "shrimp pasta creamy sauce overhead",
+    "high protein shrimp pasta skillet"
+  ],
+  "must_match": [
+    "shrimp",
+    "pasta",
+    "garlic"
+  ],
+  "board": "High Protein Dinners",
+  "slug": "high-protein-dinner-high-protein-creamy-garlic-parmesan-shrimp-pasta",
+  "protein_g": 35,
+  "photos": [
+    {
+      "id": "u-WNPR_UPN9Fg",
+      "width": 3024,
+      "height": 4032,
+      "alt": "a container filled with pasta and shrimp with sauce",
+      "photographer": "Im euisook",
+      "photographer_url": "https://unsplash.com/@sooki?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-container-filled-with-pasta-and-shrimp-with-sauce-WNPR_UPN9Fg?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1708585119379-763d485b9b85?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjZ8fHNocmltcCUyMHBhc3RhJTIwY3JlYW15JTIwc2F1Y2UlMjBvdmVyaGVhZHxlbnwxfDF8fHwxNzk4NTM2MjQ1fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1708585119379-763d485b9b85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjZ8fHNocmltcCUyMHBhc3RhJTIwY3JlYW15JTIwc2F1Y2UlMjBvdmVyaGVhZHxlbnwxfDF8fHwxNzk4NTM2MjQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/WNPR_UPN9Fg/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjZ8fHNocmltcCUyMHBhc3RhJTIwY3JlYW15JTIwc2F1Y2UlMjBvdmVyaGVhZHxlbnwxfDF8fHwxNzk4NTM2MjQ1fDA",
+      "score": 13
+    },
+    {
+      "id": "u-uKrsWihnRRM",
+      "width": 2592,
+      "height": 3888,
+      "alt": "shrimp pasta in white bowl foods on the table",
+      "photographer": "Vinn Koonyosying",
+      "photographer_url": "https://unsplash.com/@mggbox?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/shrimp-pasta-in-white-bowl-uKrsWihnRRM?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1516684902511-1e07238471ad?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fHNocmltcCUyMHBhc3RhJTIwY3JlYW15JTIwc2F1Y2UlMjBvdmVyaGVhZHxlbnwxfDF8fHwxNzk4NTM2MjQ1fDA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1516684902511-1e07238471ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fHNocmltcCUyMHBhc3RhJTIwY3JlYW15JTIwc2F1Y2UlMjBvdmVyaGVhZHxlbnwxfDF8fHwxNzk4NTM2MjQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/uKrsWihnRRM/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MTN8fHNocmltcCUyMHBhc3RhJTIwY3JlYW15JTIwc2F1Y2UlMjBvdmVyaGVhZHxlbnwxfDF8fHwxNzk4NTM2MjQ1fDA",
+      "score": 11
+    },
+    {
+      "id": "u-zPtbexRi9xo",
+      "width": 3899,
+      "height": 4874,
+      "alt": "Shrimp pasta dish with garnish on black plate",
+      "photographer": "joe boshra",
+      "photographer_url": "https://unsplash.com/@joestudios?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/shrimp-pasta-dish-with-garnish-on-black-plate-zPtbexRi9xo?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1762631178604-3b79d4d0bff9?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fGhpZ2glMjBwcm90ZWluJTIwc2hyaW1wJTIwcGFzdGElMjBza2lsbGV0fGVufDF8MXx8fDE3OTg1MzYyNDZ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1762631178604-3b79d4d0bff9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fGhpZ2glMjBwcm90ZWluJTIwc2hyaW1wJTIwcGFzdGElMjBza2lsbGV0fGVufDF8MXx8fDE3OTg1MzYyNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/zPtbexRi9xo/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjR8fGhpZ2glMjBwcm90ZWluJTIwc2hyaW1wJTIwcGFzdGElMjBza2lsbGV0fGVufDF8MXx8fDE3OTg1MzYyNDZ8MA",
+      "score": 11
+    },
+    {
+      "id": "u-eAh5w5ZNkLQ",
+      "width": 3072,
+      "height": 4096,
+      "alt": "a white plate topped with pasta and meat Chicken in White Wine sauce",
+      "photographer": "Famery Fialiwan",
+      "photographer_url": "https://unsplash.com/@yllea_126?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/a-white-plate-topped-with-pasta-and-meat-eAh5w5ZNkLQ?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1707322540603-b6c343602676?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8c2hyaW1wJTIwcGFzdGElMjBjcmVhbXklMjBzYXVjZSUyMG92ZXJoZWFkfGVufDF8MXx8fDE3OTg1MzYyNDV8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1707322540603-b6c343602676?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8c2hyaW1wJTIwcGFzdGElMjBjcmVhbXklMjBzYXVjZSUyMG92ZXJoZWFkfGVufDF8MXx8fDE3OTg1MzYyNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/eAh5w5ZNkLQ/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8NHx8c2hyaW1wJTIwcGFzdGElMjBjcmVhbXklMjBzYXVjZSUyMG92ZXJoZWFkfGVufDF8MXx8fDE3OTg1MzYyNDV8MA",
+      "score": 8
+    },
+    {
+      "id": "u-y-982jEC7V0",
+      "width": 4000,
+      "height": 6000,
+      "alt": "Chef garnishes a creamy seafood pasta dish",
+      "photographer": "Benjamin Jauregui",
+      "photographer_url": "https://unsplash.com/@maplelabmx?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/chef-garnishes-a-creamy-seafood-pasta-dish-y-982jEC7V0?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1742845806756-9741a98d6a33?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OHx8c2hyaW1wJTIwcGFzdGElMjBjcmVhbXklMjBzYXVjZSUyMG92ZXJoZWFkfGVufDF8MXx8fDE3OTg1MzYyNDV8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1742845806756-9741a98d6a33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OHx8c2hyaW1wJTIwcGFzdGElMjBjcmVhbXklMjBzYXVjZSUyMG92ZXJoZWFkfGVufDF8MXx8fDE3OTg1MzYyNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/y-982jEC7V0/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8OHx8c2hyaW1wJTIwcGFzdGElMjBjcmVhbXklMjBzYXVjZSUyMG92ZXJoZWFkfGVufDF8MXx8fDE3OTg1MzYyNDV8MA",
+      "score": 8
+    },
+    {
+      "id": "u-g6yqD0V3khU",
+      "width": 3269,
+      "height": 4359,
+      "alt": "Sizzling shrimp and vegetables served in a cast iron skillet",
+      "photographer": "joe boshra",
+      "photographer_url": "https://unsplash.com/@joestudios?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "page_url": "https://unsplash.com/photos/sizzling-shrimp-and-vegetables-served-in-a-cast-iron-skillet-g6yqD0V3khU?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/?utm_source=easy_protein_kitchen&utm_medium=referral",
+      "src": "https://images.unsplash.com/photo-1762631882052-bb8aea869735?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fGhpZ2glMjBwcm90ZWluJTIwc2hyaW1wJTIwcGFzdGElMjBza2lsbGV0fGVufDF8MXx8fDE3OTg1MzYyNDZ8MA&ixlib=rb-4.1.0",
+      "web": "https://images.unsplash.com/photo-1762631882052-bb8aea869735?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fGhpZ2glMjBwcm90ZWluJTIwc2hyaW1wJTIwcGFzdGElMjBza2lsbGV0fGVufDF8MXx8fDE3OTg1MzYyNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "download_location": "https://api.unsplash.com/photos/g6yqD0V3khU/download?ixid=M3wxMTQzODc5fDB8MXxzZWFyY2h8MjB8fGhpZ2glMjBwcm90ZWluJTIwc2hyaW1wJTIwcGFzdGElMjBza2lsbGV0fGVufDF8MXx8fDE3OTg1MzYyNDZ8MA",
+      "score": 8
+    }
+  ],
+  "verification": {
+    "checks": [
+      {
+        "verdict": "pass",
+        "issues": [],
+        "sources": [
+          {
+            "name": "Serious Eats - Creamy Garlic Parmesan Shrimp Pasta",
+            "url": "https://www.seriouseats.com/"
+          },
+          {
+            "name": "BBC Good Food - Creamy garlic prawn pasta",
+            "url": "https://www.bbcgoodfood.com/recipes/creamy-garlic-prawn-pasta"
+          }
+        ],
+        "grounded": false
+      }
+    ],
+    "rule_warnings": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "created": "2026-12-29"
+}

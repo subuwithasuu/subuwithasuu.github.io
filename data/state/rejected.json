@@ -9890,5 +9890,138 @@
     "board": "High Protein Snacks",
     "reason": "write failed: gemini-3.6-flash: HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
     "date": "2026-12-26"
+  },
+  {
+    "title": "High-Protein White Bean and Tuna Greens Bowl",
+    "board": "High Protein Dinners",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 35g, ingredients give ~13g",
+        "only ~12g protein per serving (board needs 25g+)"
+      ]
+    },
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Bacon-Wrapped High-Protein Turkey Meatballs",
+    "board": "High Protein Dinners",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 35g, ingredients give ~28g"
+      ]
+    },
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Lean Ground Beef and Black Bean Taco Skillet",
+    "board": "High Protein Dinners",
+    "reason": "only 1 matching real photos",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Pan-Seared Salmon with Roasted Brussels Sprouts and Quinoa",
+    "board": "High Protein Dinners",
+    "reason": {
+      "rules": [
+        "variant 0: claims 30 Minutes but recipe takes 35 min",
+        "variant 1: claims 30-Minute but recipe takes 35 min",
+        "variant 1: claims 30-Minute but recipe takes 35 min",
+        "variant 1: number 30 in pin text is not a fact of this recipe",
+        "variant 1: number 30 in pin text is not a fact of this recipe",
+        "variant 3: claims 30-Minute but recipe takes 35 min"
+      ]
+    },
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Crispy Tofu and Edamame Peanut Butter Stir-Fry",
+    "board": "High Protein Dinners",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 32g, ingredients give ~23g",
+        "only ~22g protein per serving (board needs 25g+)"
+      ]
+    },
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Spicy Sriracha Turkey Meatball Meal Prep Bowls",
+    "board": "High Protein Dinners",
+    "reason": "only 0 matching real photos",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "High-Protein Turkey and White Bean Super Bowl Chili",
+    "board": "High Protein Dinners",
+    "reason": {
+      "rules": [
+        "variant 0: number 42 in pin text is not a fact of this recipe"
+      ]
+    },
+    "date": "2026-12-29"
+  },
+  {
+    "title": "High-Protein Mediterranean Tuna and White Bean Chopped Salad",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "rules": [
+        "protein overclaimed: says 35g, ingredients give ~8g",
+        "only ~8g protein per serving (board needs 25g+)"
+      ]
+    },
+    "date": "2026-12-29"
+  },
+  {
+    "title": "One-Pan Garlic Butter Steak Bites and Roasted Broccoli",
+    "board": "30 Minute High Protein Meals",
+    "reason": "only 0 matching real photos",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Meal Prep Turkey Sausage and Sweet Potato Breakfast Skillet",
+    "board": "30 Minute High Protein Meals",
+    "reason": {
+      "verify": "still not passing after fixes",
+      "checks": [
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cooking 2 cups of 1/2-inch raw sweet potato cubes in just 8 to 10 minutes without added moisture or covering is insufficient; they will remain hard. Standard technique requires covering the pan or par-cooking to steam/soften them.",
+            "Adding the eggs and scrambling them completely into a dry hash rather than setting them as a scramble-in or omelet style misses the classic cohesive skillet texture. More importantly, adding the seasoning only at the very end on top of the raw eggs prevents proper distribution throughout the meat and potatoes.",
+            "Cook time is underestimated given the density of the sweet potatoes and volume of ingredients."
+          ],
+          "sources": [
+            {
+              "name": "Allrecipes - Sweet Potato and Sausage Breakfast Skillet",
+              "url": "https://www.allrecipes.com/"
+            },
+            {
+              "name": "Budget Bytes - Sweet Potato and Turkey Breakfast Skillet",
+              "url": "https://www.budgetbytes.com/"
+            }
+          ],
+          "grounded": false
+        },
+        {
+          "verdict": "fix",
+          "issues": [
+            "Cooking raw 1/2-inch sweet potato cubes for only 5 minutes uncovered plus 5-7 minutes covered is insufficient to make them fork-tender; standard cooking time for diced sweet potatoes in a skillet is 12-15 minutes.",
+            "Cooking the sweet potatoes and onions *before* the sausage means the sausage is added late in step 3, but standard skillet method browns the sausage first to render fat, which is then used to cook the vegetables."
+          ],
+          "sources": [
+            {
+              "name": "EatingWell - Sweet Potato & Sausage Breakfast Skillet",
+              "url": "https://www.eatingwell.com/recipe/269894/sweet-potato-sausage-breakfast-skillet/"
+            },
+            {
+              "name": "Budget Bytes - Sweet Potato and Sausage Breakfast Skillet",
+              "url": "https://www.budgetbytes.com/sweet-potato-and-sausage-breakfast-skillet/"
+            }
+          ],
+          "grounded": false
+        }
+      ]
+    },
+    "date": "2026-12-29"
   }
 ]
