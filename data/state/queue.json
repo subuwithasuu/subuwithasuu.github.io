@@ -4640,7 +4640,7 @@
     {
       "slot": "2026-12-29#00",
       "due": "2026-12-29T13:03:25+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "pan-seared-tuna-steaks-with-sesame-garlic-edamame-and-jasmine-rice",
         "board": "High Protein Dinners",
@@ -4650,7 +4650,8 @@
         "layout": "band",
         "palette": 2
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-29#01",
