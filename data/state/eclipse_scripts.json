@@ -40,28 +40,28 @@
     "day": "2026-12-25"
   },
   "high-protein-huevos-rancheros-breakfast-skillet": {
-    "hook": "High protein breakfast: 38g protein skillet",
-    "hook_type": "number",
-    "payoff": "Ready in 25 minutes",
-    "cta": "Save for breakfast",
+    "hook": "Cheap high protein huevos rancheros",
+    "hook_type": "budget",
+    "payoff": "38g protein per serving",
+    "cta": "Save this breakfast recipe",
     "source": "gemini",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
   },
   "air-fryer-parmesan-crusted-chicken-breasts": {
-    "hook": "High protein recipes: 42g protein chicken",
+    "hook": "42g protein air fryer chicken",
     "hook_type": "number",
-    "payoff": "Cooks in 22 minutes",
-    "cta": "Save for dinner",
+    "payoff": "Ready in 22 minutes",
+    "cta": "Save for weeknight dinner",
     "source": "gemini",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
   },
   "10-minute-cottage-cheese-scrambled-eggs": {
-    "hook": "High protein breakfast: 10-minute scrambled eggs",
-    "hook_type": "speed",
-    "payoff": "Packed with 24g protein",
-    "cta": "Save for busy mornings",
+    "hook": "High protein breakfast without protein powder",
+    "hook_type": "contrarian",
+    "payoff": "24g protein in 10 minutes",
+    "cta": "Save this easy breakfast",
     "source": "gemini",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
   },
   "dark-chocolate-chip-cookie-dough-protein-balls": {
     "hook": "11g Protein Cookie Dough Balls",
@@ -96,12 +96,12 @@
     "day": "2026-12-19"
   },
   "high-protein-sheet-pan-lemon-herb-chicken-breast-and-green-beans": {
-    "hook": "High protein meals: 35g protein sheet pan",
-    "hook_type": "number",
-    "payoff": "Done in 25 minutes",
-    "cta": "Save it now",
+    "hook": "Sheet pan high protein chicken dinner",
+    "hook_type": "teacher",
+    "payoff": "35g protein in 25 minutes",
+    "cta": "Save this simple recipe",
     "source": "gemini",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
   },
   "pan-seared-tuna-steaks-with-sesame-garlic-edamame-and-jasmine-rice": {
     "hook": "42g Protein Pan Seared Tuna Bowl",
@@ -128,12 +128,12 @@
     "day": "2026-12-22"
   },
   "high-protein-snacks-whipped-cottage-cheese-and-pesto-dip": {
-    "hook": "Protein snacks: 5-minute whipped dip",
+    "hook": "5 minute high protein pesto dip",
     "hook_type": "speed",
-    "payoff": "Provides 12g protein",
-    "cta": "Save for quick snacks",
+    "payoff": "12g protein per serving",
+    "cta": "Save this easy snack",
     "source": "gemini",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
   },
   "high-protein-snacks-everything-bagel-cottage-cheese-toast-with-smoked": {
     "hook": "14g Protein Smoked Salmon Toast",
@@ -144,12 +144,12 @@
     "day": "2026-12-26"
   },
   "white-bean-and-spinach-high-protein-skillet-bake": {
-    "hook": "High protein meals: 24g protein skillet",
-    "hook_type": "number",
-    "payoff": "Cooks in 30 minutes",
-    "cta": "Save for meal prep",
+    "hook": "High protein dinner without meat",
+    "hook_type": "how_without",
+    "payoff": "24g protein per serving",
+    "cta": "Save for your dinner",
     "source": "gemini",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
   },
   "high-protein-snacks-greek-yogurt-chocolate-chip-protein-dip": {
     "hook": "High Protein Snacks: 11g Protein Dip",
@@ -160,19 +160,19 @@
     "day": "2026-12-27"
   },
   "crispy-roasted-chickpea-and-black-bean-meal-prep-bowls": {
-    "hook": "High protein meal prep: 28g protein bowls",
-    "hook_type": "number",
-    "payoff": "Ready in 45 minutes",
+    "hook": "High protein meal prep bean bowls",
+    "hook_type": "outcome",
+    "payoff": "28g protein per serving",
     "cta": "Save it for later",
     "source": "gemini",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
   },
   "high-protein-dinner-mediterranean-chickpea-and-grilled-chicken-chopped": {
-    "hook": "High protein dinner: 25-minute chicken salad",
-    "hook_type": "speed",
-    "payoff": "Delivers 31g protein",
-    "cta": "Save this recipe",
+    "hook": "31g protein Mediterranean chicken dinner",
+    "hook_type": "number",
+    "payoff": "Ready in 25 minutes",
+    "cta": "Save this dinner recipe",
     "source": "gemini",
-    "day": "2026-12-29"
+    "day": "2026-12-30"
   }
 }
