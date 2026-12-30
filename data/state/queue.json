@@ -4674,7 +4674,7 @@
     {
       "slot": "2026-12-29#02",
       "due": "2026-12-29T23:45:36+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-mediterranean-lentil-power-bowl",
         "board": "Budget High Protein Meals",
@@ -4684,7 +4684,10 @@
         "layout": "split",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-29-02",
+      "posted_at": "2026-12-30T00:41:08.365757+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-29#03",

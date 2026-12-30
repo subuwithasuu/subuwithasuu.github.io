@@ -7663,5 +7663,27 @@
     "layout": "roundup",
     "palette": 0,
     "protein_g": 115
+  },
+  {
+    "pin_id": "2026-12-29-02",
+    "via": "rss",
+    "slot": "2026-12-29#02",
+    "slug": "high-protein-mediterranean-lentil-power-bowl",
+    "kind": "image",
+    "variant": 3,
+    "board": "Budget High Protein Meals",
+    "title": "Prep Once Mediterranean Lentil Power Bowl (33g Protein)",
+    "description": "Prep once and enjoy a high protein Mediterranean lentil power bowl all week with 33g of protein per serving in 35 minutes total. Simple assembly and big flavor. Save it for your next meal prep.",
+    "alt_text": "Glass containers arranged on a kitchen counter featuring assembled Mediterranean lentil power bowls.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-mediterranean-lentil-power-bowl/?pin=2026-12-29-02",
+    "image": "pins/2026-12-29-02.jpg",
+    "posted_at": "2026-12-30T00:41:08.365757+00:00",
+    "hook_type": "outcome",
+    "overlay": "Prep Once High Protein Bowls",
+    "layout": "split",
+    "palette": 3,
+    "category": "Lunch",
+    "protein_g": 33,
+    "total_minutes": 35
   }
 ]
