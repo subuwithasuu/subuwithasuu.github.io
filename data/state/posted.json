@@ -7725,5 +7725,25 @@
     "layout": "roundup",
     "palette": 2,
     "protein_g": 10
+  },
+  {
+    "pin_id": "roundup-20261230-19",
+    "via": "rss",
+    "slot": "roundup-20261230-19",
+    "slug": "c/high-protein-dinners",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Dinners",
+    "title": "8 High Protein Dinner Ideas (30g+ Protein Each)",
+    "description": "8 easy high protein dinner ideas with 30g+ protein per serving: Pan-Seared Salmon with Lemon Herb Quinoa, Slow Cooker Chicken and Creamy Mashed Potatoes, Air Fryer Crispy Chicken Breast Nuggets, Air Fryer Parmesan Crusted Chicken Breasts, Dinner Mediterranean Chickpea and Grilled Chicken Chopped Salad, One-Pan Honey Mustard Salmon and Asparagus, Korean Lean Ground Beef Rice Bowl, Dinner Creamy Garlic Parmesan Shrimp Pasta. Real recipes with exact amounts and protein per serving. Save this pin fo",
+    "alt_text": "Collage of 8 high-protein dishes: Pan-Seared Salmon with Lemon Herb Quinoa, Slow Cooker Chicken and Creamy Mashed Potatoes, Air Fryer Crispy Chicken Breast Nuggets, Air Fryer Parmesan Crusted Chicken Breasts, Dinner Mediterranean Chickpea and Grilled Chicken Chopped Salad, One-Pan Honey Mustard Salmon and Asparagus, Korean Lean Ground Beef Rice Bowl, Dinner Creamy Garlic Parmesan Shrimp Pasta",
+    "link": "https://easyproteinkitchen.online/c/high-protein-dinners/?pin=roundup-20261230-19",
+    "image": "pins/roundup-20261230-19.jpg",
+    "posted_at": "2026-12-30T19:40:25.990716+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "High Protein Dinner Ideas",
+    "layout": "roundup",
+    "palette": 0,
+    "protein_g": 30
   }
 ]
