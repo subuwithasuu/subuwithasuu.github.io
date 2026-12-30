@@ -4066,5 +4066,114 @@
       "date": "29 Dec 2026",
       "disclaimer": "For information only. Not financial advice."
     }
+  },
+  {
+    "id": "n-2026-12-30-1x",
+    "day": "2026-12-30",
+    "field": "FINANCE",
+    "headline": "China Offers 12% EV Subsidy to Boost Car Sales",
+    "x_text": "China expanded automotive subsidies, offering first-time EV buyers discounts of up to 12% capped at 20,000 yuan (US$2,980) to revive its sluggish car market, according to the NDRC and Ministry of Finance.",
+    "li_text": "China is offering a 12% subsidy for electric vehicle purchases to revive its slowing automotive market.\n\n• The National Development and Reform Commission and Ministry of Finance announced the new circular.\n• First-time buyers of pure electric and plug-in hybrid cars receive up to 12% off the vehicle price.\n• Discounts are capped at 20,000 yuan (US$2,980) per car as an extension of purchase incentives.\n\nWhy it matters: The financial incentive targets consumer spending to revitalize China's sluggish auto sector.\n\n#China #EV #Finance",
+    "link": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market",
+    "source": "SCMP",
+    "image": "data/news/n-2026-12-30-1x.png",
+    "status": "ready",
+    "bank": false,
+    "score": 0.89,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "China Offers 12% EV Subsidy to Boost Car Sales",
+      "stat": {
+        "value": "12%",
+        "label": "subsidy rate for buyers of pure electric and hybrid cars"
+      },
+      "facts": [
+        "China expanded subsidies for car purchases to revive its sluggish automotive market.",
+        "All buyers of pure electric and plug-in hybrid cars receive a subsidy of 12% of the vehicle price.",
+        "The individual discount for first-time EV buyers is capped at 20,000 yuan (US$2,980) per car."
+      ],
+      "why": "The government initiative aims to stimulate consumer demand and support growth in China's slowing automotive sector.",
+      "kind": "stack",
+      "maker": "NDRC and Ministry of Finance",
+      "parts": [
+        {
+          "name": "Subsidy Rate",
+          "detail": "All buyers of pure electric and plug-in hybrid cars receive a discount equivalent to 12 per cent of the vehicle's price.",
+          "art": "<path d=\"M200 400 L800 400\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M200 400 Q500 200 800 400\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><circle cx=\"500\" cy=\"300\" r=\"15\" fill=\"currentColor\"></circle><path d=\"M450 350 L550 350\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"500\" y=\"150\" font-size=\"30\" fill=\"#ffffff\">Subsidy Rate</text>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Maximum Discount",
+          "detail": "The financial incentive for EV purchases is capped at a maximum of 20,000 yuan or US$2,980 per vehicle.",
+          "art": "<rect x=\"300\" y=\"200\" width=\"400\" height=\"160\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.12\"></rect><path d=\"M350 280 L650 280\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M500 280 L500 220\" stroke=\"currentColor\" stroke-width=\"5\"></path><circle cx=\"650\" cy=\"280\" r=\"10\" fill=\"currentColor\"></circle><text x=\"500\" y=\"420\" font-size=\"30\" fill=\"#ffffff\">Maximum Discount</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Eligible Vehicles",
+          "detail": "The extended purchase subsidies apply to both pure electric and plug-in hybrid vehicles for first-time buyers.",
+          "art": "<rect x=\"250\" y=\"250\" width=\"150\" height=\"100\" rx=\"10\" stroke=\"currentColor\" stroke-width=\"4\"></rect><rect x=\"600\" y=\"250\" width=\"150\" height=\"100\" rx=\"10\" stroke=\"currentColor\" stroke-width=\"4\"></rect><path d=\"M450 300 L550 300\" stroke=\"currentColor\" stroke-width=\"5\"></path><path d=\"M520 270 L550 300 L520 330\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><text x=\"325\" y=\"220\" font-size=\"30\" fill=\"#ffffff\">Eligible Vehicles</text>",
+          "img": "p2.jpg"
+        }
+      ],
+      "source": "SCMP",
+      "link": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market",
+      "date": "30 Dec 2026",
+      "disclaimer": "For information only. Not financial advice."
+    }
+  },
+  {
+    "id": "n-2026-12-30-2x",
+    "day": "2026-12-30",
+    "field": "MEDICAL",
+    "headline": "RSV Vaccine Protection Remains Effective Over Two Seasons",
+    "x_text": "A study in the Annals of Internal Medicine finds that RSV vaccination provides protection against emergency department visits and hospitalizations across two full RSV seasons, even as effectiveness wanes over time.",
+    "li_text": "New research published in the Annals of Internal Medicine provides clarity on the long-term impact of RSV vaccination. While effectiveness naturally wanes over time, the data confirms that vaccinated individuals maintain a significant shield against severe outcomes across two full seasons.\n\n• Vaccination reduces risk of emergency department encounters.\n• Protection extends to preventing hospitalizations and critical illness.\n• Durability remains clinically relevant throughout the second season.\n\nThis evidence is vital for understanding how to best protect vulnerable populations from RSV-associated complications over multiple years.\n\n#RSV #VaccineResearch #PublicHealth",
+    "link": "https://medicalxpress.com/news/2026-12-rsv-vaccine-effectiveness-wanes-seasons.html",
+    "source": "Medical Xpress",
+    "image": "data/news/n-2026-12-30-2x.png",
+    "status": "ready",
+    "bank": false,
+    "score": 0.84,
+    "page": {
+      "field": "MEDICAL",
+      "accent": "#F472B6",
+      "headline": "RSV Vaccine Protection Remains Effective Over Two Seasons",
+      "stat": {
+        "value": "2",
+        "label": "RSV seasons of sustained protection"
+      },
+      "facts": [
+        "A study in the Annals of Internal Medicine shows RSV vaccine effectiveness persists over two seasons.",
+        "Vaccination reduces the risk of emergency department visits and hospitalizations due to RSV.",
+        "The study confirms that protection continues even as vaccine effectiveness wanes over time."
+      ],
+      "why": "Understanding long-term vaccine durability helps clinicians and patients make informed decisions about RSV prevention strategies.",
+      "kind": "injection",
+      "maker": "Annals of Internal Medicine",
+      "parts": [
+        {
+          "name": "Study Findings",
+          "detail": "A study published in the Annals of Internal Medicine shows RSV vaccine effectiveness lasts across two seasons.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"120\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></circle><path d=\"M380 280 L620 280\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"10,10\"></path><path d=\"M500 160 L500 400\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"10,10\"></path><circle cx=\"500\" cy=\"280\" r=\"30\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle>"
+        },
+        {
+          "name": "Clinical Impact",
+          "detail": "The vaccine provides protection against RSV-associated emergency department encounters, hospitalization and critical illness.",
+          "art": "<path d=\"M300 400 Q500 100 700 400\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><rect x=\"400\" y=\"200\" width=\"200\" height=\"150\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><path d=\"M420 250 H580\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M420 300 H580\" stroke=\"currentColor\" stroke-width=\"4\"></path>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Effectiveness",
+          "detail": "The study notes that protection persists despite waning effectiveness with longer time since vaccination.",
+          "art": "<path d=\"M200 400 L800 400\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M200 400 Q 500 100 800 400\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><circle cx=\"300\" cy=\"350\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"200\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"700\" cy=\"350\" r=\"5\" fill=\"currentColor\"></circle>",
+          "img": "p2.jpg"
+        }
+      ],
+      "source": "Medical Xpress",
+      "link": "https://medicalxpress.com/news/2026-12-rsv-vaccine-effectiveness-wanes-seasons.html",
+      "date": "29 Dec 2026",
+      "disclaimer": "General information only. Not medical advice."
+    }
   }
 ]
