@@ -4724,7 +4724,7 @@
     {
       "slot": "2026-12-30#01",
       "due": "2026-12-30T17:46:25+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "crockpot-shredded-chicken-taco-bowls-with-black-beans",
         "board": "High Protein Meal Prep",
@@ -4734,7 +4734,8 @@
         "layout": "band",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-30#02",
