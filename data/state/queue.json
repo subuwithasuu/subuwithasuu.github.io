@@ -4708,7 +4708,7 @@
     {
       "slot": "2026-12-30#00",
       "due": "2026-12-30T13:33:22+00:00",
-      "status": "planned",
+      "status": "skipped",
       "item": {
         "slug": "white-bean-and-spinach-high-protein-skillet-bake",
         "board": "High Protein Vegetarian",
@@ -4718,7 +4718,8 @@
         "layout": "single",
         "palette": 0
       },
-      "attempts": 0
+      "attempts": 0,
+      "error": "no photo shows this dish (Gemini check)"
     },
     {
       "slot": "2026-12-30#01",
