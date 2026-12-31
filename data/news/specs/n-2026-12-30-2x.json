@@ -1,0 +1,12 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "pulse",
+  "format": "square",
+  "kicker": "Vaccine study",
+  "hook": { "words": ["RSV", "shots", "last"], "highlight": 2, "line": "Protection holds past one year, but fades", "icon": "syringe" },
+  "beats": [
+    { "type": "bars", "title": "Protection over two seasons, %", "items": [{ "label": "ER visits", "value": 60 }, { "label": "Hospital stay", "value": 61 }, { "label": "Critical", "value": 70 }], "highlight": 2 },
+    { "type": "metric", "value": 42, "suffix": "%", "decimals": 0, "label": "against hospital stays, about 14 months after the shot", "icon": "shield-check" }
+  ],
+  "takeaway": { "text": "Protection drops with time but does not vanish", "highlight": "time", "source": "Annals of Internal Medicine, 60+" }
+}

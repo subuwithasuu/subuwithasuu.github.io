@@ -1,0 +1,46 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "gold",
+  "format": "square",
+  "kicker": "Japan economy",
+  "hook": {
+    "words": [
+      "Cheap",
+      "money",
+      "is ending"
+    ],
+    "highlight": 2,
+    "line": "Bank of Japan lifts its rate to 1.5%",
+    "icon": "landmark"
+  },
+  "beats": [
+    {
+      "type": "bars",
+      "title": "Japan's policy rate, in percent",
+      "items": [
+        {
+          "label": "Before",
+          "value": 1.25
+        },
+        {
+          "label": "Now",
+          "value": 1.5
+        }
+      ],
+      "highlight": 1,
+      "decimals": 2
+    },
+    {
+      "type": "metric",
+      "value": 3,
+      "decimals": 0,
+      "label": "rate rises in 2026, the most in a year since 1989",
+      "icon": "chart-line"
+    }
+  ],
+  "takeaway": {
+    "text": "Seven of nine board members voted to raise",
+    "highlight": "Seven",
+    "source": "BBC Business, 18 Dec 2026"
+  }
+}

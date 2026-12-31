@@ -4127,7 +4127,7 @@
     "day": "2026-12-30",
     "field": "MEDICAL",
     "headline": "RSV Vaccine Protection Remains Effective Over Two Seasons",
-    "x_text": "A study in the Annals of Internal Medicine finds that RSV vaccination provides protection against emergency department visits and hospitalizations across two full RSV seasons, even as effectiveness wanes over time.",
+    "x_text": "RSV shots still protect older adults more than a year later, but less. In a US study of people 60+, the vaccine was 61% effective against hospital stays overall. About 14 months after the shot, that was 42%. Annals of Internal Medicine. Not medical advice.",
     "li_text": "New research published in the Annals of Internal Medicine provides clarity on the long-term impact of RSV vaccination. While effectiveness naturally wanes over time, the data confirms that vaccinated individuals maintain a significant shield against severe outcomes across two full seasons.\n\n• Vaccination reduces risk of emergency department encounters.\n• Protection extends to preventing hospitalizations and critical illness.\n• Durability remains clinically relevant throughout the second season.\n\nThis evidence is vital for understanding how to best protect vulnerable populations from RSV-associated complications over multiple years.\n\n#RSV #VaccineResearch #PublicHealth",
     "link": "https://medicalxpress.com/news/2026-12-rsv-vaccine-effectiveness-wanes-seasons.html",
     "source": "Medical Xpress",
@@ -4145,8 +4145,8 @@
       },
       "facts": [
         "A study in the Annals of Internal Medicine shows RSV vaccine effectiveness persists over two seasons.",
-        "Vaccination reduces the risk of emergency department visits and hospitalizations due to RSV.",
-        "The study confirms that protection continues even as vaccine effectiveness wanes over time."
+        "Overall effectiveness was 60% against emergency visits, 61% against hospital stays and 70% against critical illness.",
+        "About 14 months after vaccination it was 42% against hospital stays and 38% against emergency visits."
       ],
       "why": "Understanding long-term vaccine durability helps clinicians and patients make informed decisions about RSV prevention strategies.",
       "kind": "injection",
