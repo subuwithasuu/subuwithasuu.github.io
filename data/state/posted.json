@@ -7813,5 +7813,24 @@
     "category": "Dinner",
     "protein_g": 35,
     "total_minutes": 375
+  },
+  {
+    "pin_id": "chart-20261231-16",
+    "via": "rss",
+    "slot": "chart-20261231-16",
+    "slug": "c/30g-protein-foods",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Dinners",
+    "title": "30g of Protein: 9 Easy Foods",
+    "description": "How much food gives you about 30g of protein: Chicken breast, cooked (3.5 oz), Turkey breast, cooked (3.5 oz), Lean ground beef, cooked (4 oz), Shrimp, cooked (4.5 oz), Salmon, cooked (5 oz), Large eggs (5 eggs), Cottage cheese, 2% (1¼ cups), Greek yogurt, nonfat (1¼ cups), Tempeh (5.3 oz). Values from USDA data. Save this chart for your next grocery list.",
+    "alt_text": "Protein chart: Chicken breast, cooked (3.5 oz), Turkey breast, cooked (3.5 oz), Lean ground beef, cooked (4 oz), Shrimp, cooked (4.5 oz), Salmon, cooked (5 oz), Large eggs (5 eggs), Cottage cheese, 2% (1¼ cups), Greek yogurt, nonfat (1¼ cups), Tempeh (5.3 oz)",
+    "link": "https://easyproteinkitchen.online/c/30g-protein-foods/?pin=chart-20261231-16",
+    "image": "pins/chart-20261231-16.jpg",
+    "posted_at": "2026-12-31T16:00:50.902532+00:00",
+    "hook_type": "chart",
+    "hook_type_kw": "30g of Protein: 9 Easy Foods",
+    "layout": "chart",
+    "palette": 4
   }
 ]
