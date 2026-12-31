@@ -4774,7 +4774,7 @@
     {
       "slot": "2026-12-31#01",
       "due": "2026-12-31T17:19:23+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "post-workout-chocolate-protein-cream-of-rice-bowl",
         "board": "30 Minute High Protein Meals",
@@ -4784,7 +4784,10 @@
         "layout": "single",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-31-01",
+      "posted_at": "2026-12-31T18:01:39.210048+00:00",
+      "via": "rss"
     },
     {
       "slot": "2026-12-31#02",
