@@ -7765,5 +7765,31 @@
     "layout": "roundup",
     "palette": 4,
     "protein_g": 115
+  },
+  {
+    "pin_id": "v-ecl-crispy-roasted-chickpea-and-black-bean-meal-prep-bow",
+    "via": "csv",
+    "kind": "video",
+    "slug": "crispy-roasted-chickpea-and-black-bean-meal-prep-bowls",
+    "board": "High Protein Meal Prep",
+    "title": "High Protein Meals: Roasted Chickpea & Black Bean Bowls",
+    "link": "https://easyproteinkitchen.online/recipes/crispy-roasted-chickpea-and-black-bean-meal-prep-bowls/?pin=v-ecl-crispy-roasted-chickpea-and-black-bean-meal-prep-bow",
+    "variant": null,
+    "posted_at": "2026-12-31T13:00:00+00:00",
+    "style": "eclipse",
+    "hook_type": "outcome"
+  },
+  {
+    "pin_id": "v-ecl-high-protein-dinner-mediterranean-chickpea-and-grill",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-dinner-mediterranean-chickpea-and-grilled-chicken-chopped",
+    "board": "High Protein Dinners",
+    "title": "High Protein Dinner Mediterranean Chickpea and Grilled Chicken Salad",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-dinner-mediterranean-chickpea-and-grilled-chicken-chopped/?pin=v-ecl-high-protein-dinner-mediterranean-chickpea-and-grill",
+    "variant": null,
+    "posted_at": "2026-12-31T19:00:00+00:00",
+    "style": "eclipse",
+    "hook_type": "number"
   }
 ]

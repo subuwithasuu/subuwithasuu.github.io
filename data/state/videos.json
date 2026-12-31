@@ -1553,8 +1553,10 @@
     "link": "https://easyproteinkitchen.online/recipes/crispy-roasted-chickpea-and-black-bean-meal-prep-bowls/?pin=v-ecl-crispy-roasted-chickpea-and-black-bean-meal-prep-bow",
     "keywords": "high protein meal prep, cheap high protein meal prep, high protein meals, high protein recipes, chickpea meal prep, roasted chickpea bowls, vegetarian high protein meal prep, black bean quinoa bowls",
     "file": "v-ecl-crispy-roasted-chickpea-and-black-bean-meal-prep-bow.mp4",
-    "status": "ready",
-    "created": "2026-12-31T09:06:10.256471+00:00"
+    "status": "uploaded",
+    "created": "2026-12-31T09:06:10.256471+00:00",
+    "uploaded_at": "2026-12-31T10:07:52.284590+00:00",
+    "publish_at": "2026-12-31T13:00:00+00:00"
   },
   {
     "id": "v-ecl-high-protein-dinner-mediterranean-chickpea-and-grill",
@@ -1567,7 +1569,9 @@
     "link": "https://easyproteinkitchen.online/recipes/high-protein-dinner-mediterranean-chickpea-and-grilled-chicken-chopped/?pin=v-ecl-high-protein-dinner-mediterranean-chickpea-and-grill",
     "keywords": "high protein meals, high protein dinner, high protein meal prep, chicken chickpea salad, mediterranean chicken salad, healthy high protein lunch, easy macro friendly dinners",
     "file": "v-ecl-high-protein-dinner-mediterranean-chickpea-and-grill.mp4",
-    "status": "ready",
-    "created": "2026-12-31T09:07:29.277253+00:00"
+    "status": "uploaded",
+    "created": "2026-12-31T09:07:29.277253+00:00",
+    "uploaded_at": "2026-12-31T10:07:52.284590+00:00",
+    "publish_at": "2026-12-31T19:00:00+00:00"
   }
 ]
