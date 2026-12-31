@@ -4186,7 +4186,7 @@
     "link": "https://math.mit.edu/~drew/gln/",
     "source": "Andrew Sutherland, MIT",
     "image": "data/news/n-2026-12-31-3.png",
-    "status": "ready",
+    "status": "posted",
     "bank": false,
     "score": 1.7,
     "page": {
@@ -4232,6 +4232,8 @@
       "link": "https://math.mit.edu/~drew/gln/",
       "date": "31 Dec 2026",
       "disclaimer": ""
-    }
+    },
+    "posted_local": "2026-12-31 16:34",
+    "posted_via": "chrome"
   }
 ]

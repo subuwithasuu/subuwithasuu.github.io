@@ -7,6 +7,9 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R57 | comment | r/math or r/singularity (read sidebar rules first; no links) | status: draft
+Comment: Worth separating two questions about the anonymous Langlands upload. On Andrew Sutherland's MIT page, as of 30 December, 6 of 8 checks had passed, 2 gave no verdict and none was rejected. The page also says these checks do not answer whether the statements say what their names suggest. The challenge file builds its definitions in 37,779 lines, so that part still needs people.
+
 ## R56 | comment | r/cancer or r/medicine (read sidebar rules first; no links) | status: draft
 Comment: The wording of the Galleri approval matters. GenomeWeb reports that the company asked for an "early detection" claim and the FDA did not grant it. AJMC cites FDA figures of roughly 21-25% sensitivity for stage I-II cancers, so a clear result does not replace a mammogram or colonoscopy. Not medical advice.
 
