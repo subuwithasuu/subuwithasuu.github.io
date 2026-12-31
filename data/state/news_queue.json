@@ -4175,5 +4175,63 @@
       "date": "29 Dec 2026",
       "disclaimer": "General information only. Not medical advice."
     }
+  },
+  {
+    "id": "n-2026-12-31-3",
+    "day": "2026-12-31",
+    "field": "SCIENCE",
+    "headline": "Anonymous Upload Claims Proof of a Core Part of Math's Grand Unified Theory",
+    "x_text": "Someone anonymously posted 18 million lines of computer-checkable math. It claims a core part of the Langlands program, often called math's grand unified theory. An MIT mathematician's checks: 6 of 8 passed, 2 gave no verdict. Experts still must confirm what it really proves.",
+    "li_text": "Someone anonymously posted 18 million lines of computer-checkable math. It claims a core part of the Langlands program, often called math's grand unified theory. An MIT mathematician's checks: 6 of 8 passed, 2 gave no verdict. Experts still must confirm what it really proves.",
+    "link": "https://math.mit.edu/~drew/gln/",
+    "source": "Andrew Sutherland, MIT",
+    "image": "data/news/n-2026-12-31-3.png",
+    "status": "ready",
+    "bank": false,
+    "score": 1.7,
+    "page": {
+      "field": "SCIENCE",
+      "accent": "#FBBF24",
+      "headline": "Anonymous Upload Claims Proof of a Core Part of Math's Grand Unified Theory",
+      "stat": {
+        "value": "18M",
+        "label": "Lines of computer-checkable math"
+      },
+      "facts": [
+        "The upload appeared on GitHub on 29 December 2026, signed only \"anonymous\".",
+        "It has 18,164,373 lines of Lean, a language that lets computers check proofs.",
+        "By 30 December, 6 of 8 checks had passed, 2 gave no verdict and none was rejected.",
+        "The checks do not show whether the statements mean what their names suggest."
+      ],
+      "why": "The Langlands program links number theory with geometry and analysis. A confirmed proof would be a landmark.",
+      "kind": "stack",
+      "maker": "Anonymous",
+      "parts": [
+        {
+          "name": "The Upload",
+          "detail": "An unnamed GitHub account posted 129,496 files of Lean code and a very short note.",
+          "art": "<rect x=\"270\" y=\"130\" width=\"340\" height=\"180\" rx=\"14\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"330\" y=\"180\" width=\"340\" height=\"180\" rx=\"14\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"390\" y=\"230\" width=\"340\" height=\"180\" rx=\"14\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">129,496 files</text>"
+        },
+        {
+          "name": "The Claim",
+          "detail": "It claims Langlands reciprocity for GL(n), a deep link between two distant areas of math.",
+          "art": "<circle cx=\"320\" cy=\"260\" r=\"110\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><circle cx=\"680\" cy=\"260\" r=\"110\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><line x1=\"430\" y1=\"240\" x2=\"570\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"430\" y1=\"280\" x2=\"570\" y2=\"280\" stroke=\"currentColor\" stroke-width=\"4\"></line><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">two areas, one link</text>"
+        },
+        {
+          "name": "The Checks",
+          "detail": "Andrew Sutherland of MIT ran 8 computer checks. 6 passed and 2 could not finish with a verdict.",
+          "art": "<rect x=\"180\" y=\"120\" width=\"130\" height=\"130\" rx=\"14\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><path d=\"M208 185 l25 28 l48 -62\" stroke=\"currentColor\" stroke-width=\"7\" fill=\"none\"></path><rect x=\"345\" y=\"120\" width=\"130\" height=\"130\" rx=\"14\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><path d=\"M373 185 l25 28 l48 -62\" stroke=\"currentColor\" stroke-width=\"7\" fill=\"none\"></path><rect x=\"510\" y=\"120\" width=\"130\" height=\"130\" rx=\"14\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><path d=\"M538 185 l25 28 l48 -62\" stroke=\"currentColor\" stroke-width=\"7\" fill=\"none\"></path><rect x=\"675\" y=\"120\" width=\"130\" height=\"130\" rx=\"14\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><path d=\"M703 185 l25 28 l48 -62\" stroke=\"currentColor\" stroke-width=\"7\" fill=\"none\"></path><rect x=\"180\" y=\"280\" width=\"130\" height=\"130\" rx=\"14\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><path d=\"M208 345 l25 28 l48 -62\" stroke=\"currentColor\" stroke-width=\"7\" fill=\"none\"></path><rect x=\"345\" y=\"280\" width=\"130\" height=\"130\" rx=\"14\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><path d=\"M373 345 l25 28 l48 -62\" stroke=\"currentColor\" stroke-width=\"7\" fill=\"none\"></path><rect x=\"510\" y=\"280\" width=\"130\" height=\"130\" rx=\"14\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><line x1=\"545\" y1=\"345\" x2=\"605\" y2=\"345\" stroke=\"currentColor\" stroke-width=\"4\"></line><rect x=\"675\" y=\"280\" width=\"130\" height=\"130\" rx=\"14\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><line x1=\"710\" y1=\"345\" x2=\"770\" y2=\"345\" stroke=\"currentColor\" stroke-width=\"4\"></line><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">6 passed, 2 no verdict</text>"
+        },
+        {
+          "name": "The Open Question",
+          "detail": "People must still confirm that the 37,779 lines of definitions say what mathematicians mean.",
+          "art": "<rect x=\"280\" y=\"100\" width=\"440\" height=\"300\" rx=\"14\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><line x1=\"330\" y1=\"160\" x2=\"600\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"330\" y1=\"205\" x2=\"570\" y2=\"205\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"330\" y1=\"250\" x2=\"540\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"330\" y1=\"295\" x2=\"510\" y2=\"295\" stroke=\"currentColor\" stroke-width=\"4\"></line><circle cx=\"640\" cy=\"310\" r=\"60\" stroke=\"currentColor\" stroke-width=\"7\" fill=\"none\"></circle><line x1=\"683\" y1=\"353\" x2=\"745\" y2=\"415\" stroke=\"currentColor\" stroke-width=\"4\"></line><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">human review</text>"
+        }
+      ],
+      "source": "Andrew Sutherland, MIT",
+      "link": "https://math.mit.edu/~drew/gln/",
+      "date": "31 Dec 2026",
+      "disclaimer": ""
+    }
   }
 ]

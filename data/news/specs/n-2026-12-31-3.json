@@ -1,0 +1,60 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "tide",
+  "format": "square",
+  "kicker": "AI and maths",
+  "hook": {
+    "words": [
+      "Nobody",
+      "signed",
+      "this proof"
+    ],
+    "highlight": 0,
+    "line": "18 million lines claim a huge maths result",
+    "icon": "file-question"
+  },
+  "beats": [
+    {
+      "type": "bars",
+      "title": "MIT expert's 8 computer checks",
+      "items": [
+        {
+          "label": "Passed",
+          "value": 6
+        },
+        {
+          "label": "No verdict",
+          "value": 2
+        },
+        {
+          "label": "Rejected",
+          "value": 0
+        }
+      ],
+      "highlight": 0
+    },
+    {
+      "type": "points",
+      "title": "What we know so far",
+      "items": [
+        {
+          "icon": "link",
+          "text": "It claims a core part of Langlands"
+        },
+        {
+          "icon": "user-x",
+          "text": "The author is still anonymous"
+        },
+        {
+          "icon": "users",
+          "text": "Experts must check what it means"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "A computer can pass a proof. People must judge its meaning",
+    "highlight": "meaning",
+    "source": "Andrew Sutherland, MIT, 30 Dec 2026"
+  }
+}
