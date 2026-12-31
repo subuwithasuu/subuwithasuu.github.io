@@ -6,7 +6,7 @@ description: Post today's researched news item (3D video + text) to the user's X
 ## HOLD (31 Dec 2026): read this first, it overrides everything below and steps 1 to 4 of the scheduled task
 X put a notice on the account on 31 Dec: "We've added a temporary label to your account which may impact its reach", because it
 "may contain spam or be engaging in other types of inauthentic behaviors". Replies and search results may be hidden.
-Until the owner says in chat that X work may start again:
+The owner confirmed the pause on 31 Dec ("Keep it paused"). Until the label is gone and the owner says in chat that X work may start again:
 - Do NOT reply, follow, like, post, schedule or delete anything on X from any session. Do not open X in Chrome to work on it.
 - Posts already in X's own scheduler (one or two a day, last on 14 Jan 2027) stay as they are.
 - Research, the news queue, video specs, Reddit drafts and Pinterest go on as usual. Write new X posts to the queue only.
