@@ -4917,6 +4917,66 @@
         "palette": 3
       },
       "attempts": 0
+    },
+    {
+      "slot": "2027-01-03#00",
+      "due": "2027-01-03T13:03:10+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "baked-turkey-meatball-and-brown-rice-meal-prep-bowls",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "band",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2027-01-03#01",
+      "due": "2027-01-03T17:05:40+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-dinner-high-protein-creamy-garlic-parmesan-shrimp-pasta",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2027-01-03#02",
+      "due": "2027-01-03T22:38:10+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-chopped-chicken-and-chickpea-salad",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "band",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2027-01-03#03",
+      "due": "2027-01-04T00:44:10+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-dinner-mediterranean-chickpea-and-grilled-chicken-chopped",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "split",
+        "palette": 2
+      },
+      "attempts": 0
     }
   ]
 }
