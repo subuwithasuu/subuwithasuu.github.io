@@ -40,28 +40,28 @@
     "day": "2026-12-25"
   },
   "high-protein-huevos-rancheros-breakfast-skillet": {
-    "hook": "Cheap high protein huevos rancheros",
-    "hook_type": "budget",
-    "payoff": "38g protein per serving",
-    "cta": "Save this breakfast recipe",
+    "hook": "38g Protein Huevos Rancheros Breakfast Skillet",
+    "hook_type": "number",
+    "payoff": "Ready in just 25 minutes",
+    "cta": "Save it for breakfast",
     "source": "gemini",
-    "day": "2026-12-30"
+    "day": "2026-12-31"
   },
   "air-fryer-parmesan-crusted-chicken-breasts": {
-    "hook": "42g protein air fryer chicken",
+    "hook": "42g Protein Air Fryer Parmesan Chicken",
     "hook_type": "number",
-    "payoff": "Ready in 22 minutes",
-    "cta": "Save for weeknight dinner",
+    "payoff": "Ready in 22 total minutes",
+    "cta": "Save for your dinner",
     "source": "gemini",
-    "day": "2026-12-30"
+    "day": "2026-12-31"
   },
   "10-minute-cottage-cheese-scrambled-eggs": {
-    "hook": "High protein breakfast without protein powder",
-    "hook_type": "contrarian",
-    "payoff": "24g protein in 10 minutes",
-    "cta": "Save this easy breakfast",
+    "hook": "24g Protein Cottage Cheese Scrambled Eggs",
+    "hook_type": "number",
+    "payoff": "Ready in only 10 minutes",
+    "cta": "Save for quick breakfast",
     "source": "gemini",
-    "day": "2026-12-30"
+    "day": "2026-12-31"
   },
   "dark-chocolate-chip-cookie-dough-protein-balls": {
     "hook": "11g Protein Cookie Dough Balls",
@@ -72,12 +72,12 @@
     "day": "2026-12-18"
   },
   "high-protein-peanut-butter-chocolate-whey-oatmeal": {
-    "hook": "Prep High Protein Chocolate Whey Oatmeal",
-    "hook_type": "outcome",
-    "payoff": "Contains 32 grams of protein",
-    "cta": "Save for morning meal prep",
+    "hook": "32g Protein Peanut Butter Chocolate Oatmeal",
+    "hook_type": "number",
+    "payoff": "Ready in 15 minutes total",
+    "cta": "Save this for meal prep",
     "source": "gemini",
-    "day": "2026-12-28"
+    "day": "2026-12-31"
   },
   "crockpot-shredded-chicken-taco-bowls-with-black-beans": {
     "hook": "42g Protein Crockpot Shredded Chicken Taco Bowls",
@@ -96,12 +96,12 @@
     "day": "2026-12-19"
   },
   "high-protein-sheet-pan-lemon-herb-chicken-breast-and-green-beans": {
-    "hook": "Sheet pan high protein chicken dinner",
-    "hook_type": "teacher",
-    "payoff": "35g protein in 25 minutes",
-    "cta": "Save this simple recipe",
+    "hook": "35g Protein Sheet Pan Lemon Chicken",
+    "hook_type": "number",
+    "payoff": "Ready in 25 minutes total",
+    "cta": "Save this simple dinner",
     "source": "gemini",
-    "day": "2026-12-30"
+    "day": "2026-12-31"
   },
   "pan-seared-tuna-steaks-with-sesame-garlic-edamame-and-jasmine-rice": {
     "hook": "42g Protein Pan Seared Tuna Bowl",
@@ -128,12 +128,12 @@
     "day": "2026-12-22"
   },
   "high-protein-snacks-whipped-cottage-cheese-and-pesto-dip": {
-    "hook": "5 minute high protein pesto dip",
-    "hook_type": "speed",
-    "payoff": "12g protein per serving",
+    "hook": "12g Protein Whipped Cottage Cheese Dip",
+    "hook_type": "number",
+    "payoff": "Ready in 5 quick minutes",
     "cta": "Save this easy snack",
     "source": "gemini",
-    "day": "2026-12-30"
+    "day": "2026-12-31"
   },
   "high-protein-snacks-everything-bagel-cottage-cheese-toast-with-smoked": {
     "hook": "14g Protein Smoked Salmon Toast",
@@ -144,12 +144,12 @@
     "day": "2026-12-26"
   },
   "white-bean-and-spinach-high-protein-skillet-bake": {
-    "hook": "High protein dinner without meat",
-    "hook_type": "how_without",
-    "payoff": "24g protein per serving",
-    "cta": "Save for your dinner",
+    "hook": "24g Protein White Bean Spinach Bake",
+    "hook_type": "number",
+    "payoff": "Ready in 30 total minutes",
+    "cta": "Save it for later",
     "source": "gemini",
-    "day": "2026-12-30"
+    "day": "2026-12-31"
   },
   "high-protein-snacks-greek-yogurt-chocolate-chip-protein-dip": {
     "hook": "High Protein Snacks: 11g Protein Dip",
@@ -174,5 +174,13 @@
     "cta": "Save this dinner recipe",
     "source": "gemini",
     "day": "2026-12-30"
+  },
+  "high-protein-steak-and-edamame-grain-bowl": {
+    "hook": "38g Protein Steak Edamame Grain Bowl",
+    "hook_type": "number",
+    "payoff": "Ready in 25 minutes",
+    "cta": "Save this for dinner",
+    "source": "gemini",
+    "day": "2026-12-31"
   }
 }
