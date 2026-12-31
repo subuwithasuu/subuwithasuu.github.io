@@ -2,11 +2,14 @@
 
 Why: searching Pinterest for our keywords (Dec 2026) shows the top results are
 almost all roundups - a big number, a grid of 4-12 dish photos, "30g+ protein".
-Single-recipe pins barely show up. So each day rss_publish adds `per_day`
-roundup pins on top of the normal queue. Each roundup:
+Single-recipe pins barely show up. So rss_publish adds one list pin a day on top of
+the normal queue: a protein chart (charts.py) or a roundup.
+Until 31 Dec 2026 it was 4 a day with 11 headlines: 92 near-copies in 4 weeks, and views
+stayed flat. Now no headline comes back within REPEAT_DAYS; no fresh one = no pin.
+Each roundup:
   * targets one real Pinterest search keyword (Pinterest Trends, US, top monthly)
-  * shows 6 (or 4) of our recipes from the matching board, rotated daily
-  * links to that board's page on the site (all the recipes, one click each)
+  * shows 6 (or 4) of our recipes from the matching board or topic
+  * links to that board's or topic's page on the site (all the recipes, one click each)
 The learning loop sees them as layout="roundup", so it can compare them with
 single pins once there is click data.
 """
@@ -14,7 +17,8 @@ from __future__ import annotations
 
 import random
 import re
-from datetime import datetime
+from collections import Counter
+from datetime import datetime, timedelta
 
 from common import DATA, STATE_DIR, board_slug, log, read_json, write_json
 
@@ -80,56 +84,89 @@ KEYWORDS = [
     ("Easy High Protein Meals", ["High Protein Dinners", "30 Minute High Protein Meals",
                                  "Budget High Protein Meals"]),
 ]
+# Specific searches, answered from recipe titles on any board; each has its own page /c/<slug>/ (build_site.py)
+TOPICS = [
+    ("High Protein Cottage Cheese Recipes", r"cottage cheese"), ("Protein Balls Recipes", r"\bballs\b"),
+    ("High Protein Bowls", r"\bbowls?\b"), ("High Protein Salmon Recipes", r"salmon"),
+    ("High Protein Shrimp Recipes", r"shrimp"), ("High Protein Egg Recipes", r"\beggs?\b"),
+    ("High Protein Greek Yogurt Recipes", r"greek yogurt"), ("High Protein Skillet Meals", r"skillet"),
+    ("Air Fryer High Protein Recipes", r"air fryer"), ("High Protein Sheet Pan Dinners", r"sheet pan"),
+    ("Peanut Butter Protein Snacks", r"peanut butter"), ("High Protein Pasta Recipes", r"pasta|alfredo"),
+    ("High Protein Ground Beef and Turkey Recipes", r"ground (beef|turkey)"), ("High Protein Chickpea Recipes", r"chickpea"),
+]
+REPEAT_DAYS = 30
 LIGHT = [0, 4, 2]             # config palettes with light backgrounds: they get more saves
 DAY_PLAN_EVERY = 4            # every 4th roundup is a 'full day of eating' plan
 DAY_MEALS = [("Breakfast", ["High Protein Breakfast"]),
              ("Lunch", ["High Protein Meal Prep", "30 Minute High Protein Meals"]),
              ("Snack", ["High Protein Snacks"]),
              ("Dinner", ["High Protein Dinners", "High Protein Chicken Recipes"])]
-SLOT_HOURS = [13, 16, 19, 22]  # UTC: 4 a day across the US day (was 2)
+SLOT_HOURS = [16]             # UTC: 1 a day (was 4, see the top)
 
 
 def short_name(title: str) -> str:
     """'High-Protein Crispy Peanut Tofu Stir-Fry (35g Protein)' -> 'Crispy Peanut Tofu Stir-Fry'."""
     t = re.split(r"\s[|(:–-]\s|\(", title)[0]
     t = re.sub(r"(?i)\b(high[- ]protein|protein[- ]packed|\d+g\s*protein|\d+[- ]minute|easy|quick|healthy)\b", "", t)
+    t = re.sub(r"^\s*(dinner\s*:?|(snacks?|meals?|breakfast|lunch)\s*:)\s*|\b[A-Z]\w+ [A-Z]\w+-Style\b", "", t, flags=re.I)   # "Snacks: X"; no celebrity names
     t = re.sub(r"\s+", " ", t).strip(" -,")
     return t or title
 
 
+def topic_recipes(recipes: list[dict], words: str) -> list[dict]:
+    return [r for r in recipes if re.search(words, r["title"], re.I)]
+
+
+def fresh(kw: str, posted: list[dict], now: datetime) -> bool:
+    """Has this headline not been pinned in the last REPEAT_DAYS?"""
+    since = (now - timedelta(days=REPEAT_DAYS)).isoformat()
+    return not any(p.get("hook_type_kw") == kw and p["posted_at"] > since for p in posted)
+
+
 def due(posted: list[dict], now: datetime) -> bool:
     today = now.date().isoformat()
-    n_today = sum(1 for p in posted if p.get("layout") == "roundup" and p["posted_at"][:10] == today)
+    n_today = sum(1 for p in posted if p.get("layout") in ("roundup", "chart") and p["posted_at"][:10] == today)
     return n_today < sum(1 for h in SLOT_HOURS if now.hour >= h)
 
 
 def make(cfg: dict, recipes: list[dict], posted: list[dict], now: datetime,
          cache: dict | None = None) -> dict | None:
     """Render one roundup into data/pins and return its posted.json entry (or None)."""
+    import charts
     import make_pin
     import pexels
+    yesterday = (now - timedelta(days=1)).date().isoformat()
+    if not any(p.get("layout") == "chart" and p["posted_at"][:10] >= yesterday for p in posted):
+        for ch in charts.CHARTS:                                     # charts at most every 2nd day
+            if fresh(ch["title"], posted, now):
+                pin = charts.make(cfg, ch, now, LIGHT[len(posted) % len(LIGHT)])
+                if pin:
+                    return pin
     gem = get_gem(cfg)
     cache = read_json(CHECKS_FILE, {}) if cache is None else cache   # share the caller's dict
     used_kw = [p.get("hook_type_kw") for p in posted if p.get("layout") == "roundup"]
     # Pinterest Trends weekly change per keyword (Mac helper); rising searches go first among equals
     hot = {t["kw"]: t.get("weekly") or 0 for t in read_json(STATE_DIR / "search_trends.json", {}).get("pinterest", [])}
-    order = sorted(range(len(KEYWORDS)), key=lambda i: (used_kw.count(KEYWORDS[i][0]),
-                                                       -hot.get(KEYWORDS[i][0].lower(), 0),
-                                                       -max([j for j, k in enumerate(used_kw) if k == KEYWORDS[i][0]] or [-1])))
+    cands = [(kw, board_slug(boards[0]), boards[0], [r for r in recipes if r["board"] in boards]) for kw, boards in KEYWORDS]
+    for kw, words in TOPICS:
+        rs = topic_recipes(recipes, words)
+        if rs:
+            cands.append((kw, board_slug(kw), Counter(r["board"] for r in rs).most_common(1)[0][0], rs))
+    cands = sorted((c for c in cands if fresh(c[0], posted, now)),
+                   key=lambda c: (used_kw.count(c[0]), -hot.get(c[0].lower(), 0)))
     rng = random.Random(now.strftime("%Y%m%d%H"))
-    if len(used_kw) % DAY_PLAN_EVERY == DAY_PLAN_EVERY - 1:
+    if len(used_kw) % DAY_PLAN_EVERY == DAY_PLAN_EVERY - 1 and fresh("Full Day of Eating", posted, now):
         plan = day_plan(cfg, gem, cache, recipes, posted, now, rng, len(used_kw))
         if plan:
             return plan
-    for i in order:
-        kw, boards = KEYWORDS[i]
-        pool = [r for r in recipes if r["board"] in boards and r.get("photos") and r.get("protein_g")]
+    for kw, slug, board, pool in cands:
+        pool = [r for r in pool if r.get("photos") and r.get("protein_g")]
         if len(pool) < 4:
             continue
         rng.shuffle(pool)
         items = []
         for r in pool:                                   # walk the shuffled pool until 6 good photos
-            if len(items) >= 8:                          # top protein pins show 6-12 dishes
+            if len(items) >= 6:                          # 8 made each photo too small to read
                 break
             ok = good_photos(gem, r, cache, need=1)
             if not ok:
@@ -142,21 +179,21 @@ def make(cfg: dict, recipes: list[dict], posted: list[dict], now: datetime,
         write_json(CHECKS_FILE, cache)
         if len(items) < 4:
             continue
-        items = items[:8] if len(items) >= 8 else items[:6] if len(items) >= 6 else items[:4]
+        items = items[:6] if len(items) >= 6 else items[:4]
         n, minp = len(items), min(g for _, g, _ in items)
         floor = max(10, minp // 5 * 5)
         guid = f"roundup-{now:%Y%m%d-%H}"
         out = DATA / "pins" / f"{guid}.jpg"
-        make_pin.render_roundup(cfg, f"{n} {kw}", f"{floor}g+ protein each  •  easy recipes",
+        title = f"{kw}: {n} Ideas" if kw[0].isdigit() else f"{n} {kw}"      # not "6 30 Minute ..."
+        make_pin.render_roundup(cfg, title, f"{floor}g+ protein each  •  easy recipes",
                                 items, out, palette=LIGHT[len(used_kw) % len(LIGHT)])
         names = ", ".join(nm for nm, _, _ in items)
-        slug = board_slug(boards[0])
-        log(f"ROUNDUP {guid}: {n} {kw}")
+        log(f"ROUNDUP {guid}: {title}")
         return {
             "pin_id": guid, "via": "rss", "slot": guid, "slug": f"c/{slug}", "kind": "image",
-            "variant": 0, "board": boards[0],
-            "title": f"{n} {kw} ({floor}g+ Protein Each)"[:100],
-            "description": (f"{n} easy {kw.lower()} with {floor}g+ protein per serving: {names}. "
+            "variant": 0, "board": board,
+            "title": f"{title} ({floor}g+ Protein Each)"[:100],
+            "description": (f"{title} with {floor}g+ protein per serving: {names}. "
                             f"Real recipes with exact amounts and protein per serving. Save this pin for "
                             f"your next meal plan.")[:500],
             "alt_text": f"Collage of {n} high-protein dishes: {names}"[:500],
@@ -164,7 +201,7 @@ def make(cfg: dict, recipes: list[dict], posted: list[dict], now: datetime,
             "posted_at": now.isoformat(), "hook_type": "roundup", "hook_type_kw": kw,
             "layout": "roundup", "palette": LIGHT[len(used_kw) % len(LIGHT)], "protein_g": floor,
         }
-    log("roundup: not enough recipes with photos yet")
+    log("roundup: no fresh headline with enough photos today")
     return None
 
 

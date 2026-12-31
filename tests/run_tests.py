@@ -247,6 +247,21 @@ import mac_eclipse  # noqa: E402
 mac_eclipse.selftest()
 check("eclipse plan builds from a script", True)
 
+# ---- list pins: one a day, no repeated headline, true chart numbers; uploader never sends a batch twice
+import charts  # noqa: E402
+import roundups  # noqa: E402
+import mac_video_upload as mvu  # noqa: E402
+check("charts: every number matches USDA", all(charts.row_ok(c["kind"], r) for c in charts.CHARTS for r in c["rows"]))
+check("charts: a wrong number is caught", not charts.row_ok("per100kcal", ("x", "30g", "x", None, 24.0, 99)))
+check("charts: every food has a photo", all(r[2] in read_json(charts.PHOTOS_FILE, {}) for c in charts.CHARTS for r in c["rows"]))
+day = datetime(2026, 12, 31, 17, tzinfo=timezone.utc)
+one = [{"layout": "roundup", "hook_type_kw": "High Protein Snacks", "posted_at": day.isoformat()}]
+check("list pins: one a day", roundups.due([], day) and not roundups.due(one, day) and roundups.due(one, day + timedelta(days=1)))
+check("list pins: no headline repeats within 30 days", not roundups.fresh("High Protein Snacks", one, day + timedelta(days=29))
+      and roundups.fresh("High Protein Snacks", one, day + timedelta(days=31)))
+check("video upload: no message = not sent again", mvu.upload_result("Upload .csv file", "s")[0])
+check("video upload: a reported error is retried", not mvu.upload_result("Upload failed", "s")[0])
+
 # ---- news (X / LinkedIn infographic posts)
 import news  # noqa: E402
 src = "Researchers tested 1,200 patients. The drug cut risk by 31% over 2 years."

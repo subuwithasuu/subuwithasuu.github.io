@@ -20,7 +20,7 @@ FOODS = {
     "beef": ("cooked ground beef", "beef"), "shrimp": ("cooked shrimp plate", "shrimp"),
     "salmon": ("cooked salmon fillet plate", "salmon"), "eggs": ("boiled eggs halves", "egg"),
     "cottage": ("cottage cheese bowl", "cottage"), "yogurt": ("plain greek yogurt bowl", "yogurt"),
-    "tempeh": ("tempeh", "tempeh"), "cod": ("cooked white fish fillet", "fish"), "whites": ("egg whites", "egg"),
+    "tempeh": ("tempeh", "tempeh"), "cod": ("cooked white fish fillet", "fish"),
 }
 
 # rows: (food name, what the tile says, food key, grams of food, protein/100 g, kcal/100 g)
@@ -35,12 +35,13 @@ CHARTS = [
               ("Tempeh", "5.3 oz", "tempeh", 150, 20.3, 192)]},
     {"slug": "high-protein-low-calorie-foods", "title": "High Protein Low Calorie Foods: Grams per 100 Calories",
      "head": "High Protein Low Calorie Foods", "sub": "protein per 100 calories", "board": "High Protein Meal Prep",
-     "kind": "per100kcal", "words": r"shrimp|chicken|turkey|cottage|yogurt|egg white",
+     "kind": "per100kcal", "words": r"shrimp|chicken|turkey|cottage|yogurt",
      "text": "Protein you get from 100 calories of each food",
-     "rows": [("Shrimp", "24g", "shrimp", None, 24.0, 99), ("Cod", "21g", "cod", None, 22.8, 105), ("Egg whites", "20g", "whites", None, 10.9, 52),
+     "rows": [("Shrimp", "24g", "shrimp", None, 24.0, 99), ("White fish (cod)", "21g", "cod", None, 22.8, 105),
               ("Turkey breast", "20g", "turkey", None, 30.1, 147), ("Chicken breast", "18g", "chicken", None, 31.0, 165),
               ("Greek yogurt, nonfat", "17g", "yogurt", None, 9.53, 54), ("Cottage cheese, 1%", "17g", "cottage", None, 12.4, 72),
-              ("Lean ground beef", "14g", "beef", None, 25.6, 182), ("Salmon", "10g", "salmon", None, 22.1, 206)]},
+              ("Lean ground beef", "14g", "beef", None, 25.6, 182), ("Salmon", "10g", "salmon", None, 22.1, 206),
+              ("Tempeh", "10g", "tempeh", None, 20.3, 192)]},
 ]
 
 

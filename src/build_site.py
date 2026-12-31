@@ -213,6 +213,18 @@ def main() -> None:
             **common, heading=b["name"], intro=b["description"], items=items, url=url))
         urls.append((url, None))
 
+    import charts                                          # topic + chart pages the list pins link to
+    import roundups
+    extra = [(kw, f"All our {kw.lower()} with exact amounts and protein per serving.", words) for kw, words in roundups.TOPICS]
+    for heading, intro, words, slug in [(h, i, w, board_slug(h)) for h, i, w in extra] + [
+            (c["title"], f"{c['text']}: {charts.line(c)}. Values: USDA FoodData Central.", c["words"], c["slug"]) for c in charts.CHARTS]:
+        items = roundups.topic_recipes(recipes, words)
+        if items:
+            url = f"{base}/c/{slug}/"
+            write(f"c/{slug}/index.html", env.get_template("list.html").render(
+                **common, heading=heading, intro=intro, items=items, url=url))
+            urls.append((url, None))
+
     write("index.html", env.get_template("home.html").render(
         **common, items=recipes, featured=featured, url=f"{base}/"))
     urls.append((f"{base}/", None))

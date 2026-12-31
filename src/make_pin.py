@@ -240,11 +240,12 @@ def _band(c, cfg, pal, v, protein, p1, _p2):
 RENDER = {"split": _split, "single": _single, "band": _band}
 
 
-def render_roundup(cfg: dict, title: str, subtitle: str, items: list[tuple[str, int | None, Path]],
-                   out: Path, palette: int = 0) -> Path:
+def render_roundup(cfg: dict, title: str, subtitle: str, items: list[tuple[str, int | str | None, Path]],
+                   out: Path, palette: int = 0, numbers: bool = True) -> Path:
     """Roundup pin, the format that dominates high-protein search on Pinterest:
     big '8 HIGH PROTEIN BREAKFASTS' header + numbered photo grid with dish name and grams.
-    items: (short dish name, protein g, photo path); 4 -> 2x2, 6 -> 2x3."""
+    items: (name, protein g or a ready label like "3.5 oz", photo path); 4 -> 2x2, 6 -> 2x3, 9 -> 3x3.
+    The name sits under the photo, so nothing covers the food."""
     W, H = cfg["pin_design"]["width"], cfg["pin_design"]["height"]
     pal = cfg["pin_design"]["palettes"][palette % len(cfg["pin_design"]["palettes"])]
     bg, acc = hex2rgb(pal["box"]), hex2rgb(pal["accent"])
@@ -261,34 +262,32 @@ def render_roundup(cfg: dict, title: str, subtitle: str, items: list[tuple[str, 
     head_h = sy + slh + 40
     d.rounded_rectangle((W / 2 - sw / 2 - 26, sy - 10, W / 2 + sw / 2 + 26, sy + slh + 8), 30, fill=acc + (255,))
     draw_lines(d, slines, sf, W / 2, sy - 2, slh, readable((255, 255, 255), acc))
-    cols, rows = 2, (len(items) + 1) // 2
+    cols = 3 if len(items) > 8 else 2
+    rows = -(-len(items) // cols)
     gap, foot = 14, 70
-    gw = (W - 2 * 28 - gap) // cols
+    gw = (W - 2 * 28 - (cols - 1) * gap) // cols
     gh = (H - head_h - foot - (rows - 1) * gap) // rows
-    nf, pf = font("impact", 44), font("impact", 34)
+    nf, tf = font("impact", 44), font("impact", 48)
     for i, (name, grams, photo) in enumerate(items):
         x0 = 28 + (i % cols) * (gw + gap)
         y0 = head_h + (i // cols) * (gh + gap)
-        tile = cover(Image.open(photo).convert("RGB"), gw, gh).convert("RGBA")
-        mask = Image.new("L", (gw, gh), 0)
-        ImageDraw.Draw(mask).rounded_rectangle((0, 0, gw, gh), 22, fill=255)
+        ph = gh - 84                                          # photo height; two name lines go below it
+        tile = cover(Image.open(photo).convert("RGB"), gw, ph).convert("RGBA")
+        mask = Image.new("L", (gw, ph), 0)
+        ImageDraw.Draw(mask).rounded_rectangle((0, 0, gw, ph), 22, fill=255)
         c.paste(tile, (x0, y0), mask)
-        # label strip at the bottom of the tile (dark scrim keeps it readable on any photo)
-        tw = gw - 36 - (100 if grams else 0)
-        lf, llines, llh = wrap_fit(d, name, "caps", tw, 70, 30, 24, max_lines=2, spacing=1.12)
-        strip = block_h(lf, llines, llh) + 36
-        sc = Image.new("RGBA", (gw, strip), (0, 0, 0, 170))
-        sm = Image.new("L", (gw, strip), 0)
-        ImageDraw.Draw(sm).rounded_rectangle((0, -30, gw, strip), 22, fill=255)
-        c.paste(sc, (x0, y0 + gh - strip), sm)
-        draw_lines(d, llines, lf, x0 + 18, y0 + gh - strip + 16, llh, (255, 255, 255), align="left")
-        if grams:
-            t = f"{grams}g"
-            d.text((x0 + gw - 18 - d.textlength(t, font=pf), y0 + gh - strip / 2 - 22), t, font=pf, fill=acc)
-        # number bubble
-        d.ellipse((x0 + 14, y0 + 14, x0 + 78, y0 + 78), fill=acc + (255,))
-        n = str(i + 1)
-        d.text((x0 + 46 - d.textlength(n, font=nf) / 2, y0 + 18), n, font=nf, fill=readable((255, 255, 255), acc))
+        lf, llines, llh = wrap_fit(d, name, "caps", gw - 8, 74, 34, 25, max_lines=2, spacing=1.12)
+        draw_lines(d, llines, lf, x0 + 4, y0 + ph + 8, llh, ink, align="left")
+        on_acc = readable((255, 255, 255), acc)
+        if grams:                                             # pill in the photo's lower right corner
+            t = grams if isinstance(grams, str) else f"{grams}g"
+            tw = d.textlength(t, font=tf)
+            d.rounded_rectangle((x0 + gw - tw - 44, y0 + ph - 78, x0 + gw - 10, y0 + ph - 10), 20, fill=acc + (255,))
+            d.text((x0 + gw - tw - 27, y0 + ph - 76), t, font=tf, fill=on_acc)
+        if numbers:
+            d.ellipse((x0 + 14, y0 + 14, x0 + 78, y0 + 78), fill=acc + (255,))
+            n = str(i + 1)
+            d.text((x0 + 46 - d.textlength(n, font=nf) / 2, y0 + 18), n, font=nf, fill=on_acc)
     bf = font("caps", 30)
     b = f"FULL RECIPES  •  {site_label(cfg).upper()}"
     d.text((W / 2 - d.textlength(b, font=bf) / 2, H - foot + 18), b, font=bf, fill=ink)

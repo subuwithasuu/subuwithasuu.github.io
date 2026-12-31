@@ -109,14 +109,30 @@ def upload(csv_path: Path) -> tuple[bool, str]:
                 target = inputs.nth(i)
                 break
         target.set_input_files(str(csv_path))
-        page.wait_for_timeout(20_000)
-        text = page.inner_text("body")
+        text = ""
+        for _ in range(30):                        # the confirmation can take over a minute
+            page.wait_for_timeout(3000)
+            text = page.inner_text("body")
+            if UPLOAD_OK.search(text) or UPLOAD_BAD.search(text):
+                break
         shot = HOME / f"upload-{datetime.now():%Y%m%d-%H%M}.png"
         page.screenshot(path=str(shot))
         ctx.close()
-    if "upload successful" in text.lower():        # Pinterest's confirmation dialog
+    return upload_result(text, str(shot))
+
+
+UPLOAD_OK = re.compile(r"upload successful", re.I)                       # Pinterest's confirmation dialog
+UPLOAD_BAD = re.compile(r"upload failed|upload unsuccessful|something went wrong|couldn.t upload", re.I)
+
+
+def upload_result(text: str, shot: str) -> tuple[bool, str]:
+    """No message at all counts as uploaded: on 2026-12-29 the first upload had worked without one,
+    the retry an hour later published both videos twice, and repeats can get the account flagged as spam."""
+    if UPLOAD_OK.search(text):
         return True, f"Pinterest: upload successful ({shot})"
-    return False, f"no success message, see {shot}"
+    if UPLOAD_BAD.search(text):
+        return False, f"Pinterest reported an upload error, see {shot}"
+    return True, f"no confirmation seen, counted as uploaded and not sent again: check the profile ({shot})"
 
 
 def parse_export(text: str) -> dict:
