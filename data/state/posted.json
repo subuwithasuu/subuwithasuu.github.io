@@ -7791,5 +7791,27 @@
     "posted_at": "2026-12-31T19:00:00+00:00",
     "style": "eclipse",
     "hook_type": "number"
+  },
+  {
+    "pin_id": "2026-12-31-00",
+    "via": "rss",
+    "slot": "2026-12-31#00",
+    "slug": "slow-cooker-high-protein-chicken-and-creamy-mashed-potatoes",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Dinners",
+    "title": "High Protein Chicken and Potatoes for Easy Meal Prep",
+    "description": "Master this effortless high-protein chicken and creamy mashed potatoes recipe made entirely in the slow cooker. Each serving delivers 35g of protein with only 15 minutes of active prep time. Save it for your next meal prep.",
+    "alt_text": "Bowl of tender shredded chicken and smooth mashed potatoes",
+    "link": "https://easyproteinkitchen.online/recipes/slow-cooker-high-protein-chicken-and-creamy-mashed-potatoes/?pin=2026-12-31-00",
+    "image": "pins/2026-12-31-00.jpg",
+    "posted_at": "2026-12-31T14:24:24.192935+00:00",
+    "hook_type": "outcome",
+    "overlay": "Make-Ahead Protein Dinner Bowl",
+    "layout": "split",
+    "palette": 2,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 375
   }
 ]
