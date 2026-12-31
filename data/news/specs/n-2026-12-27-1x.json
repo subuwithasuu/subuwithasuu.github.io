@@ -1,0 +1,44 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "volt",
+  "format": "square",
+  "kicker": "AI models",
+  "hook": {
+    "words": [
+      "Laptop AI",
+      "11 months",
+      "behind"
+    ],
+    "highlight": 0,
+    "line": "Small open models lag by 11.2 months",
+    "icon": "laptop"
+  },
+  "beats": [
+    {
+      "type": "bars",
+      "title": "Months behind the best AI",
+      "items": [
+        {
+          "label": "Coding",
+          "value": 6.4
+        },
+        {
+          "label": "Average",
+          "value": 11.2
+        },
+        {
+          "label": "Fact recall",
+          "value": 28.5
+        }
+      ],
+      "suffix": " mo",
+      "highlight": 0,
+      "decimals": 1
+    }
+  ],
+  "takeaway": {
+    "text": "Good for coding, weaker on facts",
+    "highlight": "coding",
+    "source": "Epoch AI, Dec 2026"
+  }
+}

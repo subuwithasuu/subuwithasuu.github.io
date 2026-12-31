@@ -1,0 +1,41 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "tide",
+  "format": "square",
+  "kicker": "Physics",
+  "hook": {
+    "words": [
+      "Zero loss",
+      "near",
+      "0 °C"
+    ],
+    "highlight": 2,
+    "line": "A new record for superconductors",
+    "icon": "snowflake"
+  },
+  "beats": [
+    {
+      "type": "points",
+      "title": "What the three papers report",
+      "items": [
+        {
+          "icon": "atom",
+          "text": "Made of lanthanum, scandium and hydrogen"
+        },
+        {
+          "icon": "thermometer",
+          "text": "No resistance near 0 °C"
+        },
+        {
+          "icon": "gauge",
+          "text": "Over two million atmospheres of pressure"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "A record, but only under extreme pressure",
+    "highlight": "pressure",
+    "source": "Nature, Dec 2026"
+  }
+}

@@ -7,6 +7,21 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R56 | comment | r/cancer or r/medicine (read sidebar rules first; no links) | status: draft
+Comment: The wording of the Galleri approval matters. GenomeWeb reports that the company asked for an "early detection" claim and the FDA did not grant it. AJMC cites FDA figures of roughly 21-25% sensitivity for stage I-II cancers, so a clear result does not replace a mammogram or colonoscopy. Not medical advice.
+
+## R55 | comment | r/Physics or r/Superconductivity (read sidebar rules first; no links) | status: draft
+Comment: The pressure is the catch. The three Nature papers report superconductivity near 0 °C in lanthanum, scandium and hydrogen compounds, but only above two million atmospheres. That makes it a physics record, not a material you could build a power line from.
+
+## R54 | discussion post | r/Physics or r/materials (read sidebar rules first) | status: draft
+Title: Three Nature papers report superconductivity near 0 °C, but only above two million atmospheres. What would it take to bring the pressure down?
+Body: The compounds are made of lanthanum, scandium and hydrogen. The temperature is no longer the hard part, the pressure is. Do you expect progress from new hydrogen-rich compounds, from keeping a high-pressure phase stable after release, or from a different family of materials?
+
+## R53 | discussion post | r/medicine or r/HealthInsurance (read sidebar rules first) | status: draft
+Title: The FDA approved the first multi-cancer blood test on 15 December. It missed about two-thirds of cancers in the supporting studies. Who should get it?
+Body: Galleri is approved for adults aged 50 and older who are not already being checked for suspected cancer. The evidence came from PATHFINDER 2 (about 35,000 adults) and NHS-Galleri (more than 140,000). It is meant to be used alongside standard screening. How would you explain a negative result to a patient?
+(Not medical advice.)
+
 ## R52 | comment | r/melanoma or r/medicine or r/biotech (read sidebar rules first; no links) | status: draft
 Comment: The timing in INTerpath-001 is interesting. Over a median of 24.6 months, adding the personalized mRNA vaccine to pembrolizumab cut the risk of recurrence or death by 42% (HR 0.58). In the first six months the two groups looked about the same (HR 0.99), so the gap opened later. Not medical advice.
 
