@@ -3,6 +3,18 @@ name: post-news
 description: Post today's researched news item (3D video + text) to the user's X account from their own signed-in Chrome, picking by what is trending. Use when the user says post, post to X, post the news, or opens a session to publish.
 ---
 
+## HOLD (31 Dec 2026): read this first, it overrides everything below and steps 1 to 4 of the scheduled task
+X put a notice on the account on 31 Dec: "We've added a temporary label to your account which may impact its reach", because it
+"may contain spam or be engaging in other types of inauthentic behaviors". Replies and search results may be hidden.
+Until the owner says in chat that X work may start again:
+- Do NOT reply, follow, like, post, schedule or delete anything on X from any session. Do not open X in Chrome to work on it.
+- Posts already in X's own scheduler (one or two a day, last on 14 Jan 2027) stay as they are.
+- Research, the news queue, video specs, Reddit drafts and Pinterest go on as usual. Write new X posts to the queue only.
+Reasons: X's automation rules (help.x.com/en/rules-and-policies/x-automation) say an AI reply bot needs X's written approval and that
+scripting the X website may end in permanent suspension. Our 37 AI replies got 3 to 7 views each in the ones checked.
+When work starts again: no AI-sent replies or follows (the owner replies by hand), no bare "3D version: <link>" second post,
+never the same story twice, at most one post a day.
+
 # Post news to X (user's Chrome, no automation of logins)
 
 Account: x.com/Shubk27065. The user stays signed in; never type passwords or codes. Max 2 posts/day, at least 8 h apart,
