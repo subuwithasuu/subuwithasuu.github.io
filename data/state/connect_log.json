@@ -190,6 +190,21 @@
    "date": "2026-12-28",
    "account": "@newscientist",
    "topic": "2025 octopus bloom landings"
+  },
+  {
+   "date": "2026-12-31",
+   "account": "@NEJM",
+   "topic": "zidesamtinib / ROS1 fusion frequency"
+  },
+  {
+   "date": "2026-12-31",
+   "account": "@ScienceMagazine",
+   "topic": "LLMs abandon safe medical advice"
+  },
+  {
+   "date": "2026-12-31",
+   "account": "@Reuters",
+   "topic": "gold worst year since 2013"
   }
  ],
  "pinterest_saves": [
@@ -227,6 +242,11 @@
    "date": "2026-12-28",
    "count": 2,
    "note": "High Protein Dinners: High Protein Turkey Meatloaf Meal Prep, One-Pot Turkey Pasta (creators not shown; 2 of 5 for the day)"
+  },
+  {
+   "date": "2026-12-31",
+   "count": 2,
+   "note": "High Protein Dinners: Garlic Herb Pork Tenderloin by ConsistencyIsKey, High Protein Chicken Soup by Chicken Recipes Made Easy (2 of 5 for the day)"
   }
  ],
  "pinterest_follows": [
@@ -322,7 +342,12 @@
   "run1": "About 00:25. Chrome connected, X and Pinterest signed in. No new X post: X news = politics, crime, weather; Grok 4.8 still unreleased (only scores are from Musk's own chart); web search found no field story dated 27-28 Dec bigger than the schedule. X list verified: 22 slots, buffer ends 2027-01-12T21:00 (15.9 days), no dispatch, nothing scheduled. n-2026-12-31-1 is still scheduled twice (12-28 05:00 and 2027-01-12 21:00); left alone, owner decides. 3 X replies (3 of 10 today), 3 X follows (3 of 15 today), 2 Pinterest saves (2 of 5 today), 0 Pinterest follows. Reddit drafts R48-R52 added. health.json: LinkedIn runway only (parked). LinkedIn untouched."
  },
  "2026-12-31": {
-  "x_follows": [],
-  "run1": "About 14:35. BLOCKED: Claude in Chrome extension not connected (Chrome was running; retried several times over the run), so X and Pinterest were not opened. X list NOT verified. 0 X posts, 0 replies, 0 follows, 0 Pinterest saves. Web search found no field story dated 30-31 Dec bigger than the schedule. Per news_schedule.json the X buffer ends 2027-01-12T21:00 (12.3 days, under 14). Two new motion videos rendered and rows set to planned, NOT yet in X's scheduler: n-2026-12-21-2x (2027-01-13 21:00) and n-2026-12-27-1x (2027-01-14 21:00). Ready pool is big enough, no dispatch. Reddit drafts R53-R56 added. health.json: LinkedIn runway only (parked). LinkedIn untouched."
+  "x_follows": [
+   "FT",
+   "WIREDScience",
+   "NIH"
+  ],
+  "run1": "About 14:35. BLOCKED: Claude in Chrome extension not connected (Chrome was running; retried several times over the run), so X and Pinterest were not opened. X list NOT verified. 0 X posts, 0 replies, 0 follows, 0 Pinterest saves. Web search found no field story dated 30-31 Dec bigger than the schedule. Per news_schedule.json the X buffer ends 2027-01-12T21:00 (12.3 days, under 14). Two new motion videos rendered and rows set to planned, NOT yet in X's scheduler: n-2026-12-21-2x (2027-01-13 21:00) and n-2026-12-27-1x (2027-01-14 21:00). Ready pool is big enough, no dispatch. Reddit drafts R53-R56 added. health.json: LinkedIn runway only (parked). LinkedIn untouched.",
+  "run1_resumed": "About 14:55, after the owner signed the Chrome extension in. X list verified: 17 posts, all with the link post, buffer ends 2027-01-14T21:00 (14.3 days). Scheduled n-2026-12-21-2x (2027-01-13 21:00) and n-2026-12-27-1x (2027-01-14 21:00). No new live post: X news = politics, SpaceX dispute, sport; Grok 5 trending but not released. 3 X replies (3 of 10 today), 3 X follows (3 of 15 today), 2 Pinterest saves (2 of 5 today), 0 Pinterest follows. n-2026-12-31-1 went out on 28 Dec and is still scheduled again for 2027-01-12 21:00; left alone, owner decides."
  }
 }
