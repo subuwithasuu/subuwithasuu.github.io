@@ -1541,5 +1541,33 @@
     "created": "2026-12-29T11:05:15.036420+00:00",
     "uploaded_at": "2026-12-29T13:08:31.655591+00:00",
     "publish_at": "2026-12-29T23:00:00+00:00"
+  },
+  {
+    "id": "v-ecl-crispy-roasted-chickpea-and-black-bean-meal-prep-bow",
+    "slug": "crispy-roasted-chickpea-and-black-bean-meal-prep-bowls",
+    "board": "High Protein Meal Prep",
+    "style": "eclipse",
+    "hook_type": "outcome",
+    "title": "High Protein Meals: Roasted Chickpea & Black Bean Bowls",
+    "description": "High protein meals ready for your busy week with 28g protein per serving in just 45 minutes. Batch cook crispy spiced chickpeas, beans, and quinoa with a bright cilantro lime sauce. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/crispy-roasted-chickpea-and-black-bean-meal-prep-bowls/?pin=v-ecl-crispy-roasted-chickpea-and-black-bean-meal-prep-bow",
+    "keywords": "high protein meal prep, cheap high protein meal prep, high protein meals, high protein recipes, chickpea meal prep, roasted chickpea bowls, vegetarian high protein meal prep, black bean quinoa bowls",
+    "file": "v-ecl-crispy-roasted-chickpea-and-black-bean-meal-prep-bow.mp4",
+    "status": "ready",
+    "created": "2026-12-31T09:06:10.256471+00:00"
+  },
+  {
+    "id": "v-ecl-high-protein-dinner-mediterranean-chickpea-and-grill",
+    "slug": "high-protein-dinner-mediterranean-chickpea-and-grilled-chicken-chopped",
+    "board": "High Protein Dinners",
+    "style": "eclipse",
+    "hook_type": "number",
+    "title": "High Protein Dinner Mediterranean Chickpea and Grilled Chicken Salad",
+    "description": "Get 31g of protein in this vibrant Mediterranean chickpea and grilled chicken chopped salad ready in 25 minutes. Tossed with a tangy lemon herb dressing, it makes a satisfying dinner or meal prep. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-dinner-mediterranean-chickpea-and-grilled-chicken-chopped/?pin=v-ecl-high-protein-dinner-mediterranean-chickpea-and-grill",
+    "keywords": "high protein meals, high protein dinner, high protein meal prep, chicken chickpea salad, mediterranean chicken salad, healthy high protein lunch, easy macro friendly dinners",
+    "file": "v-ecl-high-protein-dinner-mediterranean-chickpea-and-grill.mp4",
+    "status": "ready",
+    "created": "2026-12-31T09:07:29.277253+00:00"
   }
 ]
