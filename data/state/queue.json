@@ -4810,7 +4810,7 @@
     {
       "slot": "2026-12-31#03",
       "due": "2027-01-01T01:19:45+00:00",
-      "status": "planned",
+      "status": "posted",
       "item": {
         "slug": "high-protein-snacks-everything-bagel-cottage-cheese-toast-with-smoked",
         "board": "High Protein Snacks",
@@ -4820,7 +4820,10 @@
         "layout": "split",
         "palette": 3
       },
-      "attempts": 0
+      "attempts": 0,
+      "pin_id": "2026-12-31-03",
+      "posted_at": "2027-01-01T01:26:36.001266+00:00",
+      "via": "rss"
     },
     {
       "slot": "2027-01-01#00",
