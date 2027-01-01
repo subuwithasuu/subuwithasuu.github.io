@@ -4457,5 +4457,127 @@
       "date": "1 Jan 2027",
       "disclaimer": "For information only. Not financial advice."
     }
+  },
+  {
+    "id": "n-2027-01-01-1",
+    "day": "2027-01-01",
+    "field": "TECH",
+    "headline": "River AI Releases 2.66-Trillion-Parameter Open-Weight Model",
+    "x_text": "River AI released River-1-Base, a 2.66T-parameter open-weight model activating 52.8B parameters per token. Developed by a 4-person team in 60 days, the run achieved 57% MFU on 2,304 GB300 GPUs for roughly $7.5M all-in.",
+    "li_text": "A 4-person team just released a 2.66-trillion-parameter open-weight model trained for $7.5M.\n\n• River-1-Base uses a 50× sparse Latent MoE architecture activating 52.8B parameters per token.\n• Built in 60 days on 2,304 NVIDIA GB300 GPUs using a custom Rust and CUDA pretraining stack.\n• Trained on 15.42T tokens while achieving 57% MFU efficiency and 97.7% rolling goodput.\n\nWhy it matters: Architectural sparsity and custom GPU engines can drastically reduce frontier AI pretraining costs.\n\n#ArtificialIntelligence #Tech #OpenSource",
+    "link": "https://river.ai/river-1-base",
+    "source": "Hacker News",
+    "image": "data/news/n-2027-01-01-1.png",
+    "status": "ready",
+    "bank": false,
+    "score": 1.14,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "River AI Releases 2.66-Trillion-Parameter Open-Weight Model",
+      "stat": {
+        "value": "57% MFU",
+        "label": "Model FLOPs utilization sustained across 2,304 GB300 GPUs"
+      },
+      "facts": [
+        "A 4-person team built the model in roughly 60 days on 2,304 NVIDIA GB300 GPUs.",
+        "It activates 52.8B parameters per token out of 2.66T total with a native 1M-token context.",
+        "The pretraining run used 15.42T tokens and consumed ~1.38M GPU-hours for an all-in cost of $7.5M."
+      ],
+      "why": "It shows small teams can build high-capacity frontier models efficiently by combining extreme sparsity with custom software.",
+      "kind": "stack",
+      "maker": "River AI",
+      "parts": [
+        {
+          "name": "Latent MoE Highway",
+          "detail": "Routes 8,192-dim state to top 16 of 1,536 experts via a 4,096-dim latent space across 62 uniform layers.",
+          "art": "<rect x=\"80\" y=\"210\" width=\"120\" height=\"140\" rx=\"10\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></rect><path d=\"M 200 240 L 380 260 M 200 280 L 380 280 M 200 320 L 380 300\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><polygon points=\"380,210 490,240 490,320 380,350\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.25\"></polygon><circle cx=\"435\" cy=\"280\" r=\"28\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.35\"></circle><path d=\"M 490 260 L 640 120 M 490 270 L 640 200 M 490 280 L 640 280 M 490 290 L 640 360 M 490 300 L 640 440\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><rect x=\"640\" y=\"100\" width=\"180\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"640\" y=\"180\" width=\"180\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"640\" y=\"260\" width=\"180\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><rect x=\"640\" y=\"340\" width=\"180\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.12\"></rect><rect x=\"640\" y=\"420\" width=\"180\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><circle cx=\"280\" cy=\"250\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"340\" cy=\"290\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"550\" cy=\"190\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"570\" cy=\"390\" r=\"6\" fill=\"currentColor\"></circle><path d=\"M 610 135 L 630 120 L 620 145\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"></path><path d=\"M 610 425 L 630 440 L 620 415\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"></path><text x=\"140\" y=\"390\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">state</text><text x=\"435\" y=\"160\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">Latent</text><text x=\"730\" y=\"65\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">experts</text>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Engram Memory",
+          "detail": "Stores 235B parameters in host memory indexed by canonical n-gram hashes and streamed over NVLink-C2C.",
+          "art": "<rect x=\"100\" y=\"120\" width=\"300\" height=\"320\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.12\"></rect><path d=\"M 100 200 L 400 200 M 100 280 L 400 280 M 100 360 L 400 360 M 200 120 L 200 440 M 300 120 L 300 440\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><rect x=\"200\" y=\"200\" width=\"100\" height=\"80\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.35\"></rect><path d=\"M 400 210 C 500 210, 520 240, 620 240 M 400 250 C 500 250, 520 270, 620 270 M 400 290 C 500 290, 520 300, 620 300 M 400 330 C 500 330, 520 330, 620 330\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"12 8\" fill=\"none\"></path><polygon points=\"610,230 635,240 610,250\" fill=\"currentColor\"></polygon><polygon points=\"610,260 635,270 610,280\" fill=\"currentColor\"></polygon><polygon points=\"610,290 635,300 610,310\" fill=\"currentColor\"></polygon><rect x=\"635\" y=\"180\" width=\"250\" height=\"200\" rx=\"16\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><circle cx=\"760\" cy=\"280\" r=\"45\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.25\"></circle><circle cx=\"460\" cy=\"218\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"530\" cy=\"258\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"490\" cy=\"295\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"570\" cy=\"330\" r=\"6\" fill=\"currentColor\"></circle><text x=\"250\" y=\"80\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">host memory</text><text x=\"760\" y=\"430\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">parameters</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Hybrid Attention",
+          "detail": "Alternates three local sliding-window layers with one global projected multi-head latent attention layer.",
+          "art": "<rect x=\"150\" y=\"70\" width=\"700\" height=\"70\" rx=\"8\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.12\"></rect><path d=\"M 200 105 Q 250 75 300 105 M 300 105 Q 350 75 400 105 M 400 105 Q 450 75 500 105 M 500 105 Q 550 75 600 105 M 600 105 Q 650 75 700 105\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><rect x=\"150\" y=\"170\" width=\"700\" height=\"70\" rx=\"8\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.12\"></rect><path d=\"M 220 205 Q 270 175 320 205 M 320 205 Q 370 175 420 205 M 420 205 Q 470 175 520 205 M 520 205 Q 570 175 620 205 M 620 205 Q 670 175 720 205\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><rect x=\"150\" y=\"270\" width=\"700\" height=\"70\" rx=\"8\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.12\"></rect><path d=\"M 240 305 Q 290 275 340 305 M 340 305 Q 390 275 440 305 M 440 305 Q 490 275 540 305 M 540 305 Q 590 275 640 305 M 640 305 Q 690 275 740 305\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><rect x=\"150\" y=\"370\" width=\"700\" height=\"90\" rx=\"8\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></rect><path d=\"M 250 415 L 750 415 M 250 415 L 500 445 M 750 415 L 500 445 M 350 390 L 650 440 M 650 390 L 350 440\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><circle cx=\"500\" cy=\"415\" r=\"12\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\"></circle><path d=\"M 500 140 L 500 170 M 500 240 L 500 270 M 500 340 L 500 370\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"4 4\"></path><text x=\"500\" y=\"510\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">global attention</text>",
+          "img": "p2.jpg"
+        },
+        {
+          "name": "DS-mHC Streams",
+          "detail": "Stabilizes 4 parallel residual streams using 20 Sinkhorn-Knopp steps to keep mixing weights norm-preserving.",
+          "art": "<path d=\"M 100 150 L 400 150 M 100 230 L 400 230 M 100 310 L 400 310 M 100 390 L 400 390\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><rect x=\"400\" y=\"100\" width=\"200\" height=\"340\" rx=\"16\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></rect><circle cx=\"450\" cy=\"150\" r=\"14\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"3\"></circle><circle cx=\"550\" cy=\"150\" r=\"14\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"3\"></circle><circle cx=\"450\" cy=\"230\" r=\"14\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"3\"></circle><circle cx=\"550\" cy=\"230\" r=\"14\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"3\"></circle><circle cx=\"450\" cy=\"310\" r=\"14\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"3\"></circle><circle cx=\"550\" cy=\"310\" r=\"14\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"3\"></circle><circle cx=\"450\" cy=\"390\" r=\"14\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"3\"></circle><circle cx=\"550\" cy=\"390\" r=\"14\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"3\"></circle><path d=\"M 450 150 L 550 230 M 450 230 L 550 150 M 450 310 L 550 390 M 450 390 L 550 310 M 450 150 L 550 150 M 450 230 L 550 230 M 450 310 L 550 310 M 450 390 L 550 390\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"></path><path d=\"M 600 150 L 900 150 M 600 230 L 900 230 M 600 310 L 900 310 M 600 390 L 900 390\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><polygon points=\"880,140 905,150 880,160\" fill=\"currentColor\"></polygon><polygon points=\"880,220 905,230 880,240\" fill=\"currentColor\"></polygon><polygon points=\"880,300 905,310 880,320\" fill=\"currentColor\"></polygon><polygon points=\"880,380 905,390 880,400\" fill=\"currentColor\"></polygon><circle cx=\"200\" cy=\"150\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"300\" cy=\"230\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"250\" cy=\"310\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"180\" cy=\"390\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"700\" cy=\"150\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"780\" cy=\"230\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"720\" cy=\"310\" r=\"6\" fill=\"currentColor\"></circle><circle cx=\"820\" cy=\"390\" r=\"6\" fill=\"currentColor\"></circle><text x=\"250\" y=\"80\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">parallel streams</text><text x=\"500\" y=\"480\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">mixing weights</text>",
+          "img": "p3.jpg"
+        }
+      ],
+      "source": "Hacker News",
+      "link": "https://river.ai/river-1-base",
+      "date": "31 Dec 2026",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2027-01-01-2",
+    "day": "2027-01-01",
+    "field": "MEDICAL",
+    "headline": "Nearly 500 Pesticide Chemicals Linked to Potential Breast Cancer Risk",
+    "x_text": "Silent Spring Institute identified 485 chemicals in pesticides that may increase breast cancer risk. Most are untested inert ingredients, highlighting a major regulatory gap as breast cancer rates rise in younger women.",
+    "li_text": "Most pesticide safety regulations ignore two-thirds of the chemicals used in everyday formulations.\n\n• Silent Spring Institute identified 485 potential breast cancer-causing chemicals used in pesticides.\n• Only 145 are registered active ingredients, leaving hundreds of inert additives unscrutinized.\n• Traces of organophosphates were found in over 90% of the U.S. population examined in federal data.\n\nEvaluating complete product formulations rather than isolated ingredients is essential to reduce environmental cancer risks.\n\n#BreastCancer #Pesticides #PublicHealth",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
+    "source": "ScienceDaily Health",
+    "image": "data/news/n-2027-01-01-2.png",
+    "status": "ready",
+    "bank": false,
+    "score": 0.74,
+    "page": {
+      "field": "MEDICAL",
+      "accent": "#F472B6",
+      "headline": "Nearly 500 Pesticide Chemicals Linked to Potential Breast Cancer Risk",
+      "stat": {
+        "value": "485",
+        "label": "pesticide chemicals linked to breast cancer risk"
+      },
+      "facts": [
+        "Only 145 of 485 identified pesticide chemicals are registered active ingredients with the EPA.",
+        "Organophosphate pesticides were detected in over 90 percent of the U.S. population.",
+        "More than 2 billion pounds of potential breast cancer-causing chemicals entered U.S. air in 2020."
+      ],
+      "why": "Regulatory testing overlooks many inert ingredients, despite rising breast cancer rates among younger women.",
+      "kind": "stack",
+      "maker": "Silent Spring Institute",
+      "parts": [
+        {
+          "name": "Inert Ingredients",
+          "detail": "About two-thirds of the identified pesticide chemicals are classed as inert and generally receive less rigorous safety scrutiny.",
+          "art": "<rect x=\"360\" y=\"60\" width=\"280\" height=\"360\" rx=\"30\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></rect><path d=\"M360,180 L640,180 L640,390 C640,406 626,420 610,420 L390,420 C374,420 360,406 360,390 Z\" fill=\"currentColor\" fill-opacity=\"0.25\"></path><path d=\"M360,90 C360,74 374,60 390,60 L610,60 C626,60 640,74 640,90 L640,180 L360,180 Z\" fill=\"currentColor\" fill-opacity=\"0.08\"></path><line x1=\"330\" y1=\"180\" x2=\"670\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"8 6\"></line><path d=\"M190,300 L330,300\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M320,290 L345,300 L320,310\" fill=\"currentColor\"></path><circle cx=\"420\" cy=\"230\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.6\"></circle><circle cx=\"480\" cy=\"280\" r=\"14\" fill=\"currentColor\" fill-opacity=\"0.5\"></circle><circle cx=\"560\" cy=\"220\" r=\"8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"></circle><circle cx=\"530\" cy=\"330\" r=\"12\" fill=\"currentColor\" fill-opacity=\"0.7\"></circle><circle cx=\"430\" cy=\"350\" r=\"9\" fill=\"currentColor\" fill-opacity=\"0.6\"></circle><circle cx=\"590\" cy=\"300\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.4\"></circle><circle cx=\"470\" cy=\"210\" r=\"7\" fill=\"currentColor\"></circle><circle cx=\"500\" cy=\"120\" r=\"8\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></circle><text x=\"500\" y=\"490\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">INERT INGREDIENTS</text>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Active Ingredients",
+          "detail": "Only 145 of the 485 flagged pesticide chemicals are registered as active ingredients with the EPA.",
+          "art": "<path d=\"M100,340 C220,340 240,380 320,380 C400,380 420,340 500,340 C580,340 600,380 680,380 C760,380 780,340 900,340\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><path d=\"M100,340 C220,340 240,380 320,380 C400,380 420,340 500,340 C580,340 600,380 680,380 C760,380 780,340 900,340 L900,430 L100,430 Z\" fill=\"currentColor\" fill-opacity=\"0.15\"></path><path d=\"M430,340 L430,270 L460,240 L540,240 L570,270 L570,340\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.25\"></path><path d=\"M500,120 L545,150 L545,200 L500,230 L455,200 L455,150 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.3\"></path><line x1=\"500\" y1=\"120\" x2=\"500\" y2=\"230\" stroke=\"currentColor\" stroke-width=\"3\"></line><line x1=\"455\" y1=\"150\" x2=\"545\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"3\"></line><path d=\"M500,50 L500,95\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M490,85 L500,105 L510,85\" fill=\"currentColor\"></path><circle cx=\"250\" cy=\"180\" r=\"12\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"4 3\" fill=\"none\"></circle><circle cx=\"750\" cy=\"160\" r=\"16\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"4 3\" fill=\"none\"></circle><circle cx=\"330\" cy=\"120\" r=\"8\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><circle cx=\"680\" cy=\"220\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.3\"></circle><text x=\"500\" y=\"490\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">ACTIVE INGREDIENTS</text><text x=\"250\" y=\"240\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">EPA</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Hormonal Disruption",
+          "detail": "More than half of the identified chemicals stimulated cells to increase production of estrogen or progesterone.",
+          "art": "<circle cx=\"440\" cy=\"240\" r=\"170\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.12\"></circle><circle cx=\"380\" cy=\"240\" r=\"60\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 4\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><path d=\"M240,240 C250,220 270,220 270,240 C270,260 250,260 240,240\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"none\"></path><circle cx=\"230\" cy=\"240\" r=\"12\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\"></circle><path d=\"M280,240 L320,240\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"4 4\"></path><path d=\"M310,232 L330,240 L310,248\" fill=\"currentColor\"></path><path d=\"M520,180 Q620,150 710,120\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M695,115 L725,115 L710,135\" fill=\"currentColor\"></path><path d=\"M530,240 L730,240\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M715,230 L745,240 L715,250\" fill=\"currentColor\"></path><path d=\"M520,300 Q620,330 710,360\" stroke=\"currentColor\" stroke-width=\"4\"></path><path d=\"M710,345 L725,365 L695,365\" fill=\"currentColor\"></path><circle cx=\"600\" cy=\"170\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.8\"></circle><circle cx=\"660\" cy=\"240\" r=\"14\" fill=\"currentColor\" fill-opacity=\"0.8\"></circle><circle cx=\"600\" cy=\"310\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.8\"></circle><circle cx=\"770\" cy=\"110\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"790\" cy=\"240\" r=\"9\" fill=\"currentColor\"></circle><circle cx=\"770\" cy=\"370\" r=\"8\" fill=\"currentColor\"></circle><text x=\"820\" y=\"70\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">ESTROGEN</text><text x=\"820\" y=\"420\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">PROGESTERONE</text>",
+          "img": "p2.jpg"
+        },
+        {
+          "name": "Population Exposure",
+          "detail": "NHANES data showed organophosphates in over 90 percent and banned DDT in over 40 percent of the U.S. population.",
+          "art": "<circle cx=\"500\" cy=\"120\" r=\"35\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><path d=\"M420,230 C420,175 450,165 500,165 C550,165 580,175 580,230 L565,400 L435,400 Z\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></path><circle cx=\"500\" cy=\"210\" r=\"8\" fill=\"currentColor\"></circle><circle cx=\"465\" cy=\"250\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"530\" cy=\"275\" r=\"7\" fill=\"currentColor\"></circle><circle cx=\"480\" cy=\"320\" r=\"12\" fill=\"currentColor\" fill-opacity=\"0.7\"></circle><circle cx=\"525\" cy=\"360\" r=\"9\" fill=\"currentColor\"></circle><circle cx=\"220\" cy=\"180\" r=\"22\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><path d=\"M180,250 C180,215 260,215 260,250\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><circle cx=\"780\" cy=\"180\" r=\"22\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"currentColor\" fill-opacity=\"0.2\"></circle><path d=\"M740,250 C740,215 820,215 820,250\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><path d=\"M270,200 L400,200\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 6\"></path><path d=\"M390,192 L410,200 L390,208\" fill=\"currentColor\"></path><path d=\"M730,200 L600,200\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 6\"></path><path d=\"M610,192 L590,200 L610,208\" fill=\"currentColor\"></path><text x=\"220\" y=\"310\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">ORGANOPHOSPHATES</text><text x=\"780\" y=\"310\" font-size=\"30\" text-anchor=\"middle\" fill=\"#ffffff\">DDT</text>",
+          "img": "p3.jpg"
+        }
+      ],
+      "source": "ScienceDaily Health",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
+      "date": "31 Dec 2026",
+      "disclaimer": "General information only. Not medical advice."
+    }
   }
 ]
