@@ -1,0 +1,67 @@
+{
+  "template": "x-kinetic-hook",
+  "format": "square",
+  "hook": {
+    "words": [
+      "Grok 5",
+      "jumps",
+      "to 60"
+    ],
+    "highlight": 2,
+    "line": "The old version scored 34 on the same index",
+    "icon": "brain"
+  },
+  "kicker": "AI models",
+  "theme": "volt",
+  "beats": [
+    {
+      "type": "bars",
+      "title": "Intelligence Index score",
+      "items": [
+        {
+          "label": "Opus 5.6",
+          "value": 65
+        },
+        {
+          "label": "GPT-6.3 Astra",
+          "value": 61
+        },
+        {
+          "label": "Grok 5",
+          "value": 60
+        },
+        {
+          "label": "Gemini 4 Neon",
+          "value": 59
+        },
+        {
+          "label": "Grok 4.7",
+          "value": 34
+        }
+      ],
+      "highlight": 2
+    },
+    {
+      "type": "bars",
+      "title": "Same score of 60, cost per test task",
+      "items": [
+        {
+          "label": "High setting",
+          "value": 2.98
+        },
+        {
+          "label": "Max setting",
+          "value": 6.97
+        }
+      ],
+      "highlight": 0,
+      "prefix": "$",
+      "decimals": 2
+    }
+  ],
+  "takeaway": {
+    "text": "The top setting costs more for the same score",
+    "highlight": "same",
+    "source": "Artificial Analysis, 31 Dec 2026"
+  }
+}

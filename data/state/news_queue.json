@@ -4468,7 +4468,7 @@
     "link": "https://river.ai/river-1-base",
     "source": "Hacker News",
     "image": "data/news/n-2027-01-01-1.png",
-    "status": "ready",
+    "status": "skipped",
     "bank": false,
     "score": 1.14,
     "page": {
@@ -4517,7 +4517,8 @@
       "link": "https://river.ai/river-1-base",
       "date": "31 Dec 2026",
       "disclaimer": ""
-    }
+    },
+    "note": "same story as n-2027-01-01-5, which uses the model card"
   },
   {
     "id": "n-2027-01-01-2",
@@ -4578,6 +4579,111 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
       "date": "31 Dec 2026",
       "disclaimer": "General information only. Not medical advice."
+    }
+  },
+  {
+    "id": "n-2027-01-01-7",
+    "day": "2027-01-01",
+    "field": "TECH",
+    "headline": "Grok 5 Beta Jumps to 60 in Independent Tests, Up From 34",
+    "x_text": "Grok 5 is out in beta. It scores 60 on the Artificial Analysis Intelligence Index, up from 34 for Grok 4.7. Only Anthropic and OpenAI models rank higher. Most people can't use it yet: access is by request.",
+    "li_text": "Grok 5 is out in beta. It scores 60 on the Artificial Analysis Intelligence Index, up from 34 for Grok 4.7. Only Anthropic and OpenAI models rank higher. Most people can't use it yet: access is by request.",
+    "link": "https://artificialanalysis.ai/articles/grok-5",
+    "source": "Artificial Analysis",
+    "image": "data/news/n-2027-01-01-7.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.8,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "Grok 5 Beta Jumps to 60 in Independent Tests, Up From 34",
+      "stat": {
+        "value": "60",
+        "label": "Artificial Analysis Intelligence Index score"
+      },
+      "facts": [
+        "Grok 5 (max) scores 60 on the index. Grok 4.7 scores 34.",
+        "Claude Opus 5.6 leads with 65 and GPT-6.3 Astra has 61.",
+        "At the high setting it also scores 60, for $2.98 per task instead of $6.97 at max.",
+        "It takes in up to 500K tokens at once and is available on request."
+      ],
+      "why": "The top setting costs more than twice as much per task as high, for the same score.",
+      "kind": "stack",
+      "maker": "SpaceXSI",
+      "parts": [
+        {
+          "name": "The Jump",
+          "detail": "Grok 4.7 scored 34 on the index. Grok 5 scores 60.",
+          "art": "<rect x=\"320\" y=\"264\" width=\"130\" height=\"146\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Grok 4.7</text><text x=\"385\" y=\"254\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">34</text><rect x=\"550\" y=\"152\" width=\"130\" height=\"258\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Grok 5</text><text x=\"615\" y=\"142\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">60</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">Intelligence Index score</text>"
+        },
+        {
+          "name": "The Rivals",
+          "detail": "Claude Opus 5.6 scores 65, GPT-6.3 Astra 61 and Gemini 4 Neon 59.",
+          "art": "<rect x=\"150\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"215\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Opus 5.6</text><text x=\"215\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">65</text><rect x=\"340\" y=\"147\" width=\"130\" height=\"263\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"405\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">GPT-6.3</text><text x=\"405\" y=\"137\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">61</text><rect x=\"530\" y=\"152\" width=\"130\" height=\"258\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"595\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Grok 5</text><text x=\"595\" y=\"142\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">60</text><rect x=\"720\" y=\"156\" width=\"130\" height=\"254\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"785\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Gemini 4</text><text x=\"785\" y=\"146\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">59</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">Intelligence Index score</text>"
+        },
+        {
+          "name": "The Cost",
+          "detail": "The high setting costs $2.98 per test task and max costs $6.97. Both score 60.",
+          "art": "<rect x=\"320\" y=\"290\" width=\"130\" height=\"120\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">High</text><text x=\"385\" y=\"280\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">$2.98</text><rect x=\"550\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Max</text><text x=\"615\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">$6.97</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">cost per test task</text>"
+        }
+      ],
+      "source": "Artificial Analysis",
+      "link": "https://artificialanalysis.ai/articles/grok-5",
+      "date": "1 Jan 2027"
+    }
+  },
+  {
+    "id": "n-2027-01-01-8",
+    "day": "2027-01-01",
+    "field": "FINANCE",
+    "headline": "Oil Up 50%, Gold Down 18%: How Markets Ended 2026",
+    "x_text": "2026 turned markets around. Oil rose 50%, its best year since 2021. Gold fell 18%, its weakest since 2013. World stocks gained 7% and the US dollar 9%. Figures: Reuters, 30 December. Not financial advice.",
+    "li_text": "2026 turned markets around. Oil rose 50%, its best year since 2021. Gold fell 18%, its weakest since 2013. World stocks gained 7% and the US dollar 9%. Figures: Reuters, 30 December. Not financial advice.",
+    "link": "https://www.bnnbloomberg.ca/investing/2026/12/30/markets-in-2026-bombs-bonds-and-bots/",
+    "source": "Reuters",
+    "image": "data/news/n-2027-01-01-8.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.5,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "Oil Up 50%, Gold Down 18%: How Markets Ended 2026",
+      "stat": {
+        "value": "50%",
+        "label": "Rise in the oil price in 2026"
+      },
+      "facts": [
+        "Oil rose 50% in 2026, its strongest annual gain since 2021.",
+        "Gold fell 18%, its weakest annual performance since 2013.",
+        "World stocks rose 7% and the US dollar rose 9%.",
+        "Silver lost 40% after a gain of nearly 150% in 2025."
+      ],
+      "why": "Gold and silver were big winners in 2025. One year later they were among the losers.",
+      "kind": "stack",
+      "maker": "World markets",
+      "parts": [
+        {
+          "name": "The Winners",
+          "detail": "Oil rose 50%, the US dollar 9% and world stocks 7%.",
+          "art": "<rect x=\"205\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"270\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Oil</text><text x=\"270\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">+50%</text><rect x=\"435\" y=\"360\" width=\"130\" height=\"50\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"500\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">US dollar</text><text x=\"500\" y=\"350\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">+9%</text><rect x=\"665\" y=\"371\" width=\"130\" height=\"39\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"730\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">World stocks</text><text x=\"730\" y=\"361\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">+7%</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">change in 2026</text>"
+        },
+        {
+          "name": "The Losers",
+          "detail": "Silver lost 40% and gold lost 18%.",
+          "art": "<rect x=\"320\" y=\"186\" width=\"130\" height=\"224\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Silver</text><text x=\"385\" y=\"176\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">-40%</text><rect x=\"550\" y=\"309\" width=\"130\" height=\"101\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Gold</text><text x=\"615\" y=\"299\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">-18%</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">loss in 2026</text>"
+        },
+        {
+          "name": "The Stocks",
+          "detail": "Europe's STOXX 600 gained nearly 12% and the Nasdaq 8%.",
+          "art": "<rect x=\"320\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">STOXX 600</text><text x=\"385\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">12%</text><rect x=\"550\" y=\"223\" width=\"130\" height=\"187\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Nasdaq</text><text x=\"615\" y=\"213\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">8%</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">gain in 2026</text>"
+        }
+      ],
+      "source": "Reuters",
+      "link": "https://www.bnnbloomberg.ca/investing/2026/12/30/markets-in-2026-bombs-bonds-and-bots/",
+      "date": "1 Jan 2027",
+      "disclaimer": "For information only. Not financial advice."
     }
   }
 ]

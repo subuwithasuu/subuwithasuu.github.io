@@ -1,0 +1,51 @@
+{
+  "template": "x-kinetic-hook",
+  "format": "square",
+  "hook": {
+    "words": [
+      "Oil won,",
+      "gold",
+      "lost"
+    ],
+    "highlight": 2,
+    "line": "Oil rose 50% in 2026 and gold fell 18%",
+    "icon": "coins"
+  },
+  "kicker": "Markets in 2026",
+  "theme": "gold",
+  "beats": [
+    {
+      "type": "bars",
+      "title": "Gains in 2026",
+      "items": [
+        {
+          "label": "Oil",
+          "value": 50
+        },
+        {
+          "label": "US dollar",
+          "value": 9
+        },
+        {
+          "label": "World stocks",
+          "value": 7
+        }
+      ],
+      "highlight": 0,
+      "prefix": "+",
+      "suffix": "%"
+    },
+    {
+      "type": "metric",
+      "value": -18,
+      "suffix": "%",
+      "label": "for gold, its weakest year since 2013",
+      "icon": "trending-down"
+    }
+  ],
+  "takeaway": {
+    "text": "Last year's winner can be this year's loser",
+    "highlight": "loser",
+    "source": "Reuters, 30 Dec 2026"
+  }
+}

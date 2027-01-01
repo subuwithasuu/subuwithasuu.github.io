@@ -7,6 +7,21 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R67 | comment | r/investing or r/Gold (read sidebar rules first; no links) | status: draft
+Comment: The two gold numbers going around are both right, they measure different things. Reuters (30 December) has gold down 18% for 2026, and down 36% from its record above $5,500 earlier in the year. It calls that gold's weakest year since 2013. Silver lost 40%, after gaining nearly 150% in 2025. Not financial advice.
+
+## R66 | comment | r/singularity or r/grok (read sidebar rules first; no links) | status: draft
+Comment: Before paying for the max setting: Artificial Analysis gives Grok 5 a score of 60 at both high and max. High cost $2.98 per test task and max cost $6.97, so high is 57% cheaper for the same index score. It is still a beta that you have to request.
+
+## R65 | discussion post | r/investing or r/Bogleheads (read sidebar rules first) | status: draft
+Title: Oil rose 50% in 2026 and gold fell 18%, a year after precious metals soared. Did you rebalance into the losers?
+Body: Reuters' year-end review (30 December) has world stocks up 7%, the US dollar up 9% and silver down 40%. Silver had gained nearly 150% in 2025. Do you rebalance on a fixed date, when a holding drifts too far, or not at all?
+(Not financial advice.)
+
+## R64 | discussion post | r/singularity or r/artificial (read sidebar rules first) | status: draft
+Title: Grok 5 beta scores 60 on the Artificial Analysis index, up from 34 for Grok 4.7. Does one index score tell you enough to switch models?
+Body: Claude Opus 5.6 has 65, GPT-6.3 Astra 61 and Gemini 4 Neon 59 on the same index. The spread between tests is wide: SpaceXSI's own table has Grok 5 ahead of Opus 5.6 on CodeBench 4.1 (67.5% vs 63.9%) and well behind on HLE-Diamond (60.2% vs 75.9%). Which single test matches your own work best?
+
 ## R63 | comment | r/stocks or r/investing (read sidebar rules first; no links) | status: draft
 Comment: The record IPO year was very top-heavy. Renaissance Capital's 18 December review counts 125 US IPOs raising $230.3 billion, and three of them were Anthropic ($81B), SpaceX ($75B) and SK hynix ($27B). It also says proceeds without those three were still at a post-2021 high, with 87 IPOs raising $100 million or more. Not financial advice.
 
