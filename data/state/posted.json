@@ -7933,5 +7933,25 @@
     "category": "Dinner",
     "protein_g": 34,
     "total_minutes": 380
+  },
+  {
+    "pin_id": "roundup-20270101-16",
+    "via": "rss",
+    "slot": "roundup-20270101-16",
+    "slug": "c/high-protein-cottage-cheese-recipes",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Snacks",
+    "title": "6 High Protein Cottage Cheese Recipes (10g+ Protein Each)",
+    "description": "6 High Protein Cottage Cheese Recipes with 10g+ protein per serving: Everything Bagel Cottage Cheese Toast with Smoked Salmon, Savory Cottage Cheese and Herb Dip with Crudites, Savory Cottage Cheese Bowl with Soft Boiled Eggs, Savory Cottage Cheese and Herb Dip with Vegetable Crudites, Cinnamon Apple Blended Cottage Cheese Bowl, Cottage Cheese Scrambled Eggs. Real recipes with exact amounts and protein per serving. Save this pin for your next meal plan.",
+    "alt_text": "Collage of 6 high-protein dishes: Everything Bagel Cottage Cheese Toast with Smoked Salmon, Savory Cottage Cheese and Herb Dip with Crudites, Savory Cottage Cheese Bowl with Soft Boiled Eggs, Savory Cottage Cheese and Herb Dip with Vegetable Crudites, Cinnamon Apple Blended Cottage Cheese Bowl, Cottage Cheese Scrambled Eggs",
+    "link": "https://easyproteinkitchen.online/c/high-protein-cottage-cheese-recipes/?pin=roundup-20270101-16",
+    "image": "pins/roundup-20270101-16.jpg",
+    "posted_at": "2027-01-01T16:40:23.535655+00:00",
+    "hook_type": "roundup",
+    "hook_type_kw": "High Protein Cottage Cheese Recipes",
+    "layout": "roundup",
+    "palette": 2,
+    "protein_g": 10
   }
 ]
