@@ -7898,5 +7898,18 @@
     "category": "Snack",
     "protein_g": 14,
     "total_minutes": 10
+  },
+  {
+    "pin_id": "v-ecl-high-protein-steak-and-edamame-grain-bowl",
+    "via": "csv",
+    "kind": "video",
+    "slug": "high-protein-steak-and-edamame-grain-bowl",
+    "board": "High Protein Dinners",
+    "title": "High Protein Dinner: Steak and Edamame Grain Bowl",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-steak-and-edamame-grain-bowl/?pin=v-ecl-high-protein-steak-and-edamame-grain-bowl",
+    "variant": null,
+    "posted_at": "2027-01-01T19:00:00+00:00",
+    "style": "eclipse",
+    "hook_type": "number"
   }
 ]
