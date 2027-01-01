@@ -4685,5 +4685,110 @@
       "date": "1 Jan 2027",
       "disclaimer": "For information only. Not financial advice."
     }
+  },
+  {
+    "id": "n-2027-01-01-9",
+    "day": "2027-01-01",
+    "field": "SCIENCE",
+    "headline": "First Evidence of Solar Neutrinos Absorbed by Argon",
+    "x_text": "Neutrinos from the Sun have been caught changing argon atoms. The DEAP-3600 detector saw 6 neutrino-like events where about 0.48 were expected from background. That is 4 sigma: evidence, not yet a discovery.",
+    "li_text": "Neutrinos from the Sun have been caught changing argon atoms. The DEAP-3600 detector saw 6 neutrino-like events where about 0.48 were expected from background. That is 4 sigma: evidence, not yet a discovery.",
+    "link": "https://arxiv.org/abs/2605.12769",
+    "source": "Physical Review Letters",
+    "image": "data/news/n-2027-01-01-9.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.6,
+    "page": {
+      "field": "SCIENCE",
+      "headline": "First Evidence of Solar Neutrinos Absorbed by Argon",
+      "stat": {
+        "value": "6",
+        "label": "Neutrino-like events seen, with 0.48 expected by chance"
+      },
+      "facts": [
+        "DEAP-3600 reports the first evidence of solar neutrinos being absorbed by argon.",
+        "It saw 6 neutrino-like events, with a background of about 0.48 expected.",
+        "The significance is 4.0 sigma, below the 5 sigma usual for a discovery.",
+        "The reaction rate came out about 2.4 times higher than a 2009 prediction, with wide error bars."
+      ],
+      "why": "Argon detectors need this reaction rate to read neutrino signals correctly.",
+      "kind": "stack",
+      "maker": "DEAP-3600",
+      "parts": [
+        {
+          "name": "The Signal",
+          "detail": "6 neutrino-like events, against about 0.48 expected from background.",
+          "art": "<rect x=\"320\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Seen</text><text x=\"385\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">6</text><rect x=\"550\" y=\"388\" width=\"130\" height=\"22\" rx=\"11\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Background</text><text x=\"615\" y=\"378\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">0.48</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">events in the energy window</text>"
+        },
+        {
+          "name": "The Target",
+          "detail": "The search used an exposure of 7.29 tonne-years of argon.",
+          "art": "<circle cx=\"500\" cy=\"270\" r=\"140\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><text x=\"500\" y=\"285\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"44\">7.29</text><text x=\"500\" y=\"470\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">tonne-years of argon</text>"
+        },
+        {
+          "name": "The Certainty",
+          "detail": "4.0 sigma counts as evidence. A discovery usually needs 5 sigma.",
+          "art": "<rect x=\"320\" y=\"186\" width=\"130\" height=\"224\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">This result</text><text x=\"385\" y=\"176\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">4.0</text><rect x=\"550\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Discovery</text><text x=\"615\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">5</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">sigma</text>"
+        }
+      ],
+      "source": "Physical Review Letters",
+      "link": "https://arxiv.org/abs/2605.12769",
+      "accent": "#FBBF24",
+      "date": "1 Jan 2027"
+    }
+  },
+  {
+    "id": "n-2027-01-01-10",
+    "day": "2027-01-01",
+    "field": "FINANCE",
+    "headline": "Crypto Hacks Took a Record of Nearly $9 Billion in 2026",
+    "x_text": "Crypto hackers stole nearly $9 billion in 2026, a record and 210% more than in 2025, says TRM Labs. One theft, $6.36 billion from Binance, was about 70% of it. The median loss fell to $125,000. Not financial advice.",
+    "li_text": "Crypto hackers stole nearly $9 billion in 2026, a record and 210% more than in 2025, says TRM Labs. One theft, $6.36 billion from Binance, was about 70% of it. The median loss fell to $125,000. Not financial advice.",
+    "link": "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
+    "source": "TRM Labs",
+    "image": "data/news/n-2027-01-01-10.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.7,
+    "page": {
+      "field": "FINANCE",
+      "headline": "Crypto Hacks Took a Record of Nearly $9 Billion in 2026",
+      "stat": {
+        "value": "210%",
+        "label": "Rise in money stolen in crypto hacks, 2026 vs 2025"
+      },
+      "facts": [
+        "Hackers stole nearly $9 billion in crypto in 2026, up 210% from 2025.",
+        "The Binance theft in October took $6.36 billion, about 70% of the total.",
+        "The number of hacks rose 180%.",
+        "The median loss fell from $640,000 to $125,000."
+      ],
+      "why": "Attacks became more frequent, and smaller targets were hit more often.",
+      "kind": "stack",
+      "maker": "TRM Labs data",
+      "parts": [
+        {
+          "name": "The Biggest Theft",
+          "detail": "Binance lost $6.36 billion in October 2026, the largest crypto hack so far.",
+          "art": "<circle cx=\"500\" cy=\"270\" r=\"140\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><text x=\"500\" y=\"285\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"44\">$6.36B</text><text x=\"500\" y=\"470\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">stolen from Binance</text>"
+        },
+        {
+          "name": "The Attack Types",
+          "detail": "Code exploits rose 309%, infrastructure attacks 172% and protocol attacks 168%.",
+          "art": "<rect x=\"205\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"270\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Code</text><text x=\"270\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">+309%</text><rect x=\"435\" y=\"254\" width=\"130\" height=\"156\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"500\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Infrastructure</text><text x=\"500\" y=\"244\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">+172%</text><rect x=\"665\" y=\"258\" width=\"130\" height=\"152\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"730\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Protocol</text><text x=\"730\" y=\"248\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">+168%</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">more attacks than in 2025</text>"
+        },
+        {
+          "name": "The Typical Loss",
+          "detail": "The median loss per hack fell from $640,000 to $125,000.",
+          "art": "<rect x=\"320\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">2025</text><text x=\"385\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">$640,000</text><rect x=\"550\" y=\"355\" width=\"130\" height=\"55\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">2026</text><text x=\"615\" y=\"345\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">$125,000</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">median loss per hack</text>"
+        }
+      ],
+      "source": "TRM Labs",
+      "link": "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
+      "accent": "#34D399",
+      "date": "1 Jan 2027",
+      "disclaimer": "For information only. Not financial advice."
+    }
   }
 ]

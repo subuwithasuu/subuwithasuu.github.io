@@ -1,0 +1,49 @@
+{
+  "template": "x-kinetic-hook",
+  "format": "square",
+  "hook": {
+    "words": [
+      "Crypto",
+      "theft",
+      "tripled"
+    ],
+    "highlight": 2,
+    "line": "Nearly $9 billion stolen in 2026, a record",
+    "icon": "bitcoin"
+  },
+  "kicker": "Crypto security",
+  "theme": "ember",
+  "beats": [
+    {
+      "type": "metric",
+      "value": 6.36,
+      "prefix": "$",
+      "suffix": "B",
+      "decimals": 2,
+      "label": "from Binance alone, the largest crypto hack so far",
+      "icon": "lock-open"
+    },
+    {
+      "type": "bars",
+      "title": "Typical loss per hack (median)",
+      "items": [
+        {
+          "label": "2025",
+          "value": 640
+        },
+        {
+          "label": "2026",
+          "value": 125
+        }
+      ],
+      "highlight": 1,
+      "prefix": "$",
+      "suffix": "K"
+    }
+  ],
+  "takeaway": {
+    "text": "Small targets get hacked too now",
+    "highlight": "Small",
+    "source": "TRM Labs, Dec 2026"
+  }
+}

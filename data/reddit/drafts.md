@@ -7,6 +7,16 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R70 | comment | r/CryptoCurrency or r/CryptoTechnology (read sidebar rules first; no links) | status: draft
+Comment: The record total hides a second trend. TRM Labs counts nearly $9 billion stolen in 2026, and about 70% of that was the $6.36 billion Binance theft. But the number of hacks also rose 180%, while the median loss fell from $640,000 to $125,000. So small projects were hit far more often than before. Not financial advice.
+
+## R69 | comment | r/Physics or r/ParticlePhysics (read sidebar rules first; no links) | status: draft
+Comment: Worth noting how small the sample is. DEAP-3600 saw 6 neutrino-like events with about 0.48 expected from background, which gives 4.0 sigma. The measured rate is about 2.4 times a 2009 prediction, but the error bars run from roughly 1.4 to 3.7 times, so it is too early to say the prediction is wrong.
+
+## R68 | discussion post | r/Physics or r/AskPhysics (read sidebar rules first) | status: draft
+Title: DEAP-3600 reports first evidence of solar neutrinos being absorbed by argon, at 4.0 sigma. What would it take to reach 5?
+Body: The paper (Physical Review Letters 137, 231001) uses 7.29 tonne-years of exposure in an argon detector and finds 6 events in the signal window, with about 0.48 expected from background. Is more exposure in this kind of detector realistic, or will it need a much larger argon experiment?
+
 ## R67 | comment | r/investing or r/Gold (read sidebar rules first; no links) | status: draft
 Comment: The two gold numbers going around are both right, they measure different things. Reuters (30 December) has gold down 18% for 2026, and down 36% from its record above $5,500 earlier in the year. It calls that gold's weakest year since 2013. Silver lost 40%, after gaining nearly 150% in 2025. Not financial advice.
 

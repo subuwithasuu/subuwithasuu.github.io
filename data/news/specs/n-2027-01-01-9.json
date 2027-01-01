@@ -1,0 +1,46 @@
+{
+  "template": "x-kinetic-hook",
+  "format": "square",
+  "hook": {
+    "words": [
+      "Solar",
+      "ghosts",
+      "glimpsed"
+    ],
+    "highlight": 2,
+    "line": "Argon atoms seem to absorb solar neutrinos",
+    "icon": "atom"
+  },
+  "kicker": "Physics",
+  "theme": "tide",
+  "beats": [
+    {
+      "type": "bars",
+      "title": "Events in the DEAP-3600 detector",
+      "items": [
+        {
+          "label": "Seen",
+          "value": 6
+        },
+        {
+          "label": "Background",
+          "value": 0.48
+        }
+      ],
+      "highlight": 0,
+      "decimals": 2
+    },
+    {
+      "type": "metric",
+      "value": 4,
+      "suffix": " sigma",
+      "label": "strong evidence, but a discovery needs 5",
+      "icon": "sun"
+    }
+  ],
+  "takeaway": {
+    "text": "A strong hint that still needs more data",
+    "highlight": "hint",
+    "source": "Physical Review Letters, 2026"
+  }
+}
