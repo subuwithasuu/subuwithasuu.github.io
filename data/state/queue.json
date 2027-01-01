@@ -4989,6 +4989,81 @@
         "palette": 2
       },
       "attempts": 0
+    },
+    {
+      "slot": "2027-01-04#00",
+      "due": "2027-01-04T12:39:37+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "crispy-roasted-chickpea-and-black-bean-meal-prep-bowls",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2027-01-04#01",
+      "due": "2027-01-04T14:18:36+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "white-bean-and-spinach-high-protein-skillet-bake",
+        "board": "High Protein Vegetarian",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "budget",
+        "layout": "single",
+        "palette": 4
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2027-01-04#02",
+      "due": "2027-01-04T22:18:19+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "savory-cottage-cheese-bowl-with-soft-boiled-eggs",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "budget",
+        "layout": "split",
+        "palette": 2
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2027-01-04#03",
+      "due": "2027-01-04T23:38:43+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-steak-and-edamame-grain-bowl",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "single",
+        "palette": 1
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2027-01-04#04",
+      "due": "2027-01-05T01:14:24+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "high-protein-shakshuka-with-eggs-and-white-beans",
+        "board": "Budget High Protein Meals",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "contrarian",
+        "layout": "single",
+        "palette": 3
+      },
+      "attempts": 0
     }
   ]
 }
