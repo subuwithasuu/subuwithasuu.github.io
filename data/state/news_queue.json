@@ -4346,5 +4346,116 @@
       "date": "1 Jan 2027",
       "disclaimer": ""
     }
+  },
+  {
+    "id": "n-2027-01-01-5",
+    "day": "2027-01-01",
+    "field": "TECH",
+    "headline": "River AI Opens a 2.66-Trillion-Parameter Model",
+    "x_text": "River AI, the startup of xAI co-founder Igor Babuschkin, has put River-1 Base online with open weights. It has 2.66 trillion parameters, but only 52.8B are active per token. The download is 5.32 TB.",
+    "li_text": "River AI, the startup of xAI co-founder Igor Babuschkin, has put River-1 Base online with open weights. It has 2.66 trillion parameters, but only 52.8B are active per token. The download is 5.32 TB.",
+    "link": "https://huggingface.co/riverai-org/River-1-Base",
+    "source": "River AI, model card",
+    "image": "data/news/n-2027-01-01-5.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.7,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "River AI Opens a 2.66-Trillion-Parameter Model",
+      "stat": {
+        "value": "2.66T",
+        "label": "Total parameters, with 52.8B active per token"
+      },
+      "facts": [
+        "River-1 Base has 2.66T total parameters and uses 52.8B of them per token.",
+        "It was trained on 15.42T tokens.",
+        "The weights take 5.32 TB on disk, in 254 files.",
+        "It is a pretrained base model, not tuned for chat."
+      ],
+      "why": "Anyone can download it, but at 5.32 TB very few can run it.",
+      "kind": "stack",
+      "maker": "River AI",
+      "parts": [
+        {
+          "name": "The Size",
+          "detail": "It has 2.66T parameters, but only 52.8B are active for each token.",
+          "art": "<rect x=\"320\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Total</text><text x=\"385\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">2.66T</text><rect x=\"550\" y=\"404\" width=\"130\" height=\"6\" rx=\"3\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Active</text><text x=\"615\" y=\"394\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">52.8B</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">parameters</text>"
+        },
+        {
+          "name": "The Experts",
+          "detail": "Each token is sent to 16 of 1,536 routed experts.",
+          "art": "<rect x=\"300\" y=\"210\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"350\" y=\"210\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"400\" y=\"210\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"450\" y=\"210\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"500\" y=\"210\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"550\" y=\"210\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"600\" y=\"210\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"650\" y=\"210\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"300\" y=\"260\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"350\" y=\"260\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"400\" y=\"260\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"450\" y=\"260\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"500\" y=\"260\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"550\" y=\"260\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"600\" y=\"260\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"650\" y=\"260\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">16 of 1,536 experts</text>"
+        },
+        {
+          "name": "The Memory",
+          "detail": "It natively takes in up to 1,048,576 tokens of context.",
+          "art": "<rect x=\"180\" y=\"180\" width=\"640\" height=\"140\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><line x1=\"260\" y1=\"180\" x2=\"260\" y2=\"320\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"340\" y1=\"180\" x2=\"340\" y2=\"320\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"420\" y1=\"180\" x2=\"420\" y2=\"320\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"500\" y1=\"180\" x2=\"500\" y2=\"320\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"580\" y1=\"180\" x2=\"580\" y2=\"320\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"660\" y1=\"180\" x2=\"660\" y2=\"320\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"740\" y1=\"180\" x2=\"740\" y2=\"320\" stroke=\"currentColor\" stroke-width=\"4\"></line><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">1,048,576 tokens</text>"
+        },
+        {
+          "name": "The Download",
+          "detail": "The weights are 5.32 TB, split into 254 files.",
+          "art": "<rect x=\"250\" y=\"160\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"300\" y=\"160\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"350\" y=\"160\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"400\" y=\"160\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"450\" y=\"160\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"500\" y=\"160\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"550\" y=\"160\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"600\" y=\"160\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"650\" y=\"160\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"700\" y=\"160\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"250\" y=\"210\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"300\" y=\"210\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"350\" y=\"210\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"400\" y=\"210\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"450\" y=\"210\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"500\" y=\"210\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"550\" y=\"210\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"600\" y=\"210\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"650\" y=\"210\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"700\" y=\"210\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"250\" y=\"260\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"300\" y=\"260\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"350\" y=\"260\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"400\" y=\"260\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"450\" y=\"260\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"500\" y=\"260\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"550\" y=\"260\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"600\" y=\"260\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"650\" y=\"260\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"700\" y=\"260\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"250\" y=\"310\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"300\" y=\"310\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"350\" y=\"310\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"400\" y=\"310\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"450\" y=\"310\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"500\" y=\"310\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"550\" y=\"310\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"600\" y=\"310\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"650\" y=\"310\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"700\" y=\"310\" width=\"40\" height=\"40\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">5.32 TB in 254 files</text>"
+        }
+      ],
+      "source": "River AI, model card",
+      "link": "https://huggingface.co/riverai-org/River-1-Base",
+      "date": "1 Jan 2027",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2027-01-01-6",
+    "day": "2027-01-01",
+    "field": "FINANCE",
+    "headline": "US IPOs Raised a Record $230.3 Billion in 2026",
+    "x_text": "US IPOs raised a record $230.3 billion in 2026, across 125 listings, says Renaissance Capital. Anthropic raised $81B, SpaceX $75B and SK hynix $27B. Not financial advice.",
+    "li_text": "US IPOs raised a record $230.3 billion in 2026, across 125 listings, says Renaissance Capital. Anthropic raised $81B, SpaceX $75B and SK hynix $27B. Not financial advice.",
+    "link": "https://www.renaissancecapital.com/IPO-Center/News/123183/Renaissance-Capitals-2026-US-IPO-Market-Review",
+    "source": "Renaissance Capital",
+    "image": "data/news/n-2027-01-01-6.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.6,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "US IPOs Raised a Record $230.3 Billion in 2026",
+      "stat": {
+        "value": "$230.3B",
+        "label": "Raised by 125 US IPOs in 2026"
+      },
+      "facts": [
+        "125 US IPOs raised a combined $230.3 billion, a record.",
+        "Anthropic raised $81B and SpaceX raised $75B.",
+        "SK hynix, a memory chip maker, raised $27B.",
+        "87 IPOs raised $100 million or more."
+      ],
+      "why": "The record came from a few giant listings, so it says less about smaller companies.",
+      "kind": "stack",
+      "maker": "Wall Street",
+      "parts": [
+        {
+          "name": "The Total",
+          "detail": "125 IPOs raised a combined $230.3 billion.",
+          "art": "<circle cx=\"500\" cy=\"260\" r=\"150\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><text x=\"500\" y=\"275\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"48\">$230.3B</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">125 listings</text>"
+        },
+        {
+          "name": "The Giants",
+          "detail": "Anthropic raised $81B, SpaceX $75B and SK hynix $27B.",
+          "art": "<rect x=\"205\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"270\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Anthropic</text><text x=\"270\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">$81B</text><rect x=\"435\" y=\"151\" width=\"130\" height=\"259\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"500\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">SpaceX</text><text x=\"500\" y=\"141\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">$75B</text><rect x=\"665\" y=\"317\" width=\"130\" height=\"93\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"730\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">SK hynix</text><text x=\"730\" y=\"307\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">$27B</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">raised in the IPO</text>"
+        },
+        {
+          "name": "The Rest",
+          "detail": "87 IPOs raised $100 million or more.",
+          "art": "<rect x=\"320\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">All IPOs</text><text x=\"385\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">125</text><rect x=\"550\" y=\"215\" width=\"130\" height=\"195\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">$100M or more</text><text x=\"615\" y=\"205\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">87</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">number of IPOs</text>"
+        }
+      ],
+      "source": "Renaissance Capital",
+      "link": "https://www.renaissancecapital.com/IPO-Center/News/123183/Renaissance-Capitals-2026-US-IPO-Market-Review",
+      "date": "1 Jan 2027",
+      "disclaimer": "For information only. Not financial advice."
+    }
   }
 ]

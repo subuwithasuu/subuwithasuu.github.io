@@ -1,0 +1,47 @@
+{
+  "template": "x-kinetic-hook",
+  "format": "square",
+  "hook": {
+    "words": [
+      "Free AI,",
+      "too big",
+      "to run"
+    ],
+    "highlight": 1,
+    "line": "2.66 trillion parameters, open to all",
+    "icon": "server"
+  },
+  "kicker": "Open AI models",
+  "theme": "tide",
+  "beats": [
+    {
+      "type": "metric",
+      "value": 5.32,
+      "decimals": 2,
+      "suffix": " TB",
+      "label": "just to download it",
+      "icon": "hard-drive"
+    },
+    {
+      "type": "bars",
+      "title": "Parameters, in billions",
+      "items": [
+        {
+          "label": "Total",
+          "value": 2660
+        },
+        {
+          "label": "Used per token",
+          "value": 52.8
+        }
+      ],
+      "highlight": 1,
+      "suffix": "B"
+    }
+  ],
+  "takeaway": {
+    "text": "Open to everyone, but very few can run it",
+    "highlight": "few",
+    "source": "River AI model card"
+  }
+}

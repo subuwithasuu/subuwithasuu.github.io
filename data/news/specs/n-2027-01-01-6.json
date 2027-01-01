@@ -1,0 +1,50 @@
+{
+  "template": "x-kinetic-hook",
+  "format": "square",
+  "hook": {
+    "words": [
+      "Three",
+      "giants,",
+      "one record"
+    ],
+    "highlight": 1,
+    "line": "US IPOs raised $230.3 billion in 2026",
+    "icon": "landmark"
+  },
+  "kicker": "IPOs in 2026",
+  "theme": "gold",
+  "beats": [
+    {
+      "type": "bars",
+      "title": "Raised in the IPO, in $ billions",
+      "items": [
+        {
+          "label": "Anthropic",
+          "value": 81
+        },
+        {
+          "label": "SpaceX",
+          "value": 75
+        },
+        {
+          "label": "SK hynix",
+          "value": 27
+        }
+      ],
+      "highlight": 0,
+      "prefix": "$",
+      "suffix": "B"
+    },
+    {
+      "type": "metric",
+      "value": 125,
+      "label": "US listings in the year",
+      "icon": "building-2"
+    }
+  ],
+  "takeaway": {
+    "text": "A few giant deals can make a record year",
+    "highlight": "giant",
+    "source": "Renaissance Capital, 18 Dec 2026"
+  }
+}
