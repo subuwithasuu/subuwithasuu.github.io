@@ -7854,5 +7854,27 @@
     "category": "Breakfast | Snack",
     "protein_g": 41,
     "total_minutes": 15
+  },
+  {
+    "pin_id": "2026-12-31-02",
+    "via": "rss",
+    "slot": "2026-12-31#02",
+    "slug": "high-protein-huevos-rancheros-breakfast-skillet",
+    "kind": "image",
+    "variant": 2,
+    "board": "Budget High Protein Meals",
+    "title": "25-Minute High Protein Huevos Rancheros Skillet",
+    "description": "In just 25 minutes, whip up this high protein Huevos Rancheros breakfast skillet loaded with turkey, black beans, and eggs. Perfect for gym goers tracking macros. Save it for your next meal prep.",
+    "alt_text": "Overhead view of a 25-minute Huevos Rancheros breakfast skillet garnished with fresh lime and cilantro.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-huevos-rancheros-breakfast-skillet/?pin=2026-12-31-02",
+    "image": "pins/2026-12-31-02.jpg",
+    "posted_at": "2027-01-01T00:24:12.421874+00:00",
+    "hook_type": "speed",
+    "overlay": "25-Minute High Protein Skillet",
+    "layout": "band",
+    "palette": 3,
+    "category": "Breakfast",
+    "protein_g": 38,
+    "total_minutes": 25
   }
 ]
