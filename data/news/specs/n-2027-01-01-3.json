@@ -1,0 +1,58 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "gold",
+  "format": "square",
+  "kicker": "Stock market 2026",
+  "hook": {
+    "words": [
+      "Stocks",
+      "slowed",
+      "in 2026"
+    ],
+    "highlight": 1,
+    "line": "The S&P 500 ended the year up just 6.1%",
+    "icon": "chart-line"
+  },
+  "beats": [
+    {
+      "type": "bars",
+      "title": "Gain in 2026, in percent",
+      "items": [
+        {
+          "label": "Dow",
+          "value": 3
+        },
+        {
+          "label": "S&P 500",
+          "value": 6.1
+        },
+        {
+          "label": "Energy stocks",
+          "value": 40
+        }
+      ],
+      "highlight": 2,
+      "decimals": 0,
+      "suffix": "%"
+    },
+    {
+      "type": "points",
+      "title": "How the year closed",
+      "items": [
+        {
+          "icon": "trending-down",
+          "text": "Four losing days in a row"
+        },
+        {
+          "icon": "history",
+          "text": "Three prior years: double-digit returns"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "One average can hide very different sectors",
+    "highlight": "average",
+    "source": "CNBC, 31 Dec 2026"
+  }
+}

@@ -4235,5 +4235,116 @@
     },
     "posted_local": "2026-12-31 16:34",
     "posted_via": "chrome"
+  },
+  {
+    "id": "n-2027-01-01-3",
+    "day": "2027-01-01",
+    "field": "FINANCE",
+    "headline": "S&P 500 Ends 2026 Up 6.1% After Three Years of Double-Digit Returns",
+    "x_text": "The S&P 500 ended 2026 up 6.1%, after three straight years of double-digit returns. The Dow rose 3%. Energy was the outlier: the sector gained about 40%. The index closed the year with a four-day losing streak. Not financial advice.",
+    "li_text": "The S&P 500 ended 2026 up 6.1%, after three straight years of double-digit returns. The Dow rose 3%. Energy was the outlier: the sector gained about 40%. The index closed the year with a four-day losing streak. Not financial advice.",
+    "link": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+    "source": "CNBC",
+    "image": "data/news/n-2027-01-01-3.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.6,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "S&P 500 Ends 2026 Up 6.1% After Three Years of Double-Digit Returns",
+      "stat": {
+        "value": "6.1%",
+        "label": "S&P 500 gain in 2026"
+      },
+      "facts": [
+        "The S&P 500 closed 2026 at 7,265.61 after falling 0.90% on the last day.",
+        "The Dow rose 3% for the year.",
+        "The index had double-digit returns in each of the three prior years.",
+        "Its energy sector rose about 40% in 2026."
+      ],
+      "why": "The average hides a wide spread: energy stocks rose far more than the index as a whole.",
+      "kind": "stack",
+      "maker": "Wall Street",
+      "parts": [
+        {
+          "name": "The Year",
+          "detail": "The S&P 500 gained 6.1% in 2026. The Dow gained 3%.",
+          "art": "<rect x=\"320\" y=\"273\" width=\"130\" height=\"137\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Dow</text><text x=\"385\" y=\"263\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">3%</text><rect x=\"550\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">S&P 500</text><text x=\"615\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">6.1%</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">gain in 2026</text>"
+        },
+        {
+          "name": "The Outlier",
+          "detail": "The energy sector of the index rose about 40%.",
+          "art": "<rect x=\"320\" y=\"368\" width=\"130\" height=\"42\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">S&P 500</text><text x=\"385\" y=\"358\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">6.1%</text><rect x=\"550\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Energy</text><text x=\"615\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">about 40%</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">energy against the index</text>"
+        },
+        {
+          "name": "The Last Week",
+          "detail": "Stocks fell four days in a row to close the year. The last drop was 0.90%.",
+          "art": "<path d=\"M220 150 L360 200 L500 255 L640 315 L780 380\" stroke=\"currentColor\" stroke-width=\"7\" fill=\"none\"></path><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">four losing days</text>"
+        }
+      ],
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+      "date": "1 Jan 2027",
+      "disclaimer": "For information only. Not financial advice."
+    }
+  },
+  {
+    "id": "n-2027-01-01-4",
+    "day": "2027-01-01",
+    "field": "TECH",
+    "headline": "China Telecom Opens a 285B AI Model Trained on Chinese Chips",
+    "x_text": "China Telecom has released Xing4.1-Flash, an open AI model with 285B parameters. It was trained on 8,192 Chinese-made Ascend 910C chips. Only 17B parameters are active per token. The weights are free to use under Apache 2.0.",
+    "li_text": "China Telecom has released Xing4.1-Flash, an open AI model with 285B parameters. It was trained on 8,192 Chinese-made Ascend 910C chips. Only 17B parameters are active per token. The weights are free to use under Apache 2.0.",
+    "link": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
+    "source": "China Telecom AI, model card",
+    "image": "data/news/n-2027-01-01-4.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.5,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "China Telecom Opens a 285B AI Model Trained on Chinese Chips",
+      "stat": {
+        "value": "285B",
+        "label": "Total parameters, with 17B active per token"
+      },
+      "facts": [
+        "Xing4.1-Flash has 285B total parameters and uses 17B of them per token.",
+        "It was trained on 8,192 Ascend 910C chips with the MindSpore framework.",
+        "The weights are public under the Apache 2.0 licence.",
+        "It has a native context length of 1M tokens."
+      ],
+      "why": "It shows a large open model can be trained on a Chinese chip and software stack.",
+      "kind": "stack",
+      "maker": "China Telecom",
+      "parts": [
+        {
+          "name": "The Chips",
+          "detail": "Training ran on 8,192 Ascend 910C chips with the MindSpore framework.",
+          "art": "<rect x=\"230\" y=\"110\" width=\"110\" height=\"80\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"230\" y=\"215\" width=\"110\" height=\"80\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"230\" y=\"320\" width=\"110\" height=\"80\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"370\" y=\"110\" width=\"110\" height=\"80\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"370\" y=\"215\" width=\"110\" height=\"80\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"370\" y=\"320\" width=\"110\" height=\"80\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"510\" y=\"110\" width=\"110\" height=\"80\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"510\" y=\"215\" width=\"110\" height=\"80\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"510\" y=\"320\" width=\"110\" height=\"80\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"650\" y=\"110\" width=\"110\" height=\"80\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"650\" y=\"215\" width=\"110\" height=\"80\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><rect x=\"650\" y=\"320\" width=\"110\" height=\"80\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">8,192 chips</text>"
+        },
+        {
+          "name": "The Model",
+          "detail": "It has 285B parameters, but only 17B are active for each token.",
+          "art": "<rect x=\"320\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Total</text><text x=\"385\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">285B</text><rect x=\"550\" y=\"394\" width=\"130\" height=\"16\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Active</text><text x=\"615\" y=\"384\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">17B</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">parameters</text>"
+        },
+        {
+          "name": "The Memory",
+          "detail": "It can natively take in up to 1M tokens of context.",
+          "art": "<rect x=\"180\" y=\"180\" width=\"640\" height=\"140\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><line x1=\"260\" y1=\"180\" x2=\"260\" y2=\"320\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"340\" y1=\"180\" x2=\"340\" y2=\"320\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"420\" y1=\"180\" x2=\"420\" y2=\"320\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"500\" y1=\"180\" x2=\"500\" y2=\"320\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"580\" y1=\"180\" x2=\"580\" y2=\"320\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"660\" y1=\"180\" x2=\"660\" y2=\"320\" stroke=\"currentColor\" stroke-width=\"4\"></line><line x1=\"740\" y1=\"180\" x2=\"740\" y2=\"320\" stroke=\"currentColor\" stroke-width=\"4\"></line><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">1M tokens</text>"
+        },
+        {
+          "name": "The Licence",
+          "detail": "The weights are on Hugging Face under Apache 2.0.",
+          "art": "<rect x=\"330\" y=\"100\" width=\"340\" height=\"310\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><path d=\"M420 255 l55 60 l105 -130\" stroke=\"currentColor\" stroke-width=\"7\" fill=\"none\"></path><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">open weights</text>"
+        }
+      ],
+      "source": "China Telecom AI, model card",
+      "link": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
+      "date": "1 Jan 2027",
+      "disclaimer": ""
+    }
   }
 ]

@@ -1,0 +1,45 @@
+{
+  "template": "x-kinetic-hook",
+  "theme": "volt",
+  "format": "square",
+  "kicker": "Open AI models",
+  "hook": {
+    "words": [
+      "Big AI,",
+      "Chinese",
+      "chips"
+    ],
+    "highlight": 1,
+    "line": "China Telecom opens a 285B model",
+    "icon": "cpu"
+  },
+  "beats": [
+    {
+      "type": "metric",
+      "value": 8192,
+      "label": "Ascend 910C chips trained it",
+      "icon": "microchip"
+    },
+    {
+      "type": "bars",
+      "title": "Parameters, in billions",
+      "items": [
+        {
+          "label": "Total",
+          "value": 285
+        },
+        {
+          "label": "Used per token",
+          "value": 17
+        }
+      ],
+      "highlight": 1,
+      "suffix": "B"
+    }
+  ],
+  "takeaway": {
+    "text": "Anyone can download it under an open licence",
+    "highlight": "download",
+    "source": "China Telecom AI model card"
+  }
+}
