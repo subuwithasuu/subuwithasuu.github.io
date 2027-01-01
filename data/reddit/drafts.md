@@ -7,6 +7,12 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R63 | comment | r/stocks or r/investing (read sidebar rules first; no links) | status: draft
+Comment: The record IPO year was very top-heavy. Renaissance Capital's 18 December review counts 125 US IPOs raising $230.3 billion, and three of them were Anthropic ($81B), SpaceX ($75B) and SK hynix ($27B). It also says proceeds without those three were still at a post-2021 high, with 87 IPOs raising $100 million or more. Not financial advice.
+
+## R62 | comment | r/LocalLLaMA or r/MachineLearning (read sidebar rules first; no links) | status: draft
+Comment: Before anyone plans a download: River-1 Base is a raw base model, not a chat model, and the weights are 5.32 TB in 254 files. The model card says 2.66T total parameters with 52.8B active per token. It also suggests keeping the two Engram tables (about 469 GB) in CPU memory, and the rest still needs about 1.88 TB of GPU memory in the packed format.
+
 ## R61 | comment | r/LocalLLaMA or r/MachineLearning (read sidebar rules first; no links) | status: draft
 Comment: The Xing4.1-Flash results are mixed, not a clean sweep. Its model card lists 50 on Terminal-Bench 4.1, against 32.3 for DeepSeek-V4.1-Flash and 40.9 for GLM-5.3. On DeepSWE v1.1 it is slightly behind DeepSeek (73.5 vs 74.3), and on MMLU-Pro it is the lowest of the three (86.8 vs 87.8 and 88).
 
