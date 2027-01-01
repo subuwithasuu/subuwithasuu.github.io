@@ -7911,5 +7911,27 @@
     "posted_at": "2027-01-01T19:00:00+00:00",
     "style": "eclipse",
     "hook_type": "number"
+  },
+  {
+    "pin_id": "2027-01-01-00",
+    "via": "rss",
+    "slot": "2027-01-01#00",
+    "slug": "slow-cooker-cottage-cheese-beef-chili",
+    "kind": "image",
+    "variant": 1,
+    "board": "High Protein Meal Prep",
+    "title": "Cheap High Protein Beef Chili | Slow Cooker Meal Prep",
+    "description": "Whip up a budget-friendly batch of slow cooker cottage cheese beef chili packed with 34g of protein per serving and 6 hours of slow cooking. This affordable meal prep staple uses simple pantry ingredients and lean ground beef for a hearty dish. Save it for your next meal prep.",
+    "alt_text": "Close up of a hearty beef chili bowl garnished with fresh cilantro.",
+    "link": "https://easyproteinkitchen.online/recipes/slow-cooker-cottage-cheese-beef-chili/?pin=2027-01-01-00",
+    "image": "pins/2027-01-01-00.jpg",
+    "posted_at": "2027-01-01T14:41:31.975063+00:00",
+    "hook_type": "budget",
+    "overlay": "Affordable High Protein Beef Chili",
+    "layout": "single",
+    "palette": 1,
+    "category": "Dinner",
+    "protein_g": 34,
+    "total_minutes": 380
   }
 ]
