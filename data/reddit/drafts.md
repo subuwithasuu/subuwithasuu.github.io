@@ -7,6 +7,21 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R61 | comment | r/LocalLLaMA or r/MachineLearning (read sidebar rules first; no links) | status: draft
+Comment: The Xing4.1-Flash results are mixed, not a clean sweep. Its model card lists 50 on Terminal-Bench 4.1, against 32.3 for DeepSeek-V4.1-Flash and 40.9 for GLM-5.3. On DeepSWE v1.1 it is slightly behind DeepSeek (73.5 vs 74.3), and on MMLU-Pro it is the lowest of the three (86.8 vs 87.8 and 88).
+
+## R60 | comment | r/stocks or r/investing (read sidebar rules first; no links) | status: draft
+Comment: The index number hides a lot this year. The S&P 500 finished 2026 up 6.1% and the Dow 3%, while the S&P energy sector was up about 40% (CNBC figures). Two people who both "owned stocks" could have had very different years. Not financial advice.
+
+## R59 | discussion post | r/LocalLLaMA or r/hardware (read sidebar rules first) | status: draft
+Title: China Telecom trained a 285B open model on 8,192 Ascend 910C chips. How much does the training hardware matter to you as a user?
+Body: Xing4.1-Flash uses 17B active parameters per token, has a native 1M context and is under Apache 2.0. The team says it chose a wide and shallow design (45 layers) because the chip is strong at matrix work and weaker at vector work. Does a design shaped by one chip cause trouble when you run it on other hardware?
+
+## R58 | discussion post | r/Bogleheads or r/investing (read sidebar rules first) | status: draft
+Title: The S&P 500 gained 6.1% in 2026 after three years of double-digit returns. Did a slower year change anything in your plan?
+Body: The index closed at 7,265.61 after four losing days in a row (CNBC). The Dow gained 3%. Energy was the outlier at about 40%. Did you rebalance, keep buying on schedule, or do nothing?
+(Not financial advice.)
+
 ## R57 | comment | r/math or r/singularity (read sidebar rules first; no links) | status: draft
 Comment: Worth separating two questions about the anonymous Langlands upload. On Andrew Sutherland's MIT page, as of 30 December, 6 of 8 checks had passed, 2 gave no verdict and none was rejected. The page also says these checks do not answer whether the statements say what their names suggest. The challenge file builds its definitions in 37,779 lines, so that part still needs people.
 
