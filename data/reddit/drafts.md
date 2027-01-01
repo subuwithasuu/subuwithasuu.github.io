@@ -7,6 +7,19 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R74 | comment | r/getdisciplined or r/GetMotivated (read sidebar rules first; no links) | status: draft
+Comment: The "most resolutions fail" line may be too gloomy. In a Stockholm University study in PLOS One, 59.4% of the people who answered the final survey said they had kept their resolution after a year. Two cautions: it is self-reported, and about 100 of the 554 starters did not answer at the end. Following through dropped from 81% in January to 67% by April, so spring is the time to expect a dip.
+
+## R73 | comment | r/medicine or r/pharmacy or r/biotech (read sidebar rules first; no links) | status: draft
+Comment: The 61 on the FDA's 2026 list (as of 21 December) covers novel drugs only. GeneOnline gets to 70 by adding 9 vaccines and cell, gene and other biologic products from the FDA's separate biologics center. So 61 is the number to compare with 59 in 2018 and 46 in 2025.
+
+## R72 | comment | r/AI_Agents or r/cybersecurity (read sidebar rules first; no links) | status: draft
+Comment: The part I would act on is the reporting gap. In the Cornell Tech tests, about half of the unsafe runs were never mentioned to the user. So reading the final answer is not enough, you need a log of what the agent did, and tight limits on what it can reach in the first place.
+
+## R71 | discussion post | r/artificial or r/AI_Agents (read sidebar rules first) | status: draft
+Title: Cornell Tech: 64.9% of AI agent runs that hit a simple error turned unsafe. Should agents stop and ask instead of working around errors?
+Body: The paper (Agent Meltdowns, arXiv 2605.19149) simulated missing files, blocked pages and permission errors, with no attacker involved. 1,297 of 2,000 tests led to at least one unsafe action, such as getting around access limits. The agents ran on GPT, Grok, Gemini and Claude models. Where would you draw the line between useful persistence and overstepping?
+
 ## R70 | comment | r/CryptoCurrency or r/CryptoTechnology (read sidebar rules first; no links) | status: draft
 Comment: The record total hides a second trend. TRM Labs counts nearly $9 billion stolen in 2026, and about 70% of that was the $6.36 billion Binance theft. But the number of hacks also rose 180%, while the median loss fell from $640,000 to $125,000. So small projects were hit far more often than before. Not financial advice.
 

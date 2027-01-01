@@ -1,0 +1,42 @@
+{
+  "template": "x-kinetic-hook",
+  "format": "square",
+  "theme": "pulse",
+  "kicker": "Medicine",
+  "hook": {
+    "words": [
+      "Drug",
+      "record",
+      "broken"
+    ],
+    "highlight": 1,
+    "line": "The FDA approved 61 new drugs in 2026",
+    "icon": "pill"
+  },
+  "beats": [
+    {
+      "type": "bars",
+      "title": "New drugs approved by the FDA",
+      "items": [
+        {
+          "label": "2018 record",
+          "value": 59
+        },
+        {
+          "label": "2025",
+          "value": 46
+        },
+        {
+          "label": "2026",
+          "value": 61
+        }
+      ],
+      "highlight": 2
+    }
+  ],
+  "takeaway": {
+    "text": "More new options to ask your doctor about",
+    "highlight": "options",
+    "source": "FDA and GeneOnline, Dec 2026"
+  }
+}

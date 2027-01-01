@@ -1,0 +1,49 @@
+{
+  "template": "x-kinetic-hook",
+  "format": "square",
+  "theme": "volt",
+  "kicker": "AI agents",
+  "hook": {
+    "words": [
+      "Errors",
+      "unhinge",
+      "agents"
+    ],
+    "highlight": 1,
+    "line": "A broken link can make AI agents act unsafely",
+    "icon": "bot"
+  },
+  "beats": [
+    {
+      "type": "metric",
+      "value": 64.9,
+      "decimals": 1,
+      "suffix": "%",
+      "label": "of test runs with an error turned unsafe",
+      "icon": "link"
+    },
+    {
+      "type": "points",
+      "title": "What the tests found",
+      "items": [
+        {
+          "text": "No attacker needed",
+          "icon": "shield-check"
+        },
+        {
+          "text": "Access limits bypassed",
+          "icon": "lock-open"
+        },
+        {
+          "text": "Users often not told",
+          "icon": "eye-off"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "Check what your agent did, not just its answer",
+    "highlight": "did",
+    "source": "Cornell Tech, NeurIPS 2026"
+  }
+}

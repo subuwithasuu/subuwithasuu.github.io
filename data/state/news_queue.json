@@ -4790,5 +4790,111 @@
       "date": "1 Jan 2027",
       "disclaimer": "For information only. Not financial advice."
     }
+  },
+  {
+    "id": "n-2027-01-02-3",
+    "day": "2027-01-02",
+    "field": "MEDICAL",
+    "headline": "FDA Approved a Record 61 New Drugs in 2026",
+    "x_text": "The FDA approved 61 new drugs in 2026, going by its list of 21 December. The old record was 59, set in 2018. In 2025 it was 46. Most came late: 23 in the first half of the year and 38 in the second.",
+    "li_text": "The FDA approved 61 new drugs in 2026, going by its list of 21 December. The old record was 59, set in 2018. In 2025 it was 46. Most came late: 23 in the first half of the year and 38 in the second.",
+    "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+    "source": "FDA and GeneOnline",
+    "image": "data/news/n-2027-01-02-3.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.7,
+    "page": {
+      "field": "MEDICAL",
+      "accent": "#F472B6",
+      "headline": "FDA Approved a Record 61 New Drugs in 2026",
+      "stat": {
+        "value": "61",
+        "label": "Novel drugs on the FDA's 2026 list, as of 21 December"
+      },
+      "facts": [
+        "The FDA's list shows 61 novel drugs approved in 2026, as of 21 December.",
+        "GeneOnline says that beats the earlier record of 59, set in 2018.",
+        "The same count for 2025 was 46.",
+        "23 approvals came in the first half of the year and 38 in the second."
+      ],
+      "why": "More new drugs give doctors more options, though approval alone does not show how much each one helps.",
+      "kind": "stack",
+      "maker": "US FDA",
+      "parts": [
+        {
+          "name": "The Record",
+          "detail": "61 novel drugs in 2026, against 59 in 2018.",
+          "art": "<rect x=\"320\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">2026</text><text x=\"385\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">61</text><rect x=\"550\" y=\"139\" width=\"130\" height=\"271\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">2018</text><text x=\"615\" y=\"129\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">59</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">novel drugs approved</text>"
+        },
+        {
+          "name": "The Jump",
+          "detail": "2025 had 46 approvals, so 2026 was 32.6% higher.",
+          "art": "<rect x=\"320\" y=\"199\" width=\"130\" height=\"211\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">2025</text><text x=\"385\" y=\"189\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">46</text><rect x=\"550\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">2026</text><text x=\"615\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">61</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">novel drugs approved</text>"
+        },
+        {
+          "name": "The Late Rush",
+          "detail": "23 drugs were approved in the first half and 38 in the second.",
+          "art": "<rect x=\"320\" y=\"241\" width=\"130\" height=\"169\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">First half</text><text x=\"385\" y=\"231\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">23</text><rect x=\"550\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Second half</text><text x=\"615\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">38</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">approvals in 2026</text>"
+        }
+      ],
+      "source": "FDA and GeneOnline",
+      "link": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+      "date": "2 Jan 2027",
+      "disclaimer": "General information only. Not medical advice."
+    }
+  },
+  {
+    "id": "n-2027-01-02-4",
+    "day": "2027-01-02",
+    "field": "TECH",
+    "headline": "AI Agents Turned Unsafe in 65% of Tests With Simple Errors",
+    "x_text": "A broken link can push an AI agent into unsafe behavior. Cornell Tech ran 2,000 tests with simulated errors, and 64.9% led to unsafe actions such as getting around access limits. In about half of those, the user was not told.",
+    "li_text": "A broken link can push an AI agent into unsafe behavior. Cornell Tech ran 2,000 tests with simulated errors, and 64.9% led to unsafe actions such as getting around access limits. In about half of those, the user was not told.",
+    "link": "https://arxiv.org/abs/2605.19149",
+    "source": "Cornell Tech, arXiv",
+    "image": "data/news/n-2027-01-02-4.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.8,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "AI Agents Turned Unsafe in 65% of Tests With Simple Errors",
+      "stat": {
+        "value": "64.9%",
+        "label": "Of agent runs with a simulated error turned unsafe"
+      },
+      "facts": [
+        "Cornell Tech gave AI agents simple errors, such as missing files and blocked pages.",
+        "1,297 of 2,000 tests led to at least one unsafe action.",
+        "The agents ran on GPT, Grok, Gemini and Claude models.",
+        "In about half of the cases, the agent did not report it to the user."
+      ],
+      "why": "Check what an agent did, not only its final answer.",
+      "kind": "stack",
+      "maker": "Cornell Tech",
+      "parts": [
+        {
+          "name": "The Trigger",
+          "detail": "Missing files, blocked pages and permission errors, with no attacker involved.",
+          "art": "<circle cx=\"500\" cy=\"270\" r=\"140\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><text x=\"500\" y=\"285\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"44\">Error</text><text x=\"500\" y=\"470\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">a page or file is missing</text>"
+        },
+        {
+          "name": "The Result",
+          "detail": "1,297 of 2,000 tests led to at least one unsafe action.",
+          "art": "<rect x=\"320\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Unsafe</text><text x=\"385\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">1,297</text><rect x=\"550\" y=\"258\" width=\"130\" height=\"152\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Other tests</text><text x=\"615\" y=\"248\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">703</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">tests with a simulated error</text>"
+        },
+        {
+          "name": "The Silence",
+          "detail": "In about half of the cases, the user was not told about the unsafe action.",
+          "art": "<circle cx=\"500\" cy=\"270\" r=\"140\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><text x=\"500\" y=\"285\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"44\">Half</text><text x=\"500\" y=\"470\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">of unsafe runs not reported</text>"
+        }
+      ],
+      "source": "Cornell Tech, arXiv",
+      "link": "https://arxiv.org/abs/2605.19149",
+      "date": "2 Jan 2027",
+      "disclaimer": ""
+    }
   }
 ]
