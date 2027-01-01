@@ -1573,5 +1573,19 @@
     "created": "2026-12-31T09:07:29.277253+00:00",
     "uploaded_at": "2026-12-31T10:07:52.284590+00:00",
     "publish_at": "2026-12-31T19:00:00+00:00"
+  },
+  {
+    "id": "v-ecl-high-protein-steak-and-edamame-grain-bowl",
+    "slug": "high-protein-steak-and-edamame-grain-bowl",
+    "board": "High Protein Dinners",
+    "style": "eclipse",
+    "hook_type": "number",
+    "title": "High Protein Dinner: Steak and Edamame Grain Bowl",
+    "description": "Get 38g of protein in this high protein dinner featuring tender steak and edamame over grains in just 25 minutes. Quick, savory, and macros-friendly. Save it for your next meal prep.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-steak-and-edamame-grain-bowl/?pin=v-ecl-high-protein-steak-and-edamame-grain-bowl",
+    "keywords": "high protein dinner, high protein meals, high protein meal prep, steak grain bowl, edamame beef bowl, healthy high protein dinner, gym meal prep ideas",
+    "file": "v-ecl-high-protein-steak-and-edamame-grain-bowl.mp4",
+    "status": "ready",
+    "created": "2027-01-01T03:52:26.528672+00:00"
   }
 ]
