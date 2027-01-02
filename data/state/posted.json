@@ -8016,5 +8016,27 @@
     "hook_type_kw": "High Protein Low Calorie Foods: Grams per 100 Calories",
     "layout": "chart",
     "palette": 4
+  },
+  {
+    "pin_id": "2027-01-02-01",
+    "via": "rss",
+    "slot": "2027-01-02#01",
+    "slug": "high-protein-sweet-chili-shrimp-and-edamame-stir-fry",
+    "kind": "image",
+    "variant": 2,
+    "board": "30 Minute High Protein Meals",
+    "title": "High-Protein Sweet Chili Shrimp and Edamame Dinner",
+    "description": "Combine frozen shrimp and edamame for a fast 38g protein sweet chili stir-fry ready in 25 minutes. A simple, macro-friendly weeknight meal that comes together in one pan. Save it for your next meal prep.",
+    "alt_text": "A skillet of sweet chili shrimp and vibrant green edamame garnished and ready to serve.",
+    "link": "https://easyproteinkitchen.online/recipes/high-protein-sweet-chili-shrimp-and-edamame-stir-fry/?pin=2027-01-02-01",
+    "image": "pins/2027-01-02-01.jpg",
+    "posted_at": "2027-01-02T17:27:21.053177+00:00",
+    "hook_type": "budget",
+    "overlay": "Quick Edamame Shrimp Dinner",
+    "layout": "split",
+    "palette": 4,
+    "category": "Dinner",
+    "protein_g": 38,
+    "total_minutes": 25
   }
 ]
