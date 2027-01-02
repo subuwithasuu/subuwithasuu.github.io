@@ -7975,5 +7975,27 @@
     "category": "Breakfast",
     "protein_g": 20,
     "total_minutes": 15
+  },
+  {
+    "pin_id": "2027-01-01-02",
+    "via": "rss",
+    "slot": "2027-01-01#02",
+    "slug": "pan-seared-salmon-with-lemon-herb-quinoa",
+    "kind": "image",
+    "variant": 2,
+    "board": "High Protein Dinners",
+    "title": "High Protein Dinner: Pan-Seared Salmon & Quinoa",
+    "description": "Achieve your macro goals with this 35g protein pan-seared salmon and lemon herb quinoa ready in 25 minutes. A satisfying, protein-packed dish for any night of the week. Save it for your next meal prep.",
+    "alt_text": "Close-up of crispy pan-seared salmon served with fluffy lemon quinoa.",
+    "link": "https://easyproteinkitchen.online/recipes/pan-seared-salmon-with-lemon-herb-quinoa/?pin=2027-01-01-02",
+    "image": "pins/2027-01-01-02.jpg",
+    "posted_at": "2027-01-02T01:05:34.330670+00:00",
+    "hook_type": "outcome",
+    "overlay": "The Ultimate High Protein Salmon Bowl",
+    "layout": "split",
+    "palette": 4,
+    "category": "Dinner",
+    "protein_g": 35,
+    "total_minutes": 25
   }
 ]
