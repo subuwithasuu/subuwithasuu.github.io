@@ -7,6 +7,21 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R83 | comment | r/dementia or r/science or r/Health (read sidebar rules first; no links) | status: draft
+Comment: One detail that is easy to miss: "years without dementia" also ends when someone dies. Of the 12,409 people in the study, 3,008 developed dementia and 5,238 died without it. So part of the gap is that people with all three risks died earlier, not only that they got dementia sooner. General information, not medical advice.
+
+## R82 | comment | r/LocalLLaMA or r/MachineLearning (read sidebar rules first; no links) | status: draft
+Comment: The 7.04B active figure for Neo-Flash is for a single pass. The middle 24 layers run three times, so Arcee counts 13.19B weight activations per token. For speed estimates the second number is the more useful one. And it is a base model, so wait for the post-trained version if you want to chat with it.
+
+## R81 | discussion post | r/LocalLLaMA or r/MachineLearning (read sidebar rules first) | status: draft
+Title: Arcee trained its 426B Neo-Flash-Base in about 19 days and loops the middle layers three times. Is looping worth the extra compute?
+Body: From Arcee's blog (1 January): 18 trillion training tokens, with looping switched on only for the last 7.5 trillion. Looping takes the depth from 48 to 96 layers. Across five smaller test models, they report gains of 2.0 to 4.7 points on their own 69-task suite. These are the company's own numbers. Has anyone tried it yet?
+
+## R80 | discussion post | r/science or r/Health or r/dementia (read sidebar rules first) | status: draft
+Title: Adults with no high blood pressure, diabetes or smoking in midlife lived nearly 13 more years without dementia than those with all three
+Body: The study is in Neurology Open Access (12,409 adults, 56 years old on average, followed for 26 years on average). People with none of the risks averaged 30.1 more years without dementia, against 17.5 with all three. It shows a link, not a cause, and the risks were checked only once. Which of the three do you think gets the least attention at a normal check-up?
+(General information, not medical advice.)
+
 ## R79 | comment | r/pharmacy or r/diabetes or r/medicare (read sidebar rules first; no links) | status: draft
 Comment: The $274 for Ozempic is what Medicare plans pay, not your copay. If your plan charges 25% coinsurance and you have met the deductible, that is about $68.50 for 30 days. If your plan has a fixed copay, your bill may not change at all. The 2027 out-of-pocket cap for covered Part D drugs is $2,400, up from $2,100. General information, not medical advice.
 

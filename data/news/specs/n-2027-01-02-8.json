@@ -1,0 +1,57 @@
+{
+  "template": "x-kinetic-hook",
+  "format": "square",
+  "theme": "pulse",
+  "kicker": "Brain health",
+  "hook": {
+    "words": [
+      "Three",
+      "midlife",
+      "risks"
+    ],
+    "highlight": 0,
+    "line": "Nearly 13 fewer years free of dementia",
+    "icon": "brain"
+  },
+  "beats": [
+    {
+      "type": "bars",
+      "title": "Years lived without dementia",
+      "items": [
+        {
+          "label": "No risks",
+          "value": 30.1
+        },
+        {
+          "label": "All three",
+          "value": 17.5
+        }
+      ],
+      "highlight": 0,
+      "decimals": 1
+    },
+    {
+      "type": "points",
+      "title": "Checked once, in midlife",
+      "items": [
+        {
+          "text": "High blood pressure",
+          "icon": "heart-pulse"
+        },
+        {
+          "text": "Diabetes",
+          "icon": "droplet"
+        },
+        {
+          "text": "Smoking",
+          "icon": "cigarette"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "This is a link, not proof of cause",
+    "highlight": "link",
+    "source": "Neurology Open Access, 2026"
+  }
+}

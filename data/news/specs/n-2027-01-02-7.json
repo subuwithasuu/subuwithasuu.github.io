@@ -1,0 +1,46 @@
+{
+  "template": "x-kinetic-hook",
+  "format": "square",
+  "theme": "volt",
+  "kicker": "Open AI models",
+  "hook": {
+    "words": [
+      "Huge AI",
+      "trained",
+      "in days"
+    ],
+    "highlight": 2,
+    "line": "A 426B open model, built in about 19 days",
+    "icon": "cpu"
+  },
+  "beats": [
+    {
+      "type": "metric",
+      "value": 19,
+      "suffix": " days",
+      "label": "of training, roughly",
+      "icon": "timer"
+    },
+    {
+      "type": "bars",
+      "title": "Parameters, in billions",
+      "items": [
+        {
+          "label": "Total",
+          "value": 426
+        },
+        {
+          "label": "Used per pass",
+          "value": 7.04
+        }
+      ],
+      "highlight": 1,
+      "suffix": "B"
+    }
+  ],
+  "takeaway": {
+    "text": "Free to build on, but not a chatbot yet",
+    "highlight": "build",
+    "source": "Arcee AI, 1 Jan 2027"
+  }
+}

@@ -5096,5 +5096,111 @@
       "date": "1 Jan 2027",
       "disclaimer": "General information only. Not medical advice."
     }
+  },
+  {
+    "id": "n-2027-01-02-7",
+    "day": "2027-01-02",
+    "field": "TECH",
+    "headline": "Arcee Opens a 426B AI Model It Trained in About 19 Days",
+    "x_text": "US lab Arcee released Neo-Flash-Base, an open AI model with 426 billion parameters, trained in about 19 days. It uses only 7.04 billion of them per pass. It is a base model, so it is not ready to chat with.",
+    "li_text": "US lab Arcee released Neo-Flash-Base, an open AI model with 426 billion parameters, trained in about 19 days. It uses only 7.04 billion of them per pass. It is a base model, so it is not ready to chat with.",
+    "link": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+    "source": "Arcee AI",
+    "image": "data/news/n-2027-01-02-7.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.6,
+    "page": {
+      "field": "TECH",
+      "accent": "#60A5FA",
+      "headline": "Arcee Opens a 426B AI Model It Trained in About 19 Days",
+      "stat": {
+        "value": "19",
+        "label": "days of training, approximately"
+      },
+      "facts": [
+        "Neo-Flash-Base has 426 billion parameters and uses 7.04 billion per single pass.",
+        "It was trained in about 19 days on 18 trillion tokens.",
+        "It runs its middle 24 layers three times, which doubles the depth from 48 to 96 layers.",
+        "Arcee says it beats its older Trinity Large by 5.16 points on code tests with about 24% less training compute."
+      ],
+      "why": "The results are Arcee's own tests. It is a base model, not a finished chatbot.",
+      "kind": "stack",
+      "maker": "Arcee AI",
+      "parts": [
+        {
+          "name": "The Sparse Design",
+          "detail": "426 billion parameters in total, 7.04 billion used per single pass.",
+          "art": "<rect x=\"320\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Total</text><text x=\"385\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">426B</text><rect x=\"550\" y=\"405\" width=\"130\" height=\"5\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Per pass</text><text x=\"615\" y=\"395\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">7.04B</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">parameters, in billions</text>"
+        },
+        {
+          "name": "The Loop",
+          "detail": "The middle 24 layers run three times, so 48 layers work like 96.",
+          "art": "<rect x=\"320\" y=\"270\" width=\"130\" height=\"140\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Built</text><text x=\"385\" y=\"260\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">48</text><rect x=\"550\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Effective</text><text x=\"615\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">96</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">layers</text>"
+        },
+        {
+          "name": "The Short Training",
+          "detail": "About 19 days on 18 trillion tokens.",
+          "art": "<circle cx=\"500\" cy=\"270\" r=\"140\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><text x=\"500\" y=\"285\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"44\">19 days</text><text x=\"500\" y=\"470\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">approximate training time</text>"
+        }
+      ],
+      "source": "Arcee AI",
+      "link": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "date": "2 Jan 2027",
+      "disclaimer": ""
+    }
+  },
+  {
+    "id": "n-2027-01-02-8",
+    "day": "2027-01-02",
+    "field": "MEDICAL",
+    "headline": "Three Midlife Risks Tied to Nearly 13 Fewer Years Without Dementia",
+    "x_text": "People with no high blood pressure, diabetes or smoking in midlife lived on average 30.1 more years without dementia, against 17.5 for those with all three. The study of 12,409 adults shows a link, not proof of cause.",
+    "li_text": "People with no high blood pressure, diabetes or smoking in midlife lived on average 30.1 more years without dementia, against 17.5 for those with all three. The study of 12,409 adults shows a link, not proof of cause.",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
+    "source": "American Academy of Neurology",
+    "image": "data/news/n-2027-01-02-8.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.7,
+    "page": {
+      "field": "MEDICAL",
+      "accent": "#F472B6",
+      "headline": "Three Midlife Risks Tied to Nearly 13 Fewer Years Without Dementia",
+      "stat": {
+        "value": "30.1",
+        "label": "more years without dementia with no risks, 17.5 with all three"
+      },
+      "facts": [
+        "Researchers followed 12,409 adults, aged 56 on average, for an average of 26 years.",
+        "With none of the three risks, people lived an average of 30.1 more years without dementia.",
+        "With high blood pressure, diabetes and smoking together, it was 17.5 years.",
+        "During the study, 3,008 people developed dementia."
+      ],
+      "why": "The study shows a link, not a cause, and the risks were checked only once.",
+      "kind": "stack",
+      "maker": "Neurology Open Access",
+      "parts": [
+        {
+          "name": "The Gap",
+          "detail": "30.1 years without dementia with none of the risks, 17.5 with all three.",
+          "art": "<rect x=\"320\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">No risks</text><text x=\"385\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">30.1</text><rect x=\"550\" y=\"247\" width=\"130\" height=\"163\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">All three</text><text x=\"615\" y=\"237\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">17.5</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">years without dementia</text>"
+        },
+        {
+          "name": "The Three Risks",
+          "detail": "High blood pressure, diabetes and smoking, checked at about age 56.",
+          "art": "<circle cx=\"500\" cy=\"270\" r=\"140\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><text x=\"500\" y=\"285\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"44\">3 risks</text><text x=\"500\" y=\"470\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">blood pressure, diabetes, smoking</text>"
+        },
+        {
+          "name": "The Study",
+          "detail": "12,409 adults were followed for an average of 26 years.",
+          "art": "<circle cx=\"500\" cy=\"270\" r=\"140\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><text x=\"500\" y=\"285\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"44\">12,409</text><text x=\"500\" y=\"470\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">adults in the study</text>"
+        }
+      ],
+      "source": "American Academy of Neurology",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
+      "date": "2 Jan 2027",
+      "disclaimer": "General information only. Not medical advice."
+    }
   }
 ]
