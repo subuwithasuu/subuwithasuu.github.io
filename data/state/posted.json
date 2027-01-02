@@ -7997,5 +7997,24 @@
     "category": "Dinner",
     "protein_g": 35,
     "total_minutes": 25
+  },
+  {
+    "pin_id": "chart-20270102-16",
+    "via": "rss",
+    "slot": "chart-20270102-16",
+    "slug": "c/high-protein-low-calorie-foods",
+    "kind": "image",
+    "variant": 0,
+    "board": "High Protein Meal Prep",
+    "title": "High Protein Low Calorie Foods: Grams per 100 Calories",
+    "description": "Protein you get from 100 calories of each food: Shrimp (24g), White fish (cod) (21g), Turkey breast (20g), Chicken breast (18g), Greek yogurt, nonfat (17g), Cottage cheese, 1% (17g), Lean ground beef (14g), Salmon (10g), Tempeh (10g). Values from USDA data. Save this chart for your next grocery list.",
+    "alt_text": "Protein chart: Shrimp (24g), White fish (cod) (21g), Turkey breast (20g), Chicken breast (18g), Greek yogurt, nonfat (17g), Cottage cheese, 1% (17g), Lean ground beef (14g), Salmon (10g), Tempeh (10g)",
+    "link": "https://easyproteinkitchen.online/c/high-protein-low-calorie-foods/?pin=chart-20270102-16",
+    "image": "pins/chart-20270102-16.jpg",
+    "posted_at": "2027-01-02T16:00:38.037658+00:00",
+    "hook_type": "chart",
+    "hook_type_kw": "High Protein Low Calorie Foods: Grams per 100 Calories",
+    "layout": "chart",
+    "palette": 4
   }
 ]
