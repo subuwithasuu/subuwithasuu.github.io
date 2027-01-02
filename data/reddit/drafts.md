@@ -7,6 +7,25 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R79 | comment | r/pharmacy or r/diabetes or r/medicare (read sidebar rules first; no links) | status: draft
+Comment: The $274 for Ozempic is what Medicare plans pay, not your copay. If your plan charges 25% coinsurance and you have met the deductible, that is about $68.50 for 30 days. If your plan has a fixed copay, your bill may not change at all. The 2027 out-of-pocket cap for covered Part D drugs is $2,400, up from $2,100. General information, not medical advice.
+
+## R78 | comment | r/electricvehicles or r/stocks (read sidebar rules first; no links) | status: draft
+Comment: The flat year hides a big swing inside it. CnEVPost's quarterly table has BYD at 700,463 in Q1 2026, against 1,000,804 a year earlier, then 1,474,198 in Q4, up 9.83%. So the year started with a steep drop and ended with growth. Not financial advice.
+
+## R77 | comment | r/electricvehicles or r/cars (read sidebar rules first; no links) | status: draft
+Comment: One detail on the BYD total: 4,605,774 is battery electric plus plug-in hybrid, and it includes commercial vehicles. Passenger vehicles alone were 4,531,885, which is down 0.30% from 2025. So whether BYD grew or shrank in 2026 depends on which line you read.
+
+## R76 | discussion post | r/pharmacy or r/healthcare or r/medicare (read sidebar rules first) | status: draft
+Title: Medicare's negotiated prices for 15 more drugs started on 1 January. Will patients see it at the counter?
+Body: MedPath, citing CMS, puts Ozempic, Wegovy and Rybelsus at $274 for 30 days, against a 2024 list price of $959. The 15 cuts run from 38% to 85% off list, before rebates. CMS estimates patients save about $685 million out of pocket in 2027, but the real bill depends on the plan. If you work in a pharmacy or are on one of these drugs, has anything changed yet?
+(General information, not medical advice.)
+
+## R75 | discussion post | r/electricvehicles or r/stocks (read sidebar rules first) | status: draft
+Title: BYD sold 4,605,774 vehicles in 2026, up just 0.07%, while overseas sales jumped 76.5%. Is the home market the problem now?
+Body: The figures are from CnEVPost (1 January). Overseas sales passed 1.8 million for the first time. December was stronger, with 483,860 sold, up 15.1% from a year earlier. Do you read this as a one-year pause, or as the point where growth has to come from outside China?
+(Not financial advice.)
+
 ## R74 | comment | r/getdisciplined or r/GetMotivated (read sidebar rules first; no links) | status: draft
 Comment: The "most resolutions fail" line may be too gloomy. In a Stockholm University study in PLOS One, 59.4% of the people who answered the final survey said they had kept their resolution after a year. Two cautions: it is self-reported, and about 100 of the 554 starters did not answer at the end. Following through dropped from 81% in January to 67% by April, so spring is the time to expect a dip.
 

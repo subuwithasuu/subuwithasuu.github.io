@@ -1,0 +1,57 @@
+{
+  "template": "x-kinetic-hook",
+  "format": "square",
+  "theme": "pulse",
+  "kicker": "Medicine prices",
+  "hook": {
+    "words": [
+      "Ozempic",
+      "price",
+      "slashed"
+    ],
+    "highlight": 2,
+    "line": "Medicare now pays $274 a month, not $959 list",
+    "icon": "syringe"
+  },
+  "beats": [
+    {
+      "type": "bars",
+      "title": "Semaglutide for 30 days, in dollars",
+      "items": [
+        {
+          "label": "2024 list",
+          "value": 959
+        },
+        {
+          "label": "2027 Medicare",
+          "value": 274
+        }
+      ],
+      "highlight": 1,
+      "prefix": "$"
+    },
+    {
+      "type": "points",
+      "title": "What changed on 1 January",
+      "items": [
+        {
+          "text": "15 more drugs got cheaper",
+          "icon": "pill"
+        },
+        {
+          "text": "Cuts of 38% to 85% off list",
+          "icon": "trending-down"
+        },
+        {
+          "text": "Your cost depends on your plan",
+          "icon": "file-text"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "Check your plan: this is not your copay",
+    "highlight": "not",
+    "source": "MedPath, citing CMS, Dec 2026"
+  }
+}

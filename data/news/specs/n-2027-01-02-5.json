@@ -1,0 +1,56 @@
+{
+  "template": "x-kinetic-hook",
+  "format": "square",
+  "theme": "gold",
+  "kicker": "Electric cars",
+  "hook": {
+    "words": [
+      "BYD",
+      "stopped",
+      "growing"
+    ],
+    "highlight": 1,
+    "line": "It sold just 0.07% more vehicles in 2026",
+    "icon": "car"
+  },
+  "beats": [
+    {
+      "type": "bars",
+      "title": "BYD vehicles sold, in millions",
+      "items": [
+        {
+          "label": "2023",
+          "value": 3.02
+        },
+        {
+          "label": "2024",
+          "value": 4.27
+        },
+        {
+          "label": "2025",
+          "value": 4.6
+        },
+        {
+          "label": "2026",
+          "value": 4.61
+        }
+      ],
+      "highlight": 3,
+      "decimals": 2
+    },
+    {
+      "type": "metric",
+      "value": 76.5,
+      "decimals": 1,
+      "prefix": "+",
+      "suffix": "%",
+      "label": "overseas sales in 2026",
+      "icon": "globe"
+    }
+  ],
+  "takeaway": {
+    "text": "Buyers outside China now carry the growth",
+    "highlight": "outside",
+    "source": "CnEVPost, 1 Jan 2027"
+  }
+}

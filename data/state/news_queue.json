@@ -4896,5 +4896,111 @@
       "date": "2 Jan 2027",
       "disclaimer": ""
     }
+  },
+  {
+    "id": "n-2027-01-02-5",
+    "day": "2027-01-02",
+    "field": "FINANCE",
+    "headline": "BYD's Sales Stood Still in 2026 as Overseas Sales Jumped 76.5%",
+    "x_text": "BYD sold 4,605,774 electric and hybrid vehicles in 2026, only 0.07% more than in 2025. Overseas sales passed 1.8 million for the first time, up 76.5%. December was better: 483,860 sold, up 15.1% from a year before.",
+    "li_text": "BYD sold 4,605,774 electric and hybrid vehicles in 2026, only 0.07% more than in 2025. Overseas sales passed 1.8 million for the first time, up 76.5%. December was better: 483,860 sold, up 15.1% from a year before.",
+    "link": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/",
+    "source": "CnEVPost",
+    "image": "data/news/n-2027-01-02-5.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.7,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "BYD's Sales Stood Still in 2026 as Overseas Sales Jumped 76.5%",
+      "stat": {
+        "value": "0.07%",
+        "label": "BYD's sales growth in 2026"
+      },
+      "facts": [
+        "BYD sold 4,605,774 new energy vehicles in 2026, against 4,602,436 in 2025.",
+        "Overseas sales passed 1.8 million for the first time, up 76.5%.",
+        "December sales were 483,860, up 15.1% from a year earlier.",
+        "BYD gave early figures on a holiday. Its full stock exchange filing was still to come."
+      ],
+      "why": "Overseas buyers now carry the growth of China's biggest electric car maker.",
+      "kind": "stack",
+      "maker": "BYD",
+      "parts": [
+        {
+          "name": "The Flat Year",
+          "detail": "4,605,774 vehicles in 2026, against 4,602,436 in 2025.",
+          "art": "<rect x=\"320\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">2025</text><text x=\"385\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">4,602,436</text><rect x=\"550\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">2026</text><text x=\"615\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">4,605,774</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">vehicles sold</text>"
+        },
+        {
+          "name": "The Overseas Jump",
+          "detail": "Overseas sales passed 1.8 million for the first time, up 76.5%.",
+          "art": "<circle cx=\"500\" cy=\"270\" r=\"140\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><text x=\"500\" y=\"285\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"44\">+76.5%</text><text x=\"500\" y=\"470\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">overseas sales in 2026</text>"
+        },
+        {
+          "name": "The Late Recovery",
+          "detail": "December sales rose to 483,860, from 420,398 a year earlier.",
+          "art": "<rect x=\"320\" y=\"167\" width=\"130\" height=\"243\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Dec 2025</text><text x=\"385\" y=\"157\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">420,398</text><rect x=\"550\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Dec 2026</text><text x=\"615\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">483,860</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">vehicles sold</text>"
+        }
+      ],
+      "source": "CnEVPost",
+      "link": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/",
+      "date": "2 Jan 2027",
+      "disclaimer": "For information only. Not financial advice."
+    }
+  },
+  {
+    "id": "n-2027-01-02-6",
+    "day": "2027-01-02",
+    "field": "MEDICAL",
+    "headline": "Medicare's Price for Ozempic Drops to $274 as 15 Drug Cuts Start",
+    "x_text": "Lower Medicare prices for 15 more drugs started on 1 January. Ozempic, Wegovy and Rybelsus now cost Medicare plans $274 a month, against a 2024 list price of $959. What a patient pays still depends on the plan.",
+    "li_text": "Lower Medicare prices for 15 more drugs started on 1 January. Ozempic, Wegovy and Rybelsus now cost Medicare plans $274 a month, against a 2024 list price of $959. What a patient pays still depends on the plan.",
+    "link": "https://trial.medpath.com/news/medicare-s-second-round-of-negotiated-prices-takes-effect-jan-1-cutting-semaglutide-to-274-a-month",
+    "source": "MedPath, citing CMS",
+    "image": "data/news/n-2027-01-02-6.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.8,
+    "page": {
+      "field": "MEDICAL",
+      "accent": "#F472B6",
+      "headline": "Medicare's Price for Ozempic Drops to $274 as 15 Drug Cuts Start",
+      "stat": {
+        "value": "$274",
+        "label": "Medicare price for 30 days of semaglutide, was $959 list"
+      },
+      "facts": [
+        "Negotiated Medicare prices for 15 more drugs took effect on 1 January 2027.",
+        "Ozempic, Wegovy and Rybelsus: $274 for 30 days, 71% below the 2024 list price of $959.",
+        "The cuts run from 38% to 85% off 2024 list prices, before rebates.",
+        "CMS estimates patients save about $685 million out of pocket in 2027."
+      ],
+      "why": "The $274 is what plans pay, not a copay. Each patient's cost depends on their plan.",
+      "kind": "stack",
+      "maker": "US Medicare",
+      "parts": [
+        {
+          "name": "The New Price",
+          "detail": "$274 for 30 days of semaglutide, against a $959 list price in 2024.",
+          "art": "<rect x=\"320\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">2024 list</text><text x=\"385\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">$959</text><rect x=\"550\" y=\"330\" width=\"130\" height=\"80\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">2027 Medicare</text><text x=\"615\" y=\"320\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">$274</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">30 days of semaglutide</text>"
+        },
+        {
+          "name": "The Range",
+          "detail": "The 15 cuts run from 38% to 85% off 2024 list prices, before rebates.",
+          "art": "<rect x=\"320\" y=\"285\" width=\"130\" height=\"125\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Smallest cut</text><text x=\"385\" y=\"275\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">38%</text><rect x=\"550\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Largest cut</text><text x=\"615\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">85%</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">off the 2024 list price</text>"
+        },
+        {
+          "name": "The Patient Share",
+          "detail": "CMS estimates patients save about $685 million out of pocket in 2027.",
+          "art": "<circle cx=\"500\" cy=\"270\" r=\"140\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><text x=\"500\" y=\"285\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"44\">$685M</text><text x=\"500\" y=\"470\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">estimated patient savings in 2027</text>"
+        }
+      ],
+      "source": "MedPath, citing CMS",
+      "link": "https://trial.medpath.com/news/medicare-s-second-round-of-negotiated-prices-takes-effect-jan-1-cutting-semaglutide-to-274-a-month",
+      "date": "2 Jan 2027",
+      "disclaimer": "General information only. Not medical advice."
+    }
   }
 ]
