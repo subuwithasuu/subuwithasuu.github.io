@@ -1,382 +1,382 @@
 {
-  "updated": "2026-12-25T04:14:18.027572+00:00",
+  "updated": "2027-01-02T04:57:29.472464+00:00",
   "pinterest": [
     {
       "kw": "high protein meals",
       "volume": 100,
-      "weekly": -30,
-      "monthly": -20,
+      "weekly": 50,
+      "monthly": 0,
       "yearly": -40
     },
     {
       "kw": "protein balls",
-      "volume": 52,
-      "weekly": -30,
+      "volume": 45,
+      "weekly": -6,
       "monthly": -30,
       "yearly": -40
     },
     {
       "kw": "high protein breakfast",
-      "volume": 44,
-      "weekly": -20,
-      "monthly": -20,
+      "volume": 43,
+      "weekly": 40,
+      "monthly": -2,
       "yearly": -40
     },
     {
       "kw": "high protein recipes",
       "volume": 26,
-      "weekly": -20,
-      "monthly": -20,
-      "yearly": 400
+      "weekly": 60,
+      "monthly": 2,
+      "yearly": 300
     },
     {
       "kw": "protein balls recipes",
-      "volume": 26,
-      "weekly": -30,
-      "monthly": -20,
+      "volume": 24,
+      "weekly": -1,
+      "monthly": -8,
       "yearly": 400
     },
     {
       "kw": "high protein snacks",
       "volume": 23,
-      "weekly": -30,
-      "monthly": -20,
+      "weekly": 40,
+      "monthly": -5,
       "yearly": -50
     },
     {
       "kw": "protein meals",
       "volume": 19,
-      "weekly": -20,
-      "monthly": -10,
+      "weekly": 30,
+      "monthly": 7,
       "yearly": -40
     },
     {
-      "kw": "high protein dinner",
-      "volume": 17,
-      "weekly": -30,
-      "monthly": -20,
-      "yearly": -50
-    },
-    {
       "kw": "high protein meal prep",
-      "volume": 17,
-      "weekly": -30,
-      "monthly": -20,
+      "volume": 18,
+      "weekly": 80,
+      "monthly": -1,
       "yearly": -30
     },
     {
       "kw": "cheap high protein meal prep",
       "volume": 17,
-      "weekly": -20,
-      "monthly": 4,
+      "weekly": 30,
+      "monthly": 20,
       "yearly": 10
     },
     {
+      "kw": "high protein dinner",
+      "volume": 17,
+      "weekly": 30,
+      "monthly": -5,
+      "yearly": -50
+    },
+    {
       "kw": "protein snacks",
-      "volume": 13,
-      "weekly": -20,
-      "monthly": -20,
+      "volume": 12,
+      "weekly": 7,
+      "monthly": -6,
       "yearly": -50
     },
     {
       "kw": "high protein low calorie meals",
       "volume": 11,
-      "weekly": -30,
-      "monthly": -10,
+      "weekly": 80,
+      "monthly": 4,
       "yearly": -40
     },
     {
       "kw": "high protein lunch",
-      "volume": 10,
-      "weekly": -30,
-      "monthly": -20,
+      "volume": 9,
+      "weekly": 60,
+      "monthly": -10,
       "yearly": -60
     },
     {
       "kw": "protein",
       "volume": 9,
-      "weekly": -5,
-      "monthly": -7,
+      "weekly": 20,
+      "monthly": 5,
       "yearly": -40
     },
     {
       "kw": "protein recipes",
-      "volume": 8,
-      "weekly": -20,
-      "monthly": -8,
-      "yearly": 100
+      "volume": 9,
+      "weekly": 40,
+      "monthly": 20,
+      "yearly": 200
     },
     {
-      "kw": "high protein soup",
+      "kw": "high protein low carb recipes",
       "volume": 8,
-      "weekly": -30,
-      "monthly": -30,
-      "yearly": -30
-    },
-    {
-      "kw": "protein pancakes",
-      "volume": 8,
-      "weekly": -20,
-      "monthly": -20,
+      "weekly": 70,
+      "monthly": 4,
       "yearly": -40
     },
     {
       "kw": "high protein dinner ideas",
       "volume": 8,
-      "weekly": -30,
-      "monthly": -10,
-      "yearly": -30
+      "weekly": 30,
+      "monthly": -1,
+      "yearly": -40
     },
     {
-      "kw": "high protein low carb recipes",
+      "kw": "protein pancakes",
       "volume": 7,
-      "weekly": -20,
+      "weekly": -4,
       "monthly": -20,
       "yearly": -40
+    },
+    {
+      "kw": "high protein soup",
+      "volume": 7,
+      "weekly": 10,
+      "monthly": -30,
+      "yearly": -30
     },
     {
       "kw": "protein breakfast ideas",
       "volume": 7,
-      "weekly": -10,
-      "monthly": -20,
-      "yearly": 10
-    },
-    {
-      "kw": "protein breakfast",
-      "volume": 7,
-      "weekly": -7,
-      "monthly": -20,
-      "yearly": -60
+      "weekly": 20,
+      "monthly": -5,
+      "yearly": 8
     },
     {
       "kw": "protein bowls",
       "volume": 7,
-      "weekly": -30,
+      "weekly": 50,
+      "monthly": 1,
+      "yearly": -10
+    },
+    {
+      "kw": "protein breakfast",
+      "volume": 6,
+      "weekly": 10,
       "monthly": -10,
-      "yearly": 6
+      "yearly": -60
     },
     {
       "kw": "high protein lunch ideas",
-      "volume": 7,
-      "weekly": -30,
-      "monthly": -20,
-      "yearly": 20
-    },
-    {
-      "kw": "high protein",
-      "volume": 7,
-      "weekly": -10,
-      "monthly": -10,
-      "yearly": -20
+      "volume": 6,
+      "weekly": 50,
+      "monthly": -8,
+      "yearly": 8
     },
     {
       "kw": "easy high protein meals",
-      "volume": 7,
-      "weekly": -30,
-      "monthly": -10,
+      "volume": 6,
+      "weekly": 50,
+      "monthly": 0,
       "yearly": -30
     },
     {
-      "kw": "healthy high protein meals",
+      "kw": "high protein",
       "volume": 6,
-      "weekly": -20,
-      "monthly": -30,
-      "yearly": -40
+      "weekly": 30,
+      "monthly": -3,
+      "yearly": -30
     },
     {
       "kw": "protein shake recipes",
       "volume": 6,
-      "weekly": -10,
-      "monthly": -20,
+      "weekly": 40,
+      "monthly": 3,
       "yearly": -50
     },
     {
-      "kw": "protein muffins",
-      "volume": 5,
-      "weekly": -30,
+      "kw": "healthy high protein meals",
+      "volume": 6,
+      "weekly": 30,
       "monthly": -30,
       "yearly": -40
     },
     {
-      "kw": "high protein crockpot recipes",
-      "volume": 5,
-      "weekly": -40,
-      "monthly": -30,
-      "yearly": -30
-    },
-    {
-      "kw": "protein pancakes recipe",
-      "volume": 5,
-      "weekly": -20,
-      "monthly": 0,
-      "yearly": -20
-    },
-    {
       "kw": "low calorie high protein meals",
       "volume": 5,
-      "weekly": -30,
-      "monthly": -20,
+      "weekly": 80,
+      "monthly": 1,
       "yearly": -50
-    },
-    {
-      "kw": "high protein breakfast meal prep",
-      "volume": 5,
-      "weekly": -40,
-      "monthly": -20,
-      "yearly": -10
     },
     {
       "kw": "high protein low cal meals",
       "volume": 5,
-      "weekly": -30,
-      "monthly": 20,
+      "weekly": 30,
+      "monthly": 40,
       "yearly": 100
     },
     {
-      "kw": "high protein dinners",
+      "kw": "high protein crockpot recipes",
       "volume": 5,
-      "weekly": -40,
+      "weekly": 80,
+      "monthly": -10,
+      "yearly": -30
+    },
+    {
+      "kw": "protein muffins",
+      "volume": 5,
+      "weekly": 20,
       "monthly": -20,
-      "yearly": 20
+      "yearly": -40
+    },
+    {
+      "kw": "high protein breakfast meal prep",
+      "volume": 5,
+      "weekly": 80,
+      "monthly": -9,
+      "yearly": -20
+    },
+    {
+      "kw": "protein pancakes recipe",
+      "volume": 5,
+      "weekly": 0,
+      "monthly": 3,
+      "yearly": -20
+    },
+    {
+      "kw": "high protein dinners",
+      "volume": 4,
+      "weekly": 60,
+      "monthly": -6,
+      "yearly": 10
     },
     {
       "kw": "protein shake",
-      "volume": 5,
-      "weekly": -6,
-      "monthly": -2,
-      "yearly": 50
+      "volume": 4,
+      "weekly": 8,
+      "monthly": 7,
+      "yearly": 40
     },
     {
       "kw": "high protein breakfast ideas",
       "volume": 4,
-      "weekly": -30,
-      "monthly": -20,
-      "yearly": -7
+      "weekly": 50,
+      "monthly": -4,
+      "yearly": 0
+    },
+    {
+      "kw": "high protein high fiber meals",
+      "volume": 4,
+      "weekly": 70,
+      "monthly": 20,
+      "yearly": 6
+    },
+    {
+      "kw": "low carb high protein recipes",
+      "volume": 4,
+      "weekly": 90,
+      "monthly": 10,
+      "yearly": -50
     },
     {
       "kw": "peanut butter protein balls",
       "volume": 4,
-      "weekly": -30,
-      "monthly": -30,
+      "weekly": -4,
+      "monthly": -20,
       "yearly": -30
     },
     {
       "kw": "easy high protein dinner",
       "volume": 4,
-      "weekly": -40,
-      "monthly": -6,
-      "yearly": -3
-    },
-    {
-      "kw": "high protein high fiber meals",
-      "volume": 4,
-      "weekly": -20,
-      "monthly": -9,
-      "yearly": 10
-    },
-    {
-      "kw": "protein banana bread",
-      "volume": 4,
-      "weekly": -20,
-      "monthly": -30,
-      "yearly": -20
-    },
-    {
-      "kw": "high protein crockpot meals",
-      "volume": 4,
-      "weekly": -40,
-      "monthly": -30,
-      "yearly": 30
-    },
-    {
-      "kw": "low carb high protein recipes",
-      "volume": 4,
-      "weekly": -30,
-      "monthly": -20,
-      "yearly": -50
-    },
-    {
-      "kw": "protein cookies",
-      "volume": 3,
-      "weekly": -4,
-      "monthly": -4,
-      "yearly": -40
-    },
-    {
-      "kw": "high protein low carb meals",
-      "volume": 3,
-      "weekly": -30,
-      "monthly": -20,
-      "yearly": -30
-    },
-    {
-      "kw": "high protein soup recipes",
-      "volume": 3,
-      "weekly": -40,
-      "monthly": -30,
-      "yearly": -20
+      "weekly": 9,
+      "monthly": -1,
+      "yearly": -10
     },
     {
       "kw": "protein smoothie recipes",
-      "volume": 3,
-      "weekly": -10,
-      "monthly": -8,
+      "volume": 4,
+      "weekly": 60,
+      "monthly": 20,
       "yearly": -30
     },
     {
-      "kw": "high protein vegetarian recipes",
+      "kw": "high protein crockpot meals",
       "volume": 3,
-      "weekly": -20,
-      "monthly": 5,
-      "yearly": -40
-    },
-    {
-      "kw": "protein overnight oats",
-      "volume": 3,
-      "weekly": -30,
+      "weekly": 90,
       "monthly": -20,
-      "yearly": -30
+      "yearly": 20
     },
     {
-      "kw": "high protein foods",
+      "kw": "protein banana bread",
       "volume": 3,
-      "weekly": -3,
-      "monthly": -10,
-      "yearly": -40
+      "weekly": -9,
+      "monthly": -20,
+      "yearly": -20
     },
     {
       "kw": "protein appetizers",
       "volume": 3,
-      "weekly": 90,
+      "weekly": -50,
       "monthly": 100,
-      "yearly": 0
+      "yearly": 4
+    },
+    {
+      "kw": "high protein low carb meals",
+      "volume": 3,
+      "weekly": 40,
+      "monthly": -2,
+      "yearly": -40
+    },
+    {
+      "kw": "protein cookies",
+      "volume": 3,
+      "weekly": -30,
+      "monthly": 7,
+      "yearly": -40
+    },
+    {
+      "kw": "protein bowl recipes",
+      "volume": 3,
+      "weekly": 80,
+      "monthly": 8,
+      "yearly": 7
+    },
+    {
+      "kw": "high protein soup recipes",
+      "volume": 3,
+      "weekly": 40,
+      "monthly": -20,
+      "yearly": -10
+    },
+    {
+      "kw": "high protein vegetarian recipes",
+      "volume": 3,
+      "weekly": 20,
+      "monthly": 10,
+      "yearly": -40
+    },
+    {
+      "kw": "high protein foods",
+      "volume": 3,
+      "weekly": 10,
+      "monthly": -1,
+      "yearly": -40
     }
   ],
   "google": {
     "top": [
       [
-        "high protein foods",
+        "high protein meals",
         "100"
       ],
       [
-        "high protein food",
-        "94"
+        "high protein foods",
+        "99"
       ],
       [
         "high protein breakfast",
-        "93"
+        "98"
       ],
       [
-        "high protein meals",
-        "93"
+        "high protein food",
+        "95"
       ],
       [
         "high protein recipes",
-        "83"
+        "86"
       ],
       [
         "high protein meal prep",
-        "69"
+        "76"
       ],
       [
         "high protein snacks",
@@ -387,28 +387,28 @@
         "54"
       ],
       [
-        "high protein in blood",
-        "41"
-      ],
-      [
         "foods high in protein",
         "40"
       ],
       [
+        "high protein in blood",
+        "38"
+      ],
+      [
         "high protein lunch",
+        "38"
+      ],
+      [
+        "high protein dinner",
         "37"
       ],
       [
         "high protein yogurt",
-        "36"
+        "37"
       ],
       [
         "food high in protein",
-        "35"
-      ],
-      [
-        "high protein dinner",
-        "35"
+        "34"
       ],
       [
         "high protein soup",
@@ -416,88 +416,92 @@
       ],
       [
         "protein powder",
-        "29"
-      ],
-      [
-        "high protein in urine",
-        "26"
+        "31"
       ],
       [
         "high protein bread",
-        "23"
+        "28"
+      ],
+      [
+        "high protein cottage cheese",
+        "27"
+      ],
+      [
+        "high protein in urine",
+        "24"
       ],
       [
         "high protein milk",
-        "22"
-      ],
-      [
-        "high c reactive protein",
-        "21"
-      ],
-      [
-        "c reactive protein",
-        "20"
-      ],
-      [
-        "high protein pasta",
-        "20"
+        "23"
       ],
       [
         "high protein breakfast ideas",
-        "20"
+        "22"
       ],
       [
-        "foods with high protein",
+        "high protein pasta",
+        "21"
+      ],
+      [
+        "high protein beans",
+        "19"
+      ],
+      [
+        "high c reactive protein",
         "18"
       ],
       [
-        "high protein dog food",
-        "17"
+        "c reactive protein",
+        "18"
       ]
     ],
     "rising": [
       [
+        "best high fiber protein bread",
+        "+1,650%"
+      ],
+      [
+        "high protein ninja creami recipes",
+        "+130%"
+      ],
+      [
         "high protein vegetarian meal prep",
-        "+500%"
-      ],
-      [
-        "high protein broccoli cheddar soup",
-        "+150%"
-      ],
-      [
-        "high protein meal prep recipes",
-        "+120%"
-      ],
-      [
-        "easy high protein lunch",
-        "+100%"
-      ],
-      [
-        "high protein meal prep",
-        "+90%"
-      ],
-      [
-        "meal prep ideas high protein",
-        "+90%"
+        "+110%"
       ],
       [
         "high protein taco bell order",
-        "+70%"
+        "+110%"
       ],
       [
-        "high protein breakfast ideas",
+        "high protein broccoli cheddar soup",
+        "+110%"
+      ],
+      [
+        "high protein lunch ideas for work",
+        "+90%"
+      ],
+      [
+        "taco bell high protein low calorie",
         "+70%"
       ],
       [
         "high protein breakfast casserole",
-        "+60%"
-      ],
-      [
-        "easy high protein breakfast",
-        "+50%"
+        "+70%"
       ],
       [
         "high protein chick fil a order",
+        "+70%"
+      ],
+      [
+        "high protein meal prep",
+        "+50%"
+      ],
+      [
+        "high protein breakfast ideas",
+        "+50%"
+      ],
+      [
+        "easy high protein lunch",
         "+50%"
       ],
       [
@@ -505,15 +509,7 @@
         "+50%"
       ],
       [
-        "taco bell high protein low calorie",
-        "+40%"
-      ],
-      [
-        "high protein lunch",
-        "+40%"
-      ],
-      [
-        "high protein lunch ideas",
+        "high protein lunches",
         "+40%"
       ]
     ]
