@@ -5002,5 +5002,99 @@
       "date": "2 Jan 2027",
       "disclaimer": "General information only. Not medical advice."
     }
+  },
+  {
+    "id": "n-2027-01-02-1",
+    "day": "2027-01-02",
+    "field": "FINANCE",
+    "headline": "Food delivery riders deserve proper work protection, not just sympathy",
+    "x_text": "Food delivery riders deserve proper work protection, not just sympathy. Some netizens urged people to stop ordering food rather than send riders out into the cold.",
+    "li_text": "Food delivery riders deserve proper work protection, not just sympathy\n\n• Some netizens urged people to stop ordering food rather than send riders out into the cold.\n• Yet some riders said they wanted more orders.\n• Both responses were understandable.",
+    "link": "https://www.scmp.com/opinion/china-opinion/article/3379953/food-delivery-riders-deserve-proper-work-protection-not-just-sympathy",
+    "source": "SCMP",
+    "image": "data/news/n-2027-01-02-1.png",
+    "status": "ready",
+    "bank": false,
+    "score": 0.97,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "Food delivery riders deserve proper work protection, not just sympathy",
+      "stat": null,
+      "facts": [
+        "Some netizens urged people to stop ordering food rather than send riders out into the cold.",
+        "Yet some riders said they wanted more orders.",
+        "Both responses were understandable."
+      ],
+      "why": "",
+      "kind": "stack",
+      "maker": "",
+      "parts": [],
+      "source": "SCMP",
+      "link": "https://www.scmp.com/opinion/china-opinion/article/3379953/food-delivery-riders-deserve-proper-work-protection-not-just-sympathy",
+      "date": "2 Jan 2027",
+      "disclaimer": "For information only. Not financial advice."
+    }
+  },
+  {
+    "id": "n-2027-01-02-2",
+    "day": "2027-01-02",
+    "field": "MEDICAL",
+    "headline": "Natural Peptide BRP3 Reduces Weight in Mice Without Diminishing Food Enjoyment",
+    "x_text": "Researchers at the University of Copenhagen and Stanford University discovered a natural peptide called BRP3 that helped obese mice lose 10 percent of their body weight in two weeks without making food appear less rewarding.",
+    "li_text": "Researchers at the University of Copenhagen and Stanford University have discovered a newly identified peptide that could pave the way for alternative weight-loss treatments.\n\n• A natural peptide called BRP3 helped obese mice lose 10 percent of their body weight in two weeks.\n• BRP3 reduced food intake without evidence that mice found food less rewarding.\n• The peptide operates independently of the signaling pathway targeted by current medications like Ozempic and Wegovy.\n\nThis discovery opens new possibilities for developing weight-loss medications with different appetite-suppressing mechanisms.\n\n#MedicalResearch #Obesity #Biology",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261218221253.htm",
+    "source": "ScienceDaily Health",
+    "image": "data/news/n-2027-01-02-2.png",
+    "status": "ready",
+    "bank": false,
+    "score": 0.87,
+    "page": {
+      "field": "MEDICAL",
+      "accent": "#F472B6",
+      "headline": "Natural Peptide BRP3 Reduces Weight in Mice Without Diminishing Food Enjoyment",
+      "stat": {
+        "value": "10%",
+        "label": "Body weight lost by obese mice in two weeks"
+      },
+      "facts": [
+        "Researchers at the University of Copenhagen and Stanford University discovered the natural peptide BRP3.",
+        "BRP3 reduces food intake and promotes weight loss without making food appear less rewarding.",
+        "The peptide operates independently of the biological signaling pathway targeted by semaglutide."
+      ],
+      "why": "It could lead to future weight-loss drugs that avoid side effects like nausea and reduced food enjoyment.",
+      "kind": "injection",
+      "maker": "University of Copenhagen",
+      "parts": [
+        {
+          "name": "New Peptide",
+          "detail": "Researchers have uncovered a previously unknown appetite-regulating system centered around a natural peptide called BRP3.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"120\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.15\"></circle><path d=\"M420 280 Q500 200 580 280 T740 280\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><circle cx=\"460\" cy=\"250\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"540\" cy=\"310\" r=\"10\" fill=\"currentColor\"></circle><text x=\"500\" y=\"140\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">NEW PEPTIDE</text>",
+          "img": "p0.jpg"
+        },
+        {
+          "name": "Study Results",
+          "detail": "After just two weeks of BRP3 treatment, mice with obesity had lost approximately 10 percent of their body weight.",
+          "art": "<rect x=\"300\" y=\"200\" width=\"400\" height=\"160\" rx=\"20\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.1\"></rect><path d=\"M350 300 L450 220 L550 300 L650 220\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><circle cx=\"350\" cy=\"300\" r=\"15\" fill=\"currentColor\"></circle><circle cx=\"650\" cy=\"220\" r=\"15\" fill=\"currentColor\"></circle><text x=\"500\" y=\"420\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">STUDY RESULTS</text>",
+          "img": "p1.jpg"
+        },
+        {
+          "name": "Mechanism",
+          "detail": "BRP3 stimulates regions of the brain that help control appetite through a different pathway than semaglutide.",
+          "art": "<path d=\"M300 400 C300 150, 700 150, 700 400\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.2\"></path><path d=\"M400 350 L400 250\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><path d=\"M600 350 L600 250\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><path d=\"M400 250 L600 250\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></path><circle cx=\"400\" cy=\"250\" r=\"10\" fill=\"currentColor\"></circle><circle cx=\"600\" cy=\"250\" r=\"10\" fill=\"currentColor\"></circle><text x=\"500\" y=\"450\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">BRAIN PATHWAY</text>",
+          "img": "p2.jpg"
+        },
+        {
+          "name": "Future Research",
+          "detail": "Scientists still need to identify the specific receptor through which BRP3 exerts its effect.",
+          "art": "<circle cx=\"500\" cy=\"280\" r=\"80\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"10 10\" fill=\"none\"></circle><path d=\"M500 200 L500 100\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><path d=\"M500 360 L500 460\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><path d=\"M420 280 L320 280\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><path d=\"M580 280 L680 280\" stroke=\"currentColor\" stroke-width=\"3\" fill=\"none\"></path><circle cx=\"500\" cy=\"280\" r=\"20\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"none\"></circle><text x=\"500\" y=\"500\" font-size=\"30\" fill=\"#ffffff\" text-anchor=\"middle\">FUTURE RESEARCH</text>",
+          "img": "p3.jpg"
+        }
+      ],
+      "source": "ScienceDaily Health",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218221253.htm",
+      "date": "1 Jan 2027",
+      "disclaimer": "General information only. Not medical advice."
+    }
   }
 ]
