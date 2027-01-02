@@ -5073,6 +5073,66 @@
         "palette": 3
       },
       "attempts": 0
+    },
+    {
+      "slot": "2027-01-05#00",
+      "due": "2027-01-05T12:34:20+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "vanilla-whey-cream-of-rice-berry-bowl",
+        "board": "30 Minute High Protein Meals",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "budget",
+        "layout": "single",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2027-01-05#01",
+      "due": "2027-01-05T16:57:40+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "crockpot-shredded-chicken-taco-bowls-with-black-beans",
+        "board": "High Protein Meal Prep",
+        "kind": "image",
+        "variant": 2,
+        "hook_type": "speed",
+        "layout": "split",
+        "palette": 0
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2027-01-05#02",
+      "due": "2027-01-05T23:03:17+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "cinnamon-apple-blended-cottage-cheese-bowl",
+        "board": "High Protein Snacks",
+        "kind": "image",
+        "variant": 1,
+        "hook_type": "speed",
+        "layout": "band",
+        "palette": 3
+      },
+      "attempts": 0
+    },
+    {
+      "slot": "2027-01-05#03",
+      "due": "2027-01-06T01:31:13+00:00",
+      "status": "planned",
+      "item": {
+        "slug": "lemon-herb-grilled-chicken-breast-with-roasted-sweet-potato-cubes",
+        "board": "High Protein Dinners",
+        "kind": "image",
+        "variant": 0,
+        "hook_type": "number",
+        "layout": "split",
+        "palette": 3
+      },
+      "attempts": 0
     }
   ]
 }
