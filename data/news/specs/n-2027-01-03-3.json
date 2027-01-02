@@ -1,0 +1,36 @@
+{
+  "template": "x-kinetic-hook",
+  "format": "square",
+  "theme": "pulse",
+  "kicker": "Alzheimer's",
+  "hook": {
+    "words": ["Blood", "catches", "errors"],
+    "highlight": 2,
+    "line": "A test caught about 3 in 4 wrong Alzheimer's calls",
+    "icon": "brain"
+  },
+  "beats": [
+    {
+      "type": "bars",
+      "title": "Alzheimer's calls that were right",
+      "items": [
+        { "label": "Doctor alone", "value": 65 },
+        { "label": "Test agrees", "value": 93 }
+      ],
+      "highlight": 1,
+      "suffix": "%"
+    },
+    {
+      "type": "metric",
+      "value": 19,
+      "suffix": "%",
+      "label": "got an unclear result and need more tests",
+      "icon": "test-tube"
+    }
+  ],
+  "takeaway": {
+    "text": "For people with memory problems, not for screening",
+    "highlight": "memory",
+    "source": "WashU Medicine, JAMA Neurology"
+  }
+}

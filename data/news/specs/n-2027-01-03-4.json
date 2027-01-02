@@ -1,0 +1,37 @@
+{
+  "template": "x-kinetic-hook",
+  "format": "square",
+  "theme": "gold",
+  "kicker": "US restaurants",
+  "hook": {
+    "words": ["Eateries", "going", "broke"],
+    "highlight": 2,
+    "line": "A record 790 US bankruptcy filings in 2026",
+    "icon": "utensils"
+  },
+  "beats": [
+    {
+      "type": "bars",
+      "title": "Restaurant bankruptcy filings",
+      "items": [
+        { "label": "All of 2025", "value": 656 },
+        { "label": "2026 to Dec 16", "value": 790 }
+      ],
+      "highlight": 1
+    },
+    {
+      "type": "points",
+      "title": "What squeezed them",
+      "items": [
+        { "text": "Food, rent and wages up", "icon": "trending-up" },
+        { "text": "Fewer guests", "icon": "users" },
+        { "text": "Old cheap loans now due", "icon": "landmark" }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "Filing does not always mean closing for good",
+    "highlight": "not",
+    "source": "CNBC, BankruptcyData"
+  }
+}

@@ -7,6 +7,25 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R93 | comment | r/smallbusiness or r/restaurateur or r/KitchenConfidential (read sidebar rules first; no links) | status: draft
+Comment: One part of this is a debt calendar. CNBC quotes a TD Bank lender saying most restaurant deals run five years and many were signed in 2021 and 2022, when rates were near zero. Those loans are maturing now, with the Fed range at 4% to 4.25%. So some operators face a refinancing problem on top of weaker traffic. Not financial advice.
+
+## R92 | comment | r/Alzheimers or r/dementia or r/neurology (read sidebar rules first; no links) | status: draft
+Comment: Two details that matter for families. About 19% of the main group got a "Likely Positive" result, and only about 72% of those people had amyloid plaques, so that result needs more testing. And the test is meant for people who already have memory or thinking problems, not for healthy people who want to check. General information, not medical advice.
+
+## R91 | comment | r/science or r/medicine (read sidebar rules first; no links) | status: draft
+Comment: Worth knowing when reading this one: the test came out of WashU and is sold by a WashU startup, C2N Diagnostics, and WashU researchers also led the study. It is in JAMA Neurology and used cutoffs fixed in advance, in more than 3,300 people. The authors name limited diversity as a major limitation. General information, not medical advice.
+
+## R90 | discussion post | r/Economics or r/business or r/smallbusiness (read sidebar rules first) | status: draft
+Title: At least 790 US restaurants filed for bankruptcy in 2026, the most since tracking began in 2018. Costs, debt or fewer guests?
+Body: The count is from BankruptcyData, reported by CNBC (30 December), and runs only to December 16. All of 2025 had 656. Most filings were small single-location places, but large franchise operators were in there too. If you work in the business, which of the three hurts most right now?
+(Not financial advice.)
+
+## R89 | discussion post | r/science or r/Health or r/neurology (read sidebar rules first) | status: draft
+Title: A blood test pointed to the right diagnosis in about 75% of the cases where doctors had misjudged Alzheimer's. Should it be routine for people with memory problems?
+Body: The study (JAMA Neurology, 28 December) had doctors write down their view before seeing the result. Of 1,194 patients, about 26% were misjudged. When doctors suspected Alzheimer's they were right 65% of the time, and 93% when the blood test was also positive. About one in five people in the main group got an unclear result. Where would you place a test like this, with the family doctor or only in memory clinics?
+(General information, not medical advice.)
+
 ## R88 | comment | r/biology or r/science or r/microbiology (read sidebar rules first; no links) | status: draft
 Comment: The timing detail is the interesting part. In the preprint version, mouse lung cells only needed two hours of contact with dead E. coli to shift by about 4 hours, and washing the bacteria away afterwards made no difference. A second dose 7 hours later added no further shift. So it acts like a one-time reset signal. All of this is in cells and tissue slices, not in living animals or people.
 

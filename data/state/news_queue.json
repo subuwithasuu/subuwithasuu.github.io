@@ -5307,5 +5307,116 @@
       "link": "https://doi.org/10.1126/sciadv.aek1492",
       "date": "2 Jan 2027"
     }
+  },
+  {
+    "id": "n-2027-01-03-3",
+    "day": "2027-01-03",
+    "field": "MEDICAL",
+    "headline": "Blood Test Corrects About 3 in 4 Wrong Alzheimer's Calls, Study Finds",
+    "x_text": "Doctors got the cause of memory problems wrong in about 26% of 1,194 patients. A blood test pointed to the right answer in about 75% of those cases. It is for people who already have symptoms, not for screening.",
+    "li_text": "Doctors got the cause of memory problems wrong in about 26% of 1,194 patients. A blood test pointed to the right answer in about 75% of those cases. It is for people who already have symptoms, not for screening.",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+    "source": "WashU Medicine",
+    "image": "data/news/n-2027-01-03-3.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.8,
+    "page": {
+      "field": "MEDICAL",
+      "accent": "#F472B6",
+      "headline": "Blood Test Corrects About 3 in 4 Wrong Alzheimer's Calls, Study Finds",
+      "stat": {
+        "value": "93%",
+        "label": "of Alzheimer's calls right when doctor and blood test agree"
+      },
+      "facts": [
+        "Doctors without test results misjudged Alzheimer's in about 26% of 1,194 patients.",
+        "The blood test pointed to the right answer in about 75% of those cases.",
+        "When doctors suspected Alzheimer's they were right 65% of the time, or 93% with a positive test.",
+        "About 19% of people in the main group got an unclear result and need more tests."
+      ],
+      "why": "Drugs that slow the disease work best early. The test was created at WashU, which also led the study.",
+      "kind": "stack",
+      "maker": "C2N Diagnostics",
+      "parts": [
+        {
+          "name": "The Gain",
+          "detail": "Doctors who suspected Alzheimer's were right 65% of the time, or 93% when the blood test was also positive.",
+          "art": "<rect x=\"320\" y=\"214\" width=\"130\" height=\"196\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Doctor alone</text><text x=\"385\" y=\"204\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">65%</text><rect x=\"550\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Plus test</text><text x=\"615\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">93%</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">Alzheimer's calls that were right</text>"
+        },
+        {
+          "name": "Protein Ratios",
+          "detail": "The test compares proteins in the blood that are closely linked to amyloid in the brain.",
+          "art": "<circle cx=\"500\" cy=\"270\" r=\"140\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><text x=\"500\" y=\"285\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"44\">Ratios</text><text x=\"500\" y=\"470\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">of proteins in the blood</text>"
+        },
+        {
+          "name": "The Unclear Group",
+          "detail": "About 19% of the main group got a Likely Positive result, which calls for more testing.",
+          "art": "<circle cx=\"500\" cy=\"270\" r=\"140\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><text x=\"500\" y=\"285\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"44\">19%</text><text x=\"500\" y=\"470\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">got an unclear result</text>"
+        },
+        {
+          "name": "The Study",
+          "detail": "More than 3,300 people with symptoms took part in the US, Sweden, Taiwan and South Korea.",
+          "art": "<circle cx=\"500\" cy=\"270\" r=\"140\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><text x=\"500\" y=\"285\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"44\">3,300+</text><text x=\"500\" y=\"470\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">people in four countries</text>"
+        }
+      ],
+      "source": "WashU Medicine",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+      "date": "3 Jan 2027",
+      "disclaimer": "General information only. Not medical advice."
+    }
+  },
+  {
+    "id": "n-2027-01-03-4",
+    "day": "2027-01-03",
+    "field": "FINANCE",
+    "headline": "US Restaurant Bankruptcies Hit a Record 790 in 2026",
+    "x_text": "At least 790 US restaurants filed for bankruptcy in 2026 by December 16, up 20% from all of 2025. It is the highest count since tracking began in 2018. Costs are up, visits are down, and cheap 2021 loans are coming due.",
+    "li_text": "At least 790 US restaurants filed for bankruptcy in 2026 by December 16, up 20% from all of 2025. It is the highest count since tracking began in 2018. Costs are up, visits are down, and cheap 2021 loans are coming due.",
+    "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+    "source": "CNBC",
+    "image": "data/news/n-2027-01-03-4.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.6,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "US Restaurant Bankruptcies Hit a Record 790 in 2026",
+      "stat": {
+        "value": "790",
+        "label": "restaurant bankruptcy filings by December 16, 2026"
+      },
+      "facts": [
+        "At least 790 US restaurants filed by December 16, up 20% from 656 in all of 2025.",
+        "It is the highest count since BankruptcyData began tracking filings in 2018.",
+        "Nearly 7,600 restaurant locations closed for good in the first half of 2026.",
+        "Most filings came from small eateries with a single location."
+      ],
+      "why": "Wages, food, rent and borrowing cost more while fewer guests come in. A filing does not always mean closure.",
+      "kind": "stack",
+      "maker": "BankruptcyData",
+      "parts": [
+        {
+          "name": "The Record",
+          "detail": "At least 790 filings by December 16, 2026, against 656 in all of 2025.",
+          "art": "<rect x=\"320\" y=\"177\" width=\"130\" height=\"233\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">2025</text><text x=\"385\" y=\"167\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">656</text><rect x=\"550\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">2026</text><text x=\"615\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">790</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">restaurant bankruptcy filings</text>"
+        },
+        {
+          "name": "Loans Coming Due",
+          "detail": "Many deals from 2021 and 2022 ran for five years and are now maturing at higher rates.",
+          "art": "<circle cx=\"500\" cy=\"270\" r=\"140\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><text x=\"500\" y=\"285\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"44\">5 years</text><text x=\"500\" y=\"470\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">typical length of the loans</text>"
+        },
+        {
+          "name": "Closed for Good",
+          "detail": "Nearly 7,600 restaurant locations closed permanently in the first half of 2026.",
+          "art": "<circle cx=\"500\" cy=\"270\" r=\"140\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><text x=\"500\" y=\"285\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"44\">7,600</text><text x=\"500\" y=\"470\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">locations closed, first half</text>"
+        }
+      ],
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "date": "3 Jan 2027",
+      "disclaimer": "For information only. Not financial advice."
+    }
   }
 ]
