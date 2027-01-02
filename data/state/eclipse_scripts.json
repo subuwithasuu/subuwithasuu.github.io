@@ -1,20 +1,4 @@
 {
-  "slow-cooker-high-protein-chicken-and-creamy-mashed-potatoes": {
-    "hook": "35g Protein Chicken Mashed Potatoes",
-    "hook_type": "number",
-    "payoff": "Packed with 35 grams protein.",
-    "cta": "Save it for later.",
-    "source": "gemini",
-    "day": "2026-12-18"
-  },
-  "vanilla-whey-cream-of-rice-berry-bowl": {
-    "hook": "10-Minute High Protein Berry Bowl",
-    "hook_type": "speed",
-    "payoff": "Provides 28 grams of protein.",
-    "cta": "Save this easy breakfast.",
-    "source": "gemini",
-    "day": "2026-12-18"
-  },
   "high-protein-spinach-and-feta-cottage-cheese-frittata": {
     "hook": "High Protein Breakfast Without Powder",
     "hook_type": "how_without",
@@ -26,42 +10,34 @@
   "high-protein-huevos-rancheros-breakfast-skillet": {
     "hook": "Cheap High Protein Meal Prep Skillet",
     "hook_type": "budget",
-    "payoff": "Provides 38g protein easily",
-    "cta": "Save it for later",
+    "payoff": "38g protein ready fast",
+    "cta": "Save for later",
     "source": "gemini",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
   },
   "air-fryer-parmesan-crusted-chicken-breasts": {
-    "hook": "High Protein Dinner: 42g Protein Chicken",
+    "hook": "High Protein Recipes: 42g Protein Chicken",
     "hook_type": "number",
     "payoff": "Ready in 22 minutes",
-    "cta": "Save it for later",
+    "cta": "Save this recipe",
     "source": "gemini",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
   },
   "10-minute-cottage-cheese-scrambled-eggs": {
     "hook": "10-Minute High Protein Breakfast",
     "hook_type": "speed",
-    "payoff": "Delivers 24g protein per serving",
+    "payoff": "24g protein per serving",
     "cta": "Save it for later",
     "source": "gemini",
-    "day": "2027-01-01"
-  },
-  "dark-chocolate-chip-cookie-dough-protein-balls": {
-    "hook": "11g Protein Cookie Dough Balls",
-    "hook_type": "number",
-    "payoff": "Ready in 15 minutes.",
-    "cta": "Save this simple recipe.",
-    "source": "gemini",
-    "day": "2026-12-18"
+    "day": "2027-01-02"
   },
   "high-protein-peanut-butter-chocolate-whey-oatmeal": {
     "hook": "High Protein Breakfast: 32g Protein Oats",
     "hook_type": "number",
     "payoff": "Ready in 15 minutes",
-    "cta": "Save it for later",
+    "cta": "Save for breakfast",
     "source": "gemini",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
   },
   "crockpot-shredded-chicken-taco-bowls-with-black-beans": {
     "hook": "42g Protein Crockpot Shredded Chicken Taco Bowls",
@@ -82,10 +58,10 @@
   "high-protein-sheet-pan-lemon-herb-chicken-breast-and-green-beans": {
     "hook": "25-Minute High Protein Meal Prep",
     "hook_type": "speed",
-    "payoff": "Delivers 35g protein per serving",
-    "cta": "Save it for later",
+    "payoff": "35g protein per serving",
+    "cta": "Save it for dinner",
     "source": "gemini",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
   },
   "pan-seared-tuna-steaks-with-sesame-garlic-edamame-and-jasmine-rice": {
     "hook": "42g Protein Pan Seared Tuna Bowl",
@@ -115,9 +91,9 @@
     "hook": "Protein Snacks: 12g Protein Dip",
     "hook_type": "number",
     "payoff": "Ready in 5 minutes",
-    "cta": "Save it for later",
+    "cta": "Save for meal prep",
     "source": "gemini",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
   },
   "high-protein-snacks-everything-bagel-cottage-cheese-toast-with-smoked": {
     "hook": "14g Protein Smoked Salmon Toast",
@@ -131,9 +107,9 @@
     "hook": "High Protein Meals: 24g Protein Skillet",
     "hook_type": "number",
     "payoff": "Ready in 30 minutes",
-    "cta": "Save it for later",
+    "cta": "Save this recipe",
     "source": "gemini",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
   },
   "high-protein-snacks-greek-yogurt-chocolate-chip-protein-dip": {
     "hook": "High Protein Snacks: 11g Protein Dip",
@@ -173,6 +149,6 @@
     "payoff": "Ready in 40 minutes",
     "cta": "Save it for later",
     "source": "gemini",
-    "day": "2027-01-01"
+    "day": "2027-01-02"
   }
 }
