@@ -7,6 +7,24 @@ How this works
 - Max 2 posts and 5 comments a day. Never vote-ask. Never post the same text in two subreddits.
 
 ---
+## R88 | comment | r/biology or r/science or r/microbiology (read sidebar rules first; no links) | status: draft
+Comment: The timing detail is the interesting part. In the preprint version, mouse lung cells only needed two hours of contact with dead E. coli to shift by about 4 hours, and washing the bacteria away afterwards made no difference. A second dose 7 hours later added no further shift. So it acts like a one-time reset signal. All of this is in cells and tissue slices, not in living animals or people.
+
+## R87 | comment | r/electricvehicles or r/stocks (read sidebar rules first; no links) | status: draft
+Comment: The 22% jump in Tesla's fourth quarter has an easy comparison behind it. Q4 2025 was the first quarter without the $7,500 US tax credit, and deliveries fell to 418,227. Against the earlier quarterly record of 497,099 (Q3 2025), the new 511,037 is about 2.8% higher. Not financial advice.
+
+## R86 | comment | r/teslamotors or r/electricvehicles (read sidebar rules first; no links) | status: draft
+Comment: One footnote worth knowing: Tesla says "Other Models" now includes the Cybercab and the Semi, and cars that go into its own robotaxi network are not counted as deliveries. That group was 7,730 of the 511,037 in the fourth quarter. So the delivery total does not tell you how many robotaxis were built.
+
+## R85 | discussion post | r/biology or r/science or r/microbiology (read sidebar rules first) | status: draft
+Title: Dead bacteria can reset the 24-hour clock inside cells, a Science Advances study finds. Could microbes be a time signal like light and food?
+Body: Slices of mouse lung tissue ran about 8 hours late after contact with heat-killed bacteria, according to the preprint version. Human cells in a dish, plant seedlings and an alga also shifted. The molecule behind it is still unknown, and nothing was tested in living animals or people. What experiment would you want to see next?
+
+## R84 | discussion post | r/electricvehicles or r/stocks (read sidebar rules first) | status: draft
+Title: Tesla delivered a record 1,835,718 vehicles in 2026, but only 27,137 more than in 2023. Comeback or plateau?
+Body: CnEVPost (2 January) has the year up 12.2% after two years of decline, and the fourth quarter at 511,037, the first above 500,000. Model 3 and Model Y were 98.49% of that quarter. How do you read a record that is about 1.5% above the one from three years ago?
+(Not financial advice.)
+
 ## R83 | comment | r/dementia or r/science or r/Health (read sidebar rules first; no links) | status: draft
 Comment: One detail that is easy to miss: "years without dementia" also ends when someone dies. Of the 12,409 people in the study, 3,008 developed dementia and 5,238 died without it. So part of the gap is that people with all three risks died earlier, not only that they got dementia sooner. General information, not medical advice.
 

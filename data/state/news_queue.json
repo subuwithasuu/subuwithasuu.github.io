@@ -5202,5 +5202,110 @@
       "date": "2 Jan 2027",
       "disclaimer": "General information only. Not medical advice."
     }
+  },
+  {
+    "id": "n-2027-01-02-9",
+    "day": "2027-01-02",
+    "field": "FINANCE",
+    "headline": "Tesla Delivers a Record 1,835,718 Cars in 2026 After Two Years of Decline",
+    "x_text": "Tesla delivered a record 1,835,718 vehicles in 2026, up 12.2% after two years of decline. The last quarter was its first above 500,000. The old yearly record, from 2023, was beaten by just 27,137.",
+    "li_text": "Tesla delivered a record 1,835,718 vehicles in 2026, up 12.2% after two years of decline. The last quarter was its first above 500,000. The old yearly record, from 2023, was beaten by just 27,137.",
+    "link": "https://cnevpost.com/2027/01/02/tesla-global-deliveries-q4-2026/",
+    "source": "CnEVPost",
+    "image": "data/news/n-2027-01-02-9.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.8,
+    "page": {
+      "field": "FINANCE",
+      "accent": "#34D399",
+      "headline": "Tesla Delivers a Record 1,835,718 Cars in 2026 After Two Years of Decline",
+      "stat": {
+        "value": "511,037",
+        "label": "vehicles Tesla delivered in the last quarter of 2026"
+      },
+      "facts": [
+        "Tesla delivered 1,835,718 vehicles in 2026, up 12.2% from 1,636,129 in 2025.",
+        "The fourth quarter reached 511,037, up 22.19%. Analysts had expected 481,871.",
+        "The quarter a year earlier was weak: the US tax credit for electric cars had just ended.",
+        "Model 3 and Model Y made up 503,307 of the 511,037 deliveries."
+      ],
+      "why": "It is a record by a small margin: only 27,137 more vehicles than in 2023.",
+      "kind": "stack",
+      "maker": "Tesla",
+      "parts": [
+        {
+          "name": "The Record Year",
+          "detail": "1,835,718 deliveries in 2026, against 1,808,581 in the old record year, 2023.",
+          "art": "<rect x=\"320\" y=\"134\" width=\"130\" height=\"276\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">2023</text><text x=\"385\" y=\"124\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">1,808,581</text><rect x=\"550\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">2026</text><text x=\"615\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">1,835,718</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">vehicles delivered</text>"
+        },
+        {
+          "name": "The Record Quarter",
+          "detail": "511,037 deliveries in the fourth quarter, up from 418,227 a year earlier.",
+          "art": "<rect x=\"320\" y=\"181\" width=\"130\" height=\"229\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Q4 2025</text><text x=\"385\" y=\"171\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">418,227</text><rect x=\"550\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Q4 2026</text><text x=\"615\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">511,037</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">vehicles delivered</text>"
+        },
+        {
+          "name": "Two Models Carry It",
+          "detail": "Model 3 and Model Y were 98.49% of fourth-quarter deliveries.",
+          "art": "<circle cx=\"500\" cy=\"270\" r=\"140\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><text x=\"500\" y=\"285\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"44\">98.49%</text><text x=\"500\" y=\"470\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">of deliveries: Model 3 and Model Y</text>"
+        }
+      ],
+      "source": "CnEVPost",
+      "link": "https://cnevpost.com/2027/01/02/tesla-global-deliveries-q4-2026/",
+      "date": "2 Jan 2027",
+      "disclaimer": "For information only. Not financial advice."
+    }
+  },
+  {
+    "id": "n-2027-01-02-10",
+    "day": "2027-01-02",
+    "field": "SCIENCE",
+    "headline": "Dead Bacteria Can Reset the Body Clock Inside Cells, Lab Study Finds",
+    "x_text": "Cells keep their own 24-hour clock. In a lab study, dead bacteria reset it: slices of mouse lung moved by about 8 hours, and some cells almost swapped day for night. It was not tested in people.",
+    "li_text": "Cells keep their own 24-hour clock. In a lab study, dead bacteria reset it: slices of mouse lung moved by about 8 hours, and some cells almost swapped day for night. It was not tested in people.",
+    "link": "https://doi.org/10.1126/sciadv.aek1492",
+    "source": "Science Advances",
+    "image": "data/news/n-2027-01-02-10.png",
+    "status": "ready",
+    "bank": true,
+    "score": 1.6,
+    "page": {
+      "field": "SCIENCE",
+      "accent": "#FBBF24",
+      "headline": "Dead Bacteria Can Reset the Body Clock Inside Cells, Lab Study Finds",
+      "stat": {
+        "value": "8 hours",
+        "label": "clock delay in slices of mouse lung tissue"
+      },
+      "facts": [
+        "Slices of mouse lung tissue ran about 8 hours late after contact with dead bacteria.",
+        "Two hours of contact was enough to move the clock of mouse lung cells by about 4 hours.",
+        "A clock protein called PER2 began to rise within 1 hour.",
+        "Human cells in a dish, plant seedlings and an alga also shifted."
+      ],
+      "why": "Light, temperature and food set body clocks. Microbes may be another signal, but this is lab work only.",
+      "kind": "stack",
+      "maker": "UC Santa Cruz",
+      "parts": [
+        {
+          "name": "The Shift",
+          "detail": "Slices of mouse lung tissue ran about 8 hours late after contact with dead bacteria.",
+          "art": "<circle cx=\"500\" cy=\"270\" r=\"140\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><text x=\"500\" y=\"285\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"44\">8 hours</text><text x=\"500\" y=\"470\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">delay in mouse lung tissue</text>"
+        },
+        {
+          "name": "The Clock Protein",
+          "detail": "PER2, a core clock protein, began to rise within 1 hour and peaked after 4 to 6 hours.",
+          "art": "<circle cx=\"500\" cy=\"270\" r=\"140\" stroke=\"currentColor\" stroke-width=\"5\" fill=\"currentColor\" fill-opacity=\"0.18\"></circle><text x=\"500\" y=\"285\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"44\">PER2</text><text x=\"500\" y=\"470\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">rises within 1 hour</text>"
+        },
+        {
+          "name": "Short Contact",
+          "detail": "Two hours of contact moved the clock of mouse lung cells by about 4 hours.",
+          "art": "<rect x=\"320\" y=\"270\" width=\"130\" height=\"140\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"385\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Contact</text><text x=\"385\" y=\"260\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">2 hours</text><rect x=\"550\" y=\"130\" width=\"130\" height=\"280\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"4\" fill=\"currentColor\" fill-opacity=\"0.18\"></rect><text x=\"615\" y=\"450\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"24\">Shift</text><text x=\"615\" y=\"120\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"26\">4 hours</text><text x=\"500\" y=\"500\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"28\">dead E. coli on mouse lung cells</text>"
+        }
+      ],
+      "source": "Science Advances",
+      "link": "https://doi.org/10.1126/sciadv.aek1492",
+      "date": "2 Jan 2027"
+    }
   }
 ]

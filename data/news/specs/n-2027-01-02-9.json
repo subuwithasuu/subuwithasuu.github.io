@@ -1,0 +1,53 @@
+{
+  "template": "x-kinetic-hook",
+  "format": "square",
+  "theme": "ember",
+  "kicker": "Electric cars",
+  "hook": {
+    "words": [
+      "Tesla",
+      "grows",
+      "again"
+    ],
+    "highlight": 2,
+    "line": "A record 1.84 million deliveries in 2026",
+    "icon": "car"
+  },
+  "beats": [
+    {
+      "type": "bars",
+      "title": "Tesla deliveries, in millions",
+      "items": [
+        {
+          "label": "2023",
+          "value": 1.81
+        },
+        {
+          "label": "2024",
+          "value": 1.79
+        },
+        {
+          "label": "2025",
+          "value": 1.64
+        },
+        {
+          "label": "2026",
+          "value": 1.84
+        }
+      ],
+      "highlight": 3,
+      "decimals": 2
+    },
+    {
+      "type": "metric",
+      "value": 511037,
+      "label": "delivered in the last quarter, the most ever",
+      "icon": "trophy"
+    }
+  ],
+  "takeaway": {
+    "text": "The old record fell by just 27,137 vehicles",
+    "highlight": "27,137",
+    "source": "CnEVPost, 2 Jan 2027"
+  }
+}

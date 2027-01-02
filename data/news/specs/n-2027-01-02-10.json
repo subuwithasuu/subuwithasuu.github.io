@@ -1,0 +1,48 @@
+{
+  "template": "x-kinetic-hook",
+  "format": "square",
+  "theme": "tide",
+  "kicker": "Body clock",
+  "hook": {
+    "words": [
+      "Dead",
+      "germs",
+      "shift time"
+    ],
+    "highlight": 2,
+    "line": "They reset the clock inside cells in a lab",
+    "icon": "alarm-clock"
+  },
+  "beats": [
+    {
+      "type": "metric",
+      "value": 8,
+      "suffix": " h",
+      "label": "clock delay in slices of mouse lung tissue",
+      "icon": "clock"
+    },
+    {
+      "type": "points",
+      "title": "The clocks that moved",
+      "items": [
+        {
+          "text": "Mouse and human cells",
+          "icon": "microscope"
+        },
+        {
+          "text": "Plant seedlings",
+          "icon": "sprout"
+        },
+        {
+          "text": "A tiny sea alga",
+          "icon": "waves"
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "text": "A lab result, not yet tested in people",
+    "highlight": "lab",
+    "source": "Science Advances, 1 Jan 2027"
+  }
+}
