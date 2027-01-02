@@ -6,7 +6,7 @@
   "hook": {
     "words": ["Blood", "catches", "errors"],
     "highlight": 2,
-    "line": "A test caught about 3 in 4 wrong Alzheimer's calls",
+    "line": "It fixed about 3 in 4 wrong Alzheimer's calls",
     "icon": "brain"
   },
   "beats": [
