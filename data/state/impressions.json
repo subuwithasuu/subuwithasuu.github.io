@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:51:12.983414+00:00",
+  "updated": "2027-01-02T04:57:25.978703+00:00",
   "daily": {
     "2026-11-25": 0,
     "2026-11-26": 0,
@@ -38,7 +38,8 @@
     "2026-12-29": 4,
     "2026-12-30": 3,
     "2026-12-31": 2,
-    "2027-01-01": 2
+    "2027-01-01": 2,
+    "2027-01-02": 0
   },
   "boards_30d": {
     "https://www.pinterest.com/theeasyproteinkitchen/budget-high-protein-meals/": {
@@ -105,9 +106,6 @@
     "https://www.pinterest.com/pin/275915914668866014/": {
       "Impressions": 34
     },
-    "https://www.pinterest.com/pin/275915914668865824/": {
-      "Impressions": 15
-    },
     "https://www.pinterest.com/pin/275915914669080828/": {
       "Impressions": 14
     },
@@ -121,6 +119,9 @@
       "Impressions": 12
     },
     "https://www.pinterest.com/pin/275915914670220233/": {
+      "Impressions": 10
+    },
+    "https://www.pinterest.com/pin/275915914668865824/": {
       "Impressions": 10
     },
     "https://www.pinterest.com/pin/275915914669025929/": {
@@ -216,9 +217,6 @@
     "https://www.pinterest.com/pin/275915914669182068/": {
       "Impressions": 3
     },
-    "https://www.pinterest.com/pin/275915914669782807/": {
-      "Impressions": 3
-    },
     "https://www.pinterest.com/pin/275915914669182177/": {
       "Impressions": 3
     },
@@ -247,6 +245,9 @@
       "Impressions": 3
     },
     "https://www.pinterest.com/pin/275915914668865834/": {
+      "Impressions": 3
+    },
+    "https://www.pinterest.com/pin/275915914669181969/": {
       "Impressions": 3
     }
   },
